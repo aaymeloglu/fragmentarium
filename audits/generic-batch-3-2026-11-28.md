@@ -4,16 +4,19 @@ The third batch drawn from the whole-catalogue sweep for records whose title
 names only a kind of text (scope `generic` in `tools/sweep.py`). Four records
 were reserves from the earlier screenings (F-ffkj, F-sd0y, F-hkc3, F-bhjx);
 sixteen were chosen from a new screening of 56 open generic rows at 15 pixels
-per millimetre or better. Eight are identified (one of them already identified
-in print, so it has no public page), eleven partial and one unidentified.
+per millimetre or better. Eight are identified, eleven partial and one
+unidentified. Three of the eight identifications had already been made
+elsewhere, one in print in 1977 and two in the holding library's own catalogue
+entries of 2026; they are recorded with `known_from` and have no public page.
+Five are this project's findings.
 
 | Record | Result |
 |---|---|
 | F-ffkj | Identified: Justinian, *Institutiones* 2.1.36-44 and 4.3.13-4.4.1, with the gloss printed as Accursius's; catalogued as a legal text |
 | F-pivx | Identified: Johannes de Friburgo, *Libellus quaestionum casualium*, book I, on heretics, schismatics and apostates |
-| F-ta6p | Identified: Prosper of Aquitaine, *Epigrammata ex sententiis S. Augustini*, II-V and XXII-XXVIII; catalogued as a Latin poem |
+| F-ta6p | Identified, already in the library's catalogue: Prosper of Aquitaine, *Epigrammata ex sententiis S. Augustini*, II-V and XXII-XXVIII (manuscripta.at ID 54061, ULB Tirol, 2026). The Fragmentarium record says "Latin poem". Recorded with `known_from`; no public page |
 | F-jjch | Identified: Gilbertus Anglicus, *Compendium medicinae*, book III, *De ornatu faciei* |
-| F-htl1 | Identified for its main unit: Franciscus de Pedemontium, *Complementum* to the *Practica* of Mesue, sectio I, particula IV, summae 2-4. A cursive sheet of excerpts (Augustine, *De civitate Dei* XXII.27; a Latin *Phaedo*) is a source-level partial; an offset is unread |
+| F-htl1 | Identified for its main unit, already in the library's catalogue: Franciscus de Pedemontium, supplement to the *Practica* of Mesue, sectio I, particula IV, summae 2-4, with excerpts from Augustine, *De civitate Dei* XXII.27, and a Latin *Phaedo* on a cursive sheet (manuscripta.at ID 53967, ULB Tirol, 2026). The Fragmentarium record says "Medical text". An offset is unread. Recorded with `known_from`; no public page |
 | F-bhjx | Identified for two of three texts: the All Saints sermon of the Hochalemannischer Prediger (Wackernagel no. XXXV) and an anonymous Maundy Thursday sermon as in Basel, UB, G2 II 58. The close of a Marian sermon is unidentified |
 | F-ck7m | Identified on f. 54: the end of the sermon *Exeamus ad eum extra castra* (printed as Hildebert, attributed to Geoffrey Babion) and an anonymous *Sermo ad virgines* as in Paris, Sainte-Geneviève 1362. F. 48 matches the commentaries printed as Haymo on Is 63 and 1 Cor 9, abridged into lessons; the compiling book is unidentified |
 | F-b67u | Identified, already in the literature: the Notabilia on the Decretum "Ad instantem quorumdam", expanded and joined to the summarizing glosses of Johannes Teutonicus (S. Kuttner, 1975, printed 1977). Recorded with `known_from`; no public page |
@@ -74,6 +77,22 @@ in print, so it has no public page), eleven partial and one unidentified.
    identification rests on a word that failed the check. Readings of the
    partial and unidentified records that the check did not support, and that
    the coordinator did not reread, are written with a query or left out.
+
+## Prior identifications
+
+After the reports were written and before the pull request was opened, a
+session checked whether the seven identifications not already known from print
+had been made elsewhere: the BnF notices for Latin 11411 and NAL 2318 (F-pivx,
+F-ck7m), the Handschriftencensus entries for Stams Frg. 114, 117 and 118
+(F-bhjx), manuscripta.at for the Innsbruck and Stams records, and the KU Leuven
+catalogue for F-jjch. Two had: the ULB Tirol's entries on manuscripta.at,
+signed 2026, name the texts of F-ta6p and F-htl1 (its medical text and the
+excerpts on the cursive sheet) with the same loci. The comparisons here were
+made without knowledge of those entries and agree with them. For the other
+five nothing was found in the places checked; Löffler 2015, cited in both BnF
+notices, and the ULB Tirol's card catalogue for F-ffkj were not seen. The same
+pass found no work named for the Innsbruck and Stams partials (F-8ejz, F-dz28,
+F-xbp1, F-hkc3). The check belongs before the reports are written, not after.
 
 ## Faults in the catalogue's images and labels
 
