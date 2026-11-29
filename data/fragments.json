@@ -17097,5 +17097,968 @@
     "Pandecta iuris civilis, 1: Digestum vetus, Paris: Merlin, 1566, cols. 1511-1520 (archive.org/details/bub_gb_eLlFAAAAcAAJ, leaves n861-n865)"
    ]
   }
+ },
+ {
+  "id": "F-ffkj",
+  "record": "https://fragmentarium.ms/overview/F-ffkj",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-ffkj/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-ffkj/Innsbruck_ULBT_Frg_C31_01_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "196/199 x 133/136 mm (reference ULBT, Frg. C31_1)",
+  "order": 479,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C31",
+  "catalogue_title": "Legal text",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Justinian, Institutiones, 2.1.36-44 and 4.3.13-4.4.1, with the surrounding gloss printed as Accursius's Glossa ordinaria (both layers; the gloss's attribution rests on the Lyon 1549 print)",
+  "note": "Two pieces of one glossed copy of Justinian's Institutes: the upper part of a leaf with Inst. 2.1.36-44 and a trimmed leaf with Inst. 4.3.13-4.4.1, each surrounded by the gloss printed as Accursius's Glossa ordinaria on the same passages; both layers are identified, and the attribution of the gloss to Accursius rests on the Lyon 1549 print, no earlier apparatus having been compared. A research reader compared nine gloss passages from all four faces and one passage of main text from each piece with page images of that edition (four at full size, the rest on reduced page images); the coordinator read the 'fructus suos' gloss on canvas 3 against the same gloss on the page image of the print, head of col. 119, and the Thesauros gloss there, and read the main text of 4.3.16-4.4 pr. on a reduced image of canvas 0 against the standard text, not a print page. Two fresh readers transcribed five neutral crops: they confirmed one corrected reading, read the red running-head sign as 'II' (a reading 'L[iber]' is withdrawn; the same sign stands on both pieces and its meaning is open), did not see a word proposed in passage D, which is not given, and read 'fuisse' for 'fallit' in passage G on a crop that cut the word, which stands complete on the image of the whole passage. By the order of the text the record's recto and verso are reversed on both pieces; the pieces are from books II and IV, so they are not one leaf or neighbours. Differences from the print are small (wording, lemma division, citations); several side glosses were not reread, and date, origin and the state of the apparatus are open.",
+  "verify": "https://archive.org/details/cuadiustimpinsti00accu/page/n91/mode/1up",
+  "examined": "2026-11-28",
+  "identified_on": "2026-11-28",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Iustinianus, Institutiones, with the gloss printed as Accursius's Glossa ordinaria",
+   "subtitle": "Inst. 2.1.36-44 and 4.3.13-4.4.1",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Iustinianus I, Imperator"
+    },
+    {
+     "role": "Commentator",
+     "name": "Accursius (the gloss is printed as his in the Lyon 1549 edition)"
+    }
+   ],
+   "tags": [
+    "Topic: legal"
+   ],
+   "content": [
+    {
+     "locus": "Innsbruck_ULBT_Frg_C31_02_v, then 02_r (in the order of the text)",
+     "text_language": "Latin",
+     "title": "Institutiones 2.1.36-39 and 2.1.40-44 (De rerum divisione)",
+     "persons": "Iustinianus I; Accursius (gloss printed as his)",
+     "description": "Upper part of a leaf. 02_v: Inc. [ma]turis fructibus nondum tamen perceptis decesserit ... Expl. Cui conueniens est ut si quis in publico. 02_r: Inc. ratam haberi. Et ideo cuiuscumque generis sit ... Expl. uendiderit tibi aut donauerit quamuis. Surrounding gloss: the Glossa ordinaria as printed under Accursius's name, from the gloss on Eadem fere et de colono to that on Libera.",
+     "remarks": "Compared with the Lyon 1549 glossed edition, cols 119-122; the attribution of the gloss to Accursius rests on that print. By the order of the text the face labelled 02_v precedes 02_r, the reverse of the record's recto and verso. About eight lines are lost at the foot of each column, if the columns had 25 lines as on the other piece. The red sign in the running head of 02_r reads II."
+    },
+    {
+     "locus": "Innsbruck_ULBT_Frg_C31_01_v, then 01_r (in the order of the text)",
+     "text_language": "Latin",
+     "title": "Institutiones 4.3.13-16 (De lege Aquilia) and 4.3.16-4.4.1 (De iniuriis)",
+     "persons": "Iustinianus I; Accursius (gloss printed as his)",
+     "description": "Trimmed leaf. 01_v: Inc. [-]ue eam quadrupedem que pecudum numero est ... Expl. Ceterum placuit ita demum ex hac le[ge]. 01_r: Inc. si quis precipue corpore suo dampnum dederit ... rubric de iniuriis, Generaliter iniuria dicitur ... Expl. qui intelligebat nichil eum sibi. Surrounding gloss: the Glossa ordinaria as printed under Accursius's name, from the gloss on Sufficere to that on Qui intelligebat.",
+     "remarks": "Compared with the Lyon 1549 glossed edition, cols 367-370. By the order of the text the face labelled 01_v precedes 01_r (Inst. 4.3.16 runs on from one to the other), the reverse of the record's recto and verso. The text is from book IV, so this leaf was not adjacent to the other piece; the two are taken to be from one manuscript by layout and script. The red sign in the running head of 01_r reads II, as on the other piece, so it is not a book number; its meaning is open. The trimmed running head of 01_v could not be read."
+    }
+   ],
+   "bibliography": [
+    "D. Iust. Imp. Institutiones ..., with the gloss of Accursius, Lyon: Sennetonii fratres, 1549, cols 119-122 and 367-370 (https://archive.org/details/cuadiustimpinsti00accu)"
+   ]
+  }
+ },
+ {
+  "id": "F-sd0y",
+  "record": "https://fragmentarium.ms/overview/F-sd0y",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-sd0y/manifest.json",
+  "thumbnail": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hL0QyLzZGLzg3LzA4LzUwL0FBLzc0LzE5LzM2L0VELzg5LzU5Lzk2L0FCLzE0LzE4LzkxMDAwMDIyMjQ4Nl8yMDIyXzAwMDFfTUEuanBnIiwicmVwX2lkIjoiMTIyNzYyMzY0MjAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/240,/0/default.jpg",
+  "dimensions": "209 x 148 mm",
+  "order": 480,
+  "institution": "Gent, Universiteitsbibliotheek Gent",
+  "shelfmark": "HS.2582/292",
+  "catalogue_title": "Theological treatise",
+  "catalogue_date": "1351 – 1400 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Anonymous school questions on logic: on Porphyry's Isagoge (universale, differentia, proprium), parallel to Albert of Saxony's Quaestiones in artem veterem but not that text, and on the proposition and the syllogism as in Peter of Spain's Tractatus; author and work unidentified",
+  "note": "Not theology: three paper bifolia of short questions with arguments and replies, one on Porphyry's predicables and two on the proposition (its definition, with 'In oppositum est Petrus Hyspanus'; contradictories; conversion; 'cuiuslibet hominis asinus currit'). The Porphyry questions on differentia and proprium run argument for argument beside Albert of Saxony's, read on page images of the Bologna 1496 print (Munich copy), but in other words, order and determination, so Albert is a source or close relative and not the text; the medium confidence rests on this bifolium, and the other two are placed by genre and school only. Albert's Quaestiones circa logicam, Blasius of Parma and Nicholas of Amsterdam were tested in Google Books snippets, the Kraków anonymous in the OCR of Pinborg's edition and the Hagenau 1495 commentary on Peter of Spain on page images, and none matches; Buridan's Summulae differs in form but was not compared as a text. Two blind readers confirmed the skeleton of the question headings but not every word, so the question on contradictories is given in paraphrase and doubtful words carry a query. Much of the first bifolium is unread, and whether the Porphyry bifolium belongs to the same work is open; the question lists of unprinted commentaries (Marsilius of Inghen, the Buridan sets) are the next test.",
+  "verify": "https://www.digitale-sammlungen.de/en/view/bsb00067241?page=60",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Quaestiones on Porphyry's Isagoge and on propositions and syllogisms (Peter of Spain, Tractatus I and IV)",
+   "subtitle": "Anonymous school questions on logic, related to Albert of Saxony's Quaestiones in artem veterem",
+   "tags": [
+    "Topic: Philosophy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r-[2]v, fol. [3]r-[4]v",
+     "text_language": "Latin",
+     "title": "Quaestiones on the proposition",
+     "description": "Short questions with arguments and replies on the matter of Peter of Spain, Tractatus I: 'Questio sit ista utrum diffinitio propositionis sit bene data' (with 'In oppositum est Petrus Hyspanus'); a question headed 'Questio sit ista ...', apparently on whether contradictories can be true together (a reconstruction: the words that would settle it lie in an abraded patch); conversion and contraposition; hypothetical propositions; and 'cuiuslibet hominis asinus currit' with syllogisms from oblique terms.",
+     "remarks": "Not theology. Author and work not identified. Not Albert of Saxony's Quaestiones circa logicam, Blasius of Parma's questions on Peter of Spain (both in snippets) or the anonymous questions of Kraków BJ 742 (OCR of the edition); Buridan's Summulae differs in form and was not compared as a text. Fol. [1]-[2] read only in part."
+    },
+    {
+     "locus": "fol. [5]r-[6]v",
+     "text_language": "Latin",
+     "title": "Quaestiones on Porphyry's Isagoge",
+     "description": "End of 'utrum universale sit subiectum in scientia libri Porphirii'; 'Consequenter(?) queritur utrum universale sit genus(?)'; end of a question on the definition of differentia; 'queritur utrum diffinitio proprii sit bona in qua dicitur proprium est quod accidit omni et soli et semper'. Fol. [6] precedes fol. [5], with a gap between.",
+     "remarks": "The arguments run parallel to Albert of Saxony's questions on differentia and proprium (Bologna 1496, GW 11909, page images) in other wording, order and determination; Albert is a source or close relative, not the text. Whether these leaves belong to the same work as fol. [1]-[4] is open."
+    }
+   ],
+   "bibliography": [
+    "Guillelmus de Ockham, Expositio aurea super artem veterem, with the questions of Albertus de Saxonia, Bologna: Benedictus Hectoris, 1496 (GW 11909), Munich BSB copy bsb00067241, images 56-58 and 60-62.",
+    "J. Pinborg, Anonymi Quaestiones in Tractatus Petri Hispani I-III traditae in codice Cracoviensi 742, Cahiers de l'Institut du Moyen-Age Grec et Latin 41 (1982), 1-170 (compared, no match)."
+   ]
+  }
+ },
+ {
+  "id": "F-hkc3",
+  "record": "https://fragmentarium.ms/overview/F-hkc3",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-hkc3/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-hkc3/Stams_STA_Frg_114_01r14r.jpg/full/240,/0/default.jpg",
+  "dimensions": "123 x 132 mm",
+  "order": 481,
+  "institution": "Stams, Stiftsarchiv",
+  "shelfmark": "Frg. 114",
+  "catalogue_title": "German sermons",
+  "catalogue_date": "1300 – 1499 CE",
+  "status": "unidentified",
+  "confidence": "none",
+  "identification": "German sermons de tempore: Advent 1 (Rom 13:11 and Matth 21:2), Lent 3 (Luc 11:14-28) and a piece on Missus est (Luc 1:26) with the seven things God hates (Prov 6:16-19); collection unidentified",
+  "note": "Fourteen paper pieces of a two-column Swabian sermon book in German, each point carried by an underlined Latin authority and its translation: Advent 1 (the sleepers robbed by three thieves, in the German mortal sin, death and the devil; Christ comes to heal, enrich and intercede; the old and the young ass), Lent 3 (Beelzebub as god of the flies; four who carried Christ) and a piece on Gabriel's mission and on pride. No text matched: the Hochalemannischer Prediger was checked on the scan of Munich, BSB, Cgm 531 with Schneider's catalogue, the Schwarzwälder and Elsässische Predigten and the older printed collections in OCR (weak negatives for Fraktur and manuscript spellings), and Latin phrase searches found nothing usable. The two underlined Latin passages that would serve as search anchors, on the thieves and on the flies, were for the most part not confirmed by two blind readers and are not quoted. Berlin, SBB, mgf 741 is not digitised and was not tested, the repertory search gave no response and Morvay-Grube was not reachable; those, and a better reading of the Latin lines, are the next steps. It is not the same manuscript as Stams Frg. 117 (F-bhjx) or Frg. 118 (F-s7q4).",
+  "verify": "https://fragmentarium.ms/overview/F-hkc3",
+  "examined": "2026-11-28",
+  "identified_on": null
+ },
+ {
+  "id": "F-bhjx",
+  "record": "https://fragmentarium.ms/overview/F-bhjx",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-bhjx/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-bhjx/Stams_STA_Frg_117_01r02r.jpg/full/240,/0/default.jpg",
+  "dimensions": "150 x 136 mm",
+  "order": 482,
+  "institution": "Stams, Stiftsarchiv",
+  "shelfmark": "Frg. 117",
+  "catalogue_title": "German sermons",
+  "catalogue_date": "1300 – 1499 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Hochalemannischer Prediger, All Saints sermon on Tempus spargendi lapides (Eccl 3,5; Wackernagel no. XXXV), opening and a later part, on leaf 117-1; anonymous Maundy Thursday sermon on Ante diem festum (Joh 13,1), as in Basel G2 II 58, ff. 208r-210r, on leaf 117-2; its attribution to the Hochalemannischer Prediger is not established. The close of a Marian sermon on 117-1 is unidentified.",
+  "note": "Leaf 117-2 agrees in wording and sequence with the anonymous Maundy Thursday sermon in Basel, UB, G2 II 58, ff. 208r-210r, compared on page images by a research reader; the coordinator read its first face (canvas 0, native box 1760,1570,3700,2450) against the image of f. 208r. Leaf 117-1 has the opening and lines 24-28 and 69-82 of the All Saints sermon of the Hochalemannischer Prediger (Wackernagel no. XXXV), compared as OCR text of the print and, for the opening, on scan images of Cgm 531; it lacks the narrative of the Roman temple and has the note 'queras in passionali vt c[re]do(?)' at that point, and 117-2 has the Latin of the scriptural quotations where Basel has only the German. Two blind readers, on five neutral crops, supplied 'vt c'do' and confirmed only the frame of the stained second face of 117-2, not its distinctive words ('mezz', 'gerechtichait', 'achtzig', 'vnchawschait' and others), which are marked uncertain; the identification of 117-2 rests on the clean face. The close of a sermon on the letters of the name Maria before the All Saints sermon is unidentified, the attribution of the Maundy Thursday sermon to the Hochalemannischer Prediger is not established, and the faces of 117-1 are labelled recto and verso the wrong way round for the text. The copy's date is the catalogue's; no relation to the Basel or Munich copies is claimed.",
+  "verify": "https://media.e-codices.ch/iip/ubb/ubb-G2-II-0058/ubb-G2-II-0058_0208r.jp2/full/full/0/default.jpg",
+  "examined": "2026-11-28",
+  "identified_on": "2026-11-28",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "German sermons: Hochalemannischer Prediger, All Saints; Maundy Thursday sermon on the eucharist",
+   "tags": [
+    "Topic: sermons"
+   ],
+   "content": [
+    {
+     "locus": "117-1 (text order: face labelled 1v, then face labelled 1r)",
+     "text_language": "German",
+     "title": "Sermon on the Virgin (name of Mary expounded by letters), close",
+     "description": "Expl.: ... dem schirmpt sy gůt leib vnd sel. Rogamus ergo.",
+     "remarks": "Not identified. Not the Nativity or Assumption sermon of München, BSB, Cgm 531. The faces of this leaf are labelled recto and verso the wrong way round for the text: the face labelled 1v has the opening of the All Saints sermon (Wackernagel lines 1-12), the face labelled 1r lines 24-28 and 69-82."
+    },
+    {
+     "locus": "117-1 (face labelled 1v, then face labelled 1r)",
+     "text_language": "German",
+     "title": "Hochalemannischer Prediger, sermon for All Saints on Eccl 3,5",
+     "description": "Inc.: Tempus spargendi lapides et tempus colligendi ... Ez ain zeit daz man die stain von ain ander tailt. The second face has the three reasons for the feast and the six reasons for honouring the saints, breaking off in the third.",
+     "remarks": "Wackernagel, Altdeutsche Predigten und Gebete, no. XXXV, lines 1-12, 24-28, 69-82 (from Basel, UB, G2 II 58, ff. 185r-190v); also München, BSB, Cgm 531, ff. 81vb-83ra. The fragment lacks the narrative of the Roman temple that both of those carry and has the Latin note 'queras in passionali vt c[re]do(?)' at that point. Compared with the OCR text of the print and, for the opening, with scan images of Cgm 531."
+    },
+    {
+     "locus": "117-2r-v",
+     "text_language": "German",
+     "title": "Sermon for Maundy Thursday on Joh 13,1 (Ante diem festum), anonymous",
+     "description": "The eucharist as charter (hantvest) of the peace between God and man, written in Christ's hands, feet and heart; three reasons for the elevation of the host; the Son as pledge (pfand).",
+     "remarks": "Agrees with Basel, UB, G2 II 58, ff. 208r-210r (sermon at 207v-210v), compared on the e-codices images; the fragment has the Latin of Is 49,16 and Ps 83,10 where Basel has only the German. The verso is stained and many of its words are uncertain. Transmitted in Basel beside sermons of the Hochalemannischer Prediger; attribution to that collection not established."
+    }
+   ],
+   "bibliography": [
+    "W. Wackernagel, Altdeutsche Predigten und Gebete aus Handschriften, Basel 1876, no. XXXV, pp. 60-63.",
+    "Basel, Universitätsbibliothek, G2 II 58, ff. 185r-190v, 207v-210v (e-codices).",
+    "K. Schneider, Die deutschen Handschriften der Bayerischen Staatsbibliothek München. Cgm 501-690, Wiesbaden 1978, on Cgm 531."
+   ]
+  }
+ },
+ {
+  "id": "F-zgqx",
+  "record": "https://fragmentarium.ms/overview/F-zgqx",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-zgqx/manifest.json",
+  "thumbnail": "https://e-codices.ch/loris/bbb/bbb-A0092-34/bbb-A0092-34_001r.jp2/full/240,/0/default.jpg",
+  "dimensions": "190 x 130 mm",
+  "order": 483,
+  "institution": "Bern, Burgerbibliothek",
+  "shelfmark": "Cod. A 92.34",
+  "catalogue_title": "Excerpts on Grammar; Excerpts from Isidore, Etymologiae",
+  "catalogue_date": "1001 – 1200 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Anonymous parsing grammar on the noun terra (inc., from the catalogue, 'Terra quae pars est? Nomen. Quare?'), its answers abridged from Priscian, Institutiones I, II and V, and Donatus, Ars maior; no edition of the Bern text located; identity with the 'Terra quae pars' of Cambridge, Peterhouse 215, not shown",
+  "note": "Ff. 7v-8v carry a question-and-answer school text that takes one noun through species, gender, number, figure, case, letters, syllables and accent; the leaf itself fixes the word as terra (five letters, two syllables, feminine). Only ff. 7v-8v were read: the image of 7r is a server error, so the incipit rests on the catalogue and on Hagen 1870, p. LIV. The answers are abridged from Priscian (Keil, GL II, in the Internet Archive OCR) and Donatus (Corpus Corporum transcription), with no page images; the frame's own sentences were found nowhere in print, and a Clermont-Ferrand grammar with the same headword is a different text. Lapidge 1985, p. 52 (from V. Law), already cites this leaf as a copy of such a work, and Law 1997, p. 278, lists a 'Terra quae pars' in Cambridge, Peterhouse 215, ff. 85ra-86va, as unprinted, which is said of that witness; both were seen in Google Books snippets only. No second witness was collated (the Cambridge site refused the request), so whether Bern and Peterhouse hold the same text is open; reading Peterhouse 215 against 7v-8v would settle it.",
+  "verify": "https://fragmentarium.ms/overview/F-zgqx",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "tags": [
+    "Topic: grammar"
+   ],
+   "content": [
+    {
+     "locus": "7r-8v",
+     "text_language": "Latin",
+     "title": "Terra quae pars (parsing grammar on the noun terra)",
+     "description": "Anonymous question-and-answer parsing grammar. Inc. (7r, from the catalogue; image not available) Terra quae pars est? Nomen. Quare? Quia significat substantiam cum qualitate. 7v-8r: species of the noun as questions (Quid est ad aliquid dictum? ...), then gender, number, figure and case of terra; 8r-8v: its letters, syllables and accent. Expl. (8v, incomplete) Si ultima breuis fuerit, penultima ...",
+     "remarks": "Not an excerpt from Priscian or Donatus: the definitions are abridged from Priscian, Institutiones I 9-10, II 28-31 and V 72-73, and the accent rules from Donatus, Ars maior (de tonis), inside a parsing frame (compared in OCR and transcription, not on page images). Cited as a copy of the parsing grammar 'Terra quae pars' by Lapidge 1985, p. 52 (from V. Law); Law 1997, p. 278, lists a 'Terra quae pars' in Cambridge, Peterhouse 215, ff. 85ra-86va, as unprinted; that witness was not compared, and no edition of the Bern text was located. A manuscript at Clermont-Ferrand beginning 'Terra que pars? Nomen est. Unde hoc scis?' is a different text. Hagen 1870, p. LIV, prints only the incipit and two definitions from this leaf. 7r was not read."
+    }
+   ],
+   "bibliography": [
+    "H. Hagen, Anecdota Helvetica (Grammatici Latini, Supplementum), Leipzig 1870, p. LIV.",
+    "M. Lapidge, 'Surviving booklists from Anglo-Saxon England', in Learning and Literature in Anglo-Saxon England, Cambridge 1985, p. 52 (snippet).",
+    "V. Law, Grammar and Grammarians in the Early Middle Ages, London 1997, pp. 202, 278 (snippets)."
+   ]
+  }
+ },
+ {
+  "id": "F-jjch",
+  "record": "https://fragmentarium.ms/overview/F-jjch",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-jjch/manifest.json",
+  "thumbnail": "https://lib.is/IE2236187/iiif/2/FL2236192/full/240,/0/default.jpg",
+  "dimensions": "317 x 114 mm",
+  "order": 484,
+  "institution": "Leuven, KU Leuven Bibliotheken Bijzondere Collecties",
+  "shelfmark": "Ms. 1101",
+  "catalogue_title": "Medical treatise",
+  "catalogue_date": "1201 – 1300 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Gilbertus Anglicus, Compendium medicinae, book III, De ornatu faciei (Lyon 1510, fol. 167rb-167vb and 168va-169ra)",
+  "note": "One column from each side of a leaf agrees in wording and in the order of the recipes with the chapter De ornatu faciei in book III of the Compendium medicinae printed as Gilbertus Anglicus's at Lyon in 1510, including the rubrics for reddening the face and for blotches and freckles. A research reader compared both columns with page images of the print (the middle of each column from the first reading only); the coordinator read the passage 'de rubore faciei. Si [..] volueris rubefacere faciem ... Item panis por[cinus]' on canvas 1 against the page image of fol. 167va. Two blind readers given three neutral crops confirmed nigredinem but read four words of canvas 1, lines 14-15, otherwise (auribus, acuties, subleuat, fauces for cruribus, cicatrices, subtiliat, facies), read porcini for pecorini, and could not read yari; these are marked uncertain apart from subtiliat, which the coordinator found to fit the strokes. The rubrics differ from the print (de rubore faciei; delendis; no De liuore) and there are small differences of wording (radicis succo uiticelle, ceruse ʒ ij); no difference of dose is claimed for the two fats of the first recipe, whose weight sign is barred in the print and apparently in the manuscript, and the places under the repair or abraded (after Si, the verb after bombax, su[..]ponantur) are not counted as differences. The face catalogued as verso precedes the other in the text, and two columns are lost between them; the date is the catalogue's, the edition's title page was not opened, and the Trotula cosmetic texts were not compared.",
+  "verify": "https://archive.org/details/2247008R.nlm.nih.gov/page/n355/mode/1up",
+  "examined": "2026-11-28",
+  "identified_on": "2026-11-28",
+  "kind": "science",
+  "fragmentarium": {
+   "title": "Gilbertus Anglicus, Compendium medicinae",
+   "subtitle": "Book III, De ornatu faciei (fragment)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Gilbertus Anglicus"
+    }
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]v (the recto by the text), column a",
+     "text_language": "Latin",
+     "title": "Compendium medicinae, III, De ornatu faciei",
+     "persons": "Gilbertus Anglicus",
+     "description": "Inc. [..] liquefiant auxungie porcine nouelle albissime; rubrics 'Oleum ro. uel uiol.', 'de rubore faciei', 'de pannis et lentiginibus delendis'; Expl. Item melius ad lentigines et pannum faciei et ad eam. Lyon 1510, fol. 167rb-167vb.",
+     "remarks": "The catalogue's recto and verso are reversed: the text of the face labelled fol. [1]v precedes that of fol. [1]r, and it is column a of its page while the other is column b. The rubrics differ from the 1510 print (De rubefactione faciei; De pannis et lentiginibus tollendis)."
+    },
+    {
+     "locus": "fol. [1]r (the verso by the text), column b",
+     "text_language": "Latin",
+     "title": "Compendium medicinae, III, De ornatu faciei",
+     "persons": "Gilbertus Anglicus",
+     "description": "Inc. [lepori]nus uel caprinus et dimittitur donec cadat per se; Contra liuores factos ex casu uel percussione; Expl. hoc ad quantitatem fabe distempera cum aqua ro. et unge. Lyon 1510, fol. 168va-169ra.",
+     "remarks": "Two columns, the other half of the leaf, are lost between the two surviving ones. Compared with page images of the 1510 edition; the print's rubric De liuore is absent, and there are small differences of wording (radicis succo uiticelle, ceruse ʒ ij). No other manuscript was compared."
+    }
+   ],
+   "bibliography": [
+    "Compendium medicine Gilberti anglici tam morborum vniversalium quam particularium, Lyon: Jacques Sacon for Vincent de Portonariis, 1510, fol. 167r-169r (archive.org/details/2247008R.nlm.nih.gov, scan leaves n354-n358)."
+   ]
+  }
+ },
+ {
+  "id": "F-xbp1",
+  "record": "https://fragmentarium.ms/overview/F-xbp1",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-xbp1/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-xbp1/Innsbruck_ULBT_Frg_005_01_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "269/270 x 96/100 mm (reference ULBT, Frg. 5_1)",
+  "order": 485,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. 5",
+  "catalogue_title": "Sermones",
+  "catalogue_date": "1170 – 1230 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Two consecutive Lenten sermons of an anonymous collection listed by Schneyer, Repertorium 8, p. 613 (Munich, BSB, Clm 6005 and Clm 17743): the opening of Dominica IV, 'Abiit Iesus trans mare Galilee ... Notandum autem est quod per mare mundus intelligitur', matches the incipit of no. 39; the end of the preceding sermon for Dominica III (Luc 11:14) is probably no. 38, by subject and position only; matched to repertory incipits only, no witness collated",
+  "note": "The two strips are the upper and lower halves of the inner bifolium of a quire, four continuous pages: the end of a sermon on the three miracles (the blind, the mute and the possessed man), its Amen, and the opening of the sermon 'Abiit Iesus trans mare Galilee etc. Notandum autem est quod per mare mundus intelligitur multis(?) rationibus'. That opening agrees through its second sentence with Schneyer, Repertorium 8, p. 613 no. 39 and p. 719 no. 28, and the preceding sermon fits no. 38 by theme and position; Schneyer was seen in Google Books snippets and archive.org search highlights, not on a page. No manuscript of the collection could be read online, so the bodies are not compared: a Laetare sermon sampled on one page of the scan of Clm 23386 is probably another text (its opening was not seen), and Innsbruck Cod. 312 and 374 have other sermons by their catalogue descriptions. The author names in the catalogue are not supported: the repertory search found the incipit only in the two anonymous lists, and Guido Ebroicensis, Peraldus and Hugh of St Cher could not be searched. Two blind readers agreed on a stained line as 'Item paulus Resistite dya[bolo] et fu[giet] a vob[is]' and confirmed the marginal note only as 'principalibus(?) .vj. rationibus'; both read 'multas' where the incipit is given, with the catalogue, as 'multis'. A scan of Clm 17743, ff. 19va-21rb, would settle whether this is the same text throughout.",
+  "verify": "https://fragmentarium.ms/overview/F-xbp1",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Sermones de tempore (anonymous collection, Schneyer 8, pp. 611-614 and 717-723)",
+   "subtitle": "End of the sermon for the third Sunday of Lent and beginning of the sermon for the fourth Sunday of Lent",
+   "tags": [
+    "Topic: sermons"
+   ],
+   "liturgica": "Dominica III and IV in Quadragesima",
+   "content": [
+    {
+     "locus": "Frg. 5_1v/5_2v right page; 5_1r/5_2r left page; 5_1r/5_2r right page (each page read across both strips)",
+     "text_language": "Latin",
+     "title": "Sermo in dominica III Quadragesimae (Luc 11:14, Erat Iesus eiciens daemonium)",
+     "description": "... mutus loquitur, obsessus a demonio liberatur ... Expl. ut demonio per contricionem penitentiam confessionem eiecto laudemus nomen eius quod benedictum in secula. Amen.",
+     "remarks": "Probably Schneyer, Repertorium 8, p. 613 no. 38 (Notandum quod tria miracula facta sunt in homine; f. 19va, apparently of Munich, BSB, Clm 17743); matched by subject and position only. Three continuous pages: the blind, the mute (with four hindrances to confession; 'Item paulus Resistite dya[bolo] et fu[giet] a vob[is]') and the possessed man. The strips are the inner bifolium of a quire."
+    },
+    {
+     "locus": "Frg. 5_2r right page, continued on Frg. 5_1v and 5_2v left page",
+     "text_language": "Latin",
+     "title": "Sermo in dominica IV Quadragesimae (Io 6:1)",
+     "description": "Inc. Abiit Iesus trans mare Galilee etc. Notandum autem est quod per mare mundus intelligitur multis(?) rationibus. Mare est periculosum, similiter et mundus iste ...",
+     "remarks": "Schneyer, Repertorium 8, p. 613 no. 39 and p. 719 no. 28 (Munich, BSB, Clm 6005 and Clm 17743; f. 21rb, apparently of the latter). Incipit compared with the repertory only (snippets); no manuscript collated. In 'multis rationibus' the first word is the catalogue's and the researcher's reading; two blind readers read 'multas'. A note under the last line reads 'principalibus(?) .vj. rationibus'."
+    }
+   ],
+   "bibliography": [
+    "J. B. Schneyer, Repertorium der lateinischen Sermones des Mittelalters für die Zeit von 1150-1350, vol. 8 (Münster 1978), pp. 611-614 (Clm 6005) and 717-723 (Clm 17743) (snippets)."
+   ]
+  }
+ },
+ {
+  "id": "F-lqwd",
+  "record": "https://fragmentarium.ms/overview/F-lqwd",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-lqwd/manifest.json",
+  "thumbnail": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b84386681/f249/full/240,/0/native.jpg",
+  "dimensions": "188 x 125 mm",
+  "order": 486,
+  "institution": "Paris, Bibliothèque nationale de France",
+  "shelfmark": "Latin 11411",
+  "catalogue_title": "Grammatical commentary",
+  "catalogue_date": "1201 – 1225 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Lecture commentary on Priscian, Institutiones grammaticae XVIII (Priscianus minor), on the infinitive (Keil, GL III 224-227) and the imperative (III 236-239); commentator and work unidentified",
+  "note": "The two leaves carry a lesson commentary in the arts-faculty form (division of the lesson, exposition by lemma, disputed questions): f. 120r on the construction of the infinitive, ff. 119r-v on the chapter De imperativis, so f. 120 preceded f. 119. The base text and its loci rest on lemmata, examples and sequence compared with Keil, GL III, in the Internet Archive OCR, not on page images, and the readings are assisted (made with Priscian at hand). The lesson opening on 119r ('Imperatiuus(?) etc.') and most words of the question on 119v were not confirmed by two blind readers and are given with a query or left out. Robert Kilwardby's commentary was compared for form only, on a page image of Paris, BnF, Latin 16221 (Book XVII; that copy lacks XVIII), and Master Jordanus's through snippets of Sirridge's partial edition: both differ in their formulae and neither is excluded on text. 120v and most of 119r are under paper residue and unread; the next step is Kilwardby on Book XVIII (Merton College 301 or Peterhouse 191) and the other 13th-century lesson commentaries on Priscianus minor.",
+  "verify": "https://archive.org/details/grammaticilatini0003henr",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Commentary on Priscian, Institutiones grammaticae XVIII (Priscianus minor)",
+   "tags": [
+    "Topic: grammar"
+   ],
+   "content": [
+    {
+     "locus": "120r",
+     "text_language": "Latin",
+     "title": "Lecture commentary on Priscian, Institutiones XVIII: construction of the infinitive",
+     "description": "Division of the lesson, then exposition of the lemmata Coniungitur, Nec solum, Significat, Itaque, Quod cum aliis, Illud, Est tamen frequenter (Priscian XVIII 40-46; Keil, GL III 224-227), followed by a disputed question.",
+     "remarks": "Commentator not identified. In the original book f. 120 preceded f. 119. 120v is under paper residue and unread."
+    },
+    {
+     "locus": "119r-119v",
+     "text_language": "Latin",
+     "title": "Lecture commentary on Priscian, Institutiones XVIII: De imperativis",
+     "description": "119r col. b: a new lesson with a red initial, opening 'Imperatiuus(?) etc.'. 119v: exposition of Keil, GL III 236,24-239,11 (lemmata Greci tamen, Ad secundam, Est tamen, Eya; Inc. 'et dat causam quia nemo potest sibimet imperare'), then a disputed question beginning 'Utrum(?) ...', answered 'Ad hanc questionem dicitur quod'.",
+     "remarks": "Compared with Keil's text of Priscian (OCR). The words of the lesson opening and of the question were not confirmed by two blind readers. The commentaries of Robert Kilwardby (form only: Paris, BnF, Latin 16221, Book XVII) and Master Jordanus (Sirridge's partial edition, snippets) differ in form; neither was read for Book XVIII. 119r col. a largely unread."
+    }
+   ],
+   "bibliography": [
+    "Prisciani Institutionum grammaticarum libri XIII-XVIII, ed. M. Hertz (Keil, Grammatici Latini III), Leipzig 1859, pp. 224-227, 236-239."
+   ]
+  }
+ },
+ {
+  "id": "F-htl1",
+  "record": "https://fragmentarium.ms/overview/F-htl1",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-htl1/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-htl1/Innsbruck_ULBT_Frg_D02_01_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "382/383 x 173/175 mm (reference ULBT, Frg. D2_1)",
+  "order": 487,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. D2",
+  "catalogue_title": "Medical Text",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Franciscus de Pedemontium, Complementum (Supplementum) to the Practica of Mesue, sectio I, particula IV, summae 2-4 (unit A: the three bifolia and the leaf pasted on 4v); identification already made by the ULB Tirol on manuscripta.at (2026). Unit B, the cursive sheet 4r, is a source-level partial, also in that entry: excerpts from Augustine, De civitate Dei XXII.27, and a Latin Phaedo, compiler unknown. Unit C (offset on 4r) is unread",
+  "note": "The ULB Tirol's entry on manuscripta.at (ID 53967, signed AP 2026) already identifies units A and B: Franciscus de Pedemonte, Supplementum to Mesue, sectio 1, particula 4, summae 2-4, collated with the Venice 1623 print, and on 4r excerpts from Augustine, De civitate Dei XXII.27, and Plato's Phaedo in Latin; the Fragmentarium record lacks it. The comparison here was made independently before the entry was found and agrees with it: passages on the pasted leaf and on bifolia 2 and 3 agree in wording and sequence with the text printed as Franciscus de Pedemontium's in the Giunta Mesue (page images of fol. 109v, 121r, 129v; bifolium 1 placed from headings and machine text), and the coordinator read 'Semen urtice ... Capitulum 7m de suspensione matricis ... Causa autem est duplex' on canvas 2, column a, against the page image of fol. 129v. Two blind readers given three neutral crops read no chapter numeral in the red summa 3 heading (left uncertain here; the entry reads XXI), confirmed only book 22 in the sheet's Augustine reference, and did not confirm three words at the top of canvas 3, column d. The entry differs in its title (Supplementum), its print, some heading readings (compilacionis, de retentione pregnantis; for Cap. 2 the guide note reads 'ex sanguine' and the display heading has a contraction of uncertain expansion, where the entry has 'ex satietate') and in dating the medical part to the 14th century and the excerpts to the 15th, which was not examined; like the Giunta comparison it finds fifteen chapters in summa 2 against the print's fourteen. Unit B is a source-level partial (one Phaedo sentence close to Bruni's version in a snippet, not Ficino's wording, version left open; compiler unknown), unit C is unread and not in the entry, much of unit A's text is unread, and no date is claimed here.",
+  "verify": "https://archive.org/details/BIUSante_pharma_res005373/page/n692/mode/1up",
+  "examined": "2026-11-28",
+  "identified_on": "2026-11-28",
+  "kind": "science",
+  "fragmentarium": {
+   "title": "Franciscus de Pedemontium, Complementum Mesue (Practica); excerpts on the soul after death",
+   "subtitle": "Diseases of the urinary and generative organs (three bifolia and a pasted leaf); excerpts from Augustine and Plato (pasteboard sheet)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Franciscus de Pedemontium (Francesco di Piedimonte)"
+    }
+   ],
+   "tags": [
+    "Topic: medicine",
+    "Topic: Philosophy"
+   ],
+   "content": [
+    {
+     "locus": "Frg. D2_1r-v, D2_2r-v, D2_3r-v; leaf pasted on D2_4v",
+     "text_language": "Latin",
+     "title": "Complementum (Supplementum) to the Practica of Mesue, sectio I, particula IV, summae 2-4",
+     "persons": "Franciscus de Pedemontium",
+     "description": "Chapters on the kidneys and bladder (Cap. 1 de medicinis male complexionis renum et vesice; Cap. 2 de opilatione renum et vesice; de ardore urine; Cap. xv de multitudine urine et mictu in lecto), the opening of summa 3 (Incipit summa 3a quarte particule sectionis prime), the testicles (de apostematibus testiculorum; Cap. 6 de dolore testium), and from summa 4 pregnancy (Cap. 3 de regimine pregnantis) and the womb (de opilatione matricis; Cap. 7 de suspensione matricis).",
+     "remarks": "Seven leaves, not consecutive; order by the text: pasted leaf; 1 (right page of 1v, left of 1r); 3 (right of 3r, left of 3v); 3 (right of 3v, left of 3r); 1 (right of 1r, left of 1v); 2 (right of 2r, left of 2v); 2 (right of 2v, left of 2r). Compared with the Giunta edition of Mesue's works at fol. 109v, 121r, 129v (page images) and elsewhere in machine text; the manuscript numbers 15 chapters in summa 2 where the print's table has 14. The chapter numeral in the summa 3 heading was not read here (manuscripta.at: XXI). Attribution as in the edition. Already identified by the ULB Tirol on manuscripta.at (ID 53967, AP 2026), as 'Supplementum in secundum librum compendii secretorum medicinae', collated with Venice 1623 and dated 14th century there. Much of the text is unread."
+    },
+    {
+     "locus": "Frg. D2_4r and the upper turn-in on D2_4v",
+     "text_language": "Latin",
+     "title": "Excerpts on the soul after death",
+     "persons": "Augustinus Hipponensis; Plato",
+     "description": "Augustine, De civitate Dei XXII.27 (Singula quedam dixerunt Plato et Porphirius), with the reference 'Ex Augustino 22 de ciuitate dei'; then, under the red label 'plato in phedone', passages of the Phaedo (70a, 70c and later) in Latin.",
+     "remarks": "A separate sheet in a cursive hand, written on one side and reused as pasteboard; compiler unidentified. The Latin Phaedo is not Ficino's wording where tested and is close to Leonardo Bruni's in the one sentence compared (from a quotation); the version is open. A small two-column text set off over the lower half of the sheet is unread. The manuscripta.at entry (ID 53967) has the same two sources for 4r and dates it to the 15th century; it does not mention the set-off text."
+    }
+   ],
+   "bibliography": [
+    "Mesuae medici clarissimi Opera, Venice: Giunta (1568/1570), fol. 109v, 119v-121v, 127v-129v (archive.org/details/BIUSante_pharma_res005373).",
+    "Augustinus, De civitate Dei XXII.27.",
+    "manuscripta.at, Innsbruck, ULB Tirol, Frg. D 2, ID 53967 (https://manuscripta.at/?ID=53967)."
+   ]
+  },
+  "known_from": "manuscripta.at, Innsbruck, Universitäts- und Landesbibliothek Tirol, Frg. D 2, ID 53967 (https://manuscripta.at/?ID=53967), identification by the ULB Tirol (AP), 2026"
+ },
+ {
+  "id": "F-ekw1",
+  "record": "https://fragmentarium.ms/overview/F-ekw1",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-ekw1/manifest.json",
+  "thumbnail": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hL0U4L0JCLzBGLzA2LzA5LzI5LzE4L0Y0LzRGL0U4LzcyL0NELzE0L0RCL0JELzBDLzkxMDAwMDA3Mjk3MV8yMDI0XzAwMDFfTUEuanBnIiwicmVwX2lkIjoiMTIyNzY5OTIwMDAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/240,/0/default.jpg",
+  "dimensions": "45 x 160 mm",
+  "order": 488,
+  "institution": "Gent, Universiteitsbibliotheek Gent",
+  "shelfmark": "HS.1666",
+  "catalogue_title": "Old French religious poem",
+  "catalogue_date": "1201 – 1300 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Vision de Tondale (Visio Tnugdali) in Old French (Picard) decasyllabic couplets: the demons at the pit of hell, the angel's return and the description of Lucifer; the Luxembourg strip of a lost anonymous verse version (Arlima no. 18085) is a possible witness to the same poem; the texts do not overlap and Herbin's edition was not seen",
+  "note": "The strip carries thirteen lines from each of four columns of an Old French verse Tundale: demons with scorpion tails threaten the soul, the angel returns and they flee from the light, and Lucifer is described as man-shaped, black, many-handed and long-tailed. The verses are not in print; content and order, not wording, were compared with the Old French prose versions L and P in Friedel and Meyer 1907, pp. 35-39, in the archive.org OCR (no page images, and not the Latin), and by that order the face the catalogue labels 'v' comes before 'r'. The Luxembourg strip (Institut grand-ducal, Section historique, Abt. 15 Ms 586, item 3; Arlima no. 18085; ed. Herbin 2018), read in the archive's scan, has the same layout and the same part of the story with no overlapping lines: it is a possible witness to the same poem, which cannot be shown without a shared line, and is not shown to be the same manuscript. The Anglo-Norman verse fragment in Dublin was rejected on dialect, metre and passage, and phrase searches in Google Books and the Internet Archive found none of the verses; two words that two blind readers read otherwise are left out here. Herbin's edition was not seen; his transcription and a comparison of the two strips at known scale would resolve it.",
+  "verify": "https://archive.org/details/lavisiondetondal00frieuoft",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Vision de Tondale, Old French verse version (anonymous)",
+   "subtitle": "Strip: the demons at the pit of hell, the angel's return, the description of Lucifer",
+   "tags": [
+    "Topic: theology"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]v, then fol. [1]r (the text on the face labelled v precedes that on r)",
+     "text_language": "French",
+     "title": "Vision de Tondale in decasyllabic couplets (Visio Tnugdali, descent to the lower hell and Lucifer)",
+     "description": "Thirteen lines from each of four columns: demons with scorpion tails threaten the soul; the angel returns and they flee from the light (Et li angles est a lui revenus ... Tot esmaiet si se traient ariere); an excursus on the figures of the devil; Lucifer described (Forme avoit d'ome ... Keue avoit longe).",
+     "remarks": "Picard. Text not in print; content and order agree with the Visio Tnugdali as in the Old French prose versions L and P (Friedel and Meyer 1907, pp. 35-39, compared in OCR). Possibly the same lost verse version as the strip Luxembourg, Institut grand-ducal, Section historique, Abt. 15 Ms 586, item 3 (Arlima no. 18085; ed. Herbin 2018, not seen), which has the same layout and the same part of the story; the two strips share no line, and whether they come from one manuscript is open. The crease line of each column and the cut first and last lines are unread."
+    }
+   ],
+   "bibliography": [
+    "V.-H. Friedel and K. Meyer, La Vision de Tondale (Tnudgal). Textes français, anglo-normand et irlandais, Paris 1907, pp. 35-39 (prose versions L and P, compared in OCR).",
+    "J.-Ch. Herbin, 'Une description inconnue de l'Enfer. Fragments d'une version en vers perdue de la Vision de Tondale?', in Du temps que les bestes parloient. Mélanges offerts au professeur Roger Bellon, Paris 2018, pp. 419-423 (not seen).",
+    "Arlima, 'La vision de Tondale, version anonyme en vers', https://arlima.net/no/18085"
+   ]
+  }
+ },
+ {
+  "id": "F-ta6p",
+  "record": "https://fragmentarium.ms/overview/F-ta6p",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-ta6p/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-ta6p/Innsbruck_ULBT_Frg_060_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "94/198 x 165/190 mm",
+  "order": 489,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. 60",
+  "catalogue_title": "Latin poem",
+  "catalogue_date": "1200 – 1299 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Prosper of Aquitaine, Epigrammata ex sententiis S. Augustini, epigrams II (end) to V and XXII (end) to XXVIII (beginning), PL 51, 499-500 and 505-506 (already identified by the ULB Tirol on manuscripta.at)",
+  "note": "The bifolium carries Prosper of Aquitaine's Epigrammata ex sententiis S. Augustini: one leaf has epigrams II (end) to V, the other XXII (end) to XXVIII (beginning), in the numbering of PL 51. The identification is not new: the ULB Tirol's content entry on manuscripta.at (ID 54061, signed AP 2026) names the same work, epigrams and page order, and the comparison here, made independently before the entry was found, agrees with it; the Fragmentarium record lacks it. As to the layout, the alternation of prose and verse is the structure of the work (a sentence from Augustine, then its versification), and there are occasional word glosses. A research reader collated passages from all four pages, prose and verse, with page images of Migne (cols 499-500 and 505-506); the coordinator read the prose of epigram III on canvas 1 against the page image of cols 499-500, and the page image of cols 505-506 for XXII-XXVII, the lines the source-free first reading had already transcribed. Two fresh readers transcribed one neutral crop: they supported the readings 'quod est est perfectum' and 'indiget', which differ from the print, and read 'indicant(e)' where 'in deitate' is kept as the coordinator's reading. Differences from Migne are small, among them the absence of 'optata' in XXIII, which Migne's note reports for three manuscripts and the Venice edition. The stained band on each page (including epigram XXIV) is not collated, the critical edition (CSEL 100) was not consulted, and date and origin are the catalogue's.",
+  "verify": "https://archive.org/details/patrologiaecurs04saingoog/page/n254/mode/1up",
+  "examined": "2026-11-28",
+  "identified_on": "2026-11-28",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Prosper of Aquitaine, Epigrammata ex sententiis S. Augustini",
+   "subtitle": "Bifolium: epigrams II-V and XXII-XXVIII, with glosses",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Prosper Aquitanus"
+    }
+   ],
+   "tags": [
+    "Topic: theology"
+   ],
+   "content": [
+    {
+     "locus": "Innsbruck_ULBT_Frg_060_v (right page) and Innsbruck_ULBT_Frg_060_r (left page): leaf A recto-verso",
+     "text_language": "Latin",
+     "title": "Epigrammata ex sententiis S. Augustini, II (end) - V",
+     "persons": "Prosper Aquitanus",
+     "description": "Recto: the last line of II, then III, Inc. [V]era eternitas et vera inmortalitas [...] nisi in deitate trinitatis; verso begins in IV: ... et magis vult vitam peccatoris quam mortem; the last legible line belongs to V.",
+     "remarks": "Identified by the ULB Tirol on manuscripta.at (ID 54061, https://manuscripta.at/?ID=54061, content entry signed AP 2026), with the same epigrams and page order. PL 51, 499B-500C. Each epigram is a prose sentence (red initial) followed by its elegiac couplets; no titles written. Differences from Migne: quod est est perfectum; incremento non indiget; Patientia dei est vera. Stained band around the binding slots not collated."
+    },
+    {
+     "locus": "Innsbruck_ULBT_Frg_060_r (right page) and Innsbruck_ULBT_Frg_060_v (left page): leaf B recto-verso",
+     "text_language": "Latin",
+     "title": "Epigrammata ex sententiis S. Augustini, XXII (end) - XXVIII (beginning)",
+     "persons": "Prosper Aquitanus",
+     "description": "Inc. (recto) Ex operum specie clarebunt intima cordis; expl. (verso) ... solos sanctos intueamur non discernuntur.",
+     "remarks": "Identified by the ULB Tirol on manuscripta.at (ID 54061, https://manuscripta.at/?ID=54061, content entry signed AP 2026), with the same epigrams and page order. PL 51, 505C-506D. XXIII has no optata before potestas (Migne's note reports the word absent from three manuscripts and the Venice edition); queant for queunt. Epigram XXIV, in the stained band, was not read. Interlinear word glosses (pulcritudine over specie). Epigrams VI-XXI are missing between the two leaves, so the bifolium was not the centre of its gathering."
+    }
+   ],
+   "bibliography": [
+    "manuscripta.at, Innsbruck, Universitäts- und Landesbibliothek Tirol, Frg. 60, ID 54061 (https://manuscripta.at/?ID=54061), content entry by the ULB Tirol (AP), 2026.",
+    "Prosper Aquitanus, Epigrammatum ex sententiis S. Augustini liber unus, in J.-P. Migne, Patrologia Latina 51 (Paris 1846), cols 497-532, here 499-500 and 505-506 (compared on the page images).",
+    "A. G. A. Horsting (ed.), Prosper Aquitanus, Liber epigrammatum, CSEL 100 (Berlin 2016) (not consulted)."
+   ]
+  },
+  "known_from": "manuscripta.at, Innsbruck, Universitäts- und Landesbibliothek Tirol, Frg. 60, ID 54061 (https://manuscripta.at/?ID=54061), content entry by the ULB Tirol (AP), 2026"
+ },
+ {
+  "id": "F-l6e4",
+  "record": "https://fragmentarium.ms/overview/F-l6e4",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-l6e4/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-l6e4/fol_2v.jp2/full/240,/0/default.jpg",
+  "dimensions": "36 x 157 mm",
+  "order": 490,
+  "institution": "Antwerpen, Erfgoedbibliotheek Hendrik Conscience",
+  "shelfmark": "Fragm. 319 a-b",
+  "catalogue_title": "Commentary on the Psalms | Psalm 48 (fol. [1]), Psalm 50 (fol. [2])",
+  "catalogue_date": "1251 – 1300 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Continuous Latin commentary on the Psalms (Ps 48:14-18, prologue to Ps 49, Ps 50:4-9) whose prologue to Ps 49 agrees with Saint-Omer 263 and the Margarita Davitica and whose division of Ps 50 is that of Saint-Omer 263; work unidentified",
+  "note": "Two strips from two leaves of one manuscript: strip a has the first lines of two columns on Ps 48:14 and 48:18 and, on the back, the prologue to Ps 49; strip b has five lines of each column on Ps 50:4-9. The Ps 49 prologue ('... ad synagogam pertinere noscuntur ... quedam pars incredula') agrees closely with Saint-Omer, Bibliothèque d'agglomération, Ms. 263, f. 20r, read on the page image; the same prologue is in the Zainer Margarita Davitica (snippets) and in four more manuscripts (machine-read text only). The division of Ps 50 is the same, but the verse-by-verse exposition is fuller and was not found in the Patrologia Latina, Google Books or the machine-read manuscripts; it is not the commentary of Gilbert of Poitiers as compared on page images of Cambridge, Corpus Christi College, MS 67, ff. 44v-45r, the one copy and passage compared. The manifest's label '[1]v' for canvas 0 is wrong: that face, with the red initial H, is the recto. Several words of strip a were not confirmed by two blind readers and are not quoted here. Stegmüller under 'Prophetia est inspiratio divina', a full-length commentary of that family on Ps 50, and an image of strip a with its folds opened are the next steps.",
+  "verify": "https://api.irht.cnrs.fr/ark:/63955/ferm3nw2bxoo/manifest.json",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Commentary on the Psalms (anonymous, unidentified)",
+   "subtitle": "Ps 48:14-18 and prologue to Ps 49 (fol. [1]); Ps 50:4-9 (fol. [2])",
+   "tags": [
+    "Topic: Bible"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r-v",
+     "text_language": "Latin",
+     "title": "Commentary on the Psalms",
+     "description": "Recto: first lines of two columns, on Ps 48:14 (Hec via illorum) and 48:18 (Neque descendet cum eo gloria eius). Verso: prologue to Ps 49 (... ad synagogam pertinere noscuntur. Huius autem synagoge quedam pars incredula ...).",
+     "remarks": "The manifest labels both canvas 0 and canvas 1 'fol. [1]v'; canvas 0, with the red initial H, is the recto. The Ps 49 prologue agrees closely with Saint-Omer, Bibliothèque d'agglomération, Ms. 263, f. 20r (page image), and with the Margarita Davitica ([Augsburg: G. Zainer, not after 1476]; snippets)."
+    },
+    {
+     "locus": "fol. [2]r-v",
+     "text_language": "Latin",
+     "title": "Commentary on the Psalms",
+     "description": "Five lines from the middle of each column, on Ps 50:4 (Et a peccato meo munda me), 50:6 (Ut iustificeris in sermonibus tuis), 50:7 and 50:9 (Asperges me hyssopo).",
+     "remarks": "A different leaf of the same manuscript. The exposition follows the division of the psalm found in Saint-Omer 263 (and, in other words, in Gilbert of Poitiers) but is fuller; not the commentary of Gilbert of Poitiers as it stands in Cambridge, Corpus Christi College, MS 67, ff. 44v-45r, the one copy and passage compared; work unidentified."
+    }
+   ],
+   "bibliography": [
+    "Saint-Omer, Bibliothèque d'agglomération, Ms. 263, f. 19v-20v (Expositio in Psalmos, s. XIII).",
+    "Margarita Davitica seu Expositio psalmorum, [Augsburg: Günther Zainer, not after 1476] (ISTC im00262000).",
+    "Cambridge, Corpus Christi College, MS 67, ff. 44v-45r (Gilbert of Poitiers on the Psalms; compared at Ps 50, not the same text)."
+   ]
+  }
+ },
+ {
+  "id": "F-etul",
+  "record": "https://fragmentarium.ms/overview/F-etul",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-etul/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-etul/fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "63 x 103 mm",
+  "order": 491,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.12",
+  "catalogue_title": "Florilegium",
+  "catalogue_date": "1301 – 1400 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Leaf of excerpts: Boethius, De consolatione Philosophiae II-IV, with Hugh of St Victor (De arca Noe morali), Hugh of Fouilloy (De claustro animae), pseudo-Augustine (De spiritu et anima), verses from the Senecan tragedies (Octavia, Phaedra) and Bernard (In adventu Domini 1); compilation unidentified",
+  "note": "One small leaf of excerpts: on one face Boethius (Cons. III pr. 6, III pr. 9, II pr. 3) with extracts headed 'Hugo de sancto victore', 'Hugo de folieto' and 'Aug.', verses from the Senecan tragedies and a passage of Bernard; on the other a run of nine passages from Cons. II-IV, each with a marginal mark that is probably 'No.' for Nota(?). The passages were found by text search and compared with Corpus Corporum transcriptions, not page images; because the library's image is small, every line was then read with the source in view, so the readings confirm the identifications and are not independent. Two blind readers confirmed the heading 'B. de sup.' but not the words of the Seneca verses or the marginal mark, so the verses are named here without quotation; neither reader saw an author's name before them. No florilegium with this sequence was found in the machine-read manuscripts, and OCR searches of printed editions of the Manipulus florum and of Geremia da Montagnone's Compendium found none of the extracts. The compilation, and which face comes first, are open; a larger image would settle the unread lines.",
+  "verify": "https://fragmentarium.ms/overview/F-etul",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Florilegium (excerpts from Boethius, De consolatione Philosophiae, and other authors)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Bernardus Claraevallensis"
+    },
+    {
+     "role": "Author",
+     "name": "Seneca, Lucius Annaeus (and pseudo-Seneca, Octavia)"
+    },
+    {
+     "role": "Author",
+     "name": "Pseudo-Augustinus"
+    }
+   ],
+   "tags": [
+    "Topic: Philosophy",
+    "Topic: theology"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r",
+     "text_language": "Latin",
+     "title": "Excerpts",
+     "persons": "Boethius; Hugo de Sancto Victore; Hugo de Folieto; Pseudo-Augustinus; Seneca (and pseudo-Seneca, Octavia); Bernardus Claraevallensis",
+     "description": "Boethius, Cons. III pr. 6 (nobilitatis nomen ...) and III pr. 9; 'Hugo de sancto victore': De arca Noe morali (Vanitas mundi ...); 'Hugo de folieto': De claustro animae (Affluentiam ciborum ...); 'Aug.': De spiritu et anima (Sicut ... nullum momentum ...); verses from Octavia and from Phaedra, without a legible author's name; 'Boetius': Cons. II pr. 3; 'B. de sup.': Bernard, In adventu Domini sermo 1 (Luc[ifer] ille qui mane oriebatur).",
+     "remarks": "Authors are named in the text before most extracts. Lines 1-2 not read. The image is small: the readings were confirmed with the sources in view (Corpus Corporum transcriptions) and are not independent, and the words of the Seneca verses were not confirmed by two blind readers. Book and chapter of the two Hugh passages were not checked on a page."
+    },
+    {
+     "locus": "fol. [1]v",
+     "text_language": "Latin",
+     "title": "Excerpts from Boethius, De consolatione Philosophiae",
+     "persons": "Boethius",
+     "description": "Cons. II pr. 4; III m. 3; III m. 1; III m. 5; III m. 6; III pr. 7; IV pr. 7; IV pr. 6; III pr. 10, with a marginal mark against the extracts, probably 'No.' (Nota)(?).",
+     "remarks": "The compilation was not identified; no manuscript with the same sequence was found. Which face comes first cannot be told."
+    }
+   ],
+   "bibliography": [
+    "Boethius, Philosophiae consolatio (CSEL 67 and PL 63, as carried by Corpus Corporum).",
+    "Hugo de Sancto Victore, De arca Noe morali, PL 176.",
+    "Hugo de Folieto, De claustro animae, PL 176.",
+    "Pseudo-Augustinus, De spiritu et anima, PL 40.",
+    "Seneca, Phaedra; pseudo-Seneca, Octavia (text as carried by Corpus Corporum).",
+    "Bernardus Claraevallensis, Sermones in adventu Domini 1, PL 183."
+   ]
+  }
+ },
+ {
+  "id": "F-pivx",
+  "record": "https://fragmentarium.ms/overview/F-pivx",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-pivx/manifest.json",
+  "thumbnail": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b84386681/f109/full/240,/0/native.jpg",
+  "dimensions": "235 x 160 mm",
+  "order": 492,
+  "institution": "Paris, Bibliothèque nationale de France",
+  "shelfmark": "Latin 11411",
+  "catalogue_title": "Quaestiones de iure canonico | De scismaticis et hereticis, De apostatis",
+  "catalogue_date": "1226 – 1250 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Johannes de Friburgo, Libellus quaestionum casualium, book I: De hereticis q. 2 (end) to 6, the two questions De scismaticis (numbered vii-viii on the leaf), De apostatis q. 1-2",
+  "note": "The leaf is from the Libellus quaestionum casualium that library catalogues give to John of Freiburg, book I: De hereticis q. 2 (end) to 6, the two questions on schismatics (numbered vii-viii on the leaf, title vi q. 1-2 in the Munich copy) and De apostatis q. 1-2. A research reader collated question wording, numbers and citations with images of Munich, BSB, Clm 2683 (images 51-52), read that copy's prologue (which explains the siglum 'Ebr.' as the Summa of the archbishop of Embrun, later cardinal Hostiensis), and compared the Lyon 1518 Summa confessorum, which has the same questions under other numbers, with 'Hostien.' and added wording; the coordinator read 49ra on a reduced image against Clm 2683 image 51, column b, and did not check the Summa confessorum, the prologue or the attribution. Two fresh readers transcribed three neutral crops: they supported 'viii' and 'non conuictus', the reading 'nouel(la)' is withdrawn for 'auct.' (as in Clm 2683), and three words are marked uncertain. Differences from Clm 2683 are small readings and the leaf's numbering of the schismatics questions as De hereticis vii-viii; the upper part of 49va was not reread and no other copy was compared. The leaf cites Thomas Aquinas, Summa II-II q. 39 a. 3, which conflicts with the record's date of 1226-1250; the conflict is recorded and no date is proposed.",
+  "verify": "https://www.digitale-sammlungen.de/en/view/bsb00134591?page=51",
+  "examined": "2026-11-28",
+  "identified_on": "2026-11-28",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Johannes de Friburgo, Libellus quaestionum casualium",
+   "subtitle": "Liber I: De hereticis, De scismaticis, De apostatis",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Johannes de Friburgo"
+    }
+   ],
+   "tags": [
+    "Topic: Canon Law"
+   ],
+   "content": [
+    {
+     "locus": "49r-49v",
+     "text_language": "Latin",
+     "title": "Libellus quaestionum casualium, lib. I, tit. 5-7",
+     "persons": "Johannes de Friburgo",
+     "description": "De hereticis, end of q. 2 to q. 6; two questions on schismatics numbered 7-8; De apostatis q. 1 and q. 2. Inc. formam illa tenenda est. Item possunt queri per accusacionem; expl. ut xxvii q. i Quidam monachi. About three lines are lost at the foot of each column.",
+     "remarks": "Collated on images with Munich, BSB, Clm 2683, images 51-52 (same questions and citations, with different numbering under De scismaticis). The answers cite Hostiensis as 'Ebr.' (Ebredunensis), as the prologue in Clm 2683 explains. In Clm 2683 the schismatics questions are tit. 6 q. 1-2; on the leaf they continue De hereticis as q. 7-8. The same questions stand, under other numbers and with 'Hostien.', in the Summa confessorum I.5-7 (Lyon 1518). The attribution to Johannes de Friburgo is that of the catalogues of Clm 2683; the prologue names 'frater Johannes lector'. The text cites Thomas Aquinas, Summa II-II q. 39 a. 3, which conflicts with the record's date of 1226-1250; no date is proposed."
+    }
+   ],
+   "bibliography": [
+    "Munich, Bayerische Staatsbibliothek, Clm 2683, images 51-52 (Lib. I tit. 5-7), https://www.digitale-sammlungen.de/en/view/bsb00134591?page=51",
+    "Johannes de Friburgo, Summa confessorum, Lyon 1518, ff. XIIIr-XVIr, https://archive.org/details/bub_gb_pIDxHkKLkbkC"
+   ]
+  }
+ },
+ {
+  "id": "F-8ejz",
+  "record": "https://fragmentarium.ms/overview/F-8ejz",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-8ejz/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-8ejz/Innsbruck_ULBT_Frg_C18_01_r_02_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "392/487 x 174/238 mm (reference ULBT, Frg. C18_1)",
+  "order": 493,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C18",
+  "catalogue_title": "Canon law",
+  "catalogue_date": "not given",
+  "status": "partial",
+  "confidence": "low",
+  "identification": "Latin manual of civil and criminal procedure arranged by the stages of a case ('Circa tempus ...'): the part on procedure by inquisition and the opening of the questions on city statutes; the two bifolia examined are one manuscript and one work with the bifolia examined of Innsbruck, ULB Tirol, Frg. C17 (F-dz28); work unidentified",
+  "note": "Two bifolia carry sections on procedure by inquisition, one for each stage of the case, with rubrics from 'De exceptionibus declinatoriis et peremptoriis' to 'De inquisitione facienda in crimine notorio', then the rubric 'De statutis decretis et reformationibus civitatum' and a first statute question that the text gives as Ubertus de Bobio's; it is civil-law procedure for a commune's court, not canon law. The two bifolia examined here are one manuscript and one work with the bifolia examined of Frg. C17 (F-dz28), on the evidence of a case and its solution that pair across the records: C18_03 is the centre of a quire, C18_01+02 is wrapped round it and C17_03 was probably the next sheet outward, both joins resting on sense across torn column heads (two blind readers confirmed 'An dico generaliter inquiret', 'tale homi...' and 'Ex hiis resultat alia questio', not every word). The only parallel is the statute question in Albertus Gandinus, Tractatus de maleficiis, read in the OCR of the Venice 1573 print: the same case and five of the same laws in different wording and order. Rejected as the containing work: Gandinus as printed, Albertus Galeottus's Margarita and Ubertus de Bobio's Liber cautele (opening pages on images of Paris, BnF, lat. 4604 and 4603), Aegidius de Fuscarariis and the ordo 'Scientiam' (OCR); the ten-tempora ordines 'Ut nos minores' and 'Ad summariam notitiam' share only the 'Circa tempus' device. Kantorowicz's edition of Gandinus and Solmi's Quaestiones statutorum were not available and are, with Fowler-Magerl's repertory, the next test; the four small particles carry a different text and were not examined.",
+  "verify": "https://fragmentarium.ms/overview/F-8ejz",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Manual of civil and criminal procedure (ordo iudiciarius), part on inquisition; questions on city statutes",
+   "subtitle": "Unidentified work arranged by the stages of a case ('Circa tempus ...'), Italy; the bifolia examined are from the same manuscript as those of Innsbruck, ULBT, Frg. C17",
+   "tags": [
+    "Topic: legal"
+   ],
+   "content": [
+    {
+     "locus": "Frg. C18_03 (canvases 2-3), then C18_01+02 (canvases 0-1)",
+     "text_language": "Latin",
+     "title": "Procedural manual: De inquisitionibus; De statutis decretis et reformationibus civitatum",
+     "description": "Sections on procedure by inquisition, each beginning 'Circa tempus ...': rubrics De exceptionibus declinatoriis et peremptoriis; De exceptionibus que impediunt litem contestari; De litis contestatione et sacramento calumpnie; De terminis et dilationibus; De tempore probationum faciendarum; De tempore introducendorum testium et instrumentorum; De deliberatione habenda in inquisitionis causa; De tempore sententie et eius executionis; De inquisitione facienda in crimine notorio; then 'Actenus de officio iudicis maleficiorum tam ordinario quam extraordinario dixisse sufficiat' and the rubric De statutis decretis et reformationibus civitatum.",
+     "remarks": "Not canon law. Work and author not identified; the first statute question is given in the text as disputed by Ubertus de Bobio, and sections are signed 'd. G.'. Parallel, not identical, to Albertus Gandinus, Tractatus de maleficiis, De observantia statutorum (compared in the OCR of the Venice 1573 print only); the ten-tempora ordines 'Ut nos minores' and 'Ad summariam notitiam' share only the 'Circa tempus' device. The two bifolia examined are one manuscript and one work with the bifolia examined of Frg. C17 (F-dz28). Order of the bifolia: C18_03 is the centre of a quire with C18_01+02 round it, and Frg. C17_03 was probably the next sheet outward, the text running from C17 into C18 and back; the joins rest on sense across torn column heads, not on an unbroken sentence. C18_04 to 07 (four particles) carry a different text, apparently an index, and were not examined; the two strips were not examined."
+    }
+   ],
+   "bibliography": [
+    "H. Kantorowicz, Leben und Schriften des Albertus Gandinus, ZRG Rom. Abt. 44 (1924) 224 ff. (OCR).",
+    "Albertus de Gandino, Libellus super maleficiis, in Angelus Aretinus, De maleficiis, Venice 1573 (parallel only; OCR)."
+   ]
+  }
+ },
+ {
+  "id": "F-dz28",
+  "record": "https://fragmentarium.ms/overview/F-dz28",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-dz28/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-dz28/Innsbruck_ULBT_Frg_C17_01_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "363/483 x 251/315 mm (reference ULBT, Frg. C17_1)",
+  "order": 494,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C17",
+  "catalogue_title": "Legal text",
+  "catalogue_date": "not given",
+  "status": "partial",
+  "confidence": "low",
+  "identification": "Latin manual of civil and criminal procedure arranged by the stages of a case: the heading of an inquisition, questions on city statutes, and sections on counsel, sentence, the ban and security against attack; the two bifolia examined are one manuscript and one work with the two bifolia examined of Innsbruck, ULB Tirol, Frg. C18 (F-8ejz); work unidentified",
+  "note": "The bifolium C17_03 carries the opening of the part on inquisition (rubrics 'De titulo seu capitulo inquisitionis', 'De libello formando in inquisitione') and the solution of the statute question that begins on Frg. C18; the bifolium C17_01 has sections on taking counsel, deliberation and criminal sentence, questions on the ban credited in the text to Ubertus de Bobio, and a question on security 'de non offendendo'. The bifolia examined are one manuscript and one work with the two bifolia examined of Frg. C18 (F-8ejz): C17_03 was probably the next sheet outside C18_01+02 and C18_03 in one quire, both joins resting on sense across torn column heads, while C17_01 is probably from the earlier part on accusation and another quire (an inference, not a join). Two blind readers confirmed the rubric ending 'que a iudicibus imponuntur' and the line 'Aut mens statuti est declarata', but not two words of the join passage or the rubric on canvas 4, which are left out here. The one parallel is Gandinus's chapter on statutes in the OCR of the Venice 1573 print (the same question, answer and three laws in other wording); the candidates rejected are those listed under F-8ejz, and the ten-tempora ordines share only the 'Circa tempus' device. The work was not found; Kantorowicz's Gandinus, Solmi's Quaestiones statutorum and Fowler-Magerl's repertory are the next test, and the small piece C17_02 and the strip were not examined.",
+  "verify": "https://fragmentarium.ms/overview/F-dz28",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Manual of civil and criminal procedure (ordo iudiciarius): inquisition, criminal sentence, questions on city statutes",
+   "subtitle": "Unidentified work arranged by the stages of a case, Italy; the bifolia examined are from the same manuscript as those of Innsbruck, ULBT, Frg. C18",
+   "tags": [
+    "Topic: legal"
+   ],
+   "content": [
+    {
+     "locus": "Frg. C17_03 (canvases 4-5)",
+     "text_language": "Latin",
+     "title": "Procedural manual: De titulo seu capitulo inquisitionis; De libello formando in inquisitione; questions on statutes",
+     "description": "Left leaf: how the heading of an inquisition is drawn and served, to 'An dico generaliter inquiret'. Right leaf: solution of the question whether the words of a statute admit interpretation ('Aut mens statuti est declarata ...'), then who may make a statute and whether a statute against the common law holds.",
+     "remarks": "One manuscript and one work with the two bifolia examined of Frg. C18 (F-8ejz). Probably the next sheet outside Frg. C18_01+02 and, at the centre, C18_03, in one quire: the text runs from the left leaf into C18 and from C18 back into the right leaf; the joins rest on sense across torn column heads. Work and author not identified; parallel, not identical, to Albertus Gandinus, Tractatus de maleficiis (OCR of the Venice 1573 print only); the ten-tempora ordines share only the 'Circa tempus' device."
+    },
+    {
+     "locus": "Frg. C17_01 (canvases 0-1)",
+     "text_language": "Latin",
+     "title": "Procedural manual: De tempore habendi consilium; De tempore examinationis et deliberationis; criminal sentence; ban; security against attack",
+     "description": "Sections on taking counsel, weighing the case and giving sentence in criminal causes, a rubric ending 'que a iudicibus imponuntur', questions on the ban credited to Ubertus de Bobio, and a question on security 'de non offendendo' asked of the criminal judge.",
+     "remarks": "Probably from the work's earlier part on accusation and from another quire; not joined to the other leaves. Rubrics on the rubbed face read only in part. Frg. C17_02 and C17_04 were not examined."
+    }
+   ],
+   "bibliography": [
+    "H. Kantorowicz, Leben und Schriften des Albertus Gandinus, ZRG Rom. Abt. 44 (1924) 224 ff. (OCR).",
+    "Albertus de Gandino, Libellus super maleficiis, in Angelus Aretinus, De maleficiis, Venice 1573 (parallel only; OCR)."
+   ]
+  }
+ },
+ {
+  "id": "F-ck7m",
+  "record": "https://fragmentarium.ms/overview/F-ck7m",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-ck7m/manifest.json",
+  "thumbnail": "https://gallica.bnf.fr/iiif/ark:/12148/btv1b105485233/f111/full/240,/0/native.jpg",
+  "dimensions": "220 x 152 mm",
+  "order": 495,
+  "institution": "Paris, Bibliothèque nationale de France",
+  "shelfmark": "NAL 2318",
+  "catalogue_title": "Sermones",
+  "catalogue_date": "1101 – 1150 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "f. 54: end of the sermon Exeamus ad eum extra castra (printed as Hildebert of Lavardin, Sermo XLI, PL 171, 550-551; attributed to Geoffrey Babion), followed by an anonymous Sermo ad virgines, Prudentes virgines aptate lampades vestras, as in Paris, Sainte-Geneviève 1362, ff. 112r-113r. f. 48: source-level match only, text of the commentaries printed as Haymo on Is 63:3 and 1 Cor 9:24-27, with omissions, a new opening and a doxology, abridged and divided, possibly for lessons or short homilies (compared as OCR text); the compiling book is unidentified.",
+  "note": "On f. 54 the anonymous Sermo ad virgines agrees in wording and sequence with Paris, Sainte-Geneviève 1362, ff. 112r-113r (two page images and one page of machine transcription); the coordinator read f. 54r col. b (canvas 2, native box 1130,1150,2250,2050) against the image of f. 112r, with vovistis for devovistis and decrevistis for destinastis. Before it stands the end of the sermon printed as Hildebert, Sermo XLI (PL 171, 550-551, compared as OCR text), with a closing exhortation the print lacks; a machine transcription of Reims 579 has it, with 'in dialogo', and the catalogue of San Gimignano 15 (snippets) attests only its ending, 'mereamini regnare. Ipso adiuvante qui vivit et regnat'; the attribution to Geoffrey Babion is taken from that catalogue in snippets. F. 48 is a source-level match: text of the commentaries printed as Haymo on Is 63:3 and 1 Cor 9:24-27 (PL 116 and PL 117, 556-558, OCR text only), with omissions, a new opening and a doxology in mid-exposition; the book that arranged it so is not identified, and whether ff. 48 and 54 are one book is open. Two blind readers, on three neutral crops, confirmed 'dicere possunt' and the 'Cavete filie' passage except the prefix of '[..]cepistis'; three faded words on f. 48r are unread. No page image of the Patrologia was opened, and the copy's date is the catalogue's.",
+  "verify": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/v8q2x7meym6k/full/full/0/default.jpg",
+  "examined": "2026-11-28",
+  "identified_on": "2026-11-28",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Sermones (Exeamus ad eum extra castra, printed as Hildebert and attributed to Geoffrey Babion; Sermo ad virgines) and text of the commentaries printed as Haymo",
+   "subtitle": "Two leaves: the commentaries printed as Haymo on Isaiah 63 and 1 Corinthians 9, with omissions and a doxology, perhaps divided as lessons (f. 48); end of the sermon Exeamus ad eum extra castra and the first part of an anonymous Sermo ad virgines (f. 54)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Gaufridus Babio (Geoffroy du Loroux), attribution reported from a catalogue; printed as Hildebertus Cenomanensis"
+    },
+    {
+     "role": "Author",
+     "name": "Haimo (printed as Haymo Halberstatensis; the usual attribution to Haimo Autissiodorensis was not checked)"
+    }
+   ],
+   "tags": [
+    "Topic: sermons"
+   ],
+   "content": [
+    {
+     "locus": "48r",
+     "text_language": "Latin",
+     "title": "Commentarius in Isaiam (63:3), with omissions",
+     "persons": "Haimo (printed as Haymo Halberstatensis)",
+     "description": "Col. a, upper two thirds: ... Dicit ergo dominus. Licet ab eis calcatus ... sed quod inquinari permiserit.",
+     "remarks": "Compared with PL 116 (OCR text). Lacks the passage In hoc autem loco est tropica translatio ... balteum renum eius; iniquitatem for potestatem. Followed by three unread faded words, perhaps a rubric."
+    },
+    {
+     "locus": "48r-48v",
+     "text_language": "Latin",
+     "title": "Expositio in epistolam I ad Corinthios (9:24-27), with a new opening and a doxology",
+     "persons": "Haimo (printed as Haymo Halberstatensis)",
+     "description": "Inc. Nescitis quod hi qui in stadio currunt. Paulus ergo egregius predicator et desiderans corinthios ...; breaks off in the comment on Sic pugno (lower margin lost).",
+     "remarks": "Compared with PL 117, 556-558 (OCR text). New opening sentence; on 48v col. a the exposition has ipso largiente qui vivit et regnat and resumes Paulus ergo apostolus et predicator egregius, which establishes a division; whether it served for lessons or short homilies is open. The book that arranged the text so is not identified; not found in PL 118. Whether ff. 48 and 54 come from one manuscript is open."
+    },
+    {
+     "locus": "54r",
+     "text_language": "Latin",
+     "title": "Sermo: Exeamus ad eum extra castra (Hebr 13:13), end",
+     "persons": "Gaufridus Babio (attributed); printed as Hildebertus Cenomanensis",
+     "description": "Col. a to the upper part of col. b: ... Vos fratres [karissi]mi qui tempus et utrumque beatitudinem habere non potestis ... Expl. ut cum sanctis mereamini regnare ipso adiuvante. Qui vivit.",
+     "remarks": "Printed as Hildebert of Lavardin, Sermo XLI, PL 171, 547-551 (this part 550-551, OCR text compared); the attribution to Babion by Hauréau and Bonnes is reported from the catalogue of San Gimignano, Biblioteca Comunale, Ms. 15, and was not read at source. The closing exhortation (Audistis fratres karissimi ...) is not in PL; the close stands, with 'in dialogo', in Reims, Bibliothèque municipale, Ms. 579, by a machine transcription; the catalogue of San Gimignano 15 attests only its ending (mereamini regnare. Ipso adiuvante qui vivit et regnat)."
+    },
+    {
+     "locus": "54r-54v",
+     "text_language": "Latin",
+     "title": "Sermo ad virgines",
+     "description": "Inc. Prudentes virgines aptate lampades vestras: ecce sponsus venit, exite obviam ei. Que virginitatem deo vovistis ...; ends incomplete at the foot of 54v: ... debent lampades aptari.",
+     "remarks": "Anonymous, not found in print. Collated with Paris, Bibliothèque Sainte-Geneviève, Ms. 1362, ff. 112r-113r (rubric Sermo ad virgines; the sermon continues there); also catalogued in San Gimignano, Biblioteca Comunale, Ms. 15, ff. 134v-138r. The Paris copy has words that fit a consecration of virgins (quem in hac sacratione suscipitis ... per manus nostras); the corresponding words on the leaf are damaged."
+    }
+   ],
+   "bibliography": [
+    "Haymo, Commentaria in Isaiam, PL 116, about cols 1052-1053 (on Is 63:3)",
+    "Haymo, Expositio in D. Pauli epistolas, PL 117, 556-558",
+    "Hildebertus Cenomanensis (attrib.), Sermones, PL 171, 547-551 (Sermo XLI)",
+    "Paris, Bibliothèque Sainte-Geneviève, Ms. 1362, ff. 112r-113r",
+    "Inventari dei manoscritti delle biblioteche d'Italia, San Gimignano, Biblioteca Comunale, Ms. 15 (pp. 97-107)"
+   ]
+  }
+ },
+ {
+  "id": "F-b67u",
+  "record": "https://fragmentarium.ms/overview/F-b67u",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-b67u/manifest.json",
+  "thumbnail": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hL0E3L0I4Lzc2LzUwLzEzLzczLzc3L0U2L0VELzAyL0E3L0UxLzVBL0U2LzcyLzM3LzkxMDAwMDA5NDE1OF8yMDE3XzAwMzdfTUEuanBnIiwicmVwX2lkIjoiMTIyNzY2ODExNTAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/240,/0/default.jpg",
+  "dimensions": "240 x 172 mm",
+  "order": 496,
+  "institution": "Gent, Universiteitsbibliotheek Gent",
+  "shelfmark": "HS.3799.13",
+  "catalogue_title": "Commentary on Decretum Gratiani",
+  "catalogue_date": "1201 – 1250 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Anonymous, Notabilia Decretorum 'Ad instantem quorumdam', D.34 c.19 - D.38 c.9 and D.45 - D.46 c.1, combined with the summarizing glosses of the Glossa ordinaria on each distinction (identification already in the literature: Kuttner 1975, printed 1977)",
+  "note": "S. Kuttner identified this bifolium in a letter of 10 July 1975, printed by Van den Auweele and Welkenhuysen in 1977, as a combination of Johannes Teutonicus's summarizing glosses with the Notabilia 'Ad instantem quorumdam'; the catalogue record lacks it, and the article and Kuttner's Repertorium were seen here in snippets only. A research reader found the notes for D.35-36 and D.45-46 in the same order in Paris, BnF, Latin 4288 (page images of f. 81v and 83r) and the summaries of D.45 and D.36 in the ordinary gloss (Rome 1582, cols. 283-284, page image; Rouen 708 in machine text; three of the six summaries compared); the coordinator read the notes on Sequitur and Hec on canvas 2 against the page image of lat. 4288, f. 83r. Two blind readers given four neutral crops confirmed the numerals of 'extra .ii.' and 'extra .iii.' and the red rubric of D.36, and gave the last word of line 3 of f. 2r as p'ccm and p'c'm, which the coordinator expands as 'peccatum', the print's word; 'corporalis' is not confirmed. The bifolium differs from lat. 4288 in having 'nota' for 'ar.', no canon inscriptions, added quotations and the summaries. One of six witnesses was compared, the attribution of the summaries to Johannes Teutonicus is Kuttner's, and the date and origin are the catalogue's.",
+  "verify": "https://gallica.bnf.fr/ark:/12148/btv1b9066916s",
+  "examined": "2026-11-28",
+  "identified_on": "2026-11-28",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Notabilia Decretorum \"Ad instantem quorumdam\"",
+   "subtitle": "Dist. 34-38, 45-46, combined with the summarizing glosses of the Glossa ordinaria at each distinction",
+   "tags": [
+    "Topic: Canon Law"
+   ],
+   "content": [
+    {
+     "locus": "fol. 1r-1v",
+     "text_language": "Latin",
+     "title": "Notabilia Decretorum \"Ad instantem quorumdam supplicationem sociorum\", D.34 c.19 - D.38 c.9",
+     "description": "Inc.: non debet(?) interesse spectaculis vel coreis ubi turpia amatoria cantantur. Expl.: Si iuxta apostolum (as given in the 1977 description, which has debere in the incipit). Notes under the opening words of each canon; at D.35, D.36, D.37 and D.38 a summary of the distinction.",
+     "remarks": "Anonymous notabilia (Kuttner, Repertorium, 237-239), here with the opening gloss of the Glossa ordinaria at the head of each distinction; Kuttner calls these the summarizing glosses of Johannes Teutonicus. Compared with Paris, BnF, Latin 4288, f. 81v, from which the bifolium differs in wording and in what it includes. Not consecutive with fol. 2: D.39 - D.44 are missing."
+    },
+    {
+     "locus": "fol. 2r-2v",
+     "text_language": "Latin",
+     "title": "The same, D.45 - D.46 c.1",
+     "description": "Inc.: .j. e. c. ult.(?) corporalis(?) est illa que fit per manum (summary of D.45). Expl.: [..] subditos non tranquille [..]",
+     "remarks": "Compared with Paris, BnF, Latin 4288, f. 83r, and with the Glossa ordinaria on D.45 (Rome 1582, cols. 283-284). Two decretals are cited as 'extra .ii.' and 'extra .iii.'. Identified by S. Kuttner (letter of 10 July 1975, printed 1977)."
+    }
+   ],
+   "bibliography": [
+    "D. Van den Auweele and A. Welkenhuysen, Membra disiecta Flandrensia, Archives et Bibliothèques de Belgique 48 (1977), 107-142, no. 13, pp. 128-129",
+    "S. Kuttner, Repertorium der Kanonistik (1140-1234), Studi e testi 71, Vatican City 1937, pp. 237-239",
+    "Paris, BnF, Latin 4288, f. 81v, 83r (Notabilia Ad instantem quorumdam)",
+    "Decretum Gratiani emendatum et notationibus illustratum una cum glossis, Rome 1582, cols. 283-284"
+   ]
+  },
+  "known_from": "D. Van den Auweele and A. Welkenhuysen, 'Membra disiecta Flandrensia', Archives et Bibliothèques de Belgique 48 (1977), 107-142, no. 13, pp. 128-129, with S. Kuttner's letter of 10 July 1975 (seen in snippets only)"
+ },
+ {
+  "id": "F-g33t",
+  "record": "https://fragmentarium.ms/overview/F-g33t",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-g33t/manifest.json",
+  "thumbnail": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hL0E3L0I4Lzc2LzUwLzEzLzczLzc3L0U2L0VELzAyL0E3L0UxLzVBL0U2LzcyLzM3LzkxMDAwMDA5NDE1OF8yMDE3XzAwNTBfTUEuanBnIiwicmVwX2lkIjoiMTIyNzY2ODExNTAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/240,/0/default.jpg",
+  "dimensions": "218 x 161 mm",
+  "order": 497,
+  "institution": "Gent, Universiteitsbibliotheek Gent",
+  "shelfmark": "HS.3799.16",
+  "catalogue_title": "Commentary on the Decretales Gregorii IX",
+  "catalogue_date": "1201 – 1299 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Anonymous Notabilia on the Decretals of Gregory IX, X 3.30 - 3.50, related to the notabilia transmitted with Bernardus Parmensis, Casus longi; collection unidentified",
+  "note": "Four leaves of short notes, each opened by 'Nota' under the opening words of a decretal, in the order of the Liber Extra from De decimis to Ne clerici vel monachi. Nine consecutive notes on X 3.35.2 agree almost word for word with the notabilia that follow the casus in Saint-Omer, BM 538, f. 157v (page image) and in the Strasbourg 1488 print of Bernardus Parmensis, Casus longi (OCR); elsewhere the notes make the same points in other words and the fragment has no casus, so the collection itself is not identified. Genre and locus were already in print: D. Van den Auweele and A. Welkenhuysen, 'Membra disiecta Flandrensia', Archives et Bibliothèques de Belgique 48 (1977), 107-142, no. 16, p. 132 (seen in snippets), with Stephan Kuttner's reply of 1975 that he 'cannot identify' these notabilia. The Fragmentarium manifest links four of its five canvases to images of sibling records (HS.3799.3, HS.3799.14 and HS.3799.8), and only the canvas labelled 'fol. 2r-3r', which shows ff. 2v-3r, belongs to this record; the true leaves were read from the Ghent library's own manifest of HS.3799, the other four faces for headings and lemmata only. Two blind readers confirmed the last two marginal titles (X 3.49 and 3.50) and only parts of the three before them. Opening manuscripts of the 13th-century notabilia collections on the Liber Extra, and of the Casus longi with notabilia, at X 3.35 and 3.39 would resolve it.",
+  "verify": "https://arca.irht.cnrs.fr/ark:/63955/md28nc583551",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Notabilia super Decretales Gregorii IX",
+   "subtitle": "Liber III, tit. 30-50 (De decimis - Ne clerici vel monachi)",
+   "tags": [
+    "Topic: Canon Law"
+   ],
+   "content": [
+    {
+     "locus": "fol. 1r-4v (the Ghent library's images 0048-0052 of HS.3799; in the Fragmentarium manifest only the canvas labelled 'fol. 2r-3r', which shows fol. 2v-3r, belongs to this record)",
+     "text_language": "Latin",
+     "title": "Notabilia on the Decretals of Gregory IX, X 3.30 - 3.50",
+     "description": "Short notes, each opened by 'Nota', under the opening words of each decretal, in the order of the Liber Extra; titles in red in the margins. Fol. 2v: 'monachi. Nota quod monachus pro sua receptione in monachum nichil debet dare ...'; fol. 3r: 'sanccimus. Nota dos ecclesie debet esse immunis ab omni tributo ...'.",
+     "remarks": "The notes on X 3.35.2 agree almost word for word with the notabilia that follow the casus in Saint-Omer, BM 538, f. 157v, and in the Strasbourg 1488 print of Bernardus Parmensis, Casus longi; elsewhere the wording differs and there are no casus. The collection and its author are not identified (so already Kuttner in 1975, quoted by Van den Auweele and Welkenhuysen 1977, no. 16, who give genre, locus and a date at the end of the 13th century). After 1234 (Liber Extra). The other four canvases of the manifest show leaves of HS.3799.3, HS.3799.14 and HS.3799.8, which have their own records; fol. 1r, 1v-2r, 3v-4r and 4v were read for headings and lemmata only."
+    }
+   ],
+   "bibliography": [
+    "D. Van den Auweele and A. Welkenhuysen, 'Membra disiecta Flandrensia', Archives et Bibliothèques de Belgique 48 (1977), 107-142, no. 16, p. 132 (snippets).",
+    "Saint-Omer, Bibliothèque d'agglomération, Ms. 538, f. 157v-158, 164v (casus and notabilia on the Liber Extra).",
+    "Bernardus Parmensis, Casus longi super quinque libros Decretalium, Strasbourg 1488 (X 3.35, 3.39; OCR)."
+   ]
+  }
+ },
+ {
+  "id": "F-520n",
+  "record": "https://fragmentarium.ms/overview/F-520n",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-520n/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-520n/Rekopisy_010_04_280.jpg/full/240,/0/default.jpg",
+  "dimensions": "90 x 205",
+  "order": 498,
+  "institution": "Toruń, Biblioteka Uniwersytecka",
+  "shelfmark": "Rps 20/II",
+  "catalogue_title": "The commentary on the symbol of Saint Athanasius?",
+  "catalogue_date": "1350 – 1400 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Abridged question-and-answer commentary on the Athanasian Creed (vv. 19-39), drawn from the anonymous Expositio fidei catholicae of the Romano-Germanic Pontifical (Vogel-Elze no. CXII) and, for Ascendit, Sedet and Inde venturus, from its exposition of the Apostles' Creed (no. CXIII); this shortened recension not located",
+  "note": "The two strips join directly to give the upper half of a bifolium, ff. 1r-2v in the order of the text, with the creed's words in red from 'compellimur' to 'venturus est iudicare' and a short gloss after each. All eight blocks were compared with Gerbert, Monumenta veteris liturgiae Alemannicae 2 (1779), pp. 213-214, on page images of the archive.org scan: every gloss corresponds to that exposition, shortened and partly reworded, except those on Ascendit, Sedet and Inde venturus, which follow the companion exposition of the Apostles' Creed; Vogel and Elze's edition was seen in snippets only. The commentaries printed by Burn and Ommanney (OCR) and the Patrologia Latina have none of the fragment's glosses. The readings are assisted (made with the first reading and then the source in view), and this record had no blind word check. Whether the abridgement is a known recension or this scribe's own is open; Häring's survey of commentaries on the creed (Mediaeval Studies 34, 1972, not seen) and the apparatus of Vogel-Elze would show it.",
+  "verify": "https://archive.org/details/monumentaveteri01gerbgoog/page/n227/mode/1up",
+  "examined": "2026-11-28",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Commentary on the Athanasian Creed (abridged from the Expositio fidei catholicae of the Romano-Germanic Pontifical)",
+   "subtitle": "Quicumque vult, vv. 19-39, with question-and-answer glosses",
+   "tags": [
+    "Topic: theology",
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "f. 1r (Rekopisy_010_04_280 right, Rekopisy_010_04_006 right); f. 1v (Rekopisy_010_04_281 left, Rekopisy_010_04_007 left); f. 2r (Rekopisy_010_04_281 right, Rekopisy_010_04_007 right); f. 2v (Rekopisy_010_04_280 left, Rekopisy_010_04_006 left)",
+     "text_language": "Latin",
+     "title": "Commentary on the Athanasian Creed, abridged from the Expositio fidei catholicae",
+     "description": "Inc. (f. 1r) Compellimur. hoc est cogimur. Verbi gratia. Si te interrogat aliquis separatim. F. 1r: glosses on 'compellimur' to 'nihil prius aut posterius'; f. 1v: on 'ut trinitas in unitate ... veneranda sit' and on 'credamus et confiteamur ... Deus est ex substantia patris ... homo est ex substantia matris'; f. 2r: on 'ex anima rationali' to 'qui passus est pro salute nostra'; f. 2v: the cithara simile, then glosses on 'descendit ad inferos', 'resurrexit', 'sedet ad dexteram', 'inde venturus est iudicare'.",
+     "remarks": "Source: the anonymous exposition of the Athanasian Creed transmitted in the Romano-Germanic Pontifical (Vogel-Elze no. CXII), here shortened and partly reworded; compared with Gerbert 1779, pp. 213-214, on page images. The glosses on Ascendit, Sedet and Inde agree with the exposition of the Apostles' Creed in the same pontifical (Vogel-Elze no. CXIII; Gerbert pp. 209-210), not with the Quicumque exposition. The shortened recension itself has not been located. On each page the upper strip is followed directly by the lower strip, with one cut line lost; about thirteen lines of each page survive."
+    }
+   ],
+   "bibliography": [
+    "C. Vogel and R. Elze, Le Pontifical romano-germanique du dixième siècle, vol. 2 (Studi e Testi 227), Città del Vaticano 1963, no. CXII, pp. 175-185, and no. CXIII, pp. 185-190 (snippets).",
+    "M. Gerbert, Monumenta veteris liturgiae Alemannicae, vol. 2, St. Blasien 1779, pp. 209-214."
+   ]
+  }
  }
 ]
