@@ -369,7 +369,7 @@ def test_tilepacket_mirrors_offset_tiles(tmp_path):
     a = np.zeros((40, 60, 3), dtype=np.uint8)
     a[:, :20] = 255  # bright left third
     Image.fromarray(a).save(cache / "canvas-0-w60.jpg", quality=100)
-    (cache / "acquisition.json").write_text(json.dumps({"sources": [{"source": "https://example.org/i", "label": "1r"}]}))
+    (cache / "acquisition.json").write_text(json.dumps({"sources": [{"canvas": 0, "source": "https://example.org/i", "label": "1r"}]}))
     out = tp.build("F-test", [[0, [0, 0, 1, 1], 1, 1, 0, "mirror"]], str(tmp_path / "cache"),
                    str(tmp_path / "work"), str(tmp_path / "packet"), 0.0, 100)
     tile = np.asarray(Image.open(out["files"][1]).convert("L"), dtype=int)
@@ -384,7 +384,7 @@ def test_tilepacket_masks_modern_additions_in_overview_and_tiles(tmp_path):
     cache = tmp_path / "cache" / "F-test"
     cache.mkdir(parents=True)
     Image.fromarray(np.full((40, 60, 3), 255, dtype=np.uint8)).save(cache / "canvas-0-w60.jpg", quality=100)
-    (cache / "acquisition.json").write_text(json.dumps({"sources": [{"source": "https://example.org/i", "label": "1r"}]}))
+    (cache / "acquisition.json").write_text(json.dumps({"sources": [{"canvas": 0, "source": "https://example.org/i", "label": "1r"}]}))
     out = tp.build("F-test", [[0, [0, 0, 1, 1], 1, 1, 0]], str(tmp_path / "cache"), str(tmp_path / "work"),
                    str(tmp_path / "packet"), 0.0, 100, mask=[[0, [0, 0, 0.5, 1]]])
     for f in out["files"]:
@@ -421,3 +421,214 @@ def test_image_cache_serves_crops_and_manifest_when_library_is_offline(tmp_path,
     iiif.run("F-test", cs, "crop", [], {"scale": "2"}, [str(out), "0,0,20,10"])
     with Image.open(out / "F-test_c0_0_0_20x10.jpg") as im:
         assert im.size == (40, 20)
+
+
+def _capping_server(monkeypatch, iiif, size=(2500, 1300), cap=1500, regions=True):
+    """A library that answers whole-image requests at most `cap` px wide and regions at native size
+    (BnF's gateway). Returns the list of requested addresses; each pixel's red value encodes its
+    column so that a stitched image can be checked against the original."""
+    Image = pytest.importorskip("PIL.Image")
+    import io
+    import re
+    import time
+    whole = Image.linear_gradient("L").resize(size).convert("RGB")
+    calls = []
+
+    def jpeg(im):
+        out = io.BytesIO()
+        im.save(out, "JPEG", quality=95)
+        return out.getvalue()
+
+    def get(url, **kw):
+        calls.append(url)
+        if url.endswith("/info.json"):
+            return json.dumps({"width": size[0], "height": size[1]}).encode()
+        full = re.search(r"/full/(\d+),/0/default\.jpg$", url)
+        if full:
+            w = min(int(full.group(1)), cap, size[0])
+            return jpeg(whole.resize((w, round(size[1] * w / size[0]))))
+        x, y, w, h, out_w = map(int, re.search(r"/(\d+),(\d+),(\d+),(\d+)/(\d+),/0/default\.jpg$", url).groups())
+        tile = whole.crop((x, y, x + w, y + h))
+        return jpeg(tile if regions else tile.resize((w // 2, h // 2)))
+
+    monkeypatch.setattr(iiif, "get", get)
+    monkeypatch.setattr(time, "sleep", lambda s: None)
+    return calls, whole
+
+
+def _one_canvas(width, height):
+    return [{"label": "1r", "base": "https://img.example/iiif/a", "ext": "default.jpg", "w": width, "h": height,
+             "max_scale": 1.0, "note": None, "warn": None}]
+
+
+def test_jpeg_size_is_read_from_the_header_and_unknown_for_anything_else():
+    Image = pytest.importorskip("PIL.Image")
+    import io
+    iiif = load("iiif")
+    for kw in ({}, {"progressive": True}):
+        out = io.BytesIO()
+        Image.new("RGB", (37, 21)).save(out, "JPEG", **kw)
+        assert iiif.jpeg_size(out.getvalue()) == (37, 21)
+    assert iiif.jpeg_size(b"\xff\xd8https://example.org/full/7000,/0/default.jpg") is None
+    assert iiif.jpeg_size(b"Status: 404 Not Found") is None and iiif.jpeg_size(b"") is None
+
+
+def test_cache_rebuilds_from_native_regions_when_the_server_caps_whole_images(tmp_path, monkeypatch, capsys):
+    Image = pytest.importorskip("PIL.Image")
+    iiif = load("iiif")
+    monkeypatch.setenv("FRAGMENTARIUM_IMAGE_DIR", str(tmp_path))
+    calls, whole = _capping_server(monkeypatch, iiif)
+    cs = _one_canvas(2500, 1300)
+    iiif.run("F-test", cs, "cache", [], {}, [])
+    path = tmp_path / "F-test" / "canvas-0-w2500.jpg"
+    with Image.open(path) as im:
+        assert im.size == (2500, 1300)
+        assert abs(im.getpixel((100, 1200))[0] - whole.getpixel((100, 1200))[0]) < 6, "tiles are pasted at their own place"
+    regions = [c for c in calls if "/full/" not in c and not c.endswith("info.json")]
+    assert len(regions) == 6 and "https://img.example/iiif/a/2048,1024,452,276/452,/0/default.jpg" in regions
+    source = json.loads((tmp_path / "F-test" / "acquisition.json").read_text())["sources"][0]
+    assert source["source"] == "https://img.example/iiif/a" and source["obtained"].startswith(iiif.STITCHED)
+    assert "1500 px" in source["obtained"] and source["canvas"] == 0
+    # A capped file left by an earlier version is found by its header: flagged by `info`, rebuilt by `cache`.
+    Image.new("RGB", (1500, 780)).save(path)
+    capsys.readouterr()
+    iiif.run("F-test", cs, "info", [], {}, [])
+    assert "the file holds only 1500x780" in capsys.readouterr().out
+    iiif.run("F-test", cs, "cache", [], {}, [])
+    with Image.open(path) as im:
+        assert im.size == (2500, 1300)
+    iiif.run("F-test", cs, "info", [], {}, [])
+    assert "holds only" not in capsys.readouterr().out
+
+
+def test_a_capped_image_is_refused_not_kept_when_it_cannot_be_rebuilt(tmp_path, monkeypatch, capsys):
+    pytest.importorskip("PIL.Image")
+    import sys
+    iiif = load("iiif")
+    monkeypatch.setenv("FRAGMENTARIUM_IMAGE_DIR", str(tmp_path))
+    path = tmp_path / "F-test" / "canvas-0-w2500.jpg"
+    _capping_server(monkeypatch, iiif, regions=False)  # regions come back reduced too
+    with pytest.raises(SystemExit):
+        iiif.run("F-test", _one_canvas(2500, 1300), "cache", [], {}, [])
+    assert "does not serve native regions" in capsys.readouterr().err and not path.exists()
+    capped = iiif.get("https://img.example/iiif/a/full/2500,/0/default.jpg")  # rendered while Pillow is still there
+    monkeypatch.setattr(iiif, "get", lambda url, **kw: b'{"width": 2500, "height": 1300}' if url.endswith("info.json") else capped)
+    monkeypatch.setitem(sys.modules, "PIL", None)  # Pillow not installed
+    with pytest.raises(SystemExit):
+        iiif.run("F-test", _one_canvas(2500, 1300), "cache", [], {}, [])
+    err = capsys.readouterr().err
+    assert "needs Pillow" in err and "--group images" in err
+    assert not path.exists() and not (tmp_path / "F-test" / "acquisition.json").exists()
+
+
+def test_an_image_smaller_than_the_manifest_says_is_kept_with_a_warning_and_an_error_page_is_not_an_image(tmp_path, monkeypatch, capsys):
+    Image = pytest.importorskip("PIL.Image")
+    iiif = load("iiif")
+    monkeypatch.setenv("FRAGMENTARIUM_IMAGE_DIR", str(tmp_path))
+    calls, _ = _capping_server(monkeypatch, iiif, size=(1200, 600))  # the service holds 1200 px; the manifest says 2500
+    iiif.run("F-test", _one_canvas(2500, 1250), "cache", [], {}, [])
+    with Image.open(tmp_path / "F-test" / "canvas-0-w2500.jpg") as im:
+        assert im.size == (1200, 600)
+    assert not [c for c in calls if "/full/" not in c and not c.endswith("info.json")], "nothing to stitch"
+    source = json.loads((tmp_path / "F-test" / "acquisition.json").read_text())["sources"][0]
+    assert "holds only 1200x600" in source["warning"] and "obtained" not in source
+    monkeypatch.setattr(iiif, "get", lambda url, **kw: b"Status: 404 Not Found")
+    with pytest.raises(SystemExit):
+        iiif.run("F-other", _one_canvas(2500, 1250), "cache", [], {}, [])
+    assert "did not send a JPEG" in capsys.readouterr().err and not (tmp_path / "F-other" / "canvas-0-w2500.jpg").exists()
+
+
+def test_cache_adds_sources_by_canvas_number_and_keeps_what_acquisition_json_holds(tmp_path, monkeypatch):
+    Image = pytest.importorskip("PIL.Image")
+    iiif = load("iiif")
+    monkeypatch.setenv("FRAGMENTARIUM_IMAGE_DIR", str(tmp_path))
+    folder = tmp_path / "F-test"
+    folder.mkdir()
+    cs = [dict(_one_canvas(40, 20)[0], label=str(i), base=f"https://img.example/iiif/{i}") for i in range(5)]
+    cs[2]["note"] = "FAULT: the manifest gives this canvas the same image as canvas 0"
+    first = {"canvas": 0, "label": "0", "source": "https://img.example/iiif/0/full/40,/0/default.jpg", "kept": True}
+    errors = [{"canvas": 2, "error": cs[2]["note"]}]
+    (folder / "acquisition.json").write_text(json.dumps({"fragment": "F-test", "manifest": "m", "sources": [first], "errors": errors}))
+    Image.new("RGB", (40, 20)).save(folder / "canvas-0-w40.jpg")
+    Image.new("RGB", (40, 20)).save(folder / "canvas-1-w40.jpg")  # cached earlier, never recorded
+    monkeypatch.setattr(iiif, "fetch", lambda url, path: Image.new("RGB", (40, 20)).save(path) or 1)
+    iiif.run("F-test", cs, "cache", [], {"canvas": "3"}, [])  # one canvas only
+    assert [s["canvas"] for s in json.loads((folder / "acquisition.json").read_text())["sources"]] == [0, 3]
+    with pytest.raises(SystemExit):
+        iiif.run("F-test", cs, "cache", [], {}, [])
+    acq = json.loads((folder / "acquisition.json").read_text())
+    assert [s["canvas"] for s in acq["sources"]] == [0, 1, 3, 4], "the faulted canvas has no entry; positions are not canvas numbers"
+    assert acq["sources"][0] == first and acq["errors"] == errors and acq["manifest"] == "m"
+    assert acq["sources"][1]["source"] == "https://img.example/iiif/1" and "not recorded" in acq["sources"][1]["obtained"]
+    assert acq["sources"][3] == {"canvas": 4, "label": "4", "source": "https://img.example/iiif/4/full/40,/0/default.jpg",
+                                 "native_width": 40, "native_height": 20, "requested_width": 40}
+
+
+def test_tilepacket_finds_the_source_by_canvas_number_not_list_position(tmp_path):
+    np = pytest.importorskip("numpy")
+    Image = pytest.importorskip("PIL.Image")
+    tp = load("tilepacket")
+    iiif = load("iiif")
+    folder = tmp_path / "cache" / "F-test"
+    folder.mkdir(parents=True)
+    Image.new("RGB", (60, 40), "white").save(folder / "canvas-0-w60.jpg")
+    Image.new("RGB", (30, 20), "black").save(folder / "canvas-3-w30.jpg")  # another width of canvas 3 in the cache
+    Image.new("RGB", (80, 40), "white").save(folder / "canvas-3-w80.jpg")
+    (folder / "acquisition.json").write_text(json.dumps({"sources": [
+        {"canvas": 0, "source": "https://example.org/zero/full/60,/0/default.jpg", "label": "1r", "requested_width": 60},
+        {"canvas": 3, "source": "https://example.org/three", "label": "2v", "requested_width": 80, "obtained": iiif.STITCHED}],
+        "errors": [{"canvas": 1, "error": "FAULT: same image as canvas 0"}]}))
+    assert tp.image_size(str(tmp_path / "cache"), "F-test", 3) == (80, 40)
+    out = tp.build("F-test", [[3, [0, 0, 1, 1], 1, 1, 0]], str(tmp_path / "cache"), str(tmp_path / "work"),
+                   str(tmp_path / "packet"), 0.0, 100)
+    assert all(s.startswith(f"https://example.org/three ({iiif.STITCHED}) (canvas 3, 2v)") for s in out["sources"])
+    assert np.asarray(Image.open(out["files"][1])).mean() > 240, "the image the entry describes, not the other width"
+    with pytest.raises(SystemExit, match="no source entry for canvas 2; cache it"):
+        tp.build("F-test", [[2, [0, 0, 1, 1], 1, 1, 0]], str(tmp_path / "cache"), str(tmp_path / "w2"), str(tmp_path / "p2"), 0.0, 100)
+    with pytest.raises(SystemExit, match="canvas 1 .it failed: FAULT"):
+        tp.build("F-test", [[1, [0, 0, 1, 1], 1, 1, 0]], str(tmp_path / "cache"), str(tmp_path / "w3"), str(tmp_path / "p3"), 0.0, 100)
+
+
+def test_file_numbers_outside_one_run_warn_of_another_records_image():
+    iiif = load("iiif")
+    none = [None] * 9
+    # F-g33t: five canvases on files 7, 7, 50, 40, 20; the repeat is already a fault, the rest belong elsewhere.
+    bases = [_exlibris(n) for n in (7, 7, 50, 40, 20)]
+    notes = iiif.resolve_duplicates(bases, [(1, 1)] * 5, probe=lambda b: (0, 0))[1]
+    assert notes[1].startswith("FAULT") and iiif.out_of_run(bases, notes) == [0, 2, 3, 4]
+    # One stray among canvases that are in step: only the stray is named.
+    assert iiif.out_of_run([_exlibris(n) for n in (11, 12, 40, 14, 15)], none) == [2]
+    # Sound records: in step; in step around canvases already faulted; one run listed out of order;
+    # unnumbered images before the numbered ones; nothing numbered; a single numbered canvas.
+    assert iiif.out_of_run([_exlibris(n) for n in (48, 49, 50, 51, 52)], none) == []
+    faulted = [None, None, "FAULT: same image as canvas 0", "FAULT: same image as canvas 0", None]
+    assert iiif.out_of_run([_exlibris(n) for n in (1, 2, 1, 1, 5)], faulted) == []
+    assert iiif.out_of_run([_exlibris(n) for n in (3, 4, 1, 2)], none) == []
+    plain = ["https://lib.example/a.jp2", "https://lib.example/b.jp2"]
+    assert iiif.out_of_run(plain + [_exlibris(n) for n in (1, 2, 3)], none) == []
+    assert iiif.out_of_run(plain, none) == [] and iiif.out_of_run(plain + [_exlibris(9)], none) == []
+
+
+def test_info_warns_without_refusing_and_compares_declared_with_served_sizes(tmp_path, monkeypatch, capsys):
+    iiif = load("iiif")
+    monkeypatch.setenv("FRAGMENTARIUM_IMAGE_DIR", str(tmp_path))
+    numbers, declared = (7, 7, 50, 40, 20), [(1617, 2494), (3445, 2497), (3456, 2503), (3663, 2475), (1896, 2494)]
+    m = {"sequences": [{"canvases": [{"label": f"c{i}", "width": w, "height": h, "images": [{"resource": {
+        "@id": "https://adore.ugent.be/x", "service": {"@id": _exlibris(n)}}}]} for i, (n, (w, h)) in enumerate(zip(numbers, declared))]}]}
+
+    def no_probe(base):
+        raise AssertionError("judging the numbers needs no request")
+    cs = iiif.canvases_of(m, probe=no_probe)
+    assert [bool(c["warn"]) for c in cs] == [True, False, True, True, True]
+    assert all(iiif.usable(i, c) for i, c in enumerate(cs) if i != 1), "a warning does not stop fetching"
+    served = {7: (2925, 2494), 50: (3456, 2503), 40: (3000, 2000), 20: (3100, 2100)}
+    monkeypatch.setattr(iiif, "image_size", lambda base: served[iiif._numbered(base)[0]])
+    capsys.readouterr()
+    iiif.run("F-test", cs, "info", [], {}, [])
+    out = capsys.readouterr().out
+    assert "WARNING" in out and "canvases 0, 2, 3, 4 may show another record's image" in out
+    assert "canvas 0: the manifest declares 1617x2494 but the image served is 2925x2494: they disagree" in out
+    assert "canvas 2: the manifest's size 3456x2503 agrees with the image served" in out
+    sound = iiif.canvases_of({"sequences": [{"canvases": m["sequences"][0]["canvases"][2:3] * 1}]}, probe=no_probe)
+    iiif.run("F-test", sound, "info", [], {}, [])
+    assert "WARNING" not in capsys.readouterr().out

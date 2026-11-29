@@ -20,6 +20,8 @@ scholarship had already published for this fragment carries `known_from` (the ci
 recorded like any other and kept off the site and out of its count. An archival document carries
 `"document": true` (its `verify` is a record of the act, labelled as such on the site). An identified or partial result carries a `fragmentarium` block (the fields for the
 Fragmentarium record, CONVENTIONS.md), or keeps the one already on the row; it is refused without one.
+The block's shapes are checked for every result before anything is written (`block_faults`): the site
+builder prints these fields as they stand, so a list where a string belongs breaks the build.
 `thumbnail_canvas`
 points the thumbnail at that canvas of the manifest (cached by `acquire_batch.py`, else fetched),
 for records whose first canvas is the back. A report already at `fragments/<id>/README.md` is left
@@ -43,6 +45,37 @@ KINDS = {"theology", "law", "science", "arts", "liturgy", "document"}
 LOCAL = re.compile(r"/Users/|/home/|/tmp/|/private/")
 
 
+def block_faults(block):
+    """What is wrong with the shapes in a `fragmentarium` block, as "field must be ..." strings; [] when sound.
+
+    The shapes are the ones CONVENTIONS.md gives and the site builder prints without conversion.
+    Fields are optional here (which ones a row needs is checked elsewhere); unknown fields are let be."""
+    if not isinstance(block, dict):
+        return ["fragmentarium must be an object"]
+    faults = []
+
+    def strings(where, holder, keys):
+        faults.extend(f"{where}{k} must be a string, not {type(holder[k]).__name__}"
+                      for k in keys if k in holder and not isinstance(holder[k], str))
+
+    def listed(key, item, good):
+        value = block.get(key, [])
+        if not isinstance(value, list):
+            faults.append(f"{key} must be a list, not {type(value).__name__}")
+            return []
+        faults.extend(f"{key}[{n}] must be {item}" for n, v in enumerate(value) if not good(v))
+        return [(n, v) for n, v in enumerate(value) if good(v)]
+
+    strings("", block, ("title", "subtitle", "liturgica", "dated"))
+    for key in ("tags", "places", "bibliography"):
+        listed(key, "a string", lambda v: isinstance(v, str))
+    listed("persons", 'an object {"role": string, "name": string}',
+           lambda v: isinstance(v, dict) and all(isinstance(v.get(k), str) for k in ("role", "name")))
+    for n, item in listed("content", "an object", lambda v: isinstance(v, dict)):
+        strings(f"content[{n}].", item, ("locus", "text_language", "title", "persons", "description", "remarks"))
+    return faults
+
+
 def manifest_of(fid, row, cache):
     path = Path(cache) / fid / "manifest.json" if cache else None
     if path and path.exists():
@@ -56,6 +89,11 @@ def apply(root, results, base, batch, reader, today, cache=None):
     ledger_path = root / "data" / "fragments.json"
     ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
     rows = {row["id"]: row for row in ledger}
+    for fid, result in results.items():  # before any report or reading is written
+        block = result.get("fragmentarium") or rows[fid].get("fragmentarium")
+        faults = block_faults(block) if block is not None else []
+        if faults:
+            raise ValueError(f"{fid}: `fragmentarium` block refused: " + "; ".join(faults))
     for fid, result in results.items():
         row = rows[fid]
         status, confidence = result["status"], result["confidence"]

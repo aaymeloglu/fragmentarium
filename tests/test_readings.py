@@ -232,6 +232,46 @@ def test_record_updates_ledger_and_installs_only_clean_identifications(work):
     assert 'kind' not in row
 
 
+def test_record_refuses_a_misshapen_fragmentarium_block_before_writing_anything(work):
+    import record
+    root, _ = work
+    ledger = root / 'data/fragments.json'
+    row = {'record': 'https://fragmentarium.ms/overview/F-x', 'status': 'unidentified', 'confidence': 'none', 'identified_on': None}
+    ledger.write_text(json.dumps([dict(row, id='F-good'), dict(row, id='F-test'),
+                                  dict(row, id='F-kept', fragmentarium={'content': [{'title': 't', 'locus': ['1r']}]})]))
+    before = ledger.read_bytes()
+    out = root / 'out'
+    out.mkdir()
+    (out / 'r.md').write_text('# F-good: Author, Work\n')
+    block = {'title': 'Author, Work', 'persons': [{'role': 'Author', 'name': 'Author'}], 'tags': ['Topic: legal'],
+             'places': ['Paris'], 'bibliography': ['Edition, p. 1'],
+             'content': [{'locus': '1r', 'title': 'Author, Work', 'persons': 'Author', 'description': 'd', 'places': 'x'}]}
+    assert record.block_faults(block) == []
+    good = {'status': 'identified', 'confidence': 'high', 'identification': 'Author, Work', 'kind': 'law', 'note': 'n',
+            'verify': 'https://example.org/ed', 'report': 'r.md', 'fragmentarium': block}
+    partial = {'status': 'partial', 'confidence': 'low', 'identification': 'x', 'note': 'y'}
+
+    def refused(change, field, fid='F-test'):
+        bad = json.loads(json.dumps(block))
+        change(bad)
+        results = {'F-good': good, 'F-test': dict(partial, fragmentarium=bad)}
+        with pytest.raises(ValueError, match=fid + r': `fragmentarium` block refused: .*' + field):
+            record.apply(root, results, out, 'b1', 'r', '2026-01-02')
+        assert ledger.read_bytes() == before and not (root / 'fragments/F-good').exists(), 'nothing written for any record'
+
+    refused(lambda b: b['content'][0].update(persons=['Author']), r'content\[0\]\.persons must be a string, not list')
+    refused(lambda b: b['content'].append('a text'), r'content\[1\] must be an object')
+    refused(lambda b: b.update(title=['Author', 'Work']), 'title must be a string')
+    refused(lambda b: b.update(persons=['Author']), r'persons\[0\] must be an object')
+    refused(lambda b: b.update(persons=[{'role': 'Author'}]), r'persons\[0\] must be an object')
+    refused(lambda b: b.update(tags='Topic: legal'), 'tags must be a list')
+    refused(lambda b: b.update(places='Paris'), 'places must be a list')
+    refused(lambda b: b.update(bibliography=[{'edition': 'x'}]), r'bibliography\[0\] must be a string')
+    with pytest.raises(ValueError, match=r'F-kept: .*content\[0\]\.locus'):  # a block kept from the row is checked too
+        record.apply(root, {'F-good': good, 'F-kept': partial}, out, 'b1', 'r', '2026-01-02')
+    assert ledger.read_bytes() == before and not (root / 'fragments/F-good').exists()
+
+
 def test_record_marks_documents_moves_thumbnail_and_keeps_report_in_place(work):
     import record
     root, args = work
