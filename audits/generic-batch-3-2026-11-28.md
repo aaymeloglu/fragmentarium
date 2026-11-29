@@ -18,16 +18,16 @@ Five are this project's findings.
 | F-jjch | Identified: Gilbertus Anglicus, *Compendium medicinae*, book III, *De ornatu faciei* |
 | F-htl1 | Identified for its main unit, already in the library's catalogue: Franciscus de Pedemontium, supplement to the *Practica* of Mesue, sectio I, particula IV, summae 2-4, with excerpts from Augustine, *De civitate Dei* XXII.27, and a Latin *Phaedo* on a cursive sheet (manuscripta.at ID 53967, ULB Tirol, 2026). The Fragmentarium record says "Medical text". An offset is unread. Recorded with `known_from`; no public page |
 | F-bhjx | Identified for two of three texts: the All Saints sermon of the Hochalemannischer Prediger (Wackernagel no. XXXV) and an anonymous Maundy Thursday sermon as in Basel, UB, G2 II 58. The close of a Marian sermon is unidentified |
-| F-ck7m | Identified on f. 54: the end of the sermon *Exeamus ad eum extra castra* (printed as Hildebert, attributed to Geoffrey Babion) and an anonymous *Sermo ad virgines* as in Paris, Sainte-Geneviève 1362. F. 48 matches the commentaries printed as Haymo on Is 63 and 1 Cor 9, abridged into lessons; the compiling book is unidentified |
+| F-ck7m | Identified on f. 54: the end of the sermon *Exeamus ad eum extra castra* (printed as Hildebert, attributed to Geoffrey Babion) and an anonymous *Sermo ad virgines* as in Paris, Sainte-Geneviève 1362. F. 48 matches the commentaries printed as Haymo on Is 63 and 1 Cor 9, abridged and divided, possibly for lessons or short homilies; the compiling book is unidentified |
 | F-b67u | Identified, already in the literature: the Notabilia on the Decretum "Ad instantem quorumdam", expanded and joined to the summarizing glosses of Johannes Teutonicus (S. Kuttner, 1975, printed 1977). Recorded with `known_from`; no public page |
 | F-g33t | Partial: anonymous Notabilia on the Decretals, X 3.30-3.50, related to the notabilia transmitted with the *Casus longi* of Bernardus Parmensis |
-| F-ekw1 | Partial: a Picard verse *Vision of Tundale*, probably the lost verse version known from a strip in Luxembourg |
-| F-zgqx | Partial (ff. 7v-8v only): an anonymous unprinted parsing grammar on *terra* |
+| F-ekw1 | Partial: a Picard verse *Vision of Tundale*; a strip in Luxembourg is a possible witness to the same poem (the texts do not overlap, and Herbin's edition of the strip was not seen) |
+| F-zgqx | Partial (ff. 7v-8v only): an anonymous parsing grammar on *terra*; no edition of the Bern text located |
 | F-lqwd | Partial: a lecture commentary on Priscian, *Institutiones* XVIII; commentator unidentified |
 | F-sd0y | Partial: anonymous school questions on logic (Porphyry; the proposition and syllogism); catalogued as theology |
-| F-8ejz, F-dz28 | Partial: one manuscript and one work across the two records, a manual of procedure arranged by the stages of a case; work unidentified |
-| F-xbp1 | Partial: two consecutive Lenten sermons matched to Schneyer 8, p. 613 nos. 38-39, at repertory level only |
-| F-l6e4 | Partial: a continuous commentary on Psalms 48-50 whose prologue to Ps 49 is that of Saint-Omer 263 and the *Margarita Davitica* |
+| F-8ejz, F-dz28 | Partial: the bifolia collated across the two records are from one manuscript and one work, a manual of procedure arranged by the stages of a case; C17_03 was probably the next sheet outside the C18 bifolia; work unidentified |
+| F-xbp1 | Partial: two consecutive Lenten sermons, at repertory level only: the opening of the second matches the incipit of Schneyer 8, p. 613 no. 39; the first is probably no. 38, by subject and position |
+| F-l6e4 | Partial: a continuous commentary on Psalms 48-50 whose prologue to Ps 49 agrees with Saint-Omer 263 and the *Margarita Davitica* |
 | F-520n | Partial: an abridged commentary on the Athanasian Creed drawn from the *Expositio fidei catholicae* of the Romano-Germanic Pontifical |
 | F-etul | Partial: a leaf of excerpts whose sources are located; the compilation is not |
 | F-hkc3 | Unidentified: German sermons *de tempore* (Advent 1, Lent 3, *Missus est*) |
@@ -66,8 +66,9 @@ Five are this project's findings.
    8 with no report reading to test. In seven of the eight controls both
    readers read at least one word differently from the researcher who had the
    source open. After the coordinator's rereads: F-pivx reads "auct'", not
-   "nouel'", which removes a variant against Clm 2683; F-b67u reads
-   "peccatum", not "[prohibita]", which removes a variant against the print;
+   "nouel'", which removes a variant against Clm 2683; in F-b67u the blind readers gave "p'ccm" and "p'c'm", which the coordinator
+   expands as "peccatum", not "[prohibita]", which removes a variant against
+   the print;
    the red running-head sign of F-ffkj reads "II" on both pieces, not
    "L[iber]", and its meaning is open; four words of F-jjch ("cruribus",
    "cicatrices", "subtiliat", "facies") are assisted readings that the blind
@@ -119,8 +120,10 @@ F-xbp1, F-hkc3). The check belongs before the reports are written, not after.
   over from the first screening (F-zuvw, F-xfhm, F-hd4j, F-twri, F-ucw4,
   F-redb) are still waiting, and twelve Leipzig rows were kept out of the new
   screening.
-- The Munich full-text search (`tools/mdzsearch.py`), `tools/schneyer.py` and
-  `tools/gw.py` failed for the sessions that tried them.
+- The Munich full-text search (`tools/mdzsearch.py`) and `tools/gw.py` failed
+  for the sessions that tried them. `tools/schneyer.py` returned results for
+  F-xbp1 (the incipit in volume 8, in two anonymous lists), nothing for
+  volume 2, and no response for F-hkc3.
 - Seen only as search snippets: the 1977 article of Van den Auweele and
   Welkenhuysen and Kuttner's *Repertorium* (F-b67u, F-g33t); Schneyer's entries
   (F-xbp1); Lapidge 1985 and Law 1997 (F-zgqx); Vogel and Elze (F-520n).
@@ -131,7 +134,9 @@ F-xbp1, F-hkc3). The check belongs before the reports are written, not after.
 - Compared as OCR text, not page images: PL 116, 117 and 171 (F-ck7m),
   Wackernagel (F-bhjx leaf 117-1), Keil (F-lqwd, F-zgqx).
 
-These are recorded as untested, not as negative results.
+The sources not seen or not reachable are recorded as untested, not as
+negative results. The sources compared only as OCR text or search snippets
+were compared, and each result is stated with that limit.
 
 ## Tooling gaps met
 
@@ -160,3 +165,28 @@ These are recorded as untested, not as negative results.
   unchanged and should be reopened.
 - F-8ejz and F-dz28 against Kantorowicz and Solmi; F-xbp1 against Clm 17743
   or Clm 6005; F-zgqx against Peterhouse 215; F-ekw1 against Herbin's edition.
+
+## Review
+
+Codex (GPT) reviewed the pull request on 28 November 2026. It agreed with all
+eight identifications at their stated scopes and with all twenty statuses and
+confidences, and asked for corrections, which were applied after a
+source-assisted look at the images it cited. Variants that do not hold on the
+images are no longer listed: in F-jjch the supposed difference of dose, the
+omission of *autem*, *exprimat* and *superponantur*; in F-ffkj the numeral of
+"de pig. act. l.", "l. commissorie", "usufr." and the line-end doubt about
+"dum tamen sit"; in F-bhjx "herttait" and "von sechser lay sachen", now read
+"hertkait" and "von sechs[er] lay ursach wegen"; in F-htl1 "Principes", now
+"[P]rinceps", with the guide note and the display heading of Cap. 2 given
+separately. Claims were narrowed to what the sources attest: San Gimignano 15
+for the ending of the F-ck7m close only, the F-pivx question numbers and its
+doubtful "ebr.", the gloss of F-ffkj as "printed as Accursius's" in the
+catalogue fields, and the stated coverage of the blind check in F-bhjx and
+F-b67u. In the partial records the inferences were softened (F-xbp1 no. 38
+and Clm 23386, the Luxembourg strip of F-ekw1, "unprinted" in F-zgqx, the
+quire and the common work of F-8ejz and F-dz28, the reconstructed question of
+F-sd0y, the Gilbert exclusion of F-l6e4), and this note's statements on
+`tools/schneyer.py` and on untested sources were corrected. Two points were
+applied with a change: the numeral in F-ffkj could not be counted securely
+and is given as "ii(?)", and the display heading of F-htl1 Cap. 2 is given
+with both expansions open. The preserved readings were not changed.
