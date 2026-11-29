@@ -6,7 +6,7 @@
     python3 tools/iiif.py F-ss0e tiles OUTDIR [--canvas N] [--cols 2] [--rows 4] [--scale 2]
                                                       # cut canvas N into a grid of crops at native x scale
     python3 tools/iiif.py F-ss0e crop OUTDIR x,y,w,h [--canvas N] [--scale 2]
-    python3 tools/iiif.py F-ss0e cache                # every canvas at native size into the image cache
+    python3 tools/iiif.py F-ss0e cache [--canvas N]   # every canvas (or one) at native size into the image cache
 
 The image cache is $FRAGMENTARIUM_IMAGE_DIR or ~/.cache/fragmentarium/images, one folder per
 record, shared with acquire_batch.py. Libraries go offline (hacks, upgrades, bot blocking), so cache a
@@ -24,9 +24,22 @@ canvases then look like different leaves in the record but download as the same 
 canvases are corrected when the record's other images are numbered in step with their canvases and
 the image at the expected number has exactly the size the manifest gives for that canvas; otherwise
 they are marked as faults, `info` says so, and the fetching commands skip them.
-Standard library only.
+
+A manifest can also point a canvas at an image of another record (F-g33t: four of five canvases).
+Nothing in the manifest proves that, so it is a warning, never a refusal: where the stored file
+names carry numbers and those numbers are neither in step with the canvases nor one unbroken run,
+`info` says which canvases to distrust and compares the size the manifest declares with the size
+the image service reports.
+
+A server can answer a whole-image request with fewer pixels than were asked for (BnF's gateway
+caps `full/` at 1500 px wide but serves regions at native size). `cache` checks the pixels it
+received and, when they fall short of what the image service says it holds, rebuilds the image
+from native-width regions (this step needs Pillow) rather than keep a reduced file under a native
+name. `cache` records each image's source in the record's `acquisition.json`, by canvas number,
+for `tilepacket.py`. Standard library only, apart from that stitching and local cropping.
 """
 import base64
+import io
 import json
 import os
 import re
@@ -104,6 +117,77 @@ def image_size(base):
     return info.get("width"), info.get("height")
 
 
+def jpeg_size(data):
+    """(width, height) from the frame header of JPEG bytes, or None when they hold no readable one.
+
+    Read from the header so that checking what a server sent needs no Pillow. None means "cannot
+    tell", not "wrong": callers keep such a file as it is."""
+    if data[:2] != b"\xff\xd8":
+        return None
+    i = 2
+    while i + 9 <= len(data):
+        if data[i] != 0xFF:
+            return None
+        marker = data[i + 1]
+        if marker == 0xFF:  # fill byte before a marker
+            i += 1
+        elif marker == 0x01 or 0xD0 <= marker <= 0xD9:  # markers without a length
+            i += 2
+        elif 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):  # a start-of-frame segment
+            return int.from_bytes(data[i + 7:i + 9], "big"), int.from_bytes(data[i + 5:i + 7], "big")
+        else:
+            i += 2 + int.from_bytes(data[i + 2:i + 4], "big")
+    return None
+
+
+TILE = 1024
+STITCHED = "region requests at native width, stitched"
+
+
+def native(c, width, path, size=None, probe=None, pause=0.3):
+    """Make the file at `path`, fetched as canvas `c`'s whole image `width` px wide, hold those pixels.
+
+    Returns how the pixels were obtained, for acquisition.json: {"source": address} and, when they
+    did not come from one whole-image request, "obtained": a description. A server may send fewer
+    pixels than asked. If the image service holds more than was sent (`size`, else its info.json),
+    the image is rebuilt from native-width regions of about TILE px and saved over the short file;
+    that needs Pillow, and without it this raises rather than leave a reduced image under a native
+    name. If the service holds no more than it sent, the manifest overstated the image: the file is
+    kept and the result carries a "warning". On any exception the caller should delete a file it
+    has just fetched."""
+    full = {"source": f"{c['base']}/full/{width},/0/{c['ext']}"}
+    got = jpeg_size(Path(path).read_bytes())
+    if not got or got[0] >= width:
+        return full
+    w, h = size or (probe or image_size)(c["base"])
+    if not (w and h) or w <= got[0]:
+        return {**full, "warning": f"asked for {width} px wide but the image service holds only {w}x{h}; "
+                                   f"saved as served, {got[0]}x{got[1]}"}
+    try:
+        from PIL import Image
+    except ImportError:
+        raise RuntimeError(f"the server sent {got[0]} px for a whole-image request of {width} px and the image must be "
+                           "rebuilt from native regions, which needs Pillow: rerun as `uv run --group images python ...`") from None
+    import time
+    Image.MAX_IMAGE_PIXELS = None
+    whole = Image.new("RGB", (w, h))
+    for y in range(0, h, TILE):
+        for x in range(0, w, TILE):
+            tw, th = min(TILE, w - x), min(TILE, h - y)
+            with Image.open(io.BytesIO(get(f"{c['base']}/{x},{y},{tw},{th}/{tw},/0/{c['ext']}", timeout=180))) as tile:
+                if tile.size != (tw, th):
+                    raise ValueError(f"region {x},{y},{tw},{th} came back as {tile.size[0]}x{tile.size[1]}; "
+                                     "the server does not serve native regions either")
+                whole.paste(tile, (x, y))
+            time.sleep(pause)
+    how = STITCHED
+    if width < w:
+        whole = whole.resize((width, max(1, round(h * width / w))), Image.LANCZOS)
+        how += f", then reduced to {width} px wide"
+    whole.save(path, quality=95)
+    return {"source": c["base"], "obtained": how + f"; a whole-image request returned {got[0]} px"}
+
+
 def resolve_duplicates(bases, sizes, probe=image_size):
     """Find canvases that share one image and correct those that can be verified.
 
@@ -144,6 +228,41 @@ def resolve_duplicates(bases, sizes, probe=image_size):
                         f"{i + offset}, whose size {size[0]}x{size[1]} matches the manifest's for this canvas")
             bases[i] = candidate
     return bases, notes
+
+
+def out_of_run(bases, notes):
+    """Canvases whose image may belong to another record, judged by the numbers in the stored file names.
+
+    One record's images are normally numbered in step with its canvases, or at least form one
+    unbroken run (canvases are sometimes listed out of order). When the numbers do neither, some
+    canvas points outside the record: those out of step with the largest in-step group are
+    returned, or every numbered canvas when no group stands out. Faulted canvases (already
+    refused) and canvases without a number are left out of the judgement. Pure: no requests."""
+    numbers = {}
+    for i, base in enumerate(bases):
+        parsed = None if (notes[i] or "").startswith("FAULT") else _numbered(base)
+        if parsed:
+            numbers[i] = parsed[0]
+    if len(numbers) < 2 or len({n - i for i, n in numbers.items()}) == 1:
+        return []
+    values = sorted(numbers.values())
+    if all(b - a == 1 for a, b in zip(values, values[1:])):
+        return []
+    groups = {}
+    for i, n in numbers.items():
+        groups.setdefault(n - i, []).append(i)
+    ranked = sorted(groups.values(), key=len, reverse=True)
+    if len(ranked[0]) >= 2 and len(ranked[0]) > len(ranked[1]):
+        return sorted(i for i in numbers if i not in ranked[0])
+    return sorted(numbers)
+
+
+def declared_against_served(c, served):
+    """One clause comparing the size the manifest declares for a canvas with the size the image service reports."""
+    if tuple(served) == (c["w"], c["h"]):
+        return f"the manifest's size {c['w']}x{c['h']} agrees with the image served"
+    return (f"the manifest declares {c['w']}x{c['h']} but the image served is {served[0]}x{served[1]}: "
+            "they disagree, so this is probably not the leaf the canvas is labelled as")
 
 
 def cache_dir():
@@ -202,9 +321,35 @@ def canvases_of(m, probe=image_size):
                 pass
         out.append({"label": c.get("label"), "base": base, "ext": ext, "w": w, "h": h, "max_scale": max_scale})
     bases, notes = resolve_duplicates([c["base"] for c in out], [(c["w"], c["h"]) for c in out], probe)
-    for c, base, note in zip(out, bases, notes):
+    odd = out_of_run(bases, notes)
+    for i, (c, base, note) in enumerate(zip(out, bases, notes)):
         c["base"], c["note"] = base, note
+        c["warn"] = (f"WARNING: the image file numbers of this record are not one run; canvas{'es' if len(odd) > 1 else ''} "
+                     f"{', '.join(map(str, odd))} may show another record's image. Check the size the manifest "
+                     "declares against the image actually served") if i in odd else None
     return out
+
+
+def record_sources(fid, entries):
+    """Write source entries into the record's acquisition.json, one per canvas, keyed by `canvas`.
+
+    `tilepacket.py` cites images from this file, so every cached canvas needs its entry. Entries for
+    other canvases and the errors list are kept; an entry for the same canvas is replaced."""
+    path = cache_dir() / fid / "acquisition.json"
+    acq = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {
+        "fragment": fid, **({"manifest": f"https://fragmentarium.ms/metadata/iiif/{fid}/manifest.json"}
+                            if fid.startswith("F-") else {}),  # bnf.py caches books under other names
+        "sources": [], "errors": []}
+    by = {s["canvas"]: s for s in acq.get("sources", [])}
+    by.update((e["canvas"], e) for e in entries)
+    acq["sources"] = [by[k] for k in sorted(by)]
+    path.write_text(json.dumps(acq, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+
+
+def recorded(fid):
+    """Canvas numbers that already have a source entry in the record's acquisition.json."""
+    path = cache_dir() / fid / "acquisition.json"
+    return {s["canvas"] for s in json.loads(path.read_text(encoding="utf-8")).get("sources", [])} if path.exists() else set()
 
 
 def usable(i, c):
@@ -258,27 +403,63 @@ def run(fid, cs, cmd, argv, opts, args):
     """Carry out one command on a list of canvases; `fid` names the output files."""
     if cmd == "info":
         for i, c in enumerate(cs):
-            print(i, c["label"], c["w"], "x", c["h"], c["base"][:100], "(cached)" if cached(fid, i, c) else "")
+            src = cached(fid, i, c)
+            held = jpeg_size(src.read_bytes()) if src else None
+            short = (": not a JPEG image; run `cache` to fetch it again" if src and not held else
+                     f": the file holds only {held[0]}x{held[1]}; run `cache` to rebuild it" if src and held[0] < c["w"] else "")
+            print(i, c["label"], c["w"], "x", c["h"], c["base"][:100], f"(cached{short})" if src else "")
             if c["note"]:
                 print("   ", c["note"])
+        warned = [i for i, c in enumerate(cs) if c.get("warn")]
+        if warned:
+            print(cs[warned[0]]["warn"] + ":")
+        for i in warned:
+            try:
+                print(f"    canvas {i}: {declared_against_served(cs[i], image_size(cs[i]['base']))}")
+            except Exception as e:
+                print(f"    canvas {i}: the image service could not be asked for its size ({e})")
         return
     if cmd == "cache":
         folder = cache_dir() / fid
         folder.mkdir(parents=True, exist_ok=True)
-        failed = False
+        failed, entries, have = False, [], recorded(fid)
         for i, c in enumerate(cs):
+            if "canvas" in opts and i != int(opts["canvas"]):
+                continue
             if not usable(i, c) or not c["w"]:
                 failed = failed or bool(c["note"])
                 continue
             p = folder / f"canvas-{i}-w{c['w']}.jpg"
-            if p.exists():
-                print(p, "already cached")
-                continue
+            with open(p, "rb") if p.exists() else io.BytesIO() as f:
+                existed = f.read(2) == b"\xff\xd8"  # an error page saved as an image by an earlier run is fetched again
             try:
-                print(p, fetch(f"{c['base']}/full/{c['w']},/0/{c['ext']}", p), "bytes")
+                if existed:
+                    print(p, "already cached")
+                else:
+                    print(p, fetch(f"{c['base']}/full/{c['w']},/0/{c['ext']}", p), "bytes")
+                if not jpeg_size(p.read_bytes()):
+                    raise ValueError("the server did not send a JPEG image")
+                how = native(c, c["w"], p)
             except Exception as e:
                 failed = True
+                if not existed:
+                    p.unlink(missing_ok=True)  # never leave a reduced image under a native name
                 print(f"canvas {i} not cached: {e}", file=sys.stderr)
+                continue
+            for key in ("obtained", "warning"):
+                if how.get(key):
+                    print(f"    canvas {i}: {how[key]}")
+            if existed and "obtained" not in how:
+                if i in have:
+                    continue  # the entry written when the file was fetched still describes it
+                # A file from an earlier run with no entry: its request was not recorded, so claim none.
+                how = {"source": c["base"], "obtained": "already in the cache; the request that fetched it was not recorded"}
+            entries.append({"canvas": i, "label": c["label"], "source": how["source"], "native_width": c["w"],
+                            "native_height": c["h"], "requested_width": c["w"],
+                            **{k: how[k] for k in ("obtained", "warning") if how.get(k)},
+                            **({"note": c["note"]} if c["note"] else {})})
+        if entries:
+            record_sources(fid, entries)
         if failed:
             sys.exit(2)
         return

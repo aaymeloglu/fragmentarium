@@ -29,6 +29,11 @@ transcription slip, a pencilled identification), the value may instead be
 and each masked box (fractions, as above) is painted grey in that canvas's overview and tiles.
 The source citations say which boxes were masked. Mask only such additions, never manuscript text.
 
+Each canvas's image and public address are looked up in the cache's `acquisition.json` by canvas
+number (`acquire_batch.py` and `iiif.py cache` both write it); a canvas without an entry stops the
+run. An image that was stitched from region requests is cited by its image service address with
+that fact.
+
 The mapping file keeps, for each fragment, the packet path, the tile files in packet order and
 one public source citation per image (IIIF URL, native box, rotation) ready for
 `readings.py freeze --image-source`. Keep the mapping and the cache away from the reader.
@@ -58,10 +63,34 @@ def grid(box, cols, rows, overlap=0.12):
     return out
 
 
+def source(cache, fid, canvas):
+    """(acquisition.json entry, image path) of a canvas, found by the entry's `canvas` number.
+
+    Not by position in the list: a skipped or failed canvas, or canvases cached later by
+    `iiif.py cache`, shift positions, and the citation would then name another canvas's image. The
+    file is the one the entry describes (its `requested_width`), since a cache can hold a canvas at
+    more than one width."""
+    acq = json.load(open(os.path.join(cache, fid, "acquisition.json")))
+    found = [s for s in acq["sources"] if s.get("canvas") == canvas]
+    if not found:
+        failed = [e.get("error") for e in acq.get("errors", []) if e.get("canvas") == canvas]
+        sys.exit(f"{fid}: acquisition.json has no source entry for canvas {canvas}"
+                 + (f" (it failed: {failed[0]})" if failed else
+                    f"; cache it with `iiif.py {fid} cache --canvas {canvas}`, which records its source"))
+    width = found[0].get("requested_width")
+    path = os.path.join(cache, fid, f"canvas-{canvas}-w{width}.jpg")
+    if not (width and os.path.exists(path)):
+        files = sorted(glob.glob(os.path.join(cache, fid, f"canvas-{canvas}-w*.jpg")))
+        if len(files) != 1:
+            sys.exit(f"{fid}: canvas {canvas} has {len(files)} cached images and its source entry does not say which")
+        path = files[0]
+    return found[0], path
+
+
 def image_size(cache, fid, canvas):
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
-    with Image.open(glob.glob(os.path.join(cache, fid, f"canvas-{canvas}-w*.jpg"))[0]) as im:
+    with Image.open(source(cache, fid, canvas)[1]) as im:
         return im.size
 
 
@@ -96,14 +125,16 @@ def auto_grid(areas, sizes, tile=1500, max_images=45, step=100):
 def build(fid, areas, cache, work, packet, overlap, overview, mask=()):
     from PIL import Image, ImageDraw
     Image.MAX_IMAGE_PIXELS = None
-    acq = json.load(open(os.path.join(cache, fid, "acquisition.json")))
     os.makedirs(work, exist_ok=True)
     files, sources, seen = [], [], set()
     for n, (canvas, frac, cols, rows, rot, *opt) in enumerate(areas):
         mirror = "mirror" in opt
-        src = acq["sources"][canvas]
-        url, label = src["source"], src.get("label")
-        im = Image.open(glob.glob(os.path.join(cache, fid, f"canvas-{canvas}-w*.jpg"))[0]).convert("RGB")
+        src, path = source(cache, fid, canvas)
+        # An image not fetched by one whole-image request (stitched from regions) is cited by its
+        # image service address with how the pixels were obtained.
+        url = src["source"] + (f" ({src['obtained']})" if src.get("obtained") else "")
+        label = src.get("label")
+        im = Image.open(path).convert("RGB")
         w, h = im.size
         masked = [m for c, m in mask if c == canvas]
         for m in masked:

@@ -12,7 +12,7 @@ DATA = json.loads((ROOT / "data" / "fragments.json").read_text())
 STATUSES = {"identified", "partial", "unidentified"}
 CONFIDENCE = {"high", "medium", "low", "none"}
 sys.path.insert(0, str(ROOT / "tools"))
-from record import KINDS  # noqa: E402
+from record import KINDS, block_faults  # noqa: E402
 REQUIRED = {"id", "institution", "shelfmark", "catalogue_title", "catalogue_date", "status", "confidence",
             "identification", "note", "verify", "record", "manifest", "thumbnail", "order", "examined", "identified_on"}
 
@@ -125,5 +125,6 @@ def test_fragmentarium_block_on_identified_and_partial_rows():
             continue
         block = r.get("fragmentarium")
         assert block and block.get("content"), (r["id"], "needs a `fragmentarium` block with content")
+        assert not block_faults(block), (r["id"], block_faults(block))
         for item in block["content"]:
             assert item.get("title"), (r["id"], "content items need a title")

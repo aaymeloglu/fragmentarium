@@ -7,7 +7,11 @@ library-native width unless --max-width asks for less, and writes `acquisition.j
 record's summary fields and any full description linked from the record page
 (`catalogue.py`), which can already name texts that the title calls unidentified. `tilepacket.py` builds
 reading packets from this cache. Canvases the manifest links to another canvas's
-image are corrected or refused as `iiif.py` describes. The default output is the shared image cache
+image are corrected or refused as `iiif.py` describes; canvases that may show another
+record's image get a warning (printed, and kept under `warnings` in `acquisition.json`), and
+a server that sends fewer pixels than asked has its image rebuilt from native regions, with
+the source entry saying so. Source entries are keyed by `canvas`; entries of canvases beyond
+--canvases (added by `iiif.py cache`) are kept on a rerun. The default output is the shared image cache
 ($FRAGMENTARIUM_IMAGE_DIR or ~/.cache/fragmentarium/images), so images stay available when a library
 goes offline. Keep the cache away from readers.
 """
@@ -41,11 +45,13 @@ def acquire(fid, destination, packet_root, number, count=2, max_width=0):
         name = 'overview.html' if '/overview/' in address else 'description-' + address.rstrip('/').rsplit('/', 1)[-1] + '.html'
         return fetch(address, folder / name)
     (folder / 'catalogue.txt').write_text(catalogue.record(fid, manifest, fetch=page), encoding='utf-8')
-    sources, images, errors = [], [], []
+    sources, images, errors, warnings = [], [], [], []
     def size(base):
         info = json.loads(fetch(base + '/info.json', folder / ('info-' + hashlib.sha256(base.encode()).hexdigest()[:12] + '.json')))
         return info['width'], info['height']
     canvases = iiif.canvases_of(manifest, probe=size)
+    record = folder / 'acquisition.json'
+    earlier = {s.get('canvas'): s for s in json.loads(record.read_text()).get('sources', [])} if record.exists() else {}
     for i, canvas in enumerate(canvases[:count]):
         try:
             base, ext, note = canvas['base'], canvas['ext'], canvas['note']
@@ -58,17 +64,41 @@ def acquire(fid, destination, packet_root, number, count=2, max_width=0):
             # Include requested width so a cached overview cannot be relabelled
             # as a native-resolution image on a later run.
             path = folder / f'canvas-{i}-w{target_width}.jpg'
+            existed = path.exists()
             content = fetch(image_url, path)
             if not content.startswith(b'\xff\xd8'):
                 path.unlink()
                 raise ValueError('Not a JPEG image')
-            sources.append({'canvas': i, 'label': canvas['label'], 'source': image_url,
-                            'native_width': width, 'native_height': height, 'requested_width': target_width,
-                            **({'note': note} if note else {})})
+            try:
+                # The server may have sent fewer pixels than asked (BnF caps whole images): rebuild or refuse.
+                how = iiif.native(canvas, target_width, path, size=(width, height))
+            except Exception:
+                if not existed:
+                    path.unlink(missing_ok=True)
+                raise
+            if canvas['warn']:
+                warnings.append({'canvas': i, 'warning': canvas['warn'] + ': '
+                                 + iiif.declared_against_served(canvas, (width, height))})
+            if how.get('warning'):
+                warnings.append({'canvas': i, 'warning': how['warning']})
+            kept = earlier.get(i, {})
+            if existed and 'obtained' not in how and kept.get('requested_width') == target_width:
+                sources.append(kept)  # the file is the one that entry describes (it may have been stitched)
+            else:
+                sources.append({'canvas': i, 'label': canvas['label'], 'source': how['source'],
+                                'native_width': width, 'native_height': height, 'requested_width': target_width,
+                                **({'obtained': how['obtained']} if how.get('obtained') else {}),
+                                **({'note': note} if note else {})})
             images.append(path)
         except Exception as error:
             errors.append({'canvas': i, 'error': str(error)})
-    output = {'fragment': fid, 'manifest': url, 'sources': sources, 'errors': errors}
+    warnings += [{'canvas': i, 'warning': c['warn']} for i, c in enumerate(canvases) if c['warn'] and i >= count]
+    for item in warnings:
+        print(fid, f"canvas {item['canvas']}:", item['warning'], flush=True)
+    # `iiif.py cache` adds the canvases beyond --canvases; a rerun here must not drop their entries.
+    sources += [s for i, s in sorted(earlier.items()) if i is not None and i >= count]
+    output = {'fragment': fid, 'manifest': url, 'sources': sources, 'errors': errors,
+              **({'warnings': warnings} if warnings else {})}
     if images and packet_root:
         packet = packet_root / f'packet-{number:02d}'
         if not packet.exists():
@@ -79,7 +109,7 @@ def acquire(fid, destination, packet_root, number, count=2, max_width=0):
             if hashes != [item['sha256'] for item in existing['images']]:
                 raise ValueError('Existing packet has different images; use a fresh packet root')
         output['packet'] = str(packet)
-    (folder / 'acquisition.json').write_text(json.dumps(output, ensure_ascii=False, indent=2)+'\n')
+    record.write_text(json.dumps(output, ensure_ascii=False, indent=2)+'\n')
     print(fid, f'{len(images)} images', f'{len(errors)} errors', flush=True)
     return output
 
