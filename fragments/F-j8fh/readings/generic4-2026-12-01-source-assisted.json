@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-12-02T01:26:50.281888+00:00",
+  "first_reading": "generic4-2026-12-01-image-only",
+  "first_sha256": "735fca71a27cb6adf8d00fab91cecc654dd8b62e65810932fa44389bbb15354c",
+  "fragment": "F-j8fh",
+  "id": "generic4-2026-12-01-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Claude Fable 5.2, research session with the source open",
+  "reason": "The gloss passages of the first reading were reread on the image with the Lyon 1604 edition open, to fix their wording for the collation; words that the blind word check did not confirm are marked (?).",
+  "schema_version": 1,
+  "sources": [
+    "Corpus iuris civilis ... commentariis Accursii, Lyon (Cardon) 1604, vol. 4 (Codex), cols. 771-772, Harvard Law School Library copy, https://nrs.harvard.edu/urn-3:HLS.Libr:3491475 (page image)",
+    "L. Schiffner, Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29, https://archive.org/details/bub_gb_qZc0AQAAMAAJ/page/n899",
+    "G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776, https://manuscripts.lhlt.mpg.de/manuscript/3776"
+  ],
+  "text": "Source-assisted reading of Innsbruck, ULBT, Frg. C24 (F-j8fh); reader: Claude Fable 5.2, research session with the source open. Not an independent reading: passages A and B on canvas 1 (C24_1v) were reread on the image at native size by a research reader with the image-only first reading and then the Lyon 1604 print of the Glossa ordinaria open. Everything else on the record rests on the first reading or is unread. Expansions in parentheses, losses in square brackets, \"...\" words not read, (?) uncertain; \".j.\" = infra, \"s.\" = scilicet. Words marked (?) in A are those the two blind readers of the word check did not confirm; the final \"accursius.\" was read by both.\n\nA. Canvas 1 (Innsbruck_ULBT_Frg_C24_01_v), gloss at the head of the page, native box 1291,350,2600,871. End of the gloss on C.4.19.17 (Matrem tuam).\n... l. ingenuum. Item q(uod) sit natus ex ancilla passa mo[ram] ... q(uod) ideo hoc probat. quia aliq(ua)n(do) fuit mater ancil[la] ... [ma]numissione mo(do). quare magis nata presumitur ... sic enim in deterius presumeretur. quod esse non debet ut ff. e. ... quia erat in possessione servitutis(?) et ad hoc ar. ... [ne]que quo ad probabilitatem. ut .j. de liber.(?) ca. l. multis(?). accursius.\n\nB. Canvas 1, left gloss column, native box 430,1150,1380,2000. Gloss on C.4.19.18, then gloss Exceptionem dilatoriam on C.4.19.19.\n... pro instrum(en)to ... ut plus valeat veritas quam scriptura ut hic. et .j. plus valere quod agitur. l. i. et .j. si quis alteri vel sibi ... et de re. ali. non ali. l. distrahente. et de eman. l. ii. et de donat. nec ignorans. et ff. de excep. qui agnitis. sed contra .j. arb. tut. l. fi. § i. et ff. de usufr. le. l. fi. solu. illa specialia sunt. ¶ Exceptionem dilatoriam. alia est e(nim) peremptoria. alia dilatoria. quod dic per exempla ut insti. de excep. § appellantur. Peremptoria potest opponi et probari quandocumque ante sententiam. s. postquam actor monstraverit ...\n",
+  "text_sha256": "0d9ab5034c1a0548fc38fe443a41f2dd56a9c97e88277f99d1bcce71962e3eb3"
+}

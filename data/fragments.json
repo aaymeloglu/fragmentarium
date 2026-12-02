@@ -18096,5 +18096,967 @@
     "M. Gerbert, Monumenta veteris liturgiae Alemannicae, vol. 2, St. Blasien 1779, pp. 209-214."
    ]
   }
+ },
+ {
+  "id": "F-uy4u",
+  "record": "https://fragmentarium.ms/overview/F-uy4u",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-uy4u/manifest.json",
+  "thumbnail": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hLzIyLzg2LzMzLzRGL0YxL0FBLzI2LzI2Lzk4LzRGL0UzLzNDL0IyLzNFL0M2LzJFLzkxMDAwMDIyMjUwNl8yMDIyXzAwMDFfTUEuanBnIiwicmVwX2lkIjoiMTIyNzY3MzQwNjAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/240,/0/default.jpg",
+  "dimensions": "267 x 199 mm",
+  "order": 499,
+  "institution": "Gent, Universiteitsbibliotheek Gent",
+  "shelfmark": "HS.2582/309",
+  "catalogue_title": "Theological treatise",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Johannes Buridanus, Quaestiones super decem libros Ethicorum Aristotelis, book I, q. 15 (end) and q. 16 (Utrum ad felicitatem requiratur usus virtutis et delectatio ...)",
+  "note": "Two paper leaves catalogued as a \"Theological treatise\" carry John Buridan's questions on the Nicomachean Ethics, book I: the end of q. 15 and, with a gap, most of q. 16, under the red heading \"Queritur 16°\". A research reader collated passages on all four faces with page images of the Paris print for Jean Petit, fol. 15v-17v; the coordinator read the \"Oppositum dicit Aristoteles\" passage (canvas 2, column b) against fol. 15v of the print; two fresh readers transcribed 5 neutral crops without source, which confirmed one difference from the print (\"splendidum\" for \"complementum\") and withdrew two others. The wording agrees in sequence, with small differences of word order and single words; leaf [2] precedes leaf [1], and on leaf [1] the face labelled verso precedes the recto. The end of q. 15 above the heading rests on the first reading and on a passage read by a second model reviewer with the print open (the contrast of fire and earth, \"Ad aliam dicendum\", \"formaliter\", as print fol. 15v column a), assisted and not blind-checked. Limits: most columns rest on the first reading, no other edition or manuscript was compared, that both leaves come from one manuscript is not shown, and Derolez, Medieval Manuscripts: Ghent University Library (2017), p. 266, and Michael's list of Buridan manuscripts (1985) could not be consulted, so prior identification there is unchecked.",
+  "verify": "https://archive.org/details/bub_gb_ig-_TfUzp1sC/page/n31",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "arts",
+  "fragmentarium": {
+   "title": "Johannes Buridanus, Quaestiones super decem libros Ethicorum Aristotelis",
+   "subtitle": "Book I, end of q. 15 and parts of q. 16 (Utrum ad felicitatem requiratur usus virtutis et delectatio et bonorum exteriorum abundantia et bona corporis dispositio)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Johannes Buridanus"
+    }
+   ],
+   "tags": [
+    "Topic: Philosophy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [2]r-[2]v",
+     "text_language": "Latin",
+     "title": "Quaestiones super decem libros Ethicorum, I q. 15 (end) - q. 16 (beginning)",
+     "persons": "Johannes Buridanus",
+     "description": "End of I q. 15; red heading 'Queritur 16°', Inc. '[U]trum ad felicitatem requiratur usus virtutis et delectatio et bonorum [exteriorum] habundancia et bona corporis'; arguments, 'Oppositum dicit Aristoteles', and the solution as far as the place of the moral virtues ('... populum regendo ... fovendo bonos ...').",
+     "remarks": "Corresponds to fol. 15v-16r of the Paris print for Jean Petit (archive.org bub_gb_ig-_TfUzp1sC, scan pages n31-n32), with small differences of word order and single words. The lines above the heading match the end of q. 15 on fol. 15v column a (contrast of fire and earth, 'Ad aliam dicendum', 'formaliter'; an assisted reading, not blind-checked). Precedes leaf [1] in the text; about two pages of the print lie between the leaves (an estimate of roughly two manuscript leaves). A red mark in the top margin of fol. [2]r may be the book number ('1us'?)."
+    },
+    {
+     "locus": "fol. [1]v-[1]r",
+     "text_language": "Latin",
+     "title": "Quaestiones super decem libros Ethicorum, I q. 16 (end)",
+     "persons": "Johannes Buridanus",
+     "description": "Passages from Seneca on adverse and prosperous fortune (including 'in libro suo De vita beata'), 'virtus habet duplicem operacionem', and the replies to the principal arguments ('Ad aliam dicendum est quod felix semper in opere virtutis delectatur ...'), ending about five lines of the print before the end of the question ('... qui periere propter divicias').",
+     "remarks": "The face labelled [1]v precedes the face labelled [1]r: the text runs on from the foot of [1]v column b to the head of [1]r column a ('... in qua nos voluntate perfecta | omne deo placens ...'). Both leaves belong to the same question. Corresponds to fol. 17r-17v of the Paris print (scan pages n34-n35). Written less densely than leaf [2]; that both leaves come from one manuscript is not verified. Derolez, Medieval Manuscripts: Ghent University Library (2017), p. 266, not consulted."
+    }
+   ],
+   "bibliography": [
+    "Questiones Joannis buridani super decem libros ethicorum aristotelis ad nicomachum, Paris, Jean Petit, undated title page (1518 according to the scan's metadata), fol. 15v-17v; https://archive.org/details/bub_gb_ig-_TfUzp1sC/page/n31"
+   ]
+  }
+ },
+ {
+  "id": "F-nx6j",
+  "record": "https://fragmentarium.ms/overview/F-nx6j",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-nx6j/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-nx6j/Innsbruck_ULBT_Frg_C09_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "90/245 x 143/186 mm",
+  "order": 500,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C9",
+  "catalogue_title": "Legal treatise | Examples for the drafting of briefs in processes (Beispielsammlung von Schriftsätzen in Prozessen)",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Roffredus Beneventanus, Libelli iuris civilis, pars I: De actione de dolo (from the first requirement to the end) and De actione furti manifesti (beginning)",
+  "note": "One leaf in two columns from Roffredus Beneventanus, Libelli iuris civilis, pars I: the chapter De actione de dolo from its first requirement and the beginning of De actione furti manifesti (Cologne 1591, pp. 53-55). A research reader collated all four columns with page images of that edition; the coordinator read lines 7-14 of the first column (canvas 1, left) against p. 53; two fresh readers transcribed 7 neutral crops without source, which confirmed \"valebat x\" (print 20), \"Secundum\", \"ecce\", \"persona illa\" and \"in eodem deli[...]\" and withdrew the second numeral as a difference (\"vii(?)\", the print's 7). The leaf appears to have \"Quartum\" where the print repeats \"tertium\", and the later ordinals are uncertain; other differences are small (\"intimum\" for \"ultimum\", \"suasisti\" for \"dissuasisti\"). The catalogue's one-column layout is wrong and the face labelled \"v\" comes first; Dolezalek's Manuscripta juridica has the leaf as \"Fragmente, 177/3 D\", \"Ordo iudiciarius(?)\", unidentified. Limits: no manuscript or other edition was collated, the shorter summa printed under Odofredus's name was read in OCR only and Durantis's Speculum in snippets only, and date and textual affiliation are open.",
+  "verify": "https://archive.org/details/bub_gb_bT-BBF29lZwC/page/n66/mode/1up",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Roffredus Beneventanus, Libelli iuris civilis",
+   "subtitle": "Pars I, De praetoriis actionibus: De actione de dolo; De actione furti manifesti",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Roffredus Beneventanus"
+    }
+   ],
+   "tags": [
+    "Topic: legal"
+   ],
+   "content": [
+    {
+     "locus": "Innsbruck_ULBT_Frg_C09_v, left and right columns; Innsbruck_ULBT_Frg_C09_r, left column to the rubric",
+     "text_language": "Latin",
+     "title": "Libelli iuris civilis, pars I, De actione de dolo",
+     "persons": "Roffredus Beneventanus",
+     "description": "From the first requirement of the action to the end of the chapter, with a gap at the foot of each column. Inc. (v, left) ... veniet qui destruet omnes ... suasione inductus vendidi ... Expl. (r, left) ... l. arbitro et ... in litem(?) ...",
+     "remarks": "One leaf in two columns, not one column (so already Dolezalek, Manuscripta juridica, 'Fragmente, 177/3 D': 'zweispaltig'); the face labelled v precedes the face labelled r. About 26 lines are lost at the foot of each column (an estimate from the printed text). Compared with the Cologne 1591 edition, pp. 53-54. Differs from it in the first numeral of the example (x against 20), apparently in one ordinal of the requirements (Quartum where the print repeats tertium; the later ordinals uncertain), and in small wording (intimum for ultimum, suasisti for dissuasisti). Relation to the prints and to the manuscript tradition not examined."
+    },
+    {
+     "locus": "Innsbruck_ULBT_Frg_C09_r, left column from the rubric, and right column",
+     "text_language": "Latin",
+     "title": "Libelli iuris civilis, pars I, De actione furti manifesti",
+     "persons": "Roffredus Beneventanus",
+     "description": "From the red summary rubric (Si [...]ferat(?) tibi et tu eum in eodem deli[cto] ... illum actionem furti manifesti) through the requirements to the Positiones actoris and the beginning of the Positiones rei, with a gap at the foot of the left column.",
+     "remarks": "Compared with the Cologne 1591 edition, pp. 54-55. The left column is badly rubbed; only the rubric and scattered words were read there."
+    }
+   ],
+   "bibliography": [
+    "Roffredus Beneventanus, Tractatus iudiciarii ordinis, Cologne: Johann Gymnich, 1591, pp. 53-55 (https://archive.org/details/bub_gb_bT-BBF29lZwC/page/n66/mode/1up).",
+    "G. R. Dolezalek, Manuscripta juridica, Innsbruck, UB, Fragmente, 177/3 D, 'Ordo iudiciarius(?)' (https://manuscripts.lhlt.mpg.de/manuscript/3783); s.v. Roffredus de Epiphaniis (Beneventanus), Libelli de iure civili (https://manuscripts.lhlt.mpg.de/item/6876)."
+   ]
+  }
+ },
+ {
+  "id": "F-3s8y",
+  "record": "https://fragmentarium.ms/overview/F-3s8y",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-3s8y/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-3s8y/Innsbruck_ULBT_Frg_C22_01_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "377/441 x 250/308 mm (reference ULBT, Frg. C22_1)",
+  "order": 501,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C22",
+  "catalogue_title": "Legal text",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Codex Iustinianus with the Glossa ordinaria of Accursius, end of book III and C.4.1 (C.4.1 rubric and 4.1.1; a strip placed at C.4.1.9-10 by a cursive summary only; identification already in print: Schiffner 1889, Dolezalek no. 3776)",
+  "note": "Text and gloss of the Innsbruck Codex leaves from the host 137 A 10 were named in print by L. Schiffner in 1889 ('Die Glosse ist auch hier die accursische') and in Dolezalek's Manuscripta juridica no. 3776, neither under the shelfmark Frg. C22; Schiffner's enclosed note of 22 October 1888 names the Codex and lists the passages. A research reader collated the gloss on the rubric of C.4.1 and eight lines of the gloss Nisi specialiter on C.4.1.1 (C22_1r) with page images of the Lyon 1604 edition (cols. 699-700); the coordinator's own passage check was made on the sister record F-gkzp. Two blind readers given three neutral crops confirmed 'accursius' written out on C22_8r and read 'ac' at the end of the gloss before 'Explicit liber tertius' (the assisted 'etc.' is withdrawn), where the Lyon print, col. 699, has 'dentibus elevatur' followed at once by 'ADDITIO' and no signature (an assisted reading of the print's page by a second model reviewer); on three control lines they did not confirm four words, now marked (?). The loci of C22_2 to C22_7 rest on Schiffner's note, the differences from the print are from the assisted reading only, Azo and Hugolinus were not compared, and the date is not claimed.",
+  "verify": "https://mps.lib.harvard.edu/assets/images/drs:14860099/full/full/0/default.jpg",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Codex Iustinianus cum Glossa ordinaria Accursii",
+   "subtitle": "Fragments of books III-IV (end of book III, C.4.1)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Iustinianus I, Imperator"
+    },
+    {
+     "role": "Commentator",
+     "name": "Accursius"
+    }
+   ],
+   "tags": [
+    "Topic: legal",
+    "Topic: Roman law"
+   ],
+   "content": [
+    {
+     "locus": "Frg. C22_1r",
+     "text_language": "Latin",
+     "title": "Codex Iustinianus, with the Glossa ordinaria",
+     "persons": "Accursius",
+     "description": "Codex, end of book III (last title, on gaming) and beginning of book IV: rubric \"Explicit liber tertius. Incipit quartus de rebus creditis et iure iurando\"; C.4.1 with the Accursian gloss on the rubric (\"... de personalibus ... et cave tibi quia in hoc titulo non tractat ...\") and the gloss Nisi specialiter on C.4.1.1.",
+     "remarks": "Same manuscript as Frg. C21 to C24 (host ULBT 137 A 10). Text and gloss were named in print by L. Schiffner in 1889 (p. 28 with note 3) and in Dolezalek, Manuscripta juridica no. 3776, neither under this shelfmark. Gloss collated with the Lyon 1604 edition, cols. 699-700, on page images; the gloss before the Explicit closes with the siglum 'ac.', where the print (col. 699) has no signature. Schiffner's handwritten note of 22 October 1888, kept with the fragment, lists the passages of the pieces."
+    },
+    {
+     "locus": "Frg. C22_8r",
+     "text_language": "Latin",
+     "title": "Codex Iustinianus, with the Glossa ordinaria",
+     "persons": "Accursius",
+     "description": "Strip placed at C.4.1.9-10 by the cursive summary only; a gloss ends with the name \"accursius\" written out; later cursive summary \"In actione depositi potest iuramentum deferri hoc dicit\".",
+     "remarks": "Same manuscript as Frg. C21 to C24 (host ULBT 137 A 10). Text and gloss were named in print by L. Schiffner in 1889 (p. 28 with note 3) and in Dolezalek, Manuscripta juridica no. 3776, neither under this shelfmark. The gloss line itself was not found in the print. Pieces C22_2 to C22_7 not read: by Schiffner's note, C.4.1.11-12, C.3.34.14 to 3.35.4, C.4.29.23-24, C.4.35.8-22."
+    }
+   ],
+   "bibliography": [
+    "L. Schiffner, Ueber vorgefundene römisch-rechtliche Handschriften der Innsbrucker k. k. Universitätsbibliothek, Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29",
+    "G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776, https://manuscripts.lhlt.mpg.de/manuscript/3776",
+    "Corpus iuris civilis ... commentariis Accursii, Lyon 1604, vol. 4, cols. 699-700, 703. Harvard Law School Library copy, https://nrs.harvard.edu/urn-3:HLS.Libr:3491475"
+   ]
+  },
+  "known_from": "L. Schiffner, 'Ueber vorgefundene römisch-rechtliche Handschriften der Innsbrucker k. k. Universitätsbibliothek', Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29 (p. 28 with note 3: the Codex leaves and their gloss named as the Accursian; pp. 28-29: list of titles); G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776 (https://manuscripts.lhlt.mpg.de/manuscript/3776: Codex Justinianus, fragm., with 'Apparatus ad Codicem Justinianum [Accursius]')"
+ },
+ {
+  "id": "F-gkzp",
+  "record": "https://fragmentarium.ms/overview/F-gkzp",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-gkzp/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-gkzp/Innsbruck_ULBT_Frg_C21_01_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "17/433 x 76/200 mm (reference ULBT, Frg. C21_1)",
+  "order": 502,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C21",
+  "catalogue_title": "Legal text",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Codex Iustinianus with the Glossa ordinaria of Accursius, C.3.33-3.34, 3.36.14-16, 3.39-3.41 and a strip with the running title of C.4.30 (pieces of several leaves; identification already in print: Schiffner 1889, Dolezalek no. 3776)",
+  "note": "Text and gloss of the Innsbruck Codex leaves from the host 137 A 10 were named in print by L. Schiffner in 1889 ('Die Glosse ist auch hier die accursische') and in Dolezalek's Manuscripta juridica no. 3776; neither uses the shelfmark Frg. C21, which is tied to them by Schiffner's list of passages, the host and the library's statement that C21-C24 are one manuscript. A research reader collated about thirty gloss lines on C.3.34.1 (C21_2r) and about twenty-five on C.3.36.14-16 (C21_1r) with page images of the Lyon 1604 edition (cols. 650, 665-666), and the coordinator read the gloss Pro parte on C.3.36.14 on canvas 0 against the page image of cols. 665-666. Three differences are confirmed on the image (no 'alienum', 'sed tunc non tenebitur', 'eventum rei'); the others are from the assisted reading; two blind readers given one control crop agreed with it except for two words, now marked (?). Versos and particles are unread, the remaining gloss lines were not collated, Azo and Hugolinus were not compared, and the date is not claimed.",
+  "verify": "https://mps.lib.harvard.edu/assets/images/drs:14860082/full/full/0/default.jpg",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Codex Iustinianus cum Glossa ordinaria Accursii",
+   "subtitle": "Fragments of books III-IV (C.3.33-3.34, 3.36, 3.39-3.41, and a strip of book IV)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Iustinianus I, Imperator"
+    },
+    {
+     "role": "Commentator",
+     "name": "Accursius"
+    }
+   ],
+   "tags": [
+    "Topic: legal",
+    "Topic: Roman law"
+   ],
+   "content": [
+    {
+     "locus": "Frg. C21_2r",
+     "text_language": "Latin",
+     "title": "Codex Iustinianus, with the Glossa ordinaria",
+     "persons": "Accursius",
+     "description": "Codex III.33 (end) - III.34 De servitutibus et aqua, with the Accursian gloss on C.3.34.1 (\"Item quod dicit longi temporis ... Vel dic secundo ...\").",
+     "remarks": "Same manuscript as Frg. C21 to C24 (host ULBT 137 A 10). Text and gloss were named in print by L. Schiffner in 1889 (p. 28 with note 3) and in Dolezalek, Manuscripta juridica no. 3776, neither under this shelfmark. Gloss collated with the Lyon 1604 edition, col. 650, on page images. Verso rubbed, not read."
+    },
+    {
+     "locus": "Frg. C21_1r",
+     "text_language": "Latin",
+     "title": "Codex Iustinianus, with the Glossa ordinaria",
+     "persons": "Accursius",
+     "description": "Codex III.36.14-16, with the glosses Pro parte, Stetit and Filii.",
+     "remarks": "Same manuscript as Frg. C21 to C24 (host ULBT 137 A 10). Text and gloss were named in print by L. Schiffner in 1889 (p. 28 with note 3) and in Dolezalek, Manuscripta juridica no. 3776, neither under this shelfmark. Gloss collated with the Lyon 1604 edition, cols. 665-666; the fragment lacks 'alienum' and has 'sed tunc non tenebitur' and 'eventum rei'. Verso rubbed, not read."
+    },
+    {
+     "locus": "Frg. C21_3r",
+     "text_language": "Latin",
+     "title": "Codex Iustinianus, with the Glossa ordinaria",
+     "persons": "Accursius",
+     "description": "Codex III.39 (end), III.40 De consortibus eiusdem litis, III.41 De noxalibus actionibus (to c. 4), with gloss.",
+     "remarks": "Same manuscript as Frg. C21 to C24 (host ULBT 137 A 10). Text and gloss were named in print by L. Schiffner in 1889 (p. 28 with note 3) and in Dolezalek, Manuscripta juridica no. 3776, neither under this shelfmark. Rubrics read at reduced size; gloss on this piece not collated. Later cursive summaries of single constitutions ending 'hoc dicit' between text and gloss."
+    },
+    {
+     "locus": "Frg. C21_4r",
+     "text_language": "Latin",
+     "title": "Codex Iustinianus, with the Glossa ordinaria",
+     "persons": "Accursius",
+     "description": "Strip from the head of a leaf; running title De non numerata pecunia (IV.30).",
+     "remarks": "Same manuscript as Frg. C21 to C24 (host ULBT 137 A 10). Text and gloss were named in print by L. Schiffner in 1889 (p. 28 with note 3) and in Dolezalek, Manuscripta juridica no. 3776, neither under this shelfmark. Main text on the strip (C.4.29 or 4.30) not placed. Pieces C21_5 to C21_7 not read."
+    }
+   ],
+   "bibliography": [
+    "L. Schiffner, Ueber vorgefundene römisch-rechtliche Handschriften der Innsbrucker k. k. Universitätsbibliothek, Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29",
+    "G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776, https://manuscripts.lhlt.mpg.de/manuscript/3776",
+    "Corpus iuris civilis ... commentariis Accursii, Lyon 1604, vol. 4, cols. 650, 665-666, 687. Harvard Law School Library copy, https://nrs.harvard.edu/urn-3:HLS.Libr:3491475"
+   ]
+  },
+  "known_from": "L. Schiffner, 'Ueber vorgefundene römisch-rechtliche Handschriften der Innsbrucker k. k. Universitätsbibliothek', Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29 (p. 28 with note 3: the Codex leaves and their gloss named as the Accursian; pp. 28-29: list of titles); G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776 (https://manuscripts.lhlt.mpg.de/manuscript/3776: Codex Justinianus, fragm., with 'Apparatus ad Codicem Justinianum [Accursius]')"
+ },
+ {
+  "id": "F-wgpi",
+  "record": "https://fragmentarium.ms/overview/F-wgpi",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-wgpi/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-wgpi/Innsbruck_ULBT_Frg_C23_01_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "50/438 x 95/316 mm (reference ULBT, Frg. C23_1)",
+  "order": 503,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C23",
+  "catalogue_title": "Legal text",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Codex Iustinianus with the Glossa ordinaria of Accursius, C.4.32.16 and 4.32.19 (gloss strip), C.4.33-4.34 (identification already in print: Schiffner 1889, Dolezalek no. 3776)",
+  "note": "Text and gloss of the Innsbruck Codex leaves from the host 137 A 10 were named in print by L. Schiffner in 1889 ('Die Glosse ist auch hier die accursische') and in Dolezalek's Manuscripta juridica no. 3776, neither under the shelfmark Frg. C23; Schiffner's enclosed note lists the passages. A research reader collated two gloss blocks of the strip C23_2v with page images of the Lyon 1604 edition: the gloss on C.4.32.16 (col. 873) and the gloss Eas receperit on C.4.32.19 (col. 875); the coordinator's own passage check was made on the sister record F-gkzp. Two further blocks of the same face were not found on cols. 873-882 and may belong to the 'Additiones ad Codicem' that Dolezalek lists (not tested); two blind readers given two crops found the end of one of them to be two letters and a point, written 'ac.(?)', and could not read the place where the first reading has 'accursius'. The differences from the print are from the assisted reading only, C23_1 and the small pieces rest on the first reading and Schiffner's note, Azo and Hugolinus were not compared, and the date is not claimed.",
+  "verify": "https://mps.lib.harvard.edu/assets/images/drs:14860186/full/full/0/default.jpg",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Codex Iustinianus cum Glossa ordinaria Accursii",
+   "subtitle": "Fragments of book IV (C.4.30-4.34)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Iustinianus I, Imperator"
+    },
+    {
+     "role": "Commentator",
+     "name": "Accursius"
+    }
+   ],
+   "tags": [
+    "Topic: legal",
+    "Topic: Roman law"
+   ],
+   "content": [
+    {
+     "locus": "Frg. C23_2v",
+     "text_language": "Latin",
+     "title": "Codex Iustinianus, with the Glossa ordinaria",
+     "persons": "Accursius",
+     "description": "Strip from the foot of a bifolium, gloss only: Accursian glosses on C.4.32.16 (\"... inferior non potest tollere legem superioris ...\") and on C.4.32.19 (gloss Eas receperit); two further gloss blocks not placed.",
+     "remarks": "Same manuscript as Frg. C21 to C24 (host ULBT 137 A 10). Text and gloss were named in print by L. Schiffner in 1889 (p. 28 with note 3) and in Dolezalek, Manuscripta juridica no. 3776, neither under this shelfmark. Gloss collated with the Lyon 1604 edition, cols. 873 and 875, on page images. The two unplaced blocks were not found on cols. 873-882; they may belong to the 'Additiones ad Codicem' listed by Dolezalek (not tested). Recto of the strip not reread."
+    },
+    {
+     "locus": "Frg. C23_1r-v",
+     "text_language": "Latin",
+     "title": "Codex Iustinianus, with the Glossa ordinaria",
+     "persons": "Accursius",
+     "description": "Codex IV.33 De nautico fenore - IV.34 Depositi vel contra, with gloss.",
+     "remarks": "Same manuscript as Frg. C21 to C24 (host ULBT 137 A 10). Text and gloss were named in print by L. Schiffner in 1889 (p. 28 with note 3) and in Dolezalek, Manuscripta juridica no. 3776, neither under this shelfmark. Rubrics from a first reading, not reread; gloss on this piece not collated. By Schiffner's handwritten note kept with the fragment the other pieces have C.4.30.15, C.4.31.2-4 and C.4.32.18, 19, 22 (not checked)."
+    }
+   ],
+   "bibliography": [
+    "L. Schiffner, Ueber vorgefundene römisch-rechtliche Handschriften der Innsbrucker k. k. Universitätsbibliothek, Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29",
+    "G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776, https://manuscripts.lhlt.mpg.de/manuscript/3776",
+    "Corpus iuris civilis ... commentariis Accursii, Lyon 1604, vol. 4, cols. 873, 875. Harvard Law School Library copy, https://nrs.harvard.edu/urn-3:HLS.Libr:3491475"
+   ]
+  },
+  "known_from": "L. Schiffner, 'Ueber vorgefundene römisch-rechtliche Handschriften der Innsbrucker k. k. Universitätsbibliothek', Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29 (p. 28 with note 3: the Codex leaves and their gloss named as the Accursian; pp. 28-29: list of titles); G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776 (https://manuscripts.lhlt.mpg.de/manuscript/3776: Codex Justinianus, fragm., with 'Apparatus ad Codicem Justinianum [Accursius]')"
+ },
+ {
+  "id": "F-j8fh",
+  "record": "https://fragmentarium.ms/overview/F-j8fh",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-j8fh/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-j8fh/Innsbruck_ULBT_Frg_C24_01_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "363/441 x 263/320 mm (reference ULBT, Frg. C24_1)",
+  "order": 504,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C24",
+  "catalogue_title": "Legal text",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Codex Iustinianus with the Glossa ordinaria of Accursius, C.4.19.17-19 (identification already in print: Schiffner 1889, Dolezalek no. 3776)",
+  "note": "Text and gloss of the Innsbruck Codex leaves from the host 137 A 10 were named in print by L. Schiffner in 1889 ('Die Glosse ist auch hier die accursische') and in Dolezalek's Manuscripta juridica no. 3776, neither under the shelfmark Frg. C24; Schiffner's enclosed note of 14 October 1888 names the Codex and lists the passages. A research reader collated the glosses on C.4.19.17, 18 and 19 on C24_1v (six lines at the head of the page and about twenty-five in the left column) with a page image of the Lyon 1604 edition (cols. 771-772); the coordinator's own passage check was made on the sister record F-gkzp. Two blind readers given one neutral crop both read 'accursius' written out at the end of the gloss on C.4.19.17, where the print has no signature, and did not confirm three other words, now marked (?). The recto and the other pieces are unread and rest on Schiffner's note, the other differences from the print are from the assisted reading only, Azo and Hugolinus were not compared, and the date is not claimed.",
+  "verify": "https://mps.lib.harvard.edu/assets/images/drs:14860135/full/full/0/default.jpg",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Codex Iustinianus cum Glossa ordinaria Accursii",
+   "subtitle": "Fragments of book IV (C.4.19)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Iustinianus I, Imperator"
+    },
+    {
+     "role": "Commentator",
+     "name": "Accursius"
+    }
+   ],
+   "tags": [
+    "Topic: legal",
+    "Topic: Roman law"
+   ],
+   "content": [
+    {
+     "locus": "Frg. C24_1v",
+     "text_language": "Latin",
+     "title": "Codex Iustinianus, with the Glossa ordinaria",
+     "persons": "Accursius",
+     "description": "Codex IV.19.17-19 (De probationibus) with the Accursian glosses on C.4.19.17 (ending \"... neque quo ad probabilitatem ... accursius\"), on C.4.19.18 and Exceptionem dilatoriam on C.4.19.19.",
+     "remarks": "Same manuscript as Frg. C21 to C24 (host ULBT 137 A 10). Text and gloss were named in print by L. Schiffner in 1889 (p. 28 with note 3) and in Dolezalek, Manuscripta juridica no. 3776, neither under this shelfmark. Gloss collated with the Lyon 1604 edition, cols. 771-772, on a page image; the fragment writes out the name 'accursius' where the print has no signature. Recto and the other pieces not read: by Schiffner's handwritten note of 14 October 1888, kept with the fragment, C24_1 has C.4.19.9 and following and C.4.20.2-6, and the other pieces C.4.1.13 to 4.2.6 and C.4.31.13 to 4.32.26 (not checked)."
+    }
+   ],
+   "bibliography": [
+    "L. Schiffner, Ueber vorgefundene römisch-rechtliche Handschriften der Innsbrucker k. k. Universitätsbibliothek, Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29",
+    "G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776, https://manuscripts.lhlt.mpg.de/manuscript/3776",
+    "Corpus iuris civilis ... commentariis Accursii, Lyon 1604, vol. 4, cols. 771-772. Harvard Law School Library copy, https://nrs.harvard.edu/urn-3:HLS.Libr:3491475"
+   ]
+  },
+  "known_from": "L. Schiffner, 'Ueber vorgefundene römisch-rechtliche Handschriften der Innsbrucker k. k. Universitätsbibliothek', Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29 (p. 28 with note 3: the Codex leaves and their gloss named as the Accursian; pp. 28-29: list of titles); G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776 (https://manuscripts.lhlt.mpg.de/manuscript/3776: Codex Justinianus, fragm., with 'Apparatus ad Codicem Justinianum [Accursius]')"
+ },
+ {
+  "id": "F-ev8x",
+  "record": "https://fragmentarium.ms/overview/F-ev8x",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-ev8x/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-ev8x/Innsbruck_ULBT_Frg_C19_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "375/498 x 236/313 mm",
+  "order": 505,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C19",
+  "catalogue_title": "Legal text | Canon law",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Gratian, Decretum, pars I, D.63 c.18-28 and D.77 c.1 - D.79 c.5, with the Glossa ordinaria of Johannes Teutonicus",
+  "note": "Bifolium of Gratian's Decretum (leaf 1: D.63 c.18-28; leaf 2: D.77 c.1 - D.79 c.5; not consecutive) with the Glossa ordinaria in the margins: six gloss blocks (about 80 lines) and two text passages were collated by a research reader against page images of a glossed edition of 1605, and the apparatus in Vat. Pal. lat. 658 (usually taken as the Glossa Palatina, not verified here) differs in three places where the fragment follows the print. The coordinator read the gloss on D.63 c.22 against p. 305 of the print; two blind readers of seven crops confirmed its ending at 'qui leuande' and the citation form 'ex. i.', and the assisted reading 'in continenti' at D.77 c.3 was withdrawn. Separate claim, probable only: in the passages compared the gloss is probably in an earlier state, before Bartholomaeus Brixiensis' revision (citations with compilation numbers; a shorter passage at D.79 c.2, without a clause signed 'B.' in the print), with no unrevised witness collated and most margins unread. The D.63 c.22 gloss ends before the sentence 'Obstat quod Reges Hispaniae' of the 1605 print: a difference from the print, consistent with an earlier state but not attributed to the revision by any source consulted. The image labelled '_v' is the outer side of the bifolium. Catalogue, manuscripta.at and Manuscripta juridica (checked for Roman law only) name neither text nor gloss; no date or origin is claimed.",
+  "verify": "https://archive.org/details/cuadecretumgrav100xxxx/page/n397",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Gratianus, Decretum, cum Glossa ordinaria Johannis Teutonici",
+   "subtitle": "Pars I, D.63 c.18-28 and D.77 c.1 - D.79 c.5, with the ordinary gloss",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Gratianus"
+    },
+    {
+     "role": "Commentator",
+     "name": "Johannes Teutonicus"
+    }
+   ],
+   "tags": [
+    "Topic: Canon Law"
+   ],
+   "content": [
+    {
+     "locus": "Innsbruck_ULBT_Frg_C19_v (right page) and Innsbruck_ULBT_Frg_C19_r (left page)",
+     "text_language": "Latin",
+     "title": "Decretum, pars I, D.63 c.18-28",
+     "persons": "Gratianus",
+     "description": "First leaf of the bifolium. Recto: last words of the preceding chapter, D.63 c.18 (Lectis) to c.23 (In synodo). Verso: end of c.23, c.24 (Salonitane) to the rubric and first words of c.28 (Quia sancta Romana ecclesia).",
+     "remarks": "Compared with the Decretum cum glossis of 1605 (pp. 304-307). The image labelled '_v' is the outer side of the bifolium (leaf 1 recto and leaf 2 verso), the image labelled '_r' the inner side, as the order of the text shows. The second leaf does not follow directly: D.63 c.28 to D.77 c.1 are missing."
+    },
+    {
+     "locus": "Innsbruck_ULBT_Frg_C19_r (right page) and Innsbruck_ULBT_Frg_C19_v (left page)",
+     "text_language": "Latin",
+     "title": "Decretum, pars I, D.77 c.1 - D.79 c.5",
+     "persons": "Gratianus",
+     "description": "Second leaf. Recto: end of D.77 c.1 to c.9 (Monachus vero novicius). Verso: end of D.77 c.9, D.78 complete to the dictum after c.4, D.79 c.1 (end) to the opening of c.5.",
+     "remarks": "Compared with the 1605 print (pp. 350-356); D.78 dictum and c.1-3 collated with p. 354."
+    },
+    {
+     "locus": "margins of all four pages",
+     "text_language": "Latin",
+     "title": "Glossa ordinaria in Decretum",
+     "persons": "Johannes Teutonicus",
+     "description": "Marginal apparatus to the same chapters, e.g. D.63 c.22 'Ergo in francia et in yspania. unus est enim imperator ...' and D.79 c.2 '... unde colligitur quod crimen symonie et crimen lese maiestatis equiualent ...'.",
+     "remarks": "Agrees with the printed ordinary gloss in six blocks (about 80 lines read). In those lines it cites decretals with compilation numbers ('ex. i.', 'ex. iij.') and has a shorter passage at D.79 c.2, without a clause the print signs 'B.': probably an earlier state, before Bartholomaeus Brixiensis' revision, in the passages compared; no unrevised witness was collated and most of the margins are unread. The gloss on D.63 c.22 ends at 'ut ff. ad l. rod. qui leuande', before the sentence 'Obstat quod Reges Hispaniae' of the 1605 print: a difference from the print, consistent with an earlier state but not attributed to the revision by any source consulted. Differs in three places, where it follows the print, from the apparatus in Vat. Pal. lat. 658 (ff. 17r-v, 19r-v; usually taken as the Glossa Palatina, not verified). Short notes in a second hand and a later cursive note are not part of the apparatus."
+    }
+   ],
+   "bibliography": [
+    "Decretum Gratiani emendatum et notationibus illustratum, una cum glossis, vol. 1 (1605), pp. 304-307, 350-356 (archive.org: cuadecretumgrav100xxxx).",
+    "Città del Vaticano, BAV, Pal. lat. 658, ff. 17r-17v, 19r-19v, digi.vatlib.it (compared as the apparatus usually taken to be the Glossa Palatina)."
+   ]
+  }
+ },
+ {
+  "id": "F-vwh4",
+  "record": "https://fragmentarium.ms/overview/F-vwh4",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-vwh4/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-vwh4/Fragm364_1r.jpg/full/240,/0/default.jpg",
+  "dimensions": "285 x 37 mm",
+  "order": 506,
+  "institution": "Wien, Österreichische Nationalbibliothek",
+  "shelfmark": "Fragm. 364",
+  "catalogue_title": "Theological text / Homilia (?)",
+  "catalogue_date": "1401 – 1450 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Johannes Bischoff OFM, German Lenten sermons, Palm Sunday sermon (no. 41 in Roth's summaries), prologue on Ecce rex tuus venit tibi, as in Stockholm, KB, A 192, ff. 233rb-234ra",
+  "note": "The two strips are parts of one leaf in two columns, with a strip lost between them, carrying the opening of the Palm Sunday sermon of Johannes Bischoff's German Lenten cycle (the four reasons why Christ likened himself to a worm). A research reader compared about 125 part-lines in the four columns with the library's images of Stockholm, KB, A 192, ff. 233rb-234ra; the coordinator read five successive line-halves of recto column b against the image of f. 233va. Two fresh readers given five neutral crops confirmed '[..]isst hi vier sach' (Stockholm 'Hie sind vir sache') and read 'als mit den hendn' where 'zendn' had been read with the source (Stockholm 'zenden'), so that reading is withdrawn and counted as a difference; they added 'humilitas hy[..]' and did not confirm the red heading or the letters of the lemma, which are given as supplied. The attribution of the Stockholm manuscript to Bischoff is from the Handschriftencensus list of witnesses; Roth's summary of sermon 41 (2005, p. 433) was seen in snippets only. The manuscript the leaf came from (the host Cod. 2869 is the summer part of the same author's sermons; Cod. 2865 is a Vienna Lenten copy) is not claimed, and no Vienna copy was compared.",
+  "verify": "https://www.manuscripta.se/ms/102868",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Johannes Bischoff, German Lenten sermons (Quadragesimale): Palm Sunday",
+   "subtitle": "Sermon 41 (Roth), prologue on Ecce rex tuus venit tibi; one leaf in two strips",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Johannes Bischoff OFM"
+    }
+   ],
+   "tags": [
+    "Topic: sermons",
+    "Topic: theology"
+   ],
+   "content": [
+    {
+     "locus": "1r-1v",
+     "text_language": "German",
+     "title": "Predigten (Quadragesimale), Am palmtag: die vorred des ewangelii",
+     "persons": "Johannes Bischoff",
+     "description": "Beginning of the Palm Sunday sermon on Ecce rex tuus venit tibi (Mt 21:5; the heading and lemma on the leaf are not legible and are supplied from the sermon): Christ's fellowship with the ass, the twofold wounding of man by the devil, and the four reasons why Christ likened himself to a worm (Ps 21:7), breaking off in the fourth. Two columns; the text runs recto a, recto b, verso a, verso b without a gap between columns.",
+     "remarks": "One leaf, two columns: the two strips are in their original order, but a strip is lost between them (some 50-60 mm, estimated from the text lost). The narrow strip has the line beginnings of recto a and the line ends of verso b, the wide strip most of recto b and verso a. Compared on images with Stockholm, Kungliga biblioteket, A 192, ff. 233rb-234ra, with small differences of wording (hi vier sach for Hie sind vir sache; mit den hendn for mit den zenden). The host volume Cod. 2869 is the summer part of the same author's sermons; from which manuscript the leaf came is open, and the Vienna copies were not compared. Not in the Handschriftencensus list of witnesses."
+    }
+   ],
+   "bibliography": [
+    "Stockholm, Kungliga biblioteket, A 192, ff. 233ra-234ra (https://www.manuscripta.se/ms/102868)",
+    "Christoph Roth, Gotes mund sind die prediger. Regesten zum deutschen Quadragesimale des Johannes Bischoff und Einordnung eines 'neuen' Textzeugen, in: Vom vielfachen Schriftsinn im Mittelalter. Festschrift für Dietrich Schmidtke, Hamburg 2005, pp. 393-440, here p. 433 (no. 41)",
+    "Handschriftencensus, Bischoff, Johannes: Predigten (https://handschriftencensus.de/werke/1187)"
+   ]
+  }
+ },
+ {
+  "id": "F-3o24",
+  "record": "https://fragmentarium.ms/overview/F-3o24",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-3o24/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-3o24/Innsbruck_ULBT_Frg_003_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "180/193 x 147/155 mm",
+  "order": 507,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. 3",
+  "catalogue_title": "Theological text | Bible commentary (?)",
+  "catalogue_date": "1201 – 1399 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Sermones de sanctis attributed to Petrus de Remis OP by Schneyer: Schneyer nos. 109-110 with the end of the preceding sermon and the two that follow (St Cecilia, St Clement), as in Paris, BnF, lat. 12417, ff. 28ra-29ra",
+  "note": "The leaf has five sermons of a saints' series (end of one, Sint lumbi vestri precincti, two for St Cecilia on Invocavi dominum and Que parate erant, the start of one for St Clement on Exeamus ad eum) in the order and with the themes and boundaries of Paris, BnF, lat. 12417, ff. 28ra-29ra (the exposition of Invocavi opens differently after 'merito hec virgo'), compared in ten passages by a research reader on Gallica's microfilm scan; the coordinator read the end of Sint lumbi and the opening of Invocavi on canvas 1 against the image of f. 28rb. Two fresh readers given two neutral crops confirmed a word in 'mort-' after 'virgo' and the order 'desideriorum' first, and did not confirm 'debuit exaudiri', which is withdrawn as a reading of the leaf (the Paris copy has 'in oratione sua debuit exaudiri'). The attribution to Petrus de Remis is Schneyer's, seen in search highlights only (running head, 'Sermones de sanctis: Paris, Nat. lat. 12417 f. 27-61', entries 109 and 110; the entry for Que parate erant not found; 108, 111, 112 by sequence); the BnF notice says 'Sermones diversi'. The face labelled v precedes the face labelled r; a second witness, Sainte-Geneviève 233, was used in machine-read text only, and the meaning of the marginal numbers vi-VIII, the feast of the first two sermons, and the date and origin of the leaf are not claimed.",
+  "verify": "https://gallica.bnf.fr/ark:/12148/btv1b9066833z/f30",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Sermones de sanctis, attributed to Petrus de Remis OP by Schneyer",
+   "subtitle": "Sermons for St Cecilia and St Clement with the two before them (Schneyer nos. 109-110 and their neighbours)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Petrus de Remis (Pierre de Reims) OP (attributed to him by Schneyer)"
+    }
+   ],
+   "tags": [
+    "Topic: sermons",
+    "Topic: theology"
+   ],
+   "content": [
+    {
+     "locus": "Innsbruck_ULBT_Frg_003_v, then Innsbruck_ULBT_Frg_003_r",
+     "text_language": "Latin",
+     "title": "Sermones de sanctis",
+     "persons": "attributed to Petrus de Remis OP by Schneyer",
+     "description": "End of a sermon (in Paris, BnF, lat. 12417 it is Benedictionem omnium gentium); [vi] Sint lumbi vestri precincti, Lc 12,35 (Schneyer 109), Inc. hic ost[endit ..] apostolici [..]; VII Invocavi dominum patrem domini, Eccli 51,14 (St Cecilia; Schneyer 110), Inc. merito hec virgo [..]; VIII Que parate erant, Mt 25,10 (St Cecilia), Inc. parate [..] ornate vel prompte; beginning of Exeamus ad eum extra castra, Hebr 13,13 (St Clement), Inc. hoc fecit egregie beatus clemens.",
+     "remarks": "The face labelled v precedes the face labelled r. Compared in ten passages with Paris, BnF, lat. 12417, ff. 28ra-29ra, with small differences of wording (desideriorum before the following word, where Paris has carnalium desideriorum; ecc. ult. in epistola; a word in oc- after venienti; the words after merito hec virgo not settled). Paris, Bibliothèque Sainte-Geneviève, Ms. 233 has the same text in machine-read form (not seen on the page). The marginal numbers vi, VII, VIII stand at Sint lumbi, Invocavi and Que parate; their basis is not established. The attribution is Schneyer's, seen in search highlights only (entries 109 and 110); the BnF notice of lat. 12417 says Sermones diversi. The sermons before St Cecilia's are not assigned to a feast by any rubric seen (St Martin is possible, from Schneyer's feast code). The lower third of each column is washed out and unread. No printed text found."
+    }
+   ],
+   "bibliography": [
+    "J. B. Schneyer, Repertorium der lateinischen Sermones des Mittelalters für die Zeit von 1150-1350, vol. 4 (Münster 1972), Petrus de Remis, nos. 109-110.",
+    "Paris, Bibliothèque nationale de France, lat. 12417, ff. 28ra-29ra (https://gallica.bnf.fr/ark:/12148/btv1b9066833z).",
+    "Paris, Bibliothèque Sainte-Geneviève, Ms. 233 (machine-read text only)."
+   ]
+  }
+ },
+ {
+  "id": "F-ndyf",
+  "record": "https://fragmentarium.ms/overview/F-ndyf",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-ndyf/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-ndyf/fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "51 x 172 mm",
+  "order": 508,
+  "institution": "Leuven, Archief van de Abdij van Park",
+  "shelfmark": "VIIIB20/169",
+  "catalogue_title": "Question commentary on Aristoteles' Physica | possibly Book IV",
+  "catalogue_date": "1251 – 1325 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Strip 169b is the foot of the bifolium of F-5503: the same anonymous question commentary on Aristotle, Physics IV (on time), here the end of the solution that time is a quantity per se though not primo; work not identified. Strip 169a carries none of it",
+  "note": "The written strip (169b) is the foot of the bifolium whose upper strips are F-5503: it lies directly below that record's lower strip, the cut passes through a line of writing, and the sense runs on in the three columns checked (canvas 3 cols 2 and 3, canvas 2 col. 2). It carries the last 10-12 lines of all eight columns with the lower margin; one leaf is canvas 3 right page (recto) then canvas 2 left page (verso), the other canvas 2 right page (recto) then canvas 3 left page (verso). The text is the same question commentary on Physics IV: the end of the solution, introduced on F-5503 in the name of 'magister Io. de s[i]cca(?) uilla' (name probable, not established), that 'tempus est quantitas per se licet non primo', the end of the discussion of time and motion as quantity, the point and the instant, and the metrical feet. A research reader read three columns in full and a fourth for line beginnings and has the other four from the image-only first reading; two fresh readers transcribed 1 neutral crop without transcription or source: in 'nunc dicit(?) ipse quod tempus' neither saw the t of the verb (one has 'd' with a raised o, which is 'dico'), and the subject is an abbreviation (t-p-l with a bar in one reader, t-l in the other) that neither read as the 'triangulus' of the line above, which fits 'tempus'. Strip 169a carries no text of the commentary. The work is not identified: Oxford, Merton College, MS 272, ff. 119ra-135Crb, agrees by question titles (snippets) and was not read; the passage 'si tempus esset quantitas per accidens contra per se ...' and the list of feet are convenient test passages.",
+  "verify": "https://fragmentarium.ms/overview/F-5503",
+  "examined": "2026-12-01",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Quaestiones super Physicam Aristotelis, liber IV (de tempore)",
+   "subtitle": "Foot of the bifolium VIIIB20/168a-b (F-5503); end of the question Utrum tempus sit quantitas per se vel per accidens",
+   "tags": [
+    "Topic: Philosophy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [2]v-[1]r and fol. [1]v-[2]r (strip 169b)",
+     "text_language": "Latin",
+     "title": "Question commentary on Aristotle, Physics IV: time as quantity per se or per accidens; time and motion; point, instant and continuity; speech (syllable, foot, metre) as discrete quantity",
+     "description": "Last 10-12 lines of each of the eight columns, with the lower margin. Fol. [2]v-[1]r, third column: '... nunc dicit(?) ipse quod tempus est quantitas non per se et primo. Sed per se et non primo ... ideo tempus est quantitas per se licet non primo'.",
+     "remarks": "Joins directly below VIIIB20/168a (F-5503): the cut passes through a line of writing and the sense runs on in the three columns checked (fol. [2]v-[1]r, second and third columns; fol. [1]v-[2]r, second column). One leaf is fol. [2]v-[1]r right page (recto) then fol. [1]v-[2]r left page (verso): time as quantity per se or per accidens, then time and motion. The other is fol. [1]v-[2]r right page (recto) then fol. [2]v-[1]r left page (verso), whose verso has point, instant and continuity and then syllable, foot and metre. The solution completed here is introduced on F-5503 as that of 'magister Io. de s[i]cca(?) uilla' (name probable, not established; if rightly read, John of Sècheville). In 'nunc dicit(?) ipse' the verb may be 'dico'. The sequence of questions agrees by title with Oxford, Merton College, MS 272, ff. 119ra-135Crb (book IV, qq. 12-17; snippets); not collated. Four of the eight columns are known only from an image-only first reading."
+    },
+    {
+     "locus": "fol. [1]r, fol. [1]v (strip 169a)",
+     "title": "No text of the commentary",
+     "description": "A narrow vertical strip with a fold along one edge; no column of text is visible on either face."
+    }
+   ],
+   "bibliography": [
+    "A. Zimmermann, Verzeichnis ungedruckter Kommentare zur Metaphysik und Physik des Aristoteles, Leiden 1971, pp. 30, 251-252 (question list of Oxford, Merton College 272, ff. 119ra-135Crb; snippets).",
+    "C. Trifogli, 'Le questioni sul libro IV della Fisica in alcuni commenti inglesi intorno alla metà del sec. XIII', Documenti e studi sulla tradizione filosofica medievale 7 (1996), p. 102 (snippets).",
+    "S. Donati, 'Materie und räumliche Ausdehnung in einigen ungedruckten Physikkommentaren aus der Zeit von etwa 1250-1270', Miscellanea Mediaevalia 25 (1998), pp. 19-20 (snippets)."
+   ]
+  }
+ },
+ {
+  "id": "F-5503",
+  "record": "https://fragmentarium.ms/overview/F-5503",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-5503/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-5503/fol_2v_1r.jpeg/full/240,/0/default.jpg",
+  "dimensions": "81 x 163 mm",
+  "order": 509,
+  "institution": "Leuven, Archief van de Abdij van Park",
+  "shelfmark": "VIIIB20/168",
+  "catalogue_title": "Question commentary on Aristoteles' Physica | possibly Book IV",
+  "catalogue_date": "1251 – 1325 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Anonymous question commentary on Aristotle, Physics IV (on time): whether time is a quantity per se or per accidens, with a solution given in the name of 'magister Io. de s[i]cca(?) uilla' (if so read, John of Sècheville); unity, point and number; speech as discrete quantity. Work not identified; same bifolium as F-ndyf",
+  "note": "The two strips are part of one bifolium of a question commentary on Physics IV, on time: one leaf has the question whether time is a quantity per se or per accidens, with arguments, solution and replies, the other treats unity, point and number and speech (syllable, foot, metre) as discrete quantity; the strip of F-ndyf joins directly below. A research reader read four of the eight columns in part or whole and has the rest, including the rubbed page on unity and point, from the image-only first reading, for subject matter only; two fresh readers transcribed 2 neutral crops (and one cut from F-ndyf) without transcription or source, and the coordinator reread the name line on the neutral crop afterwards. The solution is introduced with a master's name, 'magister Io. de s[i]cca(?) uilla': 'magister Io.' stands in both blind readings and 'uilla' in one, but neither reader saw the i of 'sicca', so the name is probable, not established, and John of Sècheville (Johannes de Siccavilla), a master cited and not shown to be the author, is an inference from it; 'in hoc quarto(?)' is likewise only compatible with what the readers saw, and book IV rests on the content. The sequence of questions agrees by title with the anonymous Quaestiones super Physicam of Oxford, Merton College, MS 272, ff. 119ra-135Crb (book IV, qq. 12-17), known here only from snippets of Zimmermann and Trifogli; the manuscript is not online and the text is untested, other English commentaries of about 1250-1270 have the same titles, and Roger Bacon's two sets of Physics questions were read and rejected. Collating Merton 272, f. 133ra, with the solution would settle it.",
+  "verify": "https://fragmentarium.ms/overview/F-ndyf",
+  "examined": "2026-12-01",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Quaestiones super Physicam Aristotelis, liber IV (de tempore)",
+   "subtitle": "Utrum tempus sit quantitas per se vel per accidens, with a solution in the name of 'magister Io. de s[i]cca(?) uilla'; unity, point and number; speech as discrete quantity",
+   "tags": [
+    "Topic: Philosophy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [2]v-[1]r, right page, and fol. [1]v-[2]r, left page",
+     "text_language": "Latin",
+     "title": "Question commentary on Aristotle, Physics IV: whether time is a quantity per se or per accidens; time and motion as quantity",
+     "description": "A run of lines from the lower part of four columns of one leaf, recto then verso. The solution begins: 'ad hanc questionem dicit(?) [..] magister Io. de s[i]cca(?) uilla quod per se dicitur duobus modis', with the triangle and the isosceles as examples; replies to the arguments follow.",
+     "remarks": "The master's name is probable, not established: two blind readers confirmed 'magister Io.', one of them 'uilla', and neither the i of 'sicca'. If it is rightly read, the master is John of Sècheville (Johannes de Siccavilla); he is cited for the solution and is not shown to be the author. Book IV is shown by the content; the words 'Aristoteles in hoc quarto(?)' are compatible with what the blind readers saw. The strip VIIIB20/169b (F-ndyf) joins directly below the lower strip: the cut passes through a line of writing and the sense runs on in the three columns checked. The sequence of questions agrees by title with the anonymous Quaestiones super Physicam in Oxford, Merton College, MS 272, ff. 119ra-135Crb (book IV, qq. 12-17; from snippets of Zimmermann and Trifogli); the texts have not been collated, and other English commentaries of about 1250-1270 have the same question titles. Not Roger Bacon's Physics questions (compared in the edition)."
+    },
+    {
+     "locus": "fol. [1]v-[2]r, right page, and fol. [2]v-[1]r, left page",
+     "text_language": "Latin",
+     "title": "Question commentary on Aristotle, Physics IV: unity, point and number; number and the continuum; speech (syllable, foot, metre) as discrete quantity",
+     "description": "A run of lines from the lower part of four columns of the conjugate leaf, recto then verso.",
+     "remarks": "The page with unity and point is rubbed and is known only from an image-only first reading, used for the subject matter. Which leaf came first cannot be told from the strips."
+    }
+   ],
+   "bibliography": [
+    "A. Zimmermann, Verzeichnis ungedruckter Kommentare zur Metaphysik und Physik des Aristoteles, Leiden 1971, pp. 30, 251-252 (question list of Oxford, Merton College 272, ff. 119ra-135Crb; snippets).",
+    "C. Trifogli, 'Le questioni sul libro IV della Fisica in alcuni commenti inglesi intorno alla metà del sec. XIII', Documenti e studi sulla tradizione filosofica medievale 7 (1996), p. 102 (snippets).",
+    "S. Donati, 'Materie und räumliche Ausdehnung in einigen ungedruckten Physikkommentaren aus der Zeit von etwa 1250-1270', Miscellanea Mediaevalia 25 (1998), pp. 19-20 (snippets).",
+    "Roger Bacon, Questiones supra libros quatuor Physicorum, ed. F. Delorme and R. Steele, Opera hactenus inedita VIII (Oxford 1928), pp. 231-232, and Questiones supra libros octo Physicorum, Opera hactenus inedita XIII (Oxford 1935), p. 253 (compared, no match)."
+   ]
+  }
+ },
+ {
+  "id": "F-xb7a",
+  "record": "https://fragmentarium.ms/overview/F-xb7a",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-xb7a/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-xb7a/Innsbruck_ULBT_Frg_C04_01_r.jpg/full/240,/0/default.jpg",
+  "dimensions": "44/138 x 56/61 mm (reference ULBT, Frg. C4_1)",
+  "order": 510,
+  "institution": "Innsbruck, Universitäts- und Landesbibliothek Tirol",
+  "shelfmark": "Frg. C4",
+  "catalogue_title": "Canon Law",
+  "catalogue_date": "1400 – 1499 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Formulary of the Apostolic Penitentiary, forms on vows and crusaders as in BAV Vat. lat. 5959, ff. 87v-88r (nos. 369-376); that manuscript is Göller's 'Formularium Benedikts' (Benedict XII)",
+  "note": "Pieces 1-4 are four strips of one leaf with model letters of the papal Penitentiary in the order and largely the wording of forms 369-376 of Vat. lat. 5959, ff. 87v-88r: parts of the bodies of nos. 369-372 and 375 survive (a widow's broken vow, a sick man's vow to enter religion, respite for a nobleman taking the cross, a crusader keeping three crusaders to guard his land, commutation of a Holy Land vow to Spain), no. 376 is represented by its rubric only, and nos. 373-374 are placed largely by position (two assisted lines of no. 374 and a rubric at no. 373 that differs from the Vatican one). A research reader compared the lines read with the Vatican Library's page images and with Lea's 1892 print of the thirteenth-century formulary; the coordinator read four successive half-lines of form 372 on canvas 3 against the image of f. 87v. Two fresh readers given eleven neutral crops confirmed 'Nos autem auct-' (Vatican 'etc.'), 'providere eis' (Vatican 'eis providere') and the rubrics 'De crucesignato au/cui[..]' and 'De eodem pro al[..]', and did not confirm 'vel', 'Sedes' on canvas 3, 'pastoralis officii', 'sibi' or 'sollempne ipsam', which are withdrawn or marked; 'Pro parte' (Vatican 'Ex parte') is the coordinator's reading. The name 'formulary of Benedict XII' is Göller's (I/1, p. 67, read on the page); later collections reusing the block (Vienna Cod. 415, Ottob. lat. 333, Murner) were not tested, piece 6 is in the same hand and has a rubric ending 'per alia verba', which suggests a connection, but no form on it was located, and the date of the copy is left open.",
+  "verify": "https://digi.vatlib.it/view/MSS_Vat.lat.5959",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Formularium Poenitentiariae Apostolicae",
+   "subtitle": "Forms on vows and crusaders (nos. 369-376 as in BAV Vat. lat. 5959, ff. 87v-88r)",
+   "tags": [
+    "Topic: Canon Law"
+   ],
+   "content": [
+    {
+     "locus": "Frg. C4_4 v + C4_3 v, C4_2 v + C4_1 v (first side of the leaf); C4_3 r + C4_4 r, C4_2 r + C4_1 r (second side)",
+     "text_language": "Latin",
+     "title": "Formulary of the Apostolic Penitentiary, forms as in Vat. lat. 5959 nos. 369-376",
+     "description": "One leaf in four strips with model letters of the papal Penitentiary: a widow's broken vow not to remarry, a sick man's vow to enter religion, respite for a nobleman wishing to take the cross, a crusader noble keeping three crusaders to guard his land, commutation of a Holy Land vow to fighting in Spain.",
+     "remarks": "Compared with Città del Vaticano, BAV, Vat. lat. 5959, ff. 87v-88r (parts of the bodies of nos. 369-372 and 375; no. 376 by its rubric only; nos. 373-374 placed largely by position), the collection E. Göller calls the formulary of Benedict XII; later collections with the same block were not compared. Four of the letters also stand, in other wording, in the thirteenth-century formulary printed by Lea (CLXXIV-CLXXVI). Pieces 1-4 are one leaf, and the faces labelled recto are its second side in text order. Differences from the Vatican copy: Pro parte for Ex parte (no. 372), Nos autem auct[..] for Nos autem etc. (no. 371), providere eis for eis providere (no. 375), and a rubric De crucesignato au[..] or cui[..] at no. 373. The arrangement of the strips is reconstructed from the text."
+    },
+    {
+     "locus": "Frg. C4_6",
+     "text_language": "Latin",
+     "title": "Rubricated model letters, perhaps of the same formulary (no form located)",
+     "description": "Part of a bifolium in the same hand with rubricated model letters; one rubric ends per alia verba etc.",
+     "remarks": "The same hand and the rubric ending per alia verba suggest a connection with the formulary of pieces 1-4; no form on this bifolium was located in Vat. lat. 5959."
+    }
+   ],
+   "bibliography": [
+    "Città del Vaticano, BAV, Vat. lat. 5959, ff. 6r, 87v-88r (https://digi.vatlib.it/view/MSS_Vat.lat.5959)",
+    "E. Göller, Die päpstliche Pönitentiarie von ihrem Ursprung bis zu ihrer Umgestaltung unter Pius V., I/1 (Rome 1907), p. 67",
+    "H. C. Lea, A Formulary of the Papal Penitentiary in the Thirteenth Century (Philadelphia 1892), pp. 165-168"
+   ]
+  }
+ },
+ {
+  "id": "F-g061",
+  "record": "https://fragmentarium.ms/overview/F-g061",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-g061/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-g061/P3_2_20_01_ed.jp2/full/240,/0/default.jpg",
+  "dimensions": "36.7 x  25 cm",
+  "order": 511,
+  "institution": "Dublin, Marsh's Library",
+  "shelfmark": "P3.2.20",
+  "catalogue_title": "Commentary on the Liber Extra, book II",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Johannes Gaufredi (named on the 1514 title page; self-naming prologue of Vat. lat. 2562 per Fournier, read in OCR), Collectarius (lectura on the Decretals), book II, on X 2.1.13-14 (lower pastedown) and X 2.1.16 (upper pastedown)",
+  "note": "The two pastedowns of P3.2.20 carry the Collectarius, a lectura on the Decretals printed at Lyon in 1514 under the name of Johannes Gaufredi, in the title De iudiciis: the end of Novit and the lemma Pastoralis on the lower board, the opening of Cum deputati on the upper. About nine tenths of both faces are unread; the identification rests on seven lines read before the source (fol. 89v) and nine largely assisted lines (fol. 90r), compared by a research reader with page images of the 1514 edition, and on these leaves being the same manuscript as F-6c1u and F-jj6p, where the coordinator's manuscript-against-print reading was made. Two blind readers of three crops confirmed 'ff. ad l. aquil. l. si' (print: 'alle. in glo.') and 'tempore oportuno' (absent from the print); they read 'occupant', which agrees with the print's 'occupāt' (a bar over the a: 'occupant'), and did not confirm 'Jo.', 'iudex' or 'oliuam meam'; upper and lower name the present boards, and the lower pastedown comes first in the text. The author's name follows the 1514 title page and Fournier's notice of 1938 (machine-read text; work dated by him 1344-1349), no manuscript of the work was compared, no date or origin is claimed for the copy, and Marsh's catalogue (Mary Wheaton) and Ker 1954 no. 489 (snippet) give only the genre.",
+  "verify": "https://uvadoc.uva.es/handle/10324/25233",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Johannes Gaufredi, Collectarius (Lectura super Decretales), book II",
+   "subtitle": "De iudiciis (X 2.1)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Johannes Gaufredi (named on the 1514 title page and, per Fournier, in the prologue of Vat. lat. 2562)"
+    }
+   ],
+   "tags": [
+    "Topic: Canon Law"
+   ],
+   "content": [
+    {
+     "locus": "Lower pastedown (canvases 2-3)",
+     "text_language": "Latin",
+     "title": "Collectarius, Lectura super Decretales, on X 2.1.13-14 (Novit, end; Pastoralis) and a chapter with initial E",
+     "persons": "Johannes Gaufredi",
+     "description": "Left column: end of the commentary on Novit (ad § olivam. ff. ad l. aquil. l. si ... tamen intelligit quod non recuperet expensas. Querit enim ...), lemma Pastoralis, and a further decorated initial E. Right column rubbed.",
+     "remarks": "Seven lines compared with the 1514 Lyon edition, fol. 89v; the manuscript cites 'ff. ad l. aquil. l. si [servus]' where the print has 'alle. in glo.' and adds 'tempore oportuno'. In the text this leaf precedes the upper pastedown; upper and lower name the present boards."
+    },
+    {
+     "locus": "Upper pastedown (canvases 0-1)",
+     "text_language": "Latin",
+     "title": "Collectarius, Lectura super Decretales, on X 2.1.16 (Cum deputati)",
+     "persons": "Johannes Gaufredi",
+     "description": "Right column opens in the first sentence of the commentary on Cum deputati (... quem recitat hic Jo. an. ... forsitan credebat ... sic tamen ipse Inno. breviter ...). Left column rubbed.",
+     "remarks": "Nine lines compared with the 1514 Lyon edition, fol. 90r (reading largely assisted by the print). About nine tenths of both faces are unread. Same manuscript as the pastedowns of P3.2.18 (F-6c1u) and P3.2.21 (F-jj6p); these two leaves are the third and fourth of the five in the text. Order of the five pastedowns in the text: P3.2.18 upper (X 2.1.5, tentative), P3.2.18 lower (X 2.1.9-10), P3.2.20 lower (X 2.1.13-14), P3.2.20 upper (X 2.1.16), P3.2.21 upper (X 2.1.19-21, X 2.2.1-2). Only the exposed face of each pastedown was read; the order is that of the passages in the work, not a claim that the leaves were consecutive."
+    }
+   ],
+   "bibliography": [
+    "Paul Fournier, Jean Gaufredi, auteur du Collectaire, Histoire littéraire de la France 37 (1938), 522-531.",
+    "Collectarius iuris ... Prima pars auree et subtilis lecture Joannis Gaufredi canonici de Corona ... super primo et secundo libris Decretalium, ed. Celse-Hugues Descousu, Lyon: Jacques Myt, 1514, fols. 87v-91v (Valladolid, BHSC IyR 282, https://uvadoc.uva.es/handle/10324/25233).",
+    "N. R. Ker, Fragments of Medieval Manuscripts Used as Pastedowns in Oxford Bindings (Oxford 1954), p. 46, no. 489 (listed as a commentary on law, without author or work)."
+   ]
+  }
+ },
+ {
+  "id": "F-jj6p",
+  "record": "https://fragmentarium.ms/overview/F-jj6p",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-jj6p/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-jj6p/P3_2_21_02_ed.jp2/full/240,/0/default.jpg",
+  "dimensions": "36.8 x 25.1 cm",
+  "order": 512,
+  "institution": "Dublin, Marsh's Library",
+  "shelfmark": "P3.2.21",
+  "catalogue_title": "Commentary on the Liber Extra, book II",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Johannes Gaufredi (named on the 1514 title page; self-naming prologue of Vat. lat. 2562 per Fournier, read in OCR), Collectarius (lectura on the Decretals), book II, on X 2.1.19-21 and X 2.2.1-2",
+  "note": "The upper pastedown of P3.2.21 carries the Collectarius, a lectura on the Decretals printed at Lyon in 1514 under the name of Johannes Gaufredi, from the end of De iudiciis into De foro competenti (X 2.1.19-21, X 2.2.1-2): the rubric, two lemmata and five passages, the longest of 23 lines, were collated by a research reader against page images of the 1514 edition, fols. 91r-91v. The coordinator read the rubric, the lemma 'Si quis clericus' and four line ends against fol. 91r column b; two blind readers of three crops confirmed 'rationabile' where the print has 'intolerabile', and the reading 'michi' before it was withdrawn. Most of the left column is unread; the leaf is the last of five from one manuscript (with F-6c1u and F-g061). The author's name follows the 1514 title page and Fournier's notice of 1938 (machine-read text; work dated by him 1344-1349), no manuscript of the work was compared, no date or origin is claimed for the copy, and Marsh's catalogue (Mary Wheaton) and Ker 1954 no. 489 (snippet) give only the genre.",
+  "verify": "https://uvadoc.uva.es/handle/10324/25233",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Johannes Gaufredi, Collectarius (Lectura super Decretales), book II",
+   "subtitle": "De iudiciis and De foro competenti (X 2.1 - 2.2)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Johannes Gaufredi (named on the 1514 title page and, per Fournier, in the prologue of Vat. lat. 2562)"
+    }
+   ],
+   "tags": [
+    "Topic: Canon Law"
+   ],
+   "content": [
+    {
+     "locus": "Upper pastedown (canvas 1)",
+     "text_language": "Latin",
+     "title": "Collectarius, Lectura super Decretales, on X 2.1.19-21 and X 2.2.1-2",
+     "persons": "Johannes Gaufredi",
+     "description": "Left column (rubbed): end of the commentary on Exhibita, a chapter not read (Venerabilis in the print), lemma Significaverunt. Right column: end of Significaverunt, red rubric De foro competenti, commentary on Si quis clericus (complete) and Nullus (beginning). Right column: Inc. habentibus administracionem in quibus [...] racio cessat; Expl. si laycus procuret reconventionem(?) [...] super spoliacione.",
+     "remarks": "Collated in five passages with the 1514 Lyon edition, fols. 91r-91v. The manuscript reads 'hoc videtur [...] rationabile' where the print has 'multum intolerabile'; a clause of the last line is supplied in the lower margin. The lemma Nullus is supplied from the print: the lemma itself is damaged, the display word beside its initial fits the following 'Distringere aut condemnare', and its place is secure from the commentary that follows. Left column read only at its first lines and at the Significaverunt lemma. Same manuscript as the pastedowns of P3.2.18 (F-6c1u) and P3.2.20 (F-g061); this leaf is the last of the five in the text. Order of the five pastedowns in the text: P3.2.18 upper (X 2.1.5, tentative), P3.2.18 lower (X 2.1.9-10), P3.2.20 lower (X 2.1.13-14), P3.2.20 upper (X 2.1.16), P3.2.21 upper (X 2.1.19-21, X 2.2.1-2). Only the exposed face of each pastedown was read; the order is that of the passages in the work, not a claim that the leaves were consecutive."
+    }
+   ],
+   "bibliography": [
+    "Paul Fournier, Jean Gaufredi, auteur du Collectaire, Histoire littéraire de la France 37 (1938), 522-531.",
+    "Collectarius iuris ... Prima pars auree et subtilis lecture Joannis Gaufredi canonici de Corona ... super primo et secundo libris Decretalium, ed. Celse-Hugues Descousu, Lyon: Jacques Myt, 1514, fols. 87v-91v (Valladolid, BHSC IyR 282, https://uvadoc.uva.es/handle/10324/25233).",
+    "N. R. Ker, Fragments of Medieval Manuscripts Used as Pastedowns in Oxford Bindings (Oxford 1954), p. 46, no. 489 (listed as a commentary on law, without author or work)."
+   ]
+  }
+ },
+ {
+  "id": "F-6c1u",
+  "record": "https://fragmentarium.ms/overview/F-6c1u",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-6c1u/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-6c1u/P3_2_18_01_ed.jp2/full/240,/0/default.jpg",
+  "dimensions": "36.9 x 25.2 cm",
+  "order": 513,
+  "institution": "Dublin, Marsh's Library",
+  "shelfmark": "P3.2.18",
+  "catalogue_title": "Commentary on the Liber Extra, book II",
+  "catalogue_date": "not given",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Johannes Gaufredi (named on the 1514 title page; self-naming prologue of Vat. lat. 2562 per Fournier, read in OCR), Collectarius (lectura on the Decretals), book II, on X 2.1.9-10 (lower pastedown) and probably X 2.1.5 (upper pastedown)",
+  "note": "The lower pastedown of P3.2.18 carries the Collectarius, a lectura on the Decretals printed at Lyon in 1514 under the name of Johannes Gaufredi, in the title De iudiciis (X 2.1.9 Causam que, X 2.1.10 Cum non ab homine): two lemmata and two runs of about a dozen lines each were collated by a research reader against page images of the 1514 edition, fol. 88v; it is the same manuscript as F-g061 and F-jj6p. Two blind readers confirmed 'proprium creditorem' where the print has 'debitorem'; the coordinator's manuscript-against-print reading for this manuscript was made on the sibling record F-jj6p. The upper pastedown is placed only tentatively in X 2.1.5 Ceterum (fol. 87v): one three-line span on a small image, which the blind readers could not confirm. The author's name follows the 1514 title page and Fournier's notice of 1938 (machine-read text; work dated by him 1344-1349), no manuscript of the work was compared, no date or origin is claimed for the copy, and Marsh's catalogue (Mary Wheaton) and Ker 1954 no. 489 (snippet) give only the genre.",
+  "verify": "https://uvadoc.uva.es/handle/10324/25233",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Johannes Gaufredi, Collectarius (Lectura super Decretales), book II",
+   "subtitle": "De iudiciis (X 2.1)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Johannes Gaufredi (named on the 1514 title page and, per Fournier, in the prologue of Vat. lat. 2562)"
+    }
+   ],
+   "tags": [
+    "Topic: Canon Law"
+   ],
+   "content": [
+    {
+     "locus": "Lower pastedown (canvases 2-3)",
+     "text_language": "Latin",
+     "title": "Collectarius, Lectura super Decretales, on X 2.1.9-10 (Causam que; Cum non ab homine) and a further chapter",
+     "persons": "Johannes Gaufredi",
+     "description": "Column a: three lines ending the preceding chapter (not read), then lemmata Causam and Cum non ab homine with their commentary (Quid si deprehendatur per laycos ... scio tamen quod in provincia officiales curie secularis statuto provinciali super premissis excusantur. Clericos ...). Column b, rubbed: a chapter with initial Q, not read.",
+     "remarks": "Two lemmata and two runs of about a dozen lines each collated with the 1514 Lyon edition, fol. 88v. The manuscript has 'proprium creditorem' where the print has 'debitorem'. Same manuscript as the pastedowns of P3.2.20 (F-g061) and P3.2.21 (F-jj6p). Order of the five pastedowns in the text: P3.2.18 upper (X 2.1.5, tentative), P3.2.18 lower (X 2.1.9-10), P3.2.20 lower (X 2.1.13-14), P3.2.20 upper (X 2.1.16), P3.2.21 upper (X 2.1.19-21, X 2.2.1-2). Only the exposed face of each pastedown was read; the order is that of the passages in the work, not a claim that the leaves were consecutive."
+    },
+    {
+     "locus": "Upper pastedown (canvases 0-1)",
+     "text_language": "Latin",
+     "title": "Collectarius, Lectura super Decretales, probably on X 2.1.5 (Ceterum)",
+     "persons": "Johannes Gaufredi",
+     "description": "Questions on lord, vassal and fief, probably from the commentary on De iudiciis, c. Ceterum.",
+     "remarks": "Placed tentatively at the 1514 Lyon edition, fol. 87v, by one three-line span read with the print and by subject; the only image is too small for a collation and two readers without the source could not confirm the span."
+    }
+   ],
+   "bibliography": [
+    "Paul Fournier, Jean Gaufredi, auteur du Collectaire, Histoire littéraire de la France 37 (1938), 522-531.",
+    "Collectarius iuris ... Prima pars auree et subtilis lecture Joannis Gaufredi canonici de Corona ... super primo et secundo libris Decretalium, ed. Celse-Hugues Descousu, Lyon: Jacques Myt, 1514, fols. 87v-91v (Valladolid, BHSC IyR 282, https://uvadoc.uva.es/handle/10324/25233).",
+    "N. R. Ker, Fragments of Medieval Manuscripts Used as Pastedowns in Oxford Bindings (Oxford 1954), p. 46, no. 489 (listed as a commentary on law, without author or work)."
+   ]
+  }
+ },
+ {
+  "id": "F-u7xd",
+  "record": "https://fragmentarium.ms/overview/F-u7xd",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-u7xd/manifest.json",
+  "thumbnail": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hLzMyL0M4Lzk3LzE3LzM3L0YxL0RELzRGLzYzLzhELzQ4LzIwL0QzLzQ5LzVFL0Q0L0JIU0wtSFMtMTU5MF8yMDEyXzAwMDRfTUEuanBnIiwicmVwX2lkIjoiMTIyNzY1NDg3NzAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/240,/0/default.jpg",
+  "dimensions": "308 x 257 mm",
+  "order": 514,
+  "institution": "Gent, Universiteitsbibliotheek Gent",
+  "shelfmark": "HS.1590",
+  "catalogue_title": "Middle Dutch miscellany | De borchgravinne van Vergi (fol. 1r-2v); Poem on the Wedding at Cana (fol. 3r); Van der ziele ende van den lechame, in verse (fol. 3r-v).",
+  "catalogue_date": "1351 – 1375 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "The 20 lines at the top of fol. 3r col. a only: the close of a Middle Dutch Marian lament that shares stanzas with 'Onser vrouwen claghe' of the Van Hulthem manuscript (Brussels, KBR, 15589-623), a related version or reworking, in another order and with another ending; not a poem on the Wedding at Cana. The record's other two texts are already identified by the catalogue",
+  "note": "This concerns only the 20 verse lines at the top of fol. 3r col. a; De borchgravinne van Vergi and Van der ziele ende van den lechame are already identified by the catalogue and were not studied. The lines are the end of a lament of Mary at the Cross in monorhymed quatrains, not a poem on Cana (that title goes back to Lambin 1838 and is repeated by Kienhorst 1988, pp. 215-216): lines 5-11 answer to vv. 168-174 (lines 6-11 nearly word for word; line 5 is partly supplied from Hulthem) and lines 13-16 agree nearly word for word with vv. 41-44 of 'Onser vrouwen claghe' in De Vries's edition of the Hulthem text (1964, pp. 294-298; Brinkman and Schenkel 1999 count one higher), and lines 1-4 answer loosely to vv. 85-88; the order differs, line 12 and the four-line prayer for the writer that ends the poem here are absent from the Hulthem text compared, so the relationship is left open: the poem shares stanzas with that lament and is a related version or a reworking of it. A research reader read all 20 lines on the image and compared the printed edition (page images and text of the DBNL scan; the Hulthem manuscript was not seen); the coordinator read lines 6-16 on the image before the report arrived, without the edition page; two fresh readers transcribed 3 neutral crops without transcription or source and returned lines 6 and 10-12 as reported. In line 5 they read only '[.]an hon ... drouue', so 'Dochter van Syon' is supplied from the Hulthem text, and the match of lines 6-11 and 13-16 does not depend on it. The lines themselves are in print without identification (Verdam 1892, p. 24, lines 1-16, who refers to Lambin 1838 for lines 17-20), and no publication found connects them with the Hulthem lament; De Pauw 1893 (the first edition of that lament), Verdam 1898 and BNM-I were not checked, and a further leaf of the same codex, Strasbourg, Bibliothèque municipale, 1550 (Ermens 2013, n. 37), was not followed up.",
+  "verify": "https://www.dbnl.org/arch/vrie038mari01_01/pag/vrie038mari01_01.pdf",
+  "examined": "2026-12-01",
+  "identified_on": null,
+  "fragmentarium": {
+   "subtitle": "De borchgravinne van Vergi (fol. 1r-2v); end of a Marian lament in monorhymed quatrains, sharing stanzas with Onser vrouwen claghe (fol. 3r); Van der ziele ende van den lechame, in verse (fol. 3r-v).",
+   "content": [
+    {
+     "locus": "fol. 3r, col. a, lines 1-20",
+     "text_language": "Middle Dutch",
+     "title": "Marian lament sharing stanzas with Onser vrouwen claghe (a related version or reworking), end",
+     "description": "Last four quatrains of a lament of Mary at the Cross, followed by a four-line prayer for the writer. Inc. Ghi hebt gem[..]ect borne viue; line 5 [Dochter v]an S[y]on(?) sijt drouue; Expl. Ende wi alle hem beneuen. amen.",
+     "remarks": "Not a poem on the Wedding at Cana: Cana is named only in lines 15-16, in a relative clause about Mary's son (the title goes back to Lambin 1838; Kienhorst 1988, pp. 215-216, repeats it). Lines 5-11 answer to vv. 168-174 (lines 6-11 nearly word for word; line 5 is partly supplied), and lines 13-16 agree nearly word for word with vv. 41-44, of Onser vrouwen claghe ('Die rike coninc van den trone') in the Van Hulthem manuscript (Brussels, KBR, 15589-623, text 4, fol. 13rb-15rb), compared in De Vries's edition (his numbering; Brinkman and Schenkel 1999 count one higher); lines 1-4 answer loosely to vv. 85-88. The order differs, and line 12 ('Dor v want ict al wel weet') and lines 17-20 are absent from the Hulthem text compared, so the relationship is open: the fragment shares these stanzas with that lament and is a related version or a reworking of it. In line 5 the words 'Dochter' and 'Syon' are supplied from the Hulthem text (the place is abraded; on the image '[.]an hon'); the agreement of lines 6-11 and 13-16 does not depend on them. The passage reworks stanzas 12b, 13a and 14 of the Latin Planctus ante nescia (Analecta Hymnica 20, no. 199). Lines 1-16 were printed, without identification, by Verdam (1892, p. 24), who refers to Lambin (1838) for lines 17-20; against Verdam the fragment has 'gem[..]ect' with minims and no a (Verdam 'gemaect'); where Verdam prints 'gevougen' the minims do not decide between that and 'genougen'. Not checked: De Pauw 1893, Verdam 1898, BNM-I. A further leaf of the same codex is Strasbourg, Bibliothèque municipale, 1550 (Ermens 2013, p. 16 n. 37; not followed up)."
+    }
+   ],
+   "bibliography": [
+    "K. Chr. J. W. de Vries, De Mariaklachten (Zwolle: Tjeenk Willink, 1964), pp. 24-25, 294-298.",
+    "H. Brinkman and J. Schenkel, Het handschrift-Van Hulthem (Hilversum: Verloren, 1999), text 4.",
+    "J. Verdam, 'Nieuwe aanwinsten voor de kennis van het Middelnederlandsch', Verslagen en Mededeelingen der Koninklijke Akademie van Wetenschappen, Afdeeling Letterkunde, 3e reeks, 8 (1892), p. 24.",
+    "G. M. Dreves, Analecta Hymnica Medii Aevi 20 (Leipzig 1895), no. 199, pp. 156-158.",
+    "H. Kienhorst, De handschriften van de Middelnederlandse ridderepiek (Deventer 1988), pp. 215-216 (H118A).",
+    "D. Ermens, 'Het handschrift-Van Hulthem in vergelijkend perspectief', Queeste 20 (2013), p. 16 n. 37."
+   ]
+  }
+ },
+ {
+  "id": "F-a013",
+  "record": "https://fragmentarium.ms/overview/F-a013",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-a013/manifest.json",
+  "thumbnail": "https://lib.is/IE2214900/iiif/2/FL2214905/full/240,/0/default.jpg",
+  "dimensions": "278 x 198 mm",
+  "order": 515,
+  "institution": "Leuven, KU Leuven Bibliotheken Bijzondere Collecties",
+  "shelfmark": "Ms. 1210",
+  "catalogue_title": "Commentary on Galen, Ars parva | Liber II",
+  "catalogue_date": "1201 – 1300 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Galenus, Tegni (Ars parva), book II, with the commentary of Haly Ridwan, comments 4-10 (signs of the complexions of the heart)",
+  "note": "The leaf carries Galen's Tegni, book II, on the signs of the heart's complexions, in two Latin wordings (large script, and small script underlined in red) with Haly Ridwan's commentary in small script, from the text before comment 4 to the text before comment 11. A research reader collated nine passages from both faces with page images of the 1483 Venice Articella, fol. 165rb-166va; the coordinator read the opening of comment 4 (canvas 0, recto column a) against fol. 165rb; two fresh readers transcribed 4 neutral crops without source, which confirmed the red initial Q of comment 8 against the print's \"Non\" (the word, \"Quum(?)\", is the research reading; the two readers differ on the strokes after the Q), and withdrew a supposed variant for the print's \"Specierum\". Comments 4, 8 and 9 were collated; comments 5-7 and 10 are placed by the order of the sections, not collated. The labels Greek-Latin and Arabic-Latin for the two wordings are the usual description of the Articella's two texts and were not checked; the fold band and the lower third of verso column a are unread, and the leaf's date is not assessed.",
+  "verify": "https://www.digitale-sammlungen.de/en/view/bsb00045725?page=345",
+  "examined": "2026-12-01",
+  "identified_on": "2026-12-01",
+  "kind": "science",
+  "fragmentarium": {
+   "title": "Galenus, Tegni (Ars parva), with the commentary of Haly Ridwan",
+   "subtitle": "Liber II, comm. 4-10 (signs of the complexions of the heart)",
+   "persons": [
+    {
+     "role": "Commentator",
+     "name": "Haly Ridwan (ʿAlī ibn Riḍwān)"
+    }
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r-[1]v",
+     "text_language": "Latin",
+     "title": "Tegni (Ars parva), liber II, in two Latin versions, with the commentary of Haly Ridwan",
+     "persons": "Galenus; Haly Ridwan",
+     "description": "Book II, signs of the complexions of the heart: from the end of the text before Haly's comment 4 to the text before comment 11 (comment numbers of the 1483 Venice Articella). Inc. (second version of the text) \"ex propioribus(?) signis frigiditatis(?) cordis et quando pectus est proportionale capiti\"; first comment \"Quod autem caliditas aperiat membra\"; the foot of fol. [1]v col. b, large script, is too dark for an explicit.",
+     "remarks": "Three layers: large script, Galen's text; small script underlined in red, the same passage in a second Latin wording; small script, Haly's comment. In the Articella these are usually described as the Greek-Latin translatio antiqua and the Arabic-Latin version; those labels were not checked. Collated in nine passages from both faces with the Articella, Venice 1483, fol. 165rb-166va; same order of sections; comments 4, 8 and 9 collated, comments 5-7 and 10 placed by order. Differences from the print include a red initial Q (\"Quum(?) rememoratus\", the word after the initial being the research reading) where the print has \"Non rememoratus\", and word order in comment 4 (\"ipsam inveniri\", \"parvitas eius\"). Lower third of verso col. a and the fold band not read."
+    }
+   ],
+   "bibliography": [
+    "Articella, ed. Franciscus Argilagnes, Venice: Hermann Liechtenstein, 29 March 1483 (GW 02679), fols 165rb-166va; Munich, BSB, bsb00045725, scans 345-348."
+   ]
+  }
+ },
+ {
+  "id": "F-d4xu",
+  "record": "https://fragmentarium.ms/overview/F-d4xu",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-d4xu/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-d4xu/SA_Brugge_20240220a_0059_Beeldenmakers.jp2/full/240,/0/default.jpg",
+  "dimensions": "262 x 182 mm",
+  "order": 516,
+  "institution": "Brugge, Stads- en O.C.M.W.-archief Brugge",
+  "shelfmark": "Oud Archief, reeks 314: Beeldenmakers, s.n. (memorielijst)",
+  "catalogue_title": "Commentary on Gregorius Magnus, Moralia in Iob",
+  "catalogue_date": "1250 – 1300 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "End of an article on humility (heading inferred: 'Humilitas') from an unidentified subject concordance (tabula) to Gregory the Great, Moralia in Iob: propositions in Gregory's wording in book order (books 17-35), cited by book, chapter and letter; not a commentary",
+  "note": "Not a commentary but an index: the leaf has the end of an article on humility (Humilitas is the inferred heading) from a subject concordance to the Moralia, short sentences in Gregory's own wording, most opening with 'quod', in the order of the books from 17 to 35, each closed by a reference of the form '32 . mor. c . 12 . f' (book, chapter, letter a-f); only the recto was written, and what shows on the verso is the recto seen through the parchment, mirrored. A research reader read the whole right column and three passages of the left and located eight entries in Moralia XVIII and XXXII-XXXV at the book the leaf cites (Migne's text by search, three of them on page images of the Basel 1496 edition); the rest of the left column rests on the image-only first reading. Two fresh readers transcribed 6 neutral crops without transcription or source: the figures for 4 and 5 cannot be told apart from their readings, so chapter numbers with either are given both ways (c. 24 or 25, c. 4 or 5), and in the first located entry both wrote 30 where the report left 20 or 30 open; for the located entries the book number is fixed by where the sentence stands in Gregory. Which tabula it is remains open, and each rejection rests on the form and order of the entries, not on a numeral: the Basel 1496 tabula is alphabetical by the first word of each sentence, the 'Abel. De innocentia eius' tabula (Brugge, Openbare Bibliotheek, Ms. 143, read on its Humilitas article) has one-line captions in another selection, Cambridge, Corpus Christi College, MS 1 has one-line catchwords, and Troyes, BM 705 (machine-read text only) is a florilegium by book, not by keyword. Oxford, Bodleian, MS. Hatton 24, a concordance of select Moralia passages under subject headings for the letters A-C, fits by its catalogue description (date, layout, size) and has not been seen; it preserves A-C only, so it can test the arrangement and the citation system but cannot supply the H article needed for a direct comparison.",
+  "verify": "https://tudigit.ulb.tu-darmstadt.de/show/inc-iv-274",
+  "examined": "2026-12-01",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Subject concordance (tabula) to Gregorius Magnus, Moralia in Iob: end of an article on humility (heading inferred: Humilitas)",
+   "subtitle": "Unidentified tabula; propositions with references by book, chapter and letter",
+   "tags": [
+    "Topic: theology"
+   ],
+   "content": [
+    {
+     "locus": "fol. [ii]r",
+     "text_language": "Latin",
+     "title": "Tabula super Moralia in Iob (unidentified), article on humility (heading inferred: Humilitas), entries for books 17-35",
+     "persons": "Gregorius Magnus (author of the work indexed)",
+     "description": "Two columns of short propositions on humility drawn from the Moralia, most beginning 'quod', each followed by a reference such as '32 . mor. c . 12 . f'; the entries follow the order of the books, from book 17 to book 35, and the article ends in the middle of the right column. Last entry: 'quanto quisque se minus videt tanto sibi minus displicet ... interne regule conveniens non est . 35 . mor. c . 4 or 5 . b .'",
+     "remarks": "Not a commentary. The left column has lost its line beginnings. Eight entries were found in Moralia XVIII and XXXII-XXXV (PL 76), at the book the leaf cites. The figures for 4 and 5 are not safely told apart on this leaf, so a chapter number with either is to be read both ways (for instance 34 . mor. c . 24 or 25 . b); in 18 . mor. c . 20 or 30 . a two blind readers wrote 30. Where it was compared, in book 34, the chapter numbers are higher than those of the Basel 1496 edition, the Cambridge tabula and (on one passage) Brugge 143. Not the tabula printed at Basel in 1496 (alphabetical by the first word of each sentence), not the tabula 'Abel. De innocentia eius' (Brugge, Openbare Bibliotheek, Ms. 143: one-line captions, another selection), not the tabula of Cambridge, Corpus Christi College, MS 1 (one-line catchwords), not the florilegium of Troyes, Bibliothèque municipale, Ms. 705 (arranged by book, not by keyword; machine-read text only): each is excluded by the form and order of its entries. Oxford, Bodleian Library, MS. Hatton 24 (a concordance of the same kind for the letters A-C) fits by its catalogue description and has not been compared; having A-C only, it can test the arrangement and the citation system, not supply the H article. The script is a small cursive bookhand, not textualis."
+    },
+    {
+     "locus": "fol. [ii]v",
+     "title": "No text (show-through of the recto)",
+     "description": "No text of its own: the visible traces are the recto showing through the parchment, mirrored; a pencil scrawl at the foot is later."
+    }
+   ],
+   "bibliography": [
+    "Gregorius Magnus, Moralia in Iob, libri XVII-XXXV, PL 76 (text via Corpus Corporum).",
+    "Gregorius Magnus, Moralia in Iob, Basel: Nikolaus Kessler, 1496 (GW 11434), Darmstadt, ULB, Inc IV 274: tabula (scan image 3), lib. XVIII cap. XXIII (image 364), lib. XXXIV (images 675-677), lib. XXXV (image 680).",
+    "Brugge, Openbare Bibliotheek, Ms. 143, ff. 3r, 24r-24v (tabula super Moralia, 'Abel. De innocentia eius'; compared and found different).",
+    "Cambridge, Corpus Christi College, MS 1, ff. 15v-16r (tabula super Moralia; compared and found different).",
+    "Troyes, Bibliothèque municipale, Ms. 705 (florilegium from the Moralia; machine-read text, found different).",
+    "Oxford, Bodleian Library, MS. Hatton 24 (concordance to the Moralia, A-C; not seen)."
+   ]
+  }
  }
 ]

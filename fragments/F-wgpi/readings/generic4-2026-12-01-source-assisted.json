@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-12-02T01:26:50.327346+00:00",
+  "first_reading": "generic4-2026-12-01-image-only",
+  "first_sha256": "33a5a06203dbc2209e85cc65f970d2b41121894c66a6ccc9816e7121039f2ba4",
+  "fragment": "F-wgpi",
+  "id": "generic4-2026-12-01-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Claude Fable 5.2, research session with the source open",
+  "reason": "The gloss passages of the first reading were reread on the image with the Lyon 1604 edition open, to fix their wording for the collation; words that the blind word check did not confirm are marked (?).",
+  "schema_version": 1,
+  "sources": [
+    "Corpus iuris civilis ... commentariis Accursii, Lyon (Cardon) 1604, vol. 4 (Codex), cols. 873, 875 (cols. 873-882 searched), Harvard Law School Library copy, https://nrs.harvard.edu/urn-3:HLS.Libr:3491475 (page images)",
+    "L. Schiffner, Anzeiger der phil.-hist. Classe der kais. Akademie der Wissenschaften 26 (1889), Nr. VIII, pp. 27-29, https://archive.org/details/bub_gb_qZc0AQAAMAAJ/page/n899",
+    "G. R. Dolezalek, Manuscripta juridica, manuscript no. 3776, https://manuscripts.lhlt.mpg.de/manuscript/3776"
+  ],
+  "text": "Source-assisted reading of Innsbruck, ULBT, Frg. C23 (F-wgpi); reader: Claude Fable 5.2, research session with the source open. Not an independent reading: the upper ten to twelve lines of blocks b, c and d on canvas 3 (C23_2v; blocks called a to d from left to right) were reread on the image at native size by a research reader with the image-only first reading and then the Lyon 1604 print of the Glossa ordinaria open. Block c is stained: secure words only. Everything else on the record rests on the first reading or is unread. Expansions in parentheses, losses in square brackets, \"...\" words not read, (?) uncertain; \"s.\" = supra, \"R.\" = respondeo. In C the words marked (?) and the siglum \"ac.(?)\" follow the blind word check (two letters and a point, the second c, the first not read as a by either blind reader).\n\nA. Canvas 3 (Innsbruck_ULBT_Frg_C23_02_v), block c, native box 3330,100,4900,1000. Gloss on C.4.32.16.\n... [con]tra legem ... non valere(n)t cum [sint] contra legem [dei] et inferior non potest tollere legem superioris. ut ff. ad treb. l. ille a quo § tempestivum. et de arb. l. nam et magistratus ... [contra] stimulum cal[citrare] ... servus tollit legem d(omi)ni sui. ut s. de pact. l. servus. non ergo stipulatio. non pignus non iuramentum de his prest[andis] ... pro hoc etiam multum fac(it) quia lex ista ...\n\nB. Canvas 3, block d, native box 4880,100,6450,1000, lines 1-6. Gloss Eas receperit on C.4.32.19.\nl. i. § satisdatione. R. utili in rem vel ad exhib(endum) sicut quilib(et) ... vel ut subiicitur ... fingitur non facta depositio cum non duraverit ut ff. de in rem verso. si pro patre. § v(ersum) ... tolli per exceptionem que exceptio sit inefficax cum debitor recipit pecuniam. ¶ Contra depositarium. utili depositi. ¶ ... collig(e) ergo ex predictis obli[gationem] ... ipso iure vel per exceptionem tolle(re) ...\n\nC. Canvas 3, block b, native box 1446,100,3036,1100. Not placed in the print.\n... sit solutus teneatur vel non. nam semper ... periculi(?) hic et ff. e. l. pecuniam et l. peric(uli) precium. Sed contra l. que sequitur. Sed quia ibi ex negligentia hic ex conventione ... stipulari nomine pene et usurarum(?) ... ergo(?) quantum(?) interest. ac.(?)\n\nFoot of block c (canvas 3, native box 3380,1545,4830,1740): unread; the first reading's \"accursius??\" there is neither confirmed nor excluded.\n",
+  "text_sha256": "738d60047fc820e6bd3dfce19bb2c2859559c98abc1c253cf80747cb714ba4b8"
+}
