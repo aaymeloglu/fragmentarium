@@ -1,7 +1,7 @@
 # Liturgical pilot of 4 December 2026
 
-Seven records of liturgical fragments, drawn at random to find out whether such records are
-worth working on. The yield is a sample of one small pool, described below, not a success rate
+Twelve records of liturgical fragments were drawn at random to find out whether such records
+are worth working on; seven passed screening. The yield is a sample of one small pool, described below, not a success rate
 for the method.
 
 ## The pool
@@ -21,15 +21,19 @@ Ludwigsburg figure is an extrapolation from the sample.
 
 Twelve of the 47 were drawn at random (fixed seed; eight leaves, four strips) and none was
 swapped out. A screening session read each catalogue description, looked at native-size samples
-and checked for an earlier description (the Fragmentarium record, MMFC for Flemish holdings, the
-holding library's record, a web search by shelfmark):
+and checked for an earlier description (the Fragmentarium record, MMFC for Flemish holdings, a
+web search by shelfmark, and the holding library's record as far as it could be reached: the
+Antwerp finding aids were not consulted, the Alkmaar search did not produce an archive catalogue
+page, and Derolez's printed catalogue, cited under Results, was unavailable for Ghent):
 
 | Outcome | Records |
 |---|---|
-| Readable and undescribed | F-11iy, F-opd5, F-67kj, F-ufo0, F-fnwv, F-ache, F-3p1e |
+| Readable; no content description found in the sources checked | F-11iy, F-opd5, F-67kj, F-ufo0, F-fnwv, F-ache, F-3p1e |
 | Already described (title names Ash Wednesday and Lent, from the Utrecht 2011 supplement) | F-aqvv |
 | Too little text (strips) | F-ddpm, F-o61z, F-4tx0 |
 | Images not served (HTTP 404) | F-ze3h |
+
+Only the seven in the first row received research ledger rows.
 
 ## First readings
 
@@ -69,6 +73,9 @@ What the check changed:
   record failed, so its other negatives are weak.
 - F-ache, identified to partial: a hymn cue and a versicle were withdrawn, and the responsory is
   uncertain. A feast of the Cross is read; the Invention with the 3 May commemoration is probable.
+  The first image-only reader transcribed the red commemoration rubric "alexandro. / euentio. et
+  theodolo."; the coordinator read the names in the collect; the crop readers did not recover
+  them in their crops.
 - F-opd5: the weekday number, an initial letter and an extra word in the postcommunion are not
   stated.
 - F-11iy, F-67kj, F-ufo0, F-fnwv: single variants and one psalm cue withdrawn; the
@@ -80,22 +87,25 @@ What the check changed:
 | Record | Catalogue | Result |
 |---|---|---|
 | F-11iy | Missal | identified: noted breviary, Matins of the Invention of St Stephen and of St Lawrence |
-| F-opd5 | Missal | identified: missal, Mass of Dominica ii after Pentecost and a weekday |
+| F-opd5 | Missal | identified: missal, Mass of *Dominica ii*, count unspecified, then probably a weekday entry, day unread |
 | F-67kj | Antiphonal | identified: end of the office of St Lambert, antiphon for St Maurice |
-| F-ufo0 | Sequentiarium | identified: three sequences (Easter, Corpus Christi, John the Baptist) |
-| F-fnwv | Missal | identified (long strip): noted breviary, Matins of St Anne; the two small pieces are from another book |
+| F-ufo0 | Sequentiarium | identified: sequentiary or sequence section, *Laudes Salvatori* (Easter) and the close of *Lauda Sion* (Corpus Christi); sequence for John the Baptist, possibly *Sancti Baptistae Christi praeconis* |
+| F-fnwv | Missal | identified (long strip): noted Office book of breviary type, Matins of St Anne; the two small pieces are unidentified prose, possibly scholastic, probably from a different book |
 | F-ache | Noted missal | partial: noted Office book, a feast of the Cross, probably the Invention |
-| F-3p1e | Breviary | partial: noted breviary, Vespers of Cosmas and Damian; the rest unconfirmed |
+| F-3p1e | Breviary | partial: noted breviary, Vespers rubric and opening of an unidentified Magnificat antiphon for Cosmas and Damian; the rest unconfirmed |
 
 Three of the four records catalogued as missals carry Office material. No use or origin is
 established for any record: the leaves carry widespread chants, or the comparison rests on one
 inventory. A. Derolez, Medieval Manuscripts: Ghent University Library (2017), p. 280, cited by
 the Ghent record for F-ache, could not be consulted. Novelty is not claimed beyond the places
-checked at screening.
+checked at screening. Catalogue dates are attributed metadata and calendar dates are the
+conventional feast assignments; none of the seven establishes a new manuscript date, local use,
+place of origin or previously unknown witness.
 
 ## What the pilot shows
 
-Of twelve random records, seven were readable and undescribed, five reached an identification
+Of twelve random records, seven were readable with no content description found in the sources
+checked, five reached an identification
 of their contents and two a partial. The work is quick because the texts are standard and
 indexed. What it adds is the content of the leaf (feast, service, items, a corrected kind of
-book), not a use or a place. The pool it applies to is the 47 records, 35 of them unattempted.
+book), not a use or a place. The pool it applies to is the 47 records, 35 of them not drawn for screening.
