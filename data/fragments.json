@@ -20010,5 +20010,541 @@
     "H. A. Wilson (ed.), The Gelasian Sacramentary (Oxford 1894): Deus qui nos formam humilitatis (seen as a search snippet, page not taken)."
    ]
   }
+ },
+ {
+  "id": "F-feyl",
+  "record": "https://fragmentarium.ms/overview/F-feyl",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-feyl/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-feyl/fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "312 x 210 mm (1 leaf)",
+  "order": 534,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.5",
+  "catalogue_title": "Gradual",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Bifolium of a noted book of Mass chants of gradual type, Lent, Mass: chants of four placed weekday Masses (Redime me domine under the rubric \"Feria secunda\", the one day read from a rubric; Tibi dixit cor meum; the Mass ending with Notas mihi fecisti; Salus populi) and the closing cues of another Mass whose day is unknown; the other days and the weeks placed by Cantus Index feast assignments",
+  "note": "A bifolium catalogued as a gradual carries the chants of four placed Lenten weekday Masses and the closing cues of another Mass whose day is unknown: on fol. [2] the cues Meditabar and Intellige, then under the red rubric 'Feria secunda ad missam Introitus(?)' the Mass Redime me (introit, gradual Adiutor meus, offertory Benedicam dominum, communion Domine dominus noster), then Tibi dixit cor meum with the cue Jacta cogitatum and the word Miserere, placed by position as an offertory; on fol. [1] the gradual [Miserere mi]chi domine, the offertory Domine fac mecum, the communion Notas michi and the Mass Salus populi as far as '[.]i ambulauero in me', a partial opening with its initial supplied. The chants written out are read on the image and compared with their Cantus Index transcriptions, and the psalm verses with wording from memory. Readings against the index: the cue is 'Meditabar' (first reading and both crop readers, one with 'Meditabat' as an alternative) where the index has Meditabor, a vowel that can change the verb form, and in Adiutor meus the first reading has 'es tu' and the research reader 'esto', the index's word. The image-only first reading has every chant line and a research reader's reread agrees apart from 'es tu'; two passages were collated word by word with Cantus Index g00731 and g01233 without difference of wording, and two fresh readers given 12 neutral crops (nine tests and a control from this record, two tests from F-xl4t) both gave 'feria secunda ad missam', the initial R and 'edime me domine', 'populi ego su(m)', 'dominus de quacumq(ue) tribula', 'i ambula ue ro in me', the three cue words and an o in 'esto'. The red rubric before Tibi dixit is not read (Tuesday rests on that formulary following Monday's and on the index assignments of its chants), 'Introitus' was given by one crop reader only, and the small numerals over the cues are open: xxxvij or xxxviij over Meditabar and Intellige, 'xxxij?' in the first reading against 'xxxiij' for both crop readers and the coordinator over Jacta cogitatum. Monday alone is read from a rubric; the other days, the second and third weeks of Lent and the order of the leaves (the catalogue's fol. [2] before fol. [1]) are placements from Cantus Index feast assignments, and the comparison texts are database transcriptions, with no page image or edition opened. Both this bifolium and F-xl4t (nr. 2.6) carry small numerals over cue words and share layout, written height and notation, so they are possibly from the same book, with no textual join, no shared count and no comparison of letter forms; MMFC names nr. 2.7 and Fragmentarium nr. 2.5 as the possible sibling of F-xl4t, which is not resolved here; date, use and origin are not claimed.",
+  "verify": "https://cantusindex.org/id/g00728",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "subtitle": "Lent: Mass chants of four placed weekday Masses (Redime me domine, Tibi dixit cor meum, the Mass ending with Notas mihi fecisti, Salus populi) and closing cues of another Mass whose day is unknown",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [2]r-[2]v",
+     "text_language": "Latin",
+     "title": "Closing cues of a Mass whose day is unknown, then Mass chants of two Lenten weekdays: Redime me domine (rubric Feria secunda) and Tibi dixit cor meum (placed)",
+     "persons": "",
+     "description": "Closing cues of a Mass (offertory Meditabar, communion Intellige), then the introit Redime me domine with the psalm verse Judica me, the gradual Adiutor meus with the verse Confundantur, the offertory Benedicam dominum qui michi tribuit intellectum and the communion Domine dominus noster, then the introit Tibi dixit cor meum with the psalm verse Dominus illuminatio mea, the gradual Jacta cogitatum as a cue and the first word of an offertory, Miserere.",
+     "remarks": "This leaf probably stood before fol. [1] in the book, the reverse of the record's order: an inference from Cantus Index feast assignments, which place these chants on Monday and Tuesday of the second week of Lent and those of fol. [1] in the third week. The red rubric before Redime me is read 'Feria secunda ad missam Introitus(?)' (the last word given by one of two crop readers; the other 'Jheremias(?)'). The red rubric before Tibi dixit is not read; Tuesday rests on that formulary following Monday's. A small numeral stands over each cue: xxxvij or xxxviij over Meditabar and over Intellige, 'xxxij?' (first reading) or 'xxxiij' (both crop readers, coordinator) over Jacta cogitatum; what they count is not established. The red sign between the first two cues is not read. The first cue is Meditabar (first reading and both crop readers, one with Meditabat as an alternative) where the Cantus Index has Meditabor, a vowel that can change the verb form; in Adiutor meus the first reading has es tu and the research reader esto, the index's word, with an o in the second syllable for both crop readers. Miserere is placed by position as the offertory Miserere mihi domine. The day of the Mass closed by the first two cues is not asserted. Cantus Index g00726, g00727, g00728, g00729, g00729a, g00731, g00732, g00733, g01146, g00734; 138 of the 197 inventories containing at least one of the eight chants from Redime me to Miserere mihi contain all eight, which names no use."
+    },
+    {
+     "locus": "fol. [1]r-[1]v",
+     "text_language": "Latin",
+     "title": "Mass chants of two Lenten weekdays placed by Cantus Index feast assignments: the Mass ending with Notas mihi fecisti, and Salus populi",
+     "persons": "",
+     "description": "End of the gradual Miserere mihi domine quoniam infirmus sum with the verse Conturbata sunt, the offertory Domine fac mecum and the communion Notas michi fecisti, then the introit Salus populi with the psalm verse Attendite popule meus, the gradual Oculi omnium with the verse Aperis tu manum tuam and the opening of an offertory.",
+     "remarks": "No rubric survives on this leaf; Cantus Index feast assignments place the chants on Wednesday and Thursday of the third week of Lent, and by that inference the leaf stood after fol. [2]; if the Masses between that Tuesday and Wednesday stood between the two leaves, the bifolium was not the innermost of its gathering, and how many leaves stood between is not established. The gradual begins '[...]chi domine'; its opening stood on a lost page. The line beginnings of the last four lines of the recto are under a paper patch. The word at the right end of recto line 11 is 'domin[..]' in the first reading and 'do' plus minims plus e or c for both crop readers; taking it as the close of the communion is a placing with the source open. 'tribula / tione' is broken across the turn of the leaf, which shows the turn of this leaf and not how the bifolium was folded. The last line of the verso reads '[.]i ambulauero in me' with the initial unread; it is placed as the offertory Si ambulavero. Faint marks in the top margin of both rectos, where the catalogue reports a medieval foliation, are not read. Cantus Index g00764, g00764a, g00766, g00767, g01233, g01127, g01127a, g01235; 135 of the 216 inventories containing at least one of these eight contain all eight. F-xl4t (nr. 2.6) also has small numerals over cue words; with the similar layout, written height and notation the two bifolia are possibly from the same book, with no textual join, no shared count and no comparison of letter forms; MMFC names nr. 2.7 and Fragmentarium nr. 2.5 as the possible sibling of F-xl4t."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index (https://cantusindex.org), IDs g00726, g00727, g00728, g00729, g00729a, g00731, g00732, g00733, g01146, g00734, g00764, g00764a, g00766, g00767, g01233, g01127, g01127a, g01235: database transcriptions and feast assignments."
+   ]
+  }
+ },
+ {
+  "id": "F-erkg",
+  "record": "https://fragmentarium.ms/overview/F-erkg",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-erkg/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-erkg/137E4_losse_fragmenten0305.jpg/full/240,/0/default.jpg",
+  "dimensions": "",
+  "order": 535,
+  "institution": "Alkmaar, Regionaal Archief",
+  "shelfmark": "137 E 4",
+  "catalogue_title": "Hymnal?",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Noted book with Office and Mass together, St Anne: hour cues and Second Vespers with the antiphon Anna florem portavit gratiae (Back), beginning of the Mass with the introit Gaudeamus omnes in Domino and the sequence Testamento veteri (foot of the Back and Front)",
+  "note": "A strip catalogued as \"Hymnal?\" carries the end of the Office of St Anne (unnoted cues for the day hours and Second Vespers with the chapters Multae filiae and Manum suam aperuit written out, then the noted antiphon Anna florem portavit gratiae) and the beginning of her Mass: the introit Gaudeamus omnes in Domino, which runs from the foot of the Back to the head of the Front (\"[..]e matris marie de\"), the verse Eructavit, an Alleluia and the sequence Testamento veteri as far as the red P of its third strophe. The image-only first reading and a research reader's reread were compared with OCR text of the Sarum breviary (Procter and Wordsworth, vol. 3, cols. 554-556), the Arbuthnott missal (pp. 337-338), Analecta hymnica 5 no. 39 and Charland, with Cantus Index transcriptions and with the Usuarium index, not with page images; the coordinator finds that the saint, the introit and the sequence stand (in the Office the first reader has \"anna(m)\"; the name is not recovered in the Alleluia); two fresh readers given 12 neutral crops (11 tests, one control) both gave \"[..]udeam(us) .. in do\", \"matris marie De\", \"estamento\", \"portauit gre\", \"ex te p\" and \"in no(m)i(n)e tuo\". They did not give \"anna\" in the Alleluia verse, so Salve sancta mater Anna is probable and placed with the source open; the epistle and gradual cues are unread, the top line of the Back is placed with the source open as the end of the Lauds antiphon Anna stellam matutinam, and the antiphon cues at Prime and Second Vespers read \"Qui\" and are not identified; at Prime both crop readers give \"Qui\" where the printed Sarum breviary has Omnis sanctorum, and neither reads the further cue there as its Gratias, differences from that print. Among the 213 Usuarium sources with an introit under Anne, of 225 under the topic, the sequence is indexed in three (Sarum, York, Utrecht) and the Alleluia, if confirmed, would point to Sarum among those; with the Alleluia only probable Sarum is a comparison lead, no use is claimed, and date, origin and the kind of book beyond a noted book with Office and Mass together are not claimed. The contents are not those of a hymnal; the Regionaal Archief Alkmaar's own catalogue and MMFC were not consulted.",
+  "verify": "https://archive.org/details/liberecclesiaebe00cath",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Noted Office and Mass of St Anne",
+   "subtitle": "End of the Office (day hours, Second Vespers) and beginning of the Mass with the sequence Testamento veteri",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "liturgica": "Office and Mass, noted (not a hymnary)",
+   "content": [
+    {
+     "locus": "Back",
+     "text_language": "Latin",
+     "title": "Office of St Anne: Prime, three further hours (Terce, Sext and None, inferred from order and cues), Second Vespers",
+     "persons": "Anne, mother of the Virgin Mary",
+     "description": "Unnoted cues for Prime to Second Vespers, with the chapters Multae filiae congregaverunt divitias and Manum suam aperuit inopi written out, followed by the noted antiphon Anna florem portavit gratiae.",
+     "remarks": "The Back is the earlier page: the introit of the Mass begins at its foot and continues on the Front. The record's title is Hymnal?; no hymn is written out, and the face is a run of hour headings with antiphon, psalm, chapter, responsory, versicle and collect cues. Every line is cut at both ends. The top line is not read; with the source open it is placed as the end of the Lauds antiphon Anna stellam matutinam. The hour headings after Prime are read \"ad iij(am)(?) or vj(am)(?)\", \"ad vi(?)\" and \"ad [..]\"; Terce, Sext and None follow from their order and the psalm cues Defecit(?) and Mirabilia. The antiphon cues at Prime and Second Vespers read \"Qui[..]\" and a further cue at Prime \"Te inue(?)\"; these antiphons are not identified. At Prime both crop readers give \"Qui\" where the printed Sarum breviary has Omnis sanctorum, and neither reads the further cue as its Gratias: differences from that print. The Terce antiphon is read \"Hec prole(m)(?) s(?)\" (Sarum: Haec prolem devotissime). In the antiphon Anna florem portavit, \"portauit gr(aci)e\" and \"t filie nos conducant\" are read; \"flos\" is not confirmed. Cues compared with the Sarum breviary, ed. Procter and Wordsworth, vol. 3, cols. 554-556, and no other breviary; antiphon text Analecta hymnica 5 no. 39; not found in the Cantus Index search."
+    },
+    {
+     "locus": "Back (foot) and Front",
+     "text_language": "Latin",
+     "title": "Mass of St Anne (beginning)",
+     "persons": "Anne, mother of the Virgin Mary",
+     "description": "Introit Gaudeamus omnes in Domino with the psalm verse Eructavit cor meum, cues for the collect and two further items, an Alleluia with a verse, and the sequence Testamento veteri Anna fuit genita as far as the red initial of its third strophe.",
+     "remarks": "A rubric read \"ad missa(m)(?)\" precedes the introit. The introit runs from the foot of the Back (\"[..]audeam(us) om(n)es in do[..] / [..] celebrantes s[..] ho[..]\") to the head of the Front (\"[..]e matris marie de / [..]itate gaudent an gel[..]\"). The collect cue reads \"or(ati)o(?) Deu[..]\"; the two cues after it, labelled epistle and gradual in the first reading, are unread, and neither item is identified. The Alleluia verse is probably Salve sancta mater Anna ex te processit virgo Maria (Cantus Index g03444): \"ex te p[..]\", \"de cel[..]\" and \"et mundo genui[t]\" are read, the name is not (\"anima or diuina\" in the first reading, \"[a]nna(?)\" with the source open), and the verse is placed with the source open. Sequence: text compared in the Arbuthnott missal, p. 338, and in Charland, sequence no. 35 (OCR text); Analecta hymnica 8 no. 125 is its reference number (Cantus Index ah08125); the first reading has \"contulit / sic\" with no \"et\". Introit: Cantus Index 501004.3. Among the 213 Usuarium sources with an introit under Anne, of 225 under the topic, the sequence is indexed in three (Sarum, York, Utrecht); the Alleluia, if confirmed, would point to Sarum among those, and while it is only probable Sarum is a comparison lead. No use is claimed and the place of writing is not established. Texts compared: Arbuthnott missal, pp. 337-338 (OCR text)."
+    }
+   ],
+   "bibliography": [
+    "Breviarium ad usum insignis ecclesiae Sarum, ed. F. Procter and C. Wordsworth, vol. 3, cols. 553-556.",
+    "Liber ecclesie beati Terrenani de Arbuthnott, pp. 337-338.",
+    "G. M. Dreves, Analecta hymnica medii aevi 5, no. 39, pp. 119-121 (antiphon text, OCR text); Analecta hymnica 8, no. 125, cited as the reference number of the sequence.",
+    "P.-V. Charland, Le culte de sainte Anne en Occident, sequence no. 35 (Testamento veteri; OCR text of the Internet Archive scan lecultedesaintea00charuoft).",
+    "Cantus Index (https://cantusindex.org), IDs 501004.3, g03444 (probable), ah08125.",
+    "Usuarium (https://usuarium.elte.hu), Missale Sarum, p. 362; Missale Traiectense, Missa de sancta Anna."
+   ]
+  }
+ },
+ {
+  "id": "F-quah",
+  "record": "https://fragmentarium.ms/overview/F-quah",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-quah/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-quah/136D5II_Operum_D_Huldrichi_Zwingli_1581_0178.jpg/full/240,/0/default.jpg",
+  "dimensions": "",
+  "order": 536,
+  "institution": "Alkmaar, Regionaal Archief",
+  "shelfmark": "53 C 17",
+  "catalogue_title": "Gradual?",
+  "catalogue_date": "1301 – 1400 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Unnotated Office book of breviary type, St Nicholas, on the guards pictured on canvases 0-3 of the record: Office chants and collect on face I and on lines 1-8 of face II of one leaf in two strips (antiphons Pudore bono, Auro virginum, Innocenter puerilia; R. Beatus Nicolaus iam triumpho; Magnificat A. O pastor eterne; collect Deus qui beatum Nicolaum; five further antiphons; A. O Christi pietas; R. Dum Myrensium); the items that follow on face II are described only; whether the catalogued shelfmark or the image file names give the host volume is not resolved",
+  "note": "The guards pictured on canvases 0-3 of F-quah carry the Office of St Nicholas. Catalogued as 'Gradual?', they are strips of one single-column leaf of an unnotated Office book of breviary type: one strip has the line beginnings and the other the line ends, and on face I both carry passages of the same chant, the antiphon O pastor eterne, in the expected positions on successive lines, with the words between them lost, so the join stands at the level of the text sequence (not of letters), while the alignment on face II is probable. Face I and lines 1-8 of face II have the Office of St Nicholas (the name is read: 'Beatus nicola..', 'dignum episcopatu nicola..'): ten chants agreeing with Cantus Index transcriptions and the collect Deus qui beatum Nicolaum, with Infantia teneriori and Sancte et iuste vivendo placed with the source open and not read; services are named only as the rubrics show (a chapter rubric, 'ad ma' a'', 'p' f'ial''), and Lauds for the five antiphons is a count of Cantus Index service assignments. The verse of Beatus Nicolaus opens 'Ut apud' and has 'prestantissi-', a word the indexed verse (Cantus 006222a, Ut apud Christum) lacks; the indexed verse is quoted as the research reader recorded it, and neither it nor the leaf's wording was searched. The identification rests on the image-only first reading and a research reading compared with Cantus Index transcriptions (no page image of a comparison book); two fresh readers given 12 neutral crops (11 tests, one control) passed the control and gave in part 'gregis', 'dignum episcopatu nicola..', 'p'sulisat' (one reader's first choice, the other's second), 'puls.. ob inuidiam .. de se', 'iuste uiuendo', 'apli .. sollep-' and the red rubric 'an' ad m[..]' (8 crops supported in part, 2 not supported, 1 unread, none outright). Lines 9-21 of face II are described only and no feast is assigned to them: a collect with a round red initial that names an apostle without establishing Andrew (the octave collect of St Andrew, Protegat nos, was compared and is not read), a collect with 'uirginis m'ris tue' (matris or martiris, open) not found in the searches made, a possible cue for the octave of St Andrew (first reading 'in(?) oct' ad(e)(?) a'', coordinator 'oct' andree'; the crop readers do not divide the letters so), and a possible 'concepc-' (first reading, one of two crop readers and the coordinator; the other crop reader 'ap(osto)lo(rum)'). The record is catalogued as Alkmaar, Regionaal Archief, 53 C 17 (Bullinger, 1608); its image files are named '136D5II_Operum_D_Huldrichi_Zwingli_1581_0178' to '_0183' (file names checked on 5 December 2026); a pencilled '61 F 8' is read on the pastedown in canvas 0. Evidence bearing on it: the Fragmentarium records catalogued under 136 D 5 (F-txvl, F-m0nt) have image files with the same name stem numbered 0166 to 0175, so the files of F-quah continue that series, which is consistent with a file-name stem carried over from the preceding shoot and is not proof of it; the linked description's measurements (page at least 127 x 40 mm, written height 90 mm, 21 lines, endleaf guards) fit the pictured strips. The identification is of the text on the pictured guards. Whether the catalogued shelfmark or the file names give the host volume is not resolved here; the archive can settle it. Date, origin, use and whether the book had Matins are not claimed; the Alkmaar catalogue, the Cantus Database and Dutch fragment databases were not consulted, and the one difference of wording with blind support is the sign after 'ob inuidiam', a possible 'et' (the sign for et in the first reading, e with a z-shaped sign for both crop readers), where the Cantus transcription of Dum Myrensium has 'esset'.",
+  "verify": "https://cantusindex.org/id/004051",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Office book of breviary type (unnotated)",
+   "subtitle": "Office of St Nicholas on the guards pictured on canvases 0-3 of the record; the items that follow are described only",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "Front endleaf guard, inner side, with Back endleaf guard, inner side (face I)",
+     "text_language": "Latin",
+     "title": "Office of St Nicholas: a Vespers with chapter rubric, responsory, Magnificat antiphon and collect, then five antiphons",
+     "persons": "Nicholas of Myra",
+     "description": "End of the antiphon Pudore bono repletus, the antiphons Auro virginum incestus and Innocenter puerilia iura, the rubric for a chapter from the common, the responsory Beatus Nicolaus iam triumpho with a verse, the Magnificat antiphon O pastor eterne, the collect Deus qui beatum Nicolaum, and five antiphons of which Beatus Nicolaus pontificatus, Ecclesie sancte frequentans and O per omnia laudabilem are read.",
+     "remarks": "The identification is of the text on the guards pictured on canvases 0-3. The record is catalogued as Alkmaar, Regionaal Archief, 53 C 17 (Bullinger, 1608); its image files are named '136D5II_Operum_D_Huldrichi_Zwingli_1581_0178' to '_0183' (file names checked on 5 December 2026); a pencilled '61 F 8' is read on the pastedown in canvas 0. Evidence bearing on it: the Fragmentarium records catalogued under 136 D 5 (F-txvl, F-m0nt) have image files with the same name stem numbered 0166 to 0175, so the files of F-quah continue that series, which is consistent with a file-name stem carried over from the preceding shoot and is not proof of it; the linked description's measurements (page at least 127 x 40 mm, written height 90 mm, 21 lines, endleaf guards) fit the pictured strips. The identification is of the text on the pictured guards. Whether the catalogued shelfmark or the file names give the host volume is not resolved here; the archive can settle it. Canvas 4 may show one of the further linings the linked description mentions and is not read. The record's title is 'Gradual?'; the items are Office items without notation and no Mass chant is read, and the kind of book is described as an unnotated Office book of breviary type. The record's '2 partial leaves' are two strips of one leaf: the front guard has the line beginnings and the back guard the line ends, and passages of the same chant, O pastor eterne, stand in the expected positions on successive lines of both ('custos q'' and 'celo presuli sanc'' on one, 'gregis preces' and 'dignum episcopatu nicola..' on the other); the words between the passages are lost, the join is at the level of the text sequence, not of letters, and between 13 and 30 letters of each line are lost or hidden. The third and fourth of the five antiphons are placed with the source open as Infantia teneriori and Sancte et iuste vivendo: their opening words are not read (first reading 'Ju[.]ana(?)' with the alternatives 'Jnfantia?' and 'Justicia?', crop readers 'Justina / Justiana'; first word of the fourth 'Dc'e(?)' or 'Pie?'), 'macerabat' and 'et iuste uiuendo' are read, and 'reuelari' is read '[.]uelai(?)'. The opening word of Innocenter puerilia is not read. The rubric before the five antiphons is unread; Cantus Index entries assign them mostly to Lauds. The collect has 'precibus et meritis' on the first reading. The verse of Beatus Nicolaus opens 'Ut apud' and has 'prestantissi-', a word the indexed verse (006222a, Ut apud Christum) lacks; the indexed verse is quoted as the research reader recorded it, and neither it nor the leaf's wording was searched. Cantus Index 004408, 001534, 003348, 006222, 004051, 001652, 002562, 004052; placed only: 003329, 004711."
+    },
+    {
+     "locus": "Back endleaf guard, outer side, with Front endleaf guard, outer side (face II), lines 1-8",
+     "text_language": "Latin",
+     "title": "Office of St Nicholas: antiphon O Christi pietas and a Vespers with the responsory Dum Myrensium",
+     "persons": "Nicholas of Myra",
+     "description": "The antiphon O Christi pietas, two lines of abbreviated directions ending with the weekday psalms, the responsory Dum Myrensium quidam antistes with a verse, a versicle cue and the direction for an antiphon at the Magnificat.",
+     "remarks": "The join of the two strips on this face is a probable reconstruction: the front guard (line ends) is read, 'puls.. ob inuidiam .. de se' by both crop readers, and the back guard (line beginnings) is unread at those lines; on the first reading O Christi pietas opens on the back guard and continues on the front guard. That this face follows face I is inferred from the order of the services, since no word runs from one face to the other. After 'ob inuidiam' the leaf has a possible 'et' (the sign for et in the first reading, e with a z-shaped sign for both crop readers) where the Cantus transcription has 'esset'; 'de se' at the line end with 'de s[' opening the next line, where no crop reader read the second strip, fits the division se/de of 'de sede sua'; the ending of 'puls..' is not settled. The verse Tamdiu quippe is placed with the source open: the capital after the red v is T for the first reading and C or G for both crop readers. In O Christi pietas the first reading has 'cui'' where the research reader has 'cunc(?)'. The directions on lines 3-4 are not resolved ('de v'' first reading, 'de l'(?)' research reader). Cantus Index 004008, 006550, 006550a. Of 43 indexed entries for Dum Myrensium four assign it to a Vespers; the count names no use."
+    },
+    {
+     "locus": "Back endleaf guard, outer side, with Front endleaf guard, outer side (face II), lines 9-21",
+     "text_language": "Latin",
+     "title": "Unidentified collects and directions after the Office of St Nicholas",
+     "persons": "",
+     "description": "A versicle cue, a collect with a large red initial that names an apostle, directions underlined in red, a second collect under a red rubric, a line with a possible cue for the octave of St Andrew and an antiphon cue, and a last line with a possible concepc- before a red rubric.",
+     "remarks": "None of these texts is identified and no feast is assigned to these lines. The versicle cue is 'Dilex'' (Dilexit or Dilexisti). The first collect has a round red initial (D, O or Q), 'eus q(?) no[' on the first reading, ']e ap(osto)li', an unresolved word, 'sollemp-' and 'recolis'; the octave collect of St Andrew, Protegat nos domine, was compared and is not read on the leaf, and the collect names an apostle without establishing Andrew. The second collect is headed in red 'col' ad i' vp'(?)' and has 'uirginis m'ris tue' (matris or martiris, open), 'presta quesumus ut de', a word read 'c(on)'mora(oe)' (commemoratione?) by the first reading and as ending '-ap' by both crop readers, 'gaudemus ut per eius(?)', 'uitam' and 'celestibus gaudiis ple'; it was not found in the searches made. Line 20, a possible cue for the octave of St Andrew: first reading 'in(?) oct' ad(e)(?) a'. Cu' p'ue(?)', coordinator 'oct' andree' and 'a' Cum perue', crop readers do not divide the letters so; Cantus Index 002024 (Cum pervenisset) is a candidate for the cue. Line 21: a possible 'concepc-' (first reading, one crop reader and the coordinator), 'ap(osto)lo(rum)' for the other crop reader; both readings are kept. The last red rubric is 'an' ad m[..]' for both crop readers and the coordinator and 'col' ad mat'' for the first reading. The lower half of the back guard's outer side is abraded and unread."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index (https://cantusindex.org), IDs 004408, 001534, 003348, 006222, 004051, 001652, 002562, 004052, 004008, 006550, 006550a; 006222a, the verse of Beatus Nicolaus as the research reader recorded it (not searched), which lacks a word the leaf's verse has; 003329 and 004711 for two antiphons placed with the source open; 003532 and 002024 as candidates considered.",
+    "Collect Deus qui beatum Nicolaum pontificem tuum, as seen in search snippets of the York Breviary (Surtees Society, 1883) and the York Missal (1874), not on page images.",
+    "Collect Protegat nos domine saepius beati Andreae apostoli, as seen in search snippets of H. A. Wilson (ed.), The Gelasian Sacramentary, and of the sacramentary of Marmoutier (ed. Décréaux); compared, not established on the leaf."
+   ]
+  }
+ },
+ {
+  "id": "F-qzk7",
+  "record": "https://fragmentarium.ms/overview/F-qzk7",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-qzk7/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-qzk7/fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "118 x 84 mm (leaf)",
+  "order": 537,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.19",
+  "catalogue_title": "Breviary",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Office lessons of breviary type, Advent, \"Sabb(at)o\"(?) and \"Dominica ij\" (the second Sunday of Advent by its texts), Matins, read on both faces of the leaf: Isaiah 6:3-9 and 10:1-5; sermon Superiore dominica capitulum evangelicum under the rubric Sermo beati Maximi episcopi (attributed in print to Maximus of Turin; opening, lessons iiij-vi); Luke 21:25-26 with the incipit of Gregory, Homiliae in Evangelia I, 1",
+  "note": "One leaf of Matins lessons with red rubrics and no chant: the end of a lesson from Isaiah 6:3-4, three lessons from Isaiah 6:5-9 under a red word read \"Sabb(at)o\"(?), then under \"Dominica ij\" Isaiah 10:1-5 as lessons i-iii, the opening of the sermon Superiore dominica under the rubric \"Sermo beati maximi episcopi\" as lessons iiij-vi (the leaf attributes the sermon to Bishop Maximus; \"of Turin\" is the attribution of the printed tradition), the Gospel Luke 21:25-26 under \"Secundum lucam\" and the first words of Gregory's homily I, 1 under \"[o]melia Gregorij\". The rubric gives only \"Dominica ij\"; the second Sunday of Advent follows from the texts set under it: the sermon and the Gospel with its homily stand on that Sunday in the Sarum breviary, the one book compared, which reads Isaiah 5 there and has Isaiah 10 elsewhere. An image-only first reading and a research reader's reread of all 52 lines were compared with the OCR text of the Sarum print and with searched Patrologia Latina text, not page images; two fresh readers given 12 neutral crops (11 tests, one control) both gave \"Dnica ij\", \"lc(ti)o iiij S(er)mo ... Maximi ep(iscop)i\", \"Gregorij\", \"Sc(un)d(u)m lucam\", \"p(er)strinx-\" and the variants iniusticias, aduersus, scriptura, pistrino uno, altera. \"Sabb(at)o\" and \"tetigi\" have one crop reader each and are queried, and the preceding Saturday and its week are inferences; fugietis against confugietis is open (a raised sign between \"cui\" and \"fugietis\"); the first sign of the closing red direction is unread. Lessons i-vi are numbered, followed by the Gospel and homily, consistent with a nine-lesson Sunday; date, origin and use are not claimed, no Low Countries breviary was compared, and the leaf is from the same book as F-f4e8 (catalogue; same hand and layout) but not consecutive with it.",
+  "verify": "https://archive.org/details/breviariumadusum01cath",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Office lessons of breviary type",
+   "subtitle": "Advent: lessons under Sabb(at)o(?) and Dominica ij (Isaiah 6 and 10; sermon Superiore dominica under the name of Bishop Maximus; Luke 21:25 with Gregory, Hom. in Evang. I, 1)",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Maximus episcopus (attributed in print to Maximus of Turin)"
+    },
+    {
+     "role": "Author",
+     "name": "Gregorius I papa"
+    }
+   ],
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r, l.1-19",
+     "text_language": "Latin",
+     "title": "Lessons from Isaiah 6",
+     "persons": "",
+     "description": "The end of a lesson (Isaiah 6:3-4) and three numbered lessons from Isaiah 6:5-9, Expl. et nolite cognoscere.",
+     "remarks": "The three lessons stand under a red word read Sabb(at)o with a query (one of two crop readers gave it; the other read the same strokes otherwise); a Saturday is what its place before Dominica ij asks for, and the first week of Advent is an inference from the Sunday that follows. Line 1 has omnis added above the line. Ecce tetigi(?) hoc labia tua where the Sarum print has tetigit: one crop reader puts tetigi first, the other tetigit."
+    },
+    {
+     "locus": "fol. [1]r, l.19 - fol. 1[v], l.8",
+     "text_language": "Latin",
+     "title": "Dominica ij, lessons i-iii",
+     "persons": "",
+     "description": "Isaiah 10:1-5, Inc. [V]e qui condunt leges iniquas, Expl. in manu eorum indignatio mea.",
+     "remarks": "The rubric gives only Dominica ij; the second Sunday of Advent follows from the set of texts (Isaiah, the sermon on the preceding Sunday's Gospel, Luke 21:25 with Gregory's first homily); the Sarum breviary, the one book compared, has the sermon and the Gospel with its homily on that Sunday and reads Isaiah 5 there. The text runs from the recto to the verso (calamita / tis de longe uenientis), so the catalogue's order of the faces is the reading order. Both crop readers give iniusticias (Sarum print injustitiam) and aduersus (Sarum aversus). Whether the leaf has fugietis or (con)fugietis is open: a raised sign stands between cui and fugietis."
+    },
+    {
+     "locus": "fol. 1[v], l.8-17",
+     "text_language": "Latin",
+     "title": "Sermo beati maximi episcopi, lessons iiij-vi",
+     "persons": "Maximus episcopus (the rubric's attribution)",
+     "description": "The opening of the sermon Superiore dominica capitulum ewangelicum disserentes, as far as vna assumetur et altera relinquetur.",
+     "remarks": "The rubric names beatus Maximus episcopus: Maximus episcopus (attributed in print to Maximus of Turin); \"of Turin\" is the attribution of the printed tradition, not of the leaf (Patrologia Latina 57, cols. 227-230, a locus seen in catalogue snippets, the volume not opened). Both crop readers give the numeral iiij first (vij as an alternative), p(er)strinx- (the first reading has p(re)t(er)iui with a query), scriptura where the Sarum print and the Patrologia text have sententia, pistrino uno, and altera where both have una. The three lessons are much shorter than those of the Sarum print."
+    },
+    {
+     "locus": "fol. 1[v], l.17-25",
+     "text_language": "Latin",
+     "title": "Gospel, Secundum lucam",
+     "persons": "",
+     "description": "Luke 21:25-26, Inc. In illo tempore dixit ihesus discipulis suis. Erunt signa in sole, as far as uniuerso orbi.",
+     "remarks": "The last words, uniuerso orbi and an underlined et reliqua(?), are set as run-overs beside the first two lines of the homily; the underlined words were read by neither crop reader. A small sign after fluctuum is unread."
+    },
+    {
+     "locus": "fol. 1[v], l.24-26",
+     "text_language": "Latin",
+     "title": "[O]melia Gregorij, incipit",
+     "persons": "Gregorius I papa",
+     "description": "Gregory the Great, Homiliae in Evangelia I, 1, Inc. Dominus ac redemptor noster [pa]ratos nos inuenire desi-, where the page ends.",
+     "remarks": "No lesson numeral stands before the homily: lessons i-vi are numbered, followed by the Gospel and homily, consistent with a nine-lesson Sunday. The page closes with a red direction, [sign] de eadem l(e)c(ti)o(n)e(?): the first sign is unread and the last word was given by one of two crop readers. The leaf carries lessons and rubrics only, with no chant, prayer or notation, so it does not show whether the book was a breviary with chants elsewhere or a lesson book. From the same manuscript as nr. 2.23 (F-f4e8), not consecutive with it."
+    }
+   ],
+   "bibliography": [
+    "Breviarium ad usum insignis ecclesiae Sarum, ed. F. Procter and C. Wordsworth, fasc. I (Cambridge 1882), cols. lxxxiii-lxxxvi, xciii-xciv, cxvii-cxviii (compared as one printed witness of the lessons; OCR text).",
+    "Sermon Superiore dominica capitulum evangelicum, printed under Maximus of Turin (Patrologia Latina text as given in Corpus Corporum; PL 57, 227-230 from a catalogue citation, the volume not opened).",
+    "Gregorius Magnus, Homiliae in Evangelia I, 1 (Patrologia Latina text as given in Corpus Corporum)."
+   ]
+  }
+ },
+ {
+  "id": "F-f4e8",
+  "record": "https://fragmentarium.ms/overview/F-f4e8",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-f4e8/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-f4e8/fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "119 x 85 mm",
+  "order": 538,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.23",
+  "catalogue_title": "Breviary",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Office lessons of breviary type, the end of a preceding day's lessons, then weekdays from \"feria iiij\" to \"Sabbato\" and the start of \"Dominica in lxx(?)\" (Septuagesima), Matins, read on both faces of the leaf: 2 Timothy 1:3-5, Titus 1:1-5, Hebrews 1:1-12 and Genesis 1:1-2, three lessons to a weekday",
+  "note": "One leaf of Matins lessons with red rubrics and no chant, three short lessons to a weekday: the end of a day with 2 Timothy 1:3-5 (Tuesday by inference only), then Titus 1:1-5 under \"fe(ria) iiij\", Hebrews 1:1-5 under a day rubric read \"fe(ria) p'ima\" (Thursday by position) with red \"ad ebreos\", Hebrews 1:6-8 under \"fe(ria) sexta\", Hebrews 1:9-12 under \"Sabbato\", and Genesis 1:1-2 as lesson i under \"Dominica in lxx(?)\", breaking off at \"abys-\". An image-only first reading and a research reader's reread of every line were compared with Clementine Vulgate text returned by Corpus Corporum searches, with quotations of Hebrews 1:4 (in Thomas Aquinas) and 1:10-12 (in Alan of Lille) returned by the same searches, and with the OCR text of the Sarum breviary (Genesis 1:1 as lesson i of Septuagesima), not page images; two fresh readers given 12 neutral crops (11 tests, one control) both gave red \"fr' iiij\", \"fr' sexta\", \"Sabbat-\" (the last letter o for one, a for the other) with \"lc(ti)o p'ma\", \"Dnica\" and \"Genesi(s)\" with \"lxx\" as each one's first choice on a rubbed numeral (\"in\" before it from one, the other's second choice), \"ad ebreos\", and the lines of 2 Timothy 1:3, Hebrews 1:5 and 1:12 and Genesis 1:1 tested; the red \"lectio .i.\" after the Genesis incipit has one crop reader. The second red word of the Hebrews day rubric is \"p'ima\" for both crop readers and is not read as \"quinta\" (the coordinator cannot choose between q(ui)nta and p(ri)ma); Thursday follows from its place between \"feria iiij\" and \"feria sexta\". The number of the middle Titus lesson is from position (one red stroke seen), \"tibi disposui\" in Titus 1:5 is queried (one crop reader for the t), and a short word beginning \"id\" between \"idem\" and \"ipse\" in Hebrews 1:12 is unresolved, a difference from the quotation in Alan of Lille (\"idem ipse\"), the comparison text for that verse. Date, origin and use are not claimed, Hebrews 1:5, 1:7 and 1:8 were not collated, no Low Countries breviary was compared, and the leaf is from the same book as F-qzk7 (catalogue; same hand and layout) but not consecutive with it.",
+  "verify": "https://archive.org/details/breviariumadusum01cath",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Office lessons of breviary type",
+   "subtitle": "Weekday lessons from 2 Timothy 1, Titus 1 and Hebrews 1 (feria iiij to Sabbato) and Dominica in lxx(?) with Genesis 1",
+   "tags": [
+    "Topic: Liturgy",
+    "Topic: Bible"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r, l.1-6",
+     "text_language": "Latin",
+     "title": "Lessons from 2 Timothy, before feria iiij",
+     "persons": "",
+     "description": "The end of a lesson and lesson iij of a weekday, 2 Timothy 1:3-5, Expl. et mat[re] tua eunice.",
+     "remarks": "The day's rubric is lost with the preceding leaf; Tuesday is an inference from feria iiij after it."
+    },
+    {
+     "locus": "fol. [1]r, l.6-19",
+     "text_language": "Latin",
+     "title": "Feria iiij, lessons i-iij",
+     "persons": "",
+     "description": "Titus 1:1-5, Inc. [P]aulus seruus dei apostolus ihesu christi, Expl. sicut et ego tibi(?) disposui(?).",
+     "remarks": "A smaller hand supplies dei (1:1) and secundum (1:3) in the right margin at carets; these are the additions the catalogue mentions, and the catalogue's date for them dates the additions, not the leaf. The rubric of the middle lesson is damaged by a hole and shows one red stroke; its number ij is from its place. The order tibi disposui (Clementine disposui tibi) is queried: the sign read t(ibi) was given by one of two crop readers. The last word, disposui, is set at the end of the next line after the red day rubric."
+    },
+    {
+     "locus": "fol. [1]r, l.19 - fol. [1]v, l.23",
+     "text_language": "Latin",
+     "title": "Lessons from Hebrews on three days: a day after feria iiij (Thursday by position), feria sexta, Sabbato",
+     "persons": "",
+     "description": "Hebrews 1:1-12 in nine lessons, three to a day (1:1-5, 1:6-8, 1:9-12), Inc. [M]ultifariam multisque modis, Expl. et anni tui non deficient(?).",
+     "remarks": "The first of the three day rubrics reads fe(ria) and a second red word that both crop readers give as p'ima (prima?) and the first reading as beginning with a crossed p; quinta is not read, and Thursday follows from the place of the rubric between feria iiij and feria sexta. Red ad ebreos stands beside the opening. Words at the foot of the recto (Hebrews 1:3) are lost under a patch of surface loss. The text runs from the recto (tanto) to the verso (melior angelis effectus), so the catalogue's order of the faces is the reading order. A small word added above the line after angelorum (1:5) is read d(eu)s with a query. In 1:12 a short word beginning id stands between idem and ipse, partly in a hole and unresolved, a difference from the quotation in Alan of Lille (idem ipse), the comparison text for 1:10-12; 1:4 was compared as quoted by Thomas Aquinas, and 1:5, 1:7 and 1:8 were not collated. The closing words non deficient(?) stand on verso line 23 before the Genesis rubric; neither crop reader gives them."
+    },
+    {
+     "locus": "fol. [1]v, l.23-26",
+     "text_language": "Latin",
+     "title": "Dominica in lxx(?), lesson i",
+     "persons": "",
+     "description": "Genesis 1:1-2, Inc. [I]N principio creau[it deu]s celum et terram, breaking off at super faciem abys-.",
+     "remarks": "The rubric is rubbed: Dominica and Genesi(s) are read by both crop readers, lxx is the first choice of the first reader and of both crop readers, in is given by one crop reader and is the other's second choice, and two short signs between them (l. i. or l. l.) are unread. The red lectio .i. at the end of the next line was given by one of two crop readers. The leaf carries lessons and rubrics only, with no chant, prayer or notation, so it does not show whether the book was a breviary with chants elsewhere or a lesson book. From the same manuscript as nr. 2.19 (F-qzk7), not consecutive with it."
+    }
+   ],
+   "bibliography": [
+    "Biblia Sacra iuxta Vulgatam Clementinam (2 Timothy 1, Titus 1, Hebrews 1:6 and 1:9, Genesis 1:2, as given in Corpus Corporum search results); Hebrews 1:4 and 1:10-12 as quotations in Thomas Aquinas and Alan of Lille returned by the same searches.",
+    "Breviarium ad usum insignis ecclesiae Sarum, ed. F. Procter and C. Wordsworth, fasc. I (Cambridge 1882), Dominica in Septuagesima (compared as one printed witness; OCR text)."
+   ]
+  }
+ },
+ {
+  "id": "F-vag3",
+  "record": "https://fragmentarium.ms/overview/F-vag3",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-vag3/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-vag3/fol_2v_fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "85 x 167 mm (bifolium)",
+  "order": 539,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.18",
+  "catalogue_title": "Breviary",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Office book without notation: St Andrew (fol. [1]r-v: vigil collect, first Vespers, three antiphons and three responsories of Matins) and St Sebastian (fol. [2]r-v: Matins, first nocturn to the start of the third)",
+  "note": "A trimmed bifolium of an Office book without notation: fol. [1] has a collect that names Andrew beside a rubric tentatively read 'In vigilia and(ree)?', first Vespers under the rubric 'ad primas vesperas' and three antiphons and three responsories of his Matins; fol. [2] has Matins of St Sebastian with the rubrics 'In .ij. n.' and 'In .iij. n.'. A research reader matched 22 chants to Cantus Index texts on lines the first image-only reading has, two of the 22 on a partial basis (Cantus 007922 has a matching body and an opening, 'Zoe uxor', supplied from memory; In isto loco, 006908, matches from 'splendor' on only, and taking it as the responsory and not the antiphon depends on a queried repeat cue and an unresolved red sign), and the two collects to printed texts seen in search snippets; the coordinator read the verse 'Que(m) p(ro)uide(n)s d(iuin)a gr(ati)a ab om(n)ib(us) amabat(ur)' on canvas 1, box 1180,668,2040,745; two fresh readers given 11 neutral crops and a control gave 'Que(m) p(ro)uide(n)..' in that verse with the ending of the second word open (the full 'p(ro)uide(n)s' is the coordinator's), 'd(iuin)a gr(ati)a ab om(n)ib(us) amabat(ur)', 'cruciaret(ur)', 'in consilio p(ro)uidus ... conspicuus', 'E..t enim in', the rubric 'In iij n. a' and 'splendor et lux perpetua et', and gave no personal name on fol. [2], where Sebastian is named in the first reading. The verse differs from Cantus 007633a ('Quem perfuderat deus gratia'); against the Cantus Index transcriptions the proposed readings are 'cruciaretur' (both crop readers) for 'crucifigeretur' and 'in bonitate' (the first reading and one crop reader) for 'in caritate'. Five chants (Cantus 004843, 004840, 004842, 005517, 003897) and the opening of In isto loco are placed with the source open or are candidates and are not counted; 'Zoe uxor' is supplied from memory, not from a source. No page image of a comparison book was read; date, use, origin and the cursus of the book are not claimed, the order of the two conjoint leaves is open, and Cambrai 38 is a textual comparison only (its order differs). Membership of nr. 2.18 in the catalogued group 2.19-2.23 (to which F-qzk7 and F-f4e8 belong) is untested.",
+  "verify": "https://cantusindex.org/id/600789",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Office book without notation: Offices of St Andrew and St Sebastian",
+   "subtitle": "Vigil collect, first Vespers and Matins chants of Andrew; Matins chants of Sebastian; chant texts with psalm cues, a capitulum and collects",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r",
+     "text_language": "Latin",
+     "title": "St Andrew: vigil collect and first Vespers",
+     "persons": "Andreas apostolus",
+     "description": "Collect Quesumus omnipotens deus ut beatus andreas apostolus, then first Vespers with five antiphons (Vidit dominus petrum to Andreas christi famulus), the capitulum Stabat iohannes, the Magnificat antiphon Ambulans ihesus iuxta mare galilee and the opening of the collect Tuere nos misericors deus.",
+     "remarks": "The collect names Andrew. The red rubric beside it is tentatively read In vigilia and(ree), with a query; rubric ad primas vesperas. Antiphons Cantus 005413, 005357, 004607, 005279, 001396, 001366. Hymn (Exultet celum), responsory (Homo dei) and versicle (Dilexit andream dominus) are cues. The capitulum is John 1:35-37 (from memory, not from a source; not collated). The second collect is cut after its opening words. The collects were compared with printed texts through search snippets only."
+    },
+    {
+     "locus": "fol. [1]v",
+     "text_language": "Latin",
+     "title": "St Andrew: Matins, three antiphons and three responsories",
+     "persons": "Andreas apostolus",
+     "description": "End of an antiphon (...ceptior quantum pro eius nomine fuero permanens in tormentis confessor), the antiphons Ego crucis christi servus sum and Cumque carnifices with psalm cues, and the responsories Dum perambularet, Mox ut vocem and Homo dei ducebatur with their verses.",
+     "remarks": "Cantus 200270 (end only), 201502, 201063, 006554, 007182, 006868. No rubric names the service; Matins is inferred, and the nocturn is not established, from three antiphons with the psalm cues Celi enarrant, Benedicam and Eructavit followed by three responsories. The proposed reading is cruciaretur (both crop readers) where the Cantus Index text of Cumque carnifices has crucifigeretur. The six chants stand together in 10 of the 122 Cantus Index inventories that contain at least one of them; a count, not a use. Fol. [1] and fol. [2] are conjoint and not consecutive: the text breaks off in the verse of the third responsory."
+    },
+    {
+     "locus": "fol. [2]r",
+     "text_language": "Latin",
+     "title": "St Sebastian: Matins, first nocturn and start of the second",
+     "persons": "Sebastianus martyr",
+     "description": "End of an antiphon (amabatur), the antiphons Sebastianus vir christianissimus and Erat enim in sermone verax, the responsories Sebastianus dei cultor, Sebastianus vir christianissimus and Erat enim in sermone verax, then under the rubric In .ij. n(octurno) the antiphon Sebastianus dei cultor.",
+     "remarks": "Cantus 004844, 002653, 007631, 007633, 600789, 004839. The first antiphon survives as its last word only (candidate 004843). The verse of Sebastianus vir christianissimus reads Que(m) p(ro)uide(n)s d(iuin)a gr(ati)a ab om(n)ib(us) amabat(ur) for the coordinator, and both crop readers give Que(m) p(ro)uide(n).. with the ending of the second word open; the nearest Cantus verse is 007633a, Quem perfuderat deus gratia ab omnibus amabatur. Sebastian is named in the first reading; the crop readers recovered no personal name on this leaf. In Erat enim the proposed reading is in bonitate (first reading and one of two crop readers) where two indexed texts have in caritate; its verse is read as In com(m)isso(?) quoque [..] in [..]entu strennuus. The cut last line, ad [..]ostratum salu.., is placed with the source open as the antiphon 004840. Erat enim as a responsory has 7 chant records in the Cantus Index network."
+    },
+    {
+     "locus": "fol. [2]v",
+     "text_language": "Latin",
+     "title": "St Sebastian: Matins, second nocturn and start of the third",
+     "persons": "Sebastianus martyr",
+     "description": "End of an antiphon (...enta mulierum), three responsories (Christo cotidie sedulum, one ending benedictus sermo oris tui per christum ihesum dominum nostrum, and Beatus es tu et bene tibi erit), then the rubric In .iij. n(octurno), antiphons largely lost, and the end of a responsory with the words splendor et lux perpetua et sine fine leticia.",
+     "remarks": "Cantus 006279, 007922 and 006203; 006908 (In isto loco) from splendor on, its opening not read; it ends Quam(?) christi martir(?) sebastianus meruit(?), and taking it as the responsory and not the antiphon depends on that queried repeat cue and an unresolved red sign. The opening Zoe uxor Nicostrati of 007922 is supplied from memory, not from a source; no reader without a source gives the names. Placed with the source open and not counted: 004842 (antiphon end ...enta mulierum), 005517 (antiphon after the rubric), 003897 (antiphon ending before the psalm cue read Te decet(?), candidate only). Lines are lost in a skinned patch; that they held a second antiphon is an inference from the space. The catalogue's leaf numbering puts Andrew before Sebastian; the bifolium itself does not show which leaf came first."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index, https://cantusindex.org (numbers as cited)",
+    "Cantus Database, inventory of Cambrai, Mediatheque municipale, 38 (olim 40), ff. 192r-194v, 226v-229v, https://cantusdatabase.org/source/123601",
+    "H. A. Wilson, The Gelasian Sacramentary (Oxford 1894), vigil of St Andrew (collect Tuere nos; page not obtained)",
+    "H. A. Wilson, The Missal of Robert of Jumieges (London 1896), vigil of St Andrew (collect Quaesumus omnipotens deus ut beatus Andreas; page not obtained)",
+    "F. H. Dickinson (ed.), Missale ad usum Sarum (Burntisland 1861-83), vigil of St Andrew (collect Quaesumus omnipotens deus ut beatus Andreas; search snippet, column not obtained)",
+    "The Gilbertine Rite (Henry Bradshaw Society, 1921), the same collect (search snippet, page not obtained)"
+   ]
+  }
+ },
+ {
+  "id": "F-wk1p",
+  "record": "https://fragmentarium.ms/overview/F-wk1p",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-wk1p/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-wk1p/fol_1_r.jp2/full/240,/0/default.jpg",
+  "dimensions": "410 x 300 mm",
+  "order": 540,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 15.9",
+  "catalogue_title": "Missal",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Noted Office book of breviary type, Maundy Thursday (Feria V in Cena Domini), Matins: first and second nocturn items read in recto column a and verso column b (R. In monte Oliveti with V. Verumptamen, Lam 1:3-4, R. Tristis est opening, A. Cogitaverunt impii, A. Exurge domine, 1 Cor 11:20-22)",
+  "note": "One leaf catalogued as a missal carries Matins of Maundy Thursday: in the two clear columns (recto col. a, verso col. b) the end of the responsory In monte Oliveti with the verse Verumptamen, a lesson from Lamentations 1:3-4, the opening of Tristis est anima mea, the antiphons Cogitaverunt impii and Exurge domine with psalm cues, and a lesson from 1 Corinthians 11:20-22; no feast rubric survives and the day follows from these items (Cogitaverunt: 118 of 120 indexed Cantus Index entries assigned to Feria V in Cena Domini). The image-only first reading and a research reader's reread agree in the clear columns and were compared with Cantus Index transcriptions and with searched text of the Clementine Vulgate (Lam 1:3-4) and of the Missale mixtum epistle (1 Cor 11), not page images; the coordinator notes that the identification rests on those two columns; two fresh readers given 12 neutral crops (11 tests, one control) both gave 'onuenientib(us) uobis / i(n) unum' with no 'ergo', 'impii et locuti sunt ne', '..umpta ... non' (the -mpt- inside the first word of the verse, which neither names whole) and 'capi-'. In the Corinthians lesson the first reading has 'alius autem ebrius est' where that comparison text has 'alius quidem ebrius est', a possible difference on the first reading alone, since the middle of the lesson had only an overview at the reread. In the torn columns the verse of Tristis est is undetermined, Ecce vidimus eum with the verse Vere rests on the first reading's partial words, and the antiphon before the cue 'Deus uid./iud.' is probably Liberavit dominus pauperem (first reading 'Libera me do'; 'a potente' from one crop reader, 'apparuit' from the other). The next responsory, which begins at the foot of the clear verso column b, is unidentified. The red 'Deleth' and 'iiii' are red-channel readings by the research session, not confirmed by the crop readers, and 'iiii' supplies no independent numbering. The contents are those of a noted Office book of breviary type, not a missal; date, use and origin are not claimed, Lam 1:5-6 was compared only with wording from memory, no comparison breviary was read, and the Rijksarchief's own inventory was not consulted (MMFC mmfc-54393 has a physical description only).",
+  "verify": "https://cantusindex.org/id/001844",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Noted Office book of breviary type",
+   "subtitle": "Matins of Maundy Thursday (Feria V in Cena Domini), first and second nocturns",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r",
+     "text_language": "Latin",
+     "title": "Matins of Maundy Thursday, first nocturn",
+     "persons": "",
+     "description": "End of the responsory In monte Oliveti with the verse Verumptamen non sicut ego uolo, a lesson from Lamentations 1:3-4, the responsory Tristis est anima mea with a verse, and line beginnings of a lesson from Lamentations 1:5-6.",
+     "remarks": "The record's title is Missal; the items read are Office pieces (responsories with verses, antiphons with psalm cues, lessons from Lamentations), and the passage from 1 Corinthians on the verso, which is also read as a Mass epistle, stands there between antiphons with psalm cues and a notated piece. Column a is clear; column b is abraded and torn, and the lesson there is placed from line beginnings. The verse of Tristis est is undetermined: the first reading has '[.]c et orat' or 'orau', two crop readers 'et', 'et' and a group of e or c, i, u; candidates are Vigilate et orate and Ecce appropinquabit hora. In the verse line both crop readers give '..umpta', the spelling with -mpt-, and neither names the whole word Verumptamen. A faded red word before 'uie syon' is read as Deleth on a red-channel image by the research session, not confirmed by the crop readers. One line of each lesson lies in a fold. Cantus Index 006916, 006916a, 007780."
+    },
+    {
+     "locus": "fol. [1]v",
+     "text_language": "Latin",
+     "title": "Matins of Maundy Thursday, end of the first nocturn and second nocturn",
+     "persons": "",
+     "description": "Parts of the responsory Ecce vidimus eum with the verse Vere, an antiphon followed by a psalm cue, the antiphons Cogitauerunt impii and Exurge domine et iudica causam meam with the cues Quam bonus and Ut quid deus, a lesson from 1 Corinthians 11:20-22, and the opening of a responsory.",
+     "remarks": "Column a is abraded and torn and begins with two unread lines, possibly continuing the preceding lesson; column b is clear. The catalogue's recto and verso are the reading order; the passage from recto column b to verso column a is inferred from the sequence of items. The first antiphon is probably Liberavit dominus pauperem (Cantus Index 003624): its opening is read 'Libera me do' by the first reading and 'Libera[uit] do' by the research reader, 'a potente et' by the first reading with a query and by one of two crop readers (the other 'apparuit'), and the cue after it is read 'Deus uid.' or 'Deus iud.'. The lesson opens 'Conuenientibus uobis in unum' without 'ergo' (both crop readers), against the Missale mixtum text compared; the first reading has 'alius autem ebrius est' where that text has 'alius quidem ebrius est', a possible difference on the first reading alone. The next responsory, which begins on the last line of the clear column b, is not identified: a tall initial, then '[..] d(omi)n(u)s(?) me' or 'ne'. A later cursive hand adds two short lines before the lesson, read tentatively 'Ab insurgentibus(?) in me libera m[e] / Quia occupauerunt animam me[am]'. Faded red marks beside the lesson are read '[...] iiii' on a red-channel image by the research session, not confirmed, and supply no independent numbering. Cantus Index 006618, 006618a, 001844, 002823. The eight chant IDs named here stand together in 63 of the 155 Cantus Index inventories that contain at least one of them; the use is not narrowed."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index (https://cantusindex.org), IDs 006916, 006916a, 007780, 006618, 006618a, 003624 (probable), 001844, 002823; 007780a and 007780b as candidates for the undetermined verse.",
+    "Lamentations 1:3-4 (Clementine Vulgate) and 1 Corinthians 11:20-22 (epistle text of the Missale mixtum), as text returned by Corpus Corporum searches (https://mlat.uzh.ch)."
+   ]
+  }
+ },
+ {
+  "id": "F-xwje",
+  "record": "https://fragmentarium.ms/overview/F-xwje",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-xwje/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-xwje/137E4_losse_fragmenten0307.jpg/full/240,/0/default.jpg",
+  "dimensions": "",
+  "order": 541,
+  "institution": "Alkmaar, Regionaal Archief",
+  "shelfmark": "137 E 4",
+  "catalogue_title": "Breviary",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Unnotated Office book of breviary type, four leaves of two cut bifolia (leaf order a probable reconstruction): Gregory (Matins lessons from the Life labelled Paul the Deacon in Corpus Corporum, one responsory, Sanctus papa Gregorius, antiphons O Gregori dulcissime and Beatus Gregorius), Benedict and Gertrude (rubrics, a collect of Benedict and the opening of a collect for Gertrude), Gertrude of Nivelles (lessons from Vita c. 1 and Virtutes c. 2), Annunciation (First Vespers to Lauds, lessons from the sermon Adest nobis dilectissimi)",
+  "note": "The eight faces carry, written out without music, two Matins lessons for Gregory from the Life labelled Paul the Deacon in Corpus Corporum (the second headed 'lectio nona') with one identified responsory, Sanctus papa Gregorius (Cantus 007618), and one candidate, O pastor apostolice, and the antiphons O Gregori dulcissime (004031) and Beatus Gregorius (001630); a rubric naming Benedict with the collect Omnipotens sempiterne deus qui per beati Benedicti abbatis exempla; a rubric naming Gertrude with the opening of the collect Crescat in nobis domine (compared with an Agnes text of the prayer in a snippet whose apparatus names Gertrude, which supports the prayer family and the surviving opening only); lessons from the Vita sanctae Geretrudis c. 1 and De virtutibus c. 2 (Krusch, MGH SS rer. Merov. 2, pp. 454, 465); and the Annunciation from the Magnificat antiphon Ingressus angelus through the invitatory, two nocturns, lessons from the sermon Adest nobis dilectissimi (printed under Fulbert of Chartres, PL 141, 336-337, and in the appendix to Augustine, labels that do not establish authorship) and six responsories to the Lauds antiphons; of the six, Dabit illi (006390) is inferred from its last syllable, verse and repeat cue, and 006278 matches in body and verse with its first word unread. The readers are model sessions (Claude Fable 5.2), not palaeographers: a research reader reread all eight faces and compared them with Cantus Index texts, OCR text of the MGH edition and of the PL column, Corpus Corporum search results and Google Books snippets (no page image of an edition was read); the coordinator looked at the Benedict rubric and the lesson numeral; two fresh readers given 11 neutral crops and one control, without transcription or source, both gave the red 'benedicti ab', red 'lectio nona', red and black 'gertrudis', R before 'Ecce concipies' and V before 'Hic erit magnus', 'uirgo dilectissima uirtutum opera-', 'langit nunc orga' and 'Continuat'. The leaf has '[P]langit' (the crops give 'langit'; the initial P is from the first reading) and 'Continuat' where the printed sermon has 'Plaudat' and 'Concinant'; the first word of the Benedict rubric is 'tra(n)slatio(?)' (one fresh reader 'nunciatio') and its place between Gregory and Gertrude is unexplained, so no feast of his Translation is claimed; the lesson numeral on the fourth leaf is vi or vii; R. O pastor apostolice (007279), the first word of R. 006278 (printed '[.]ust[.]', an editorial rendering of 'S(an)c(t)a?' with strokes like 'Susti' in the first reading and 'Iusta' and 'Susti / Susci / Iusti' from the crop readers; no reader without the source gives 'Christi'), the fifth Lauds antiphon Orietur sicut sol (004195) and an added line at the foot are placed with the source open. The order of the leaves and of their faces is a probable reconstruction (no text crosses from one leaf to the next; the text that runs across the tear in the strip of images 3-4 repairs that strip and does not join the two bifolia); date (the catalogue's 1401-1500), use, origin, authorship of the lesson texts and novelty beyond the Fragmentarium record, its linked description and a Google Books search by shelfmark are not claimed, and no breviary of any use was compared.",
+  "verify": "https://cantusindex.org/id/006579",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "subtitle": "Gregory, Benedict (collect), Gertrude of Nivelles, Annunciation; four leaves of two cut bifolia, without notation",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "Back (image 2), right half; Front (image 1), left half",
+     "text_language": "Latin",
+     "title": "Gregory the Great, Matins lessons, one responsory with a candidate second and two antiphons; collects of Benedict and Gertrude",
+     "persons": "",
+     "description": "Two lessons from the Life of Gregory (the second headed lectio nona), the responsory Sanctus papa Gregorius with verse Innocens manibus, the antiphons O Gregori dulcissime and Beatus Gregorius ab Anglorum, a rubric naming Benedict abbot with the collect Omnipotens sempiterne deus qui per beati Benedicti abbatis exempla, and a rubric naming Gertrude with the opening of the collect Crescat in nobis domine.",
+     "remarks": "Cantus Index 007618, 004031, 001630; a further responsory, of which only 'apostolice' is read, is placed with the source open as O pastor apostolice (007279). The Life is labelled Paulus Vinfridus (Paul the Deacon) in Corpus Corporum, where it was compared as search results; that is the database's label and no author is entered for the item. The rubric before the Benedict collect is written 'tn̄slat̄o bn̄dc̄i ab'': 'benedicti ab' is read by two readers without a source, the first word is tra(n)slatio(?) (one such reader 'nunciatio'), and its place between Gregory and Gertrude is unexplained, so no feast of his Translation is claimed. The Gertrude collect breaks off at 'et beate gertrudis'; it was compared with an Agnes text of the prayer in a snippet whose apparatus names Gertrude, which supports the prayer family and the surviving opening only; 'iocunditatis effectus' in it is rubbed and queried. In the lesson under lectio nona the words between 'habe/ret' and 'aperuit' are unresolved. Which half is recto and which verso is inferred from the text, not from the image labels: each image shows a recto on one side of the fold and a verso on the other."
+    },
+    {
+     "locus": "Back (image 4), right half; Front (image 3), left half",
+     "text_language": "Latin",
+     "title": "Lessons for Gertrude of Nivelles",
+     "persons": "",
+     "description": "Prose lessons taken from the Vita sanctae Geretrudis c. 1 (the child refuses a suitor before the king) and from De virtutibus sanctae Geretrudis c. 2 (Modesta sees Gertrude standing by the altar).",
+     "remarks": "Compared with the OCR text of Krusch, MGH SS rer. Merov. 2, pp. 454 and 465. The leaf has illa puella for ipsa puella, Illa autem for at illa, parentes(?) for proceres, intraret for intrasset, hodie ac in eadem hora for hodie in hac eadem ora (first reading and research reread, not crop-tested); Interrogatur(?) stands where the edition has interrogata, and the two words after it are unresolved. No lesson rubric survives. The strip is torn in two along a line of writing and the pieces join: text runs across the tear on three of the four blocks, which repairs this strip and does not join this bifolium to the other. A torn line beginning fudit(?) has no counterpart in the edition. That this leaf followed the leaf with the Gertrude rubric is a probable reconstruction."
+    },
+    {
+     "locus": "Front (image 3), right half; Back (image 4), left half; Front (image 1), right half; Back (image 2), left half",
+     "text_language": "Latin",
+     "title": "Annunciation: end of First Vespers, Matins, Lauds",
+     "persons": "",
+     "description": "Magnificat antiphon Ingressus angelus, collect Deus qui de beate Marie semper virginis utero, invitatory Ave Maria, antiphons of two nocturns with psalm cues, lessons from the sermon Adest nobis dilectissimi (lectio iii Gratulare beata virgo, the end of another lesson, and Plangit nunc organis Maria under a rubric numbered vi or vii), responsories with verses, Te deum, and the Lauds antiphons from Missus est Gabriel.",
+     "remarks": "Cantus Index 003339, 001042, 001414, 001709, 005006, 007130, 003863, 004563, 006579, 007505, 006390 (inferred from its last syllable and verse), 006469, 006278 (body and verse; first word unread), 003794, 001539, 001565, 001574. The feast is not named in a surviving rubric; First Vespers is inferred from the Magnificat cue. The sermon is printed as Fulbert of Chartres, Sermo 9 (PL 141, 336-337) and in the appendix to Augustine; these are labels of the printed collections and do not establish authorship. The leaf has [P]langit for Plaudat and Continuat for Concinant (two readers without a source give langit and Continuat; the initial P is from the first reading), and fingunt fabule for fingunt Sabelliani (first reading and research reread). The first word of responsory 006278 (Christi virgo dilectissima in the Cantus Index) is printed [.]ust[.], an editorial rendering of S(an)c(t)a? with strokes like Susti (first reading), Iusta and Susti / Susci / Iusti (crop readers); no reader without the source gives Christi. The fifth Lauds antiphon, Orietur sicut sol (004195), and a small added line at the foot are placed with the source open. The lesson numeral is vi for the first reader and one crop reader, vii for another. Three responsories stand together before Te deum with no lesson between them. The order of the four leaves (the bifolium of images 3-4 inside that of images 1-2) is a probable reconstruction: no text runs from one leaf to the next."
+    }
+   ],
+   "bibliography": [
+    "B. Krusch (ed.), Vita sanctae Geretrudis; De virtutibus sanctae Geretrudis, MGH Scriptores rerum Merovingicarum 2 (Hannover 1888), pp. 454, 465 (compared as OCR text).",
+    "Sermo de annuntiatione dominica (Adest nobis dilectissimi), printed as Fulbertus Carnotensis, Sermo 9, PL 141, cols. 336-337 (compared as OCR text).",
+    "Vita S. Gregorii Magni, labelled Paulus Vinfridus in Corpus Corporum (compared as full-text search results, no page taken).",
+    "Cantus Index (https://cantusindex.org), IDs as listed."
+   ]
+  }
+ },
+ {
+  "id": "F-s6qe",
+  "record": "https://fragmentarium.ms/overview/F-s6qe",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-s6qe/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-s6qe/ab_averbode_20241014a_0030_HS_431_24.jp2/full/240,/0/default.jpg",
+  "dimensions": "211 x 321 mm",
+  "order": 542,
+  "institution": "Scherpenheuvel-Zichem, Abdij der Norbertijnen van Averbode, Archief",
+  "shelfmark": "Sectie IV, hs. 431, 24",
+  "catalogue_title": "Homiliary",
+  "catalogue_date": "1101 – 1200 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Homily on Matthew 16:13-19 (anonymous; the text of Paris, BnF, lat. 8919, ff. 235v-236v), its last part in four cut columns of one leaf, followed by the rubric of a sermon for the Dedication of a church",
+  "note": "All four columns of the leaf carry the last part of an anonymous homily on Matthew 16:13-19, from the comment on Bar Iona to the close, in the wording of Paris, BnF, lat. 8919, f. 236r col. b to f. 236v col. b, where the homily is headed for the Chair of St Peter; the opening and any heading are not on the leaf, and its feast in this book is not fixed. A research reader (a model session) compared the image-only first reading and a second reading with page images of the Paris manuscript; the coordinator looked at the last word on the image and could not separate a from u; two fresh readers given 11 neutral crops and a control gave, among others, 'auro uel ex argento · uel aliqua', 'non solum p/tro commissa est', 'Quorum remiseritis pecc', 'cretio est seruanda modo', 'prout ui[d]ebant', 'solu.. · lig..m esse soluendum', 'in ligatione perdu/rare' with a last word both spelled 'permittunt', and the red rubric. Against Paris the leaf has uel ex argento uel (Paris uel argento aut), petro (beato petro), est seruanda (seruanda est), prout uidebant (ut prouidebant), a word in solu- before lig[..]m where Paris has dignum (solutum for the first reading and one crop reader, the other's ending unclear, and the middle of lig[..]m open), and a sentence beginning Quorum remiseritis pecc[..] that Paris lacks; the last word is unsettled between permittant and permittunt (Paris permittant); the capital word after that sentence is A + m with a mark for both fresh readers (Paris Omnis) and is left open. The rubric In dedicatione ecclesie sermo beati Augustini episcopi, which MMFC mmfc-14327 already records with Augustine as attributed author, heads a following sermon of which no text survives and supplies no attribution for the preceding homily. The author of the homily is not named: Ps.-Haimo is a catalogue label (Falmagne 2009, snippets), and Barré's no. II, 18 (snippets only) has a different incipit and a later explicit, so the text here may be a shorter form of it; Graz UB 291 and Luxembourg Ms 264 were not collated, no edition was found in the searches run, and the date, use and origin of the book and novelty beyond the Fragmentarium and MMFC records are not claimed.",
+  "verify": "https://gallica.bnf.fr/ark:/12148/btv1b100345483/f483.item",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Homiliary: homily on Matthew 16:13-19 (anonymous; the text of Paris, BnF, lat. 8919, ff. 235v-236v), last part; rubric of a sermon for the Dedication of a church",
+   "tags": [
+    "Topic: sermons",
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]v (image label; first in the order of the text), cols. a-b; fol. [1]r (image label), col. a, and col. b, lines 1-17",
+     "text_language": "Latin",
+     "title": "Homily on Matthew 16:13-19 (last part)",
+     "persons": "anonymous",
+     "description": "The last part of the homily, from the comment on Bar Iona through Tu es Petrus and the keys to the closing comparison of priests with the priests who judged lepers.",
+     "remarks": "Inc. [.]ntentione [..]eba[.]ur memo[.] [..]us precepti quod ab eo accepera[.] (Paris: simplici intentione sequebatur memor illius precepti quod ab eo acceperat); Expl. in ligatione perdurare permitt[a/u]nt (Paris: permittant). Compared on all four columns with page images of Paris, BnF, lat. 8919, f. 236r col. b to f. 236v col. b, where the homily begins on f. 235v (Iste philippus) under the rubric In natale sancti Petri ad cathedram. Same closing words in Graz, UB, 291, ff. 145v-148 (catalogue snippet). Falmagne 2009 gives the text in Luxembourg, BnL, Ms 264 the label Ps.-Haimo Altissiodorensis (snippet); Barré 1962, p. 188, no. II, 18 (snippets only) lists Paris 8919 under a homily with a differently worded incipit and a later explicit, so the text here may be a shorter form of it. No heading of the homily survives on the leaf and its feast in this book is not fixed. By the order of the text the image labelled fol. [1]v is the recto. The foot of each column is cut away; the number of lines lost is not established. Differences from Paris 8919: uel ex argento uel (uel argento aut), petro (beato petro), est seruanda (seruanda est), prout uidebant (ut prouidebant), a word in solu- (solutum for the first reading and one crop reader) before lig[..]m esse soluendum (dignum esse soluendum), and a sentence beginning Quorum remiseritis pecc[..] that Paris lacks. No edition found in the searches run."
+    },
+    {
+     "locus": "fol. [1]r (image label; the verso by the order of the text), col. b, lines 18-20",
+     "text_language": "Latin",
+     "title": "Rubric: In dedicatione ecclesie sermo beati Augustini episcopi",
+     "persons": "Augustinus (the rubric's attribution)",
+     "description": "Rubric and the top of the decorated initial of a sermon for the Dedication of a church, of which no text survives.",
+     "remarks": "Written IN DEDICATIONE ECCL(ESI)E / SERMO B(EATI) AVGVSTINI / EPI(SCOPI). The rubric heads the lost following item and supplies no attribution for the homily above it; the initial is cut and the sermon is not identified."
+    }
+   ],
+   "bibliography": [
+    "Paris, BnF, lat. 8919, ff. 235v-236v (Gallica ark:/12148/btv1b100345483)",
+    "H. Barré, Les homéliaires carolingiens de l'école d'Auxerre, Vatican City 1962, pp. 101, 188",
+    "T. Falmagne, Die Echternacher Handschriften bis zum Jahr 1628 in den Beständen der Bibliothèque nationale de Luxembourg, Wiesbaden 2009, p. 348 (Ms 264, f. 376rb-va)",
+    "A. Kern, Die Handschriften der Universitätsbibliothek Graz, vol. 1, p. 162 (Cod. 291, ff. 145v-148)"
+   ]
+  }
  }
 ]
