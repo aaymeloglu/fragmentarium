@@ -205,10 +205,10 @@ named under Screening and in the reports.
 ## Yield
 
 Counted in catalogue records: of the seventeen, nine were readable with no identification of the
-principal text found, and all nine have identified content, each scoped as in the table. For
-F-quah the identification is of the text on the pictured guards, and its shelfmark question is
-open. F-qzk7 and F-f4e8 are two nonconsecutive leaves of one catalogued manuscript of Office
+principal text found, and all nine have identified content, each scoped as in the table. Eight
+are recorded as identified. F-quah is recorded as partial: the text on the pictured guards is
+identified, and the volume they belong to is unresolved. F-qzk7 and F-f4e8 are two nonconsecutive leaves of one catalogued manuscript of Office
 lessons. F-feyl is possibly of the same book as F-xl4t, of batch 2; MMFC names nr. 2.7 and
 Fragmentarium nr. 2.5 as the sibling of F-xl4t, which is not resolved. One record was already described, one is print, and six have too little text. With the
-pilot and batch 2 the pool is exhausted: 47 records screened, twenty-six read, twenty-four
-identified and two partial.
+pilot and batch 2 the pool is exhausted: 47 records screened, twenty-six read, twenty-three
+identified and three partial.
