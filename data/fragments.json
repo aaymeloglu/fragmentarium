@@ -19070,13 +19070,44 @@
   "shelfmark": "Verzameling Losse Aanwinsten, nr. 15.4",
   "catalogue_title": "Missal",
   "catalogue_date": "1201 – 1300 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Not identified",
-  "note": "First reading preserved; source research not yet recorded.",
-  "verify": "https://fragmentarium.ms/overview/F-11iy",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Noted breviary, sanctorale: Invention of St Stephen (3 August) and St Lawrence (10 August), Matins, with lessons from the Revelatio S. Stephani (text A, cc. 3-5 and 9-10) and the Passio S. Laurentii",
+  "note": "Catalogued as a missal, this trimmed bifolium has Matins of two August feasts with full lessons between noted chants, the layout of a noted breviary: fol. [2], which came first in the book, the Invention of St Stephen (3 August) with lessons agreeing with the Revelatio S. Stephani, text A, cc. 3-5 and 9-10 (ed. Vanderlinden); fol. [1], the first nocturn of St Lawrence (10 August) with lessons from his Passion as printed by Mombritius. A research reader matched the chants read on the leaf to Cantus Index texts and the lessons to the OCR text of both editions; the coordinator read R. Quo progrederis with its verse on fol. [1]v knowing the claim; two fresh readers, given eight neutral crops and a control without transcription or source, read Gamaliel, Stephanus, Laurentius, the tribune and Decius, 'Sanctus autem stephanus mecum' (text A: 'Et qui mecum est') and the rubric 'In .ij. n.' after the third lesson, which shows a secular cursus. Five items in the two cut columns of fol. [2] (V. Cui sacerdos, a lesson from cc. 6-8, R. Vade Luciane with its verse, A. Vir dei Gamaliel, A. Isti etenim) are placed with the source open, not read; a supposed psalm cue after Isti etenim was withdrawn, and two lesson numerals and the word under a hole are not read. Other differences from the printed lesson texts were not checked blind, text B of the Revelatio was not collated, and no breviary with these offices was compared. Date, origin and use are not established (the chant series are common: all seven Stephen chants, three of them only placed, in 32 of 51 Cantus inventories, all ten Lawrence items in 76 of 132), and no account of the contents was found in the Fragmentarium record, the MMFC record, or web, Cantus Database and Google Books searches by shelfmark.",
+  "verify": "https://archive.org/details/revue-des-etudes-byzantines_1946_4",
   "examined": "2026-12-04",
-  "identified_on": null
+  "identified_on": "2026-12-04",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Breviary (noted)",
+   "subtitle": "Sanctorale: Invention of St Stephen and St Lawrence, Matins",
+   "liturgica": "Breviary",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [2]r-[2]v",
+     "text_language": "Latin",
+     "title": "Invention of St Stephen (3 August), Matins, first and second nocturn",
+     "persons": "Lucianus presbyter (Revelatio S. Stephani; Latin translation attributed by the edition to Avitus of Braga)",
+     "description": "R. Beatus Gamaliel (end); lesson [ii] Inc. Die parasceue hoc est sexta feria; R. Igitur dissimulata Gamaliel; A. Cum ergo sint apud deum (Ps. Conserva me); V. Gloriosus Deus; lectio iiij Inc. Et respondi ei dicens, Expl. nec fera nec auis nec canis; R. Lucianus presbiter (opening). In the two cut columns, placed with the source open and not read: V. Cui sacerdos respondit, lesson [iii], R. Vade Luciane with V. Aperi nobis, A. Vir dei Gamaliel, A. Isti etenim.",
+     "remarks": "The record's title 'Missal' is corrected: all items are Matins of the Office, with full lessons between noted chants. This leaf preceded fol. [1] in the book; leaves are lost between them. Chants read: Cantus 006211, 006877, 001997, 007107; placed with the source open: 006877a, 007815, 007815a, 005430, 003436. Lessons compared with Revelatio S. Stephani, text A, cc. 3-5 and 9-10 (ed. Vanderlinden); the leaf reads 'Sanctus autem stephanus mecum' where text A has 'Et qui mecum est'. Text B not collated. The numeral of lesson [ii] is not read. Recto col. b and verso col. a survive as one to five letters per line."
+    },
+    {
+     "locus": "fol. [1]r-[1]v",
+     "text_language": "Latin",
+     "title": "St Lawrence (10 August), Matins, first nocturn",
+     "description": "A. Noli me derelinquere (end) with verse Quid in me ergo displicuit (Ps. Quare fremuerunt); A. Non ego te desero with verse Beatus Syxtus dixit (Ps. Domine quid multiplicati); V. Gloria et honore; lectio i Inc. Tempore illo milites tenentes beatum Laurentium; R. Levita Laurentius; lectio ij; R. Quo progrederis; lesson [iii], Expl. expectabat uerba eorum; R. Noli me derelinquere; rubric In ij nocturno; A. Beatus Laurentius orabat dicens (opening).",
+     "remarks": "Three lessons, then the rubric for the second nocturn: secular cursus. Chants Cantus 003892, 003892a, 003908, 003908a, 007089, 007089a, 007502, 007502a, 007229, 007229a; the last antiphon is 001643 or 200570. Lessons from the Passio S. Laurentii, compared with the text in Mombritius (II, p. 92), from which the wording differs in places. The numeral of the third lesson is rubbed; a hole takes one word in lectio i and one in the verse Nos quasi sen[...]. Date, origin and use not established."
+    }
+   ],
+   "bibliography": [
+    "S. Vanderlinden, Revelatio Sancti Stephani (BHL 7850-6), Revue des etudes byzantines 4 (1946), pp. 178 ff., text A at pp. 192, 194.",
+    "B. Mombritius, Sanctuarium seu Vitae sanctorum (Paris 1910), II, p. 92, Sancti Laurentii levitae et martyris passio.",
+    "Cantus Index, https://cantusindex.org"
+   ]
+  }
  },
  {
   "id": "F-opd5",
@@ -19089,13 +19120,44 @@
   "shelfmark": "Verzameling Losse Aanwinsten, nr. 15.5",
   "catalogue_title": "Missal",
   "catalogue_date": "1401 – 1500 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Not identified",
-  "note": "First reading preserved; source research not yet recorded.",
-  "verify": "https://fragmentarium.ms/overview/F-opd5",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Missal, temporale: Mass of Dominica ii (second Sunday after Pentecost or after Trinity, by the count used; gospel Luke 14:17-24, Off. Domine convertere, Secr. Oblatio nos domine tuo nomini, Co. Cantabo domino, Postco. Sumptis(?) domine ... muneribus) and a following weekday (lesson Audi Iacob, Isaiah 44 and 43; gospel Luke 9:12-13)",
+  "note": "The well preserved face has Luke 14:17-24, the offertory cue Domine convertere, the secret Oblatio nos, the communion Cantabo domino and the postcommunion of the Mass headed 'Dominica ii' on the other face, then a lesson (Isaiah 44:1-2, 43:25-26, 44:2-3, 'Audi Iacob') and the gospel Luke 9:12-13 of an entry whose day is not read. A research reader compared the readings with the Vulgate, Cantus Index g01137 and g01138 and the Usuarium standard texts; the coordinator read Luke 14:17-24 on canvas 0, column a; two fresh readers given 9 neutral crops and a control confirmed the heading, the items after the gospel, the lesson close and the second gospel, and did not confirm the day heading, the letter of the epistle initial, the first word of the postcommunion (kept with a query) or the letters after its red label (withdrawn). The postcommunion ends 'crescat n[ostre] deuotionis effectus' (standard 'salutis'), and the lesson has 'de spiritu meo ... generationem tuam' (Vulgate 'spiritum meum ... stirpem tuam'). The catalogue's fol. [1]v precedes its fol. [1]r; on that faded face the introit, collect, gradual and alleluia are unread and the epistle (1 John 3) is placed with the source open. The date of the leaf (the catalogue's s. XV; the 1558-1567 inscription dates the reuse), the day of the weekday entry and the use of the missal are not claimed; the Westminster and Cambrai 1507 parallels were seen in search snippets only, and the Rijksarchief's own finding aid was not checked.",
+  "verify": "https://cantusindex.org/id/g01138",
   "examined": "2026-12-04",
-  "identified_on": null
+  "identified_on": "2026-12-04",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Missal (temporale)",
+   "subtitle": "Dominica ii (second Sunday after Pentecost or after Trinity): Mass with the gospel Luke 14:16-24, and a following weekday",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]v, then fol. [1]r, col. a - col. b",
+     "text_language": "Latin",
+     "title": "Dominica ii, Mass",
+     "persons": "",
+     "description": "Rubric Dominica ii; introit, collect, gradual and alleluia (labels and initials only, texts not read); epistle headed Johannis apostoli (1 John 3:13-18, a few words of 3:16-17 placed with the source open); gospel Luke 14:16-24, read from 14:17, seruum suum hora cene dicere inuitatis ... gustabit cenam meam; Off. Domine conuertere (cue); Secr. Oblatio nos domine tuo nomini dicanda purificet et de die in diem ad celestis uite transferat actionem; Co. Cantabo domino qui bona tribuit mihi et psallam no[mini ...]; Postco. S[um]ptis(?) domine ... muneribus quesumus ut cum f[re]qu[en]tatione mysterii crescat n[ostre] deuotionis effectus.",
+     "remarks": "The face catalogued as fol. [1]v precedes the face catalogued as fol. [1]r in the text. The numeral ii has no qualifier on the leaf; the Mass is that of the second Sunday after Pentecost in the Roman count and the second after Trinity in the Cambrai missal of 1507. Chants: Cantus Index g01137, g01138. The postcommunion has deuotionis where the standard text (Corpus orationum 5641) has salutis, and domine before muneribus; its first word is uncertain, and a few letters after the red label Postcommunio are not read; whether they belong to this prayer is not determined. Upper part of fol. [1]v col. a (end of a preceding Mass) not read."
+    },
+    {
+     "locus": "fol. [1]r, col. b",
+     "text_language": "Latin",
+     "title": "Weekday after Dominica ii (day not read): lesson and gospel",
+     "persons": "",
+     "description": "Lesson Hec dicit dominus deus. Audi Iacob serue meus et Israel quem elegi ... Effundam de spiritu meo super semen tuum et benedictionem meam super generationem tuam. Dicit dominus omnipotens (Isaiah 44:1-2, 43:25-26, 44:2-3); gospel In illo tempore. Accedentes discipuli ad Iesum dixerunt ei. Dimitte turbas (Luke 9:12-13), breaking off at Ait autem ad illos. Date uo[...].",
+     "remarks": "Two cut red rubrics before the lesson are not read, so the day is open. Vulgate Isaiah 44:3 has spiritum meum ... stirpem tuam. In Usuarium the pair Audi Iacob and Dimitte turbas stands on the Wednesday of this week in 23 of 148 missals with Wednesday items; this is a count, not a use."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index, g01137 and g01138 (https://cantusindex.org).",
+    "Usuarium: A Digital Library and Database for the Study of Latin Liturgical History in the Middle Ages and Early Modern Period (https://usuarium.elte.hu), Mass items of the second week after Pentecost/Trinity.",
+    "Westminster Missal, ed. Legg, fasc. 1 (1891), pp. 369, 371 (search snippets only)."
+   ]
+  }
  },
  {
   "id": "F-67kj",
@@ -19108,13 +19170,42 @@
   "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.7",
   "catalogue_title": "Antiphonal",
   "catalogue_date": "1401 – 1500 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Not identified",
-  "note": "First reading preserved; source research not yet recorded.",
-  "verify": "https://fragmentarium.ms/overview/F-67kj",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Antiphoner: Office of St Lambert (17 September), end of the Matins responsory Pretiosus domini sacerdos, Lauds antiphons Contigit ergo virum to Sic animam claris, antiphons Ex impraeclaris and Sacerdos dei Lamberte; antiphon Sanctus Mauritius legionem sanctam (St Maurice, 22 September)",
+  "note": "All 24 text lines are read and agree with the Cantus Index texts of nine chants of the Office of St Lambert (end of R. Pretiosus domini sacerdos with Gloria patri, the five Lauds antiphons, Ex impraeclaris, Sacerdos dei Lamberte) and of the antiphon Sanctus Mauritius legionem sanctam; one Lauds antiphon runs from recto to verso, which fixes the order of the faces. A research reader compared the readings with Cantus Index and the Cantus Database inventory of Utrecht, UB, Ms. 406 (data, not page images); the coordinator read Lauds antiphons 1 and 2 on the recto; two fresh readers given 6 neutral crops and a control confirmed 'lamberte', 'lamber[..]', 'legia nome(n)' and the incipits, and did not confirm the letters after 'nome(n)' or the word before 'nere dignum', which are left unread; no difference of wording is claimed ('ad' before 'funera patris' is not seen, in the fold). The Maurice antiphon is read by the research reader and by one of the two fresh readers as to its rubbed name; both read 'Sanctus ... legionem sanctam premo'. The three rubrics of the verso are unread, so the services of the last three antiphons are not shown; one of 62 Cantus inventories (Utrecht Ms. 406) has all nine chants and only nine have any Lambert chant, which is a count and not a use: Liège against Utrecht, the date (the catalogue's s. XV) and the origin are not claimed, and the Rijksarchief's own finding aid was not checked.",
+  "verify": "https://cantusdatabase.org/source/123641",
   "examined": "2026-12-04",
-  "identified_on": null
+  "identified_on": "2026-12-04",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Antiphonal: St Lambert (17 September), end of Matins and Lauds; antiphon of St Maurice (22 September)",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r-[1]v",
+     "text_language": "Latin",
+     "title": "Office of St Lambert, bishop and martyr (17 September), end",
+     "persons": "St Lambert of Maastricht",
+     "description": "End of the Matins responsory Pretiosus domini sacerdos (V. Exanimes artus, from quante fuerit bonitatis; Gloria patri); rubric Ad laudes antiphona; antiphons Contigit ergo virum, Quod cum perscirent, Ecce propinquantes, Unus et ex illis, Sic animam claris; antiphon Ex impraeclaris angelorum vocibus; antiphon Sacerdos dei Lamberte.",
+     "remarks": "Cantus IDs 601877, 601877a, 200895, 204204, 201474, 205064, 204640, 201679, 204331. The antiphon Unus et ex illis runs from the recto to the verso, so the recto comes first. The three rubrics of the verso are illegible, so the services of Ex impraeclaris and Sacerdos dei Lamberte are not shown on the leaf (in the Cantus inventory of Utrecht, UB, Ms. 406, ff. 173r-173v, which has all these chants, Sacerdos dei Lamberte is the Magnificat antiphon of second Vespers). Use not established."
+    },
+    {
+     "locus": "fol. [1]v",
+     "text_language": "Latin",
+     "title": "St Maurice and companions (22 September), antiphon",
+     "persons": "St Maurice",
+     "description": "Antiphon Sanctus Mauritius legionem sanctam, breaking off at iunctis.",
+     "remarks": "Cantus ID 004786. It follows the Lambert antiphons after one illegible rubric, with no chant of St Matthew between; its service is not shown. The name Mauritius is rubbed and the antiphon is placed by the words around it."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index, IDs 601877, 601877a, 200895, 204204, 201474, 205064, 204640, 201679, 204331, 004786 (https://cantusindex.org).",
+    "Cantus Database, inventory of Utrecht, Universiteitsbibliotheek, Ms. 406, ff. 173r-173v (https://cantusdatabase.org/source/123641)."
+   ]
+  }
  },
  {
   "id": "F-ufo0",
@@ -19127,13 +19218,49 @@
   "shelfmark": "Verzameling Losse Aanwinsten, nr. 15.12",
   "catalogue_title": "Sequentiarium",
   "catalogue_date": "1401 – 1500 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Not identified",
-  "note": "First reading preserved; source research not yet recorded.",
-  "verify": "https://fragmentarium.ms/overview/F-ufo0",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Sequentiary: Laudes Salvatori (Easter), end of Lauda Sion (Corpus Christi), rubric De sancto Johanne baptista with Sancti Baptistae Christi praeconis (Nativity of John the Baptist)",
+  "note": "The bifolium holds parts of three Mass sequences: the Easter sequence Laudes Salvatori across both faces of the leaf numbered [2], and on the leaf numbered [1] the close of Lauda Sion for Corpus Christi, the red rubric De sancto Johanne baptista, and a sequence placed as Sancti Baptistae Christi praeconis. A research reader compared the readings with the Analecta Hymnica texts as given in the Cantus Index records; the printed volumes and the melodies were not compared. Two fresh readers transcribed 9 crops without transcription or source and confirmed the rubric in full and Laudes Salvatori on fol. [2]v; the coordinator read the John the Baptist incipit in outline only, and the body of that sequence, on rubbed lines, is placed with the source open, not read independently. One difference is confirmed, 'quam fecit dominus' for 'quem', shared with the Cantus text g02530. Date, use and origin are not claimed: 28 of 130 Cantus-network inventories have all three sequences, which is a count, not a use; the Rijksarchief finding aid was not checked for earlier description.",
+  "verify": "https://cantusindex.org/id/ah53036",
   "examined": "2026-12-04",
-  "identified_on": null
+  "identified_on": "2026-12-04",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Sequentiary: Laudes Salvatori (Easter), Lauda Sion (Corpus Christi), Sancti Baptistae Christi praeconis (John the Baptist)",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [2]r-[2]v",
+     "text_language": "Latin",
+     "title": "Sequence for Easter: Laudes Salvatori voce modulemur supplici",
+     "persons": "",
+     "description": "Inc. (imperfect) corpor[is] eius deitas; Expl. (imperfect) Flores segetes redivivo fruc[tu].",
+     "remarks": "Analecta Hymnica 53, no. 36 (Cantus Index ah53036). Reads 'quam fecit dominus' (AH 'quem'; Cantus g02530 'quam'). One line of fol. [2]r is lost in a crease. Leaf order: if the book followed the year, this leaf preceded fol. [1], so the present numbering reverses the original order and the bifolium was not the centre of its gathering; several leaves are missing between the two."
+    },
+    {
+     "locus": "fol. [1]r, lines 1-4",
+     "text_language": "Latin",
+     "title": "Sequence for Corpus Christi: Lauda Sion salvatorem (end)",
+     "persons": "",
+     "description": "Inc. (imperfect) tu nos p[asce] nos tuere(?); Expl. fac sanctorum civium(?). Amen.",
+     "remarks": "Analecta Hymnica 50, no. 385 (Cantus Index ah50385), last two strophes. Faint lines: read by the first reader and a research reader; an independent blind check confirmed only 'hic mortales' and 'Amen'."
+    },
+    {
+     "locus": "fol. [1]r, line 4 (rubric) to fol. [1]v",
+     "text_language": "Latin",
+     "title": "Sequence for the Nativity of John the Baptist: Sancti Baptistae Christi praeconis",
+     "persons": "",
+     "description": "Rubric: De sancto Johanne baptista. Inc. S[an]cti bap[tis]te xp[ist]i p[re]conis (legible in outline only). The text runs to the foot of fol. [1]v.",
+     "remarks": "Analecta Hymnica 53, no. 163 (Cantus Index ah53163). The rubric is read in full. The body of the sequence stands on rubbed lines and was placed with the edition beside the image, not read independently; scattered words (moribus, ihu xpi, ut gaudia, corda ne, fideles, in eis) agree."
+    }
+   ],
+   "bibliography": [
+    "Analecta Hymnica 50, no. 385; 53, nos. 36 and 163 (texts as given by Cantus Index, IDs ah50385, ah53036, ah53163)"
+   ]
+  }
  },
  {
   "id": "F-fnwv",
@@ -19146,13 +19273,45 @@
   "shelfmark": "137 E 4",
   "catalogue_title": "Missal",
   "catalogue_date": "1376 – 1425 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Not identified",
-  "note": "First reading preserved; source research not yet recorded.",
-  "verify": "https://fragmentarium.ms/overview/F-fnwv",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Noted breviary: Office of St Anne (26 July), Matins, first nocturn: lessons i-iii with R. Felix Anna flos ortorum and R. Matronarum hec matrona (long strip only; two small pieces from another book unidentified)",
+  "note": "The long strip is not from a missal but from a noted Office book: it carries Matins of St Anne, first nocturn, with the end of lesson i, R. Felix Anna flos ortorum, lesson ii, R. Matronarum hec matrona with its verse, and the opening of lesson iii, the text running straight from the 'Back' to the 'Front'. A research reader compared both faces with the machine-read text of the Sarum breviary (ed. Procter and Wordsworth, III, cols. 543-545), Analecta Hymnica 5 no. 39 and the Bute breviary; the coordinator read responsory 2 on the image, and two fresh readers transcribed 9 crops and one control without transcription or source, confirming lines of lesson ii, responsory 2 and lesson iii and the word order 'privilegio sacro'. The name Anna is not confirmed as a word read on the strip, so the feast rests on the match with the printed Office; the word before 'titulo', two verbs and the last line of the Front are left open. The Office with these lessons was found in British breviaries and, for the chants, a Dominican one; no continental breviary was compared, so use, origin and date are not claimed. The two small pieces with sewn thread are scholastic prose on logic from another book and are not identified.",
+  "verify": "https://archive.org/details/breviariumadusum03cath",
   "examined": "2026-12-04",
-  "identified_on": null
+  "identified_on": "2026-12-04",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Noted breviary: Matins of St Anne (lessons and responsories)",
+   "subtitle": "With two binding pieces from an unidentified scholastic text",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "liturgica": "Breviary",
+   "content": [
+    {
+     "locus": "Back, then Front (canvases 1 and 0: one strip from a column; the Back precedes the Front without loss)",
+     "text_language": "Latin",
+     "title": "Office of St Anne (26 July), Matins, first nocturn",
+     "persons": "",
+     "description": "Lectio i (end): ... redempcionem. Gaudea[.]t igitur sa[...] ... dulcedine temperavit. Tu autem do[mine]. R. Felix Anna flos ortorum (first three systems). Lectio ii: ... nostre velud rad[ix] ... gratiam peccatores veniam inve[niunt]. R. Matronarum hec matrona, V. [Anna pa]rens esto prona. Lectio iii, under a blue initial M: [M]erito(?) ... [du]os parietes lapis.",
+     "remarks": "The record's title 'Missal' is corrected: lessons with 'Tu autem' and notated responsories are Matins of the Office, and no Mass text is present. The record's 'Front' is the later face. Every line is a mid-line window of about 22 of 40 letters. Responsories from the rhymed Office printed in Analecta Hymnica 5, no. 39, not in Cantus Index. Lessons as in the Sarum breviary (ed. Procter and Wordsworth, III, cols. 543-545), with the same division. Reads 'privilegio sacro' for 'sacro privilegio'; the word before 'titulo' in R. 2 ('pietatis' in the editions) and the last line of the Front are not settled. The name Anna is not read as a word on the strip; the feast rests on the match of the text. No continental breviary was compared, so the use is open."
+    },
+    {
+     "locus": "Second Front and Back (canvases 2 and 3: two small pieces with sewn thread bands)",
+     "text_language": "Latin",
+     "title": "Unidentified scholastic prose (logic: genus, species)",
+     "persons": "",
+     "description": "Two binding pieces in a smaller hand from a different book; single words and phrases legible (sequitur aliud(?) ge[nus], in divisi[one], habitu).",
+     "remarks": "Not identified. Not part of the breviary. Pencil note RR 691 on both pieces."
+    }
+   ],
+   "bibliography": [
+    "Breviarium ad usum insignis ecclesiae Sarum, ed. F. Procter and C. Wordsworth, vol. III (Cambridge 1886), cols. 543-545.",
+    "Analecta Hymnica 5, ed. G. M. Dreves (Leipzig 1889), no. 39, pp. 119-121.",
+    "Breviarium Bothanum sive portiforium secundum usum ecclesiae cujusdam in Scotia (London 1900), pp. 551-553."
+   ]
+  }
  },
  {
   "id": "F-ache",
@@ -19165,13 +19324,43 @@
   "shelfmark": "HS.3020/009",
   "catalogue_title": "Noted missal",
   "catalogue_date": "1451 – 1500 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Not identified",
-  "note": "First reading preserved; source research not yet recorded.",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Noted Office book (noted breviary, not a missal): Office of a feast of the Cross, probably the Invention (3 May) with commemoration of Alexander, Eventius and Theodulus; sanctorale rubric for Nicomedes, Marcellinus and Peter, and Medard (June)",
+  "note": "Both visible pages carry Office items only (a notated antiphon, collects, commemorations, rubrics on vespers, compline and lessons) and no Mass item, so the catalogue title Noted missal is corrected to a noted Office book. A research reader read both pages: fol. [1]r has the end of a responsory verse (per lignum sancte crucis), the antiphon O crux viride lignum (Cantus 004020), the collect of the Invention of the Cross read in part (the word inventione is in a flaked line and was not read) and a collect naming Alexander, Eventius and Theodulus; fol. [2]v is a red rubric on keeping the feasts of early June. The coordinator read the antiphon incipit in outline (canvas 0, box 5400,3150,7000,3750) and the three names in the collect (canvas 0, box 7200,4180,8850,4500). Two fresh readers transcribed 11 neutral crops and one control without transcription or source: they confirmed lignum sancte crucis, atque in the martyrs' collect, and on fol. [2]v Nichomedis, Marcellini et Petri, rogationum and beati Medardi, but did not read the three martyrs' names and gave thin support to the antiphon incipit; the hymn cue Salve crux sancta, the versicle Hoc signum crucis and the variant sustinere are withdrawn, and the responsory O crux viride lignum (Cantus 007267) is uncertain. The Invention with the 3 May commemoration is therefore probable, not established; fol. [1]v and [2]r are hidden under pastedowns, and A. Derolez, Medieval Manuscripts: Ghent University Library (2017), p. 280, cited by the Ghent record, could not be consulted, so a second blind reading of the red rubric naming the martyrs and sight of that page would resolve it.",
   "verify": "https://fragmentarium.ms/overview/F-ache",
   "examined": "2026-12-04",
-  "identified_on": null
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Noted breviary",
+   "subtitle": "Office of a feast of the Cross, probably the Invention (3 May); rubric for feasts of early June",
+   "liturgica": "Breviary",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r",
+     "text_language": "Latin",
+     "title": "Office of a feast of the Cross, probably the Invention of the Cross (3 May)",
+     "persons": "Alexander, Eventius and Theodulus, martyrs",
+     "description": "End of a responsory verse (... quam [...] per lignum sancte crucis) with repetenda Que and Gloria patri; notated antiphon O crux viride lignum (Cantus 004020), ending per quem salus mundi facta est alleluya; collect [Deus] qui in preclara salut[ifere] cru[cis ...] concede ut vitalis ligni ..., read in part; commemoration of the martyrs Alexander, Eventius and Theodulus with the collect Presta quesumus omnipotens deus ut qui sanctorum tuorum Alexandri Eventii atque Theodoli natalicia colimus; rubrics on a commemoration of the season and an antiphon before the cross.",
+     "remarks": "Black ink flaked. The responsory is not identified (O crux viride lignum, Cantus 007267, is possible; its opening was on the preceding page). The antiphon incipit is read in outline; the rubric before it and the black cues in the rubrics are not securely read. The first collect is that of the Invention, but the word inventione is in a flaked line. The martyrs' collect has atque where the Gregorian form has et. The feast is taken as the Invention from that collect and from the martyrs of 3 May; this is probable, not established."
+    },
+    {
+     "locus": "fol. [2]v",
+     "text_language": "Latin",
+     "title": "Rubric of the sanctorale for feasts of early June (Nicomedes, Marcellinus and Peter, Boniface, Medard)",
+     "persons": "",
+     "description": "Inc. predictorum: nichomedis marcellini et petri et aliorum qui [...] infra [...] rogationum. Directions for keeping these feasts, at greatest length Medard (Si festum beati medardi ...), when they fall in Rogationtide, between Ascension and Pentecost, at Pentecost, Trinity or within the octave of Corpus Christi (sacramenti), with black cues of Ascension chants (Non turbetur, Ascendens Christus, Exivi a patre, Confitemini).",
+     "remarks": "Wholly in red with black cues; no chant or prayer written out. Leaf order: fol. [1]r (May) stood before fol. [2]v (June); the two pages are not consecutive, and fol. [1]v and [2]r are covered by pastedowns. The catalogue title Noted missal does not fit: both pages carry Office items only."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index, ID 004020 (https://cantusindex.org/id/004020)",
+    "Gregorius I, Liber sacramentorum, collects of 3 May (text via Corpus Corporum)"
+   ]
+  }
  },
  {
   "id": "F-3p1e",
@@ -19184,12 +19373,57 @@
   "shelfmark": "137 E 4",
   "catalogue_title": "Breviary with hufnagel notation",
   "catalogue_date": "1301 – 1400 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Not identified",
-  "note": "First reading preserved; source research not yet recorded.",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Noted breviary, sanctorale: Vespers rubric and Magnificat antiphon of SS. Cosmas and Damian (27 September) established; other chants, among them a possible Vespers series for St Lambert, placed only with the source open",
+  "note": "The strip has chants under staves, feast rubrics and unnotated lessons in the same columns, which fits the catalogue's noted breviary. A research reader read every column segment on crops and matched a series of chants for Lambert, Maurice, Cosmas and Damian and Michael, most of them with the standard texts in view. The coordinator read the red rubric Cosme et damiani / ad mag. a. and an antiphon opening [C]osmas et (canvas 0, box 3170,770,4000,1100) and the antiphon text [M]agnum triumphum elegit in secula (canvas 1, box 3020,980,3980,1400); the first image-only reader had read the rubric the same way. Two fresh readers transcribed 12 neutral crops and one control without transcription or source: they confirmed ad mag. a., in secula (one of them also phum elegit), v. Ora pro no[bis] with a rubric ending mag., and a red marginal R marking a responsory; on the line read as Damianus Anthimus both read gaudentibus angelis, so the antiphon Cosmas et Damianus Anthimus Leontius is withdrawn, and they read no saint's name; their control failed on this abraded strip, so their silences are weak evidence. The antiphons Lambertus Christi martyr, Magna vox and Omnes fideles Christi and the feasts of Lambert and Michael rest on readings made with the source open and are not confirmed; no use or origin is claimed. Better images of the abraded faces, or a reading from the original, would resolve it.",
   "verify": "https://fragmentarium.ms/overview/F-3p1e",
   "examined": "2026-12-04",
-  "identified_on": null
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Noted breviary",
+   "subtitle": "Sanctorale: SS. Cosmas and Damian (27 September); other September feasts not confirmed",
+   "liturgica": "Breviary",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "Front, right half",
+     "text_language": "Latin",
+     "title": "SS. Cosmas and Damian (27 September): Vespers rubric, Magnificat antiphon, lessons",
+     "persons": "Cosmas and Damian, martyrs",
+     "description": "End of a notated antiphon with Euouae; cues in small script; red rubric Cosme et damiani, Ad mag(nificat) a(ntiphona), and a notated antiphon opening [C]osmas et; in the next column unnotated lessons with the rubric lectio ii.",
+     "remarks": "The antiphon is not identified beyond its opening: its second line reads gaudentibus angelis, not Damianus Anthimus. The antiphon at the head of the column was read as the end of Ecce factus est sacer ille (Cantus 002514, St Maurice) and the lessons as the interrogation of Cosmas and Damian from their Passion, both by one reader, partly with the source open; neither is confirmed, and the recension of the Passion was not found."
+    },
+    {
+     "locus": "Back, right half",
+     "text_language": "Latin",
+     "title": "Antiphons and the opening of a responsory",
+     "persons": "",
+     "description": "End of a notated antiphon with Euouae; antiphon [M]agnum triumphum elegit in secula [...]; end of an antiphon (... egri veniunt [...] sanan[tur]) with Euouae; a red initial with a red R in the margin, the opening of a responsory.",
+     "remarks": "Magnum triumphum elegit in secula is the opening of an antiphon of St Lambert (Cantus 202991), but the name is not read on the strip. Lambertus Christi martyr coronatus (202845) for the first item and Laudemus dominum in beati antistitis (003591) for the third are placed with the source open, not confirmed. The responsory is not read."
+    },
+    {
+     "locus": "Front, left half",
+     "text_language": "Latin",
+     "title": "Versicle and Magnificat antiphon",
+     "persons": "",
+     "description": "[...] spiritui sancto; V. Ora pro no[bis]; rubric [Ad] mag(nificat); a notated antiphon with a red initial, perhaps M.",
+     "remarks": "The first column is abraded and unread. Magna vox laude sonora (Cantus 003666) is placed with the source open, not confirmed. This is the other side of the leaf on the right half of the Back."
+    },
+    {
+     "locus": "Back, left half",
+     "text_language": "Latin",
+     "title": "Notated chants, not confirmed",
+     "persons": "",
+     "description": "A cut rubric, a notated antiphon with a three-line red initial, and further rubbed chants and rubrics.",
+     "remarks": "Omnes fideles Christi devoti concurrite (Cantus 004123, St Michael) is placed with the source open, not confirmed; the name is cut through. This is the other side of the leaf on the right half of the Front. The strip is cut across an open bifolium, and the order of its two leaves depends on the unconfirmed feasts."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index, IDs 202991, 008164 (https://cantusindex.org)"
+   ]
+  }
  }
 ]
