@@ -19422,5 +19422,593 @@
     "Cantus Index, IDs 202991, 008164 (https://cantusindex.org)"
    ]
   }
+ },
+ {
+  "id": "F-i4wk",
+  "record": "https://fragmentarium.ms/overview/F-i4wk",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-i4wk/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-i4wk/kcb_20231005a_0078_P_2_01800_19.jp2/full/240,/0/default.jpg",
+  "dimensions": "335 x 237 mm",
+  "order": 524,
+  "institution": "Brussel/Bruxelles, Bibliotheek Koninklijke Conservatoria Brussel/Bibliothèque des Conservatoires royaux de Bruxelles",
+  "shelfmark": "P-2-01800-(19)",
+  "catalogue_title": "Antiphonal",
+  "catalogue_date": "1401 – 1450 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Antiphoner, chant series for the Office of the Dedication of a Church (In Dedicatione Ecclesiae): first Vespers, so placed by inference (end: R. Terribilis est, Magnificat ant. O quam metuendus), Matins (invitatory Filie Syon currite, nine antiphons, eight responsories and a ninth, Terribilis est, by cue), Lauds, second Vespers (beginning: R. Benedic domine domum istam et omnes habitantes, then the rubric Ad magnificat without its antiphon); fol. 259r-264v",
+  "note": "Six consecutive leaves (three bifolia, foliated cclix-cclxiiii) carry 27 different Office chants, each read on the images and matched to a Cantus Index chant, all entered under the Dedication of a Church in the two inventories that hold all 27; rubrics on the leaves name the Magnificat, the invitatory, the three nocturns, Lauds, the Benedictus and second Vespers, while the place of the opening chants at first Vespers is an inference from their position before the invitatory and from the ninth-responsory cue that refers back to Terribilis; no rubric naming the feast survives. A research reader read every line and compared it with Cantus Index and with Cantus Database folio listings of four inventories (no page image of a comparison manuscript was opened); the coordinator made no separate image check; two fresh readers given 11 neutral crops and a control, covering 9 chants and 2 rubrics, gave the tested words, including the ninth-responsory cue 'R. Terribilis ut supra in vesperis' and the second Vespers rubric, while the initial F of the invitatory (both give 'ilie' after it), 'assunt' and the folio note 'cc.lix' have one crop reader each and the opening of ant. Bene fundata is unread. Differences from the standard texts given by both crop readers: 'ad eum', 'in locum istum', 'de loco sancto suo', 'invocatur' without 'et' before 'erit', 'preciosi et omnes'. Of 222 inventories in the Cantus Index network with any of the chants, 2 hold all 27 (Gent BKT.006, Wolfenbuettel 28 Helmst.) and 5 have the first eight Matins responsories in the same positions; the four of those checked have Domus mea as ninth responsory where this book repeats Terribilis est. These are counts, not a use: the date (1401-1450 is the catalogue's; 1684-1689 are the account years of the Zoutleeuw account books the bifolia covered, which associate the leaves with those accounts and do not date the binding that precisely), origin and use are not claimed, no Liege source was compared, and 18 of the 27 chants rest on the first reading and the research reader without a crop test. MMFC transcribes the first and last words of the leaves; no identification of the Office or inventory of its chants is found in the sources checked.",
+  "verify": "https://cantusdatabase.org/source/702611",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Antiphonal (Office of the Dedication of a Church)",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. 259r-264v",
+     "text_language": "Latin",
+     "title": "In dedicatione ecclesiae: first Vespers (end), Matins, Lauds, second Vespers (beginning)",
+     "persons": "",
+     "description": "The antiphoner's chant series for the Office of the Dedication of a Church, from the end of first Vespers through Matins and Lauds to the beginning of second Vespers.",
+     "remarks": "Inc. (R.) Terribilis est locus iste non est hic aliud nisi domus dei; Expl. (V.) Conserva domine in ea timentes te pusillos cum maioribus. Per. Gloria patri ... Per. Ad magnificat. First Vespers: R. Terribilis est (Cantus 007763), Magnificat ant. O quam metuendus (004065). Matins: Invit. Filie Syon currite (001079); first nocturn ant. Tollite portas (005159), Erit mihi dominus (002672), Aedificavit Moyses (001299), R. In dedicatione templi (006897), Fundata est domus (006756), Benedic domine domum istam quam aedificavi (006235); second nocturn ant. Non est hic aliud (003913), Vidit Jacob scalam (005415), Erexit Jacob lapidem (002665), R. Mane surgens Jacob (007126), O quam metuendus (007286), Sanctificavit dominus tabernaculum (007595); third nocturn ant. Qui habitat (004474), Templum domini (005128), Benedicta gloria domini (001706), R. Vidi civitatem (007871), Lapides pretiosi (007074), Terribilis est (cue: ut supra in vesperis). Lauds: ant. Domum tuam (002425), Domus mea (002428), Haec est domus domini (002998), Bene fundata est (001680, opening damaged), Lapides pretiosi (003578); Benedictus ant. Mane surgens Jacob (003691). Second Vespers: antiphons of Lauds and psalms of first Vespers by rubric, R. Benedic domine domum istam et omnes habitantes (600280). No rubric naming the feast survives; the feast follows from the chants. Rubrics name the Magnificat, the invitatory, the nocturns, Lauds, the Benedictus and second Vespers; the first Vespers placement of R. Terribilis est and ant. O quam metuendus is an inference from their position before the invitatory and from the ninth-responsory cue. The six leaves are consecutive: the text runs on across fol. 259/260, 260/261 and 262/263, and fol. 261/262 and 263/264 join at chant boundaries in liturgical order; medieval foliation read as cclix-cclxiiii. Three antiphons and three responsories to a nocturn (secular form of Matins). Of 222 inventories in the Cantus Index network with any of these 27 chants, two have all 27 (Gent UB BKT.006; Wolfenbuettel 28 Helmst.); the first eight responsories stand in the same positions in those two and in Utrecht UB 406, Zutphen 6 and Piacenza 65; the first four have Domus mea as ninth responsory where this book repeats Terribilis est. These are counts, not a use; no Liege source was compared. Later marginal notes give versicle cues and folio references. The leaves end with the rubric Ad magnificat of second Vespers; the antiphon itself is absent."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index, https://cantusindex.org (IDs as given)",
+    "Cantus Database, inventories of B-Gu Hs BKT.006 (fol. 125r-132v), D-W Cod. Guelf. 28 Helmst. (fol. 124r-129r), NL-Uu Ms. 406 (fol. 176r-178r), NL-ZUa 6 (fol. 169r-173v)"
+   ]
+  }
+ },
+ {
+  "id": "F-fny4",
+  "record": "https://fragmentarium.ms/overview/F-fny4",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-fny4/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-fny4/146C1_Preken_handschrift_Hendriksz_1582_0101.jpg/full/240,/0/default.jpg",
+  "dimensions": "",
+  "order": 525,
+  "institution": "Alkmaar, Regionaal Archief",
+  "shelfmark": "146 C 1",
+  "catalogue_title": "Missal",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Missal, Commune sanctorum: Masses of the vigil and day of one apostle, several apostles, a martyr and bishop, a martyr, a virgin martyr and a virgin, with lessons for martyrs and virgins; Usuard, Martyrologium, with additions, 27-30 May and 28 June - 2 July",
+  "note": "One record, catalogued as a missal, holds pieces of two books cut up as pastedowns of eight sermon volumes: four leaves from the Commune sanctorum of a missal with the lessons written out (seven formularies and the lessons for one martyr, several martyrs and virgins), and a leaf and a half of Usuard's martyrology, with additions, with a table of the moon's age before each day (end of 27 May to 30 May; 28 June to 2 July). A research reader paired the half leaves by running text and compared the missal items with Cantus Index texts, the Bible and the Usuarium index of the Utrecht missal of 1495 (50 of 65 items and 16 of 20 prayers the same, ten chants or lessons different, a formulary 'Plurimorum apostolorum' that book lacks), and the martyrology with the OCR text of Sollerius's edition (no other martyrology was collated), from whose base text it differs by adding Bede on 27 May and the Octave of John the Baptist on 1 July and by 'Ostiani episcopi' on 30 June. Two fresh readers, given eleven neutral crops and two controls without transcription or source, gave the rubrics 'Plurimorum apostolorum' and 'In die sancto', the cue 'Confitebor tibi', the heading 'Quarto kl' Iulij. Luna.', the Bede entry, 'martyris' for Ragnulf (which agrees with the base text), 'ostiani episcopi' and the Octave; the coordinator reread the two rubrics 'De vn[a] virgine no(n)? martyre' and 'De vn[o] martyre no(n)? pontif[..]', where the first reader and the research reader have 'no(n)' and both crop readers read the same two letters with a stroke as 'ad', so the kind of those two formularies rests more on their prayers than on the disputed word. Unresolved: the first word of the virgin's alleluia verse ('[...] sponsa christi'), the place name 'at(t)rebatensi (?)' and most of line 1 of the 29 May entry; three martyrology faces have no first reading and rest on the research reader. The comparison is with one printed witness per use and with index data, not page images, so no use, origin or date is claimed, the additions establish no recension or place of origin, and no content description is found in the Fragmentarium record, the holding archive's catalogue or a web search by shelfmark; the OCR searches of Scholte 1888 found no mention of the pastedowns.",
+  "verify": "https://usuarium.elte.hu/book/96/view",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Missal (Commune sanctorum); Usuard, Martyrologium, with additions",
+   "subtitle": "Two books: four leaves of a missal with the lessons written out, and one and a half leaves of a martyrology with lunar tables",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Usuardus Sangermanensis"
+    }
+   ],
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "liturgica": "Missal; Martyrology",
+   "content": [
+    {
+     "locus": "Front pastedown, outer and inner side, volume VIII; Back pastedown, inner and outer side, volume VIII",
+     "text_language": "Latin",
+     "title": "Missal, Commune sanctorum: vigil of one apostle; one apostle; several apostles",
+     "persons": "",
+     "description": "One leaf in two halves, opening with a six-line initial, with the Mass of the vigil of one apostle, the Mass of one apostle and the beginning of a Mass of several apostles.",
+     "remarks": "Recto: Mass of the vigil of one apostle, Inc. Ego autem sicut oliua, with the lesson Prov 3:13-20 and the gospel Matt 10:5-8 written out. Verso: end of the vigil; In die sancto, Inc. Michi autem nimis honorati; Plurimorum apostolorum, collect Deus qui nos annua apostolorum tuorum, Expl. Secreta. Munera domine. Recto = front pastedown outer side (upper half) with back pastedown inner side (lower half); verso = front pastedown inner side with back pastedown outer side. On the recto the text continues across the physical cut (Prov 3:13-14, Matt 10:5-7), with one line hidden or cut at the join; on the verso the gradual verse Dinumerabo runs from the foot of column a on the lower half to the head of column b on the upper half, a column turn. About 31 lines to the column. Probably the first page of the Commune (largest initial; vigil of an apostle first), an inference. Chants: Cantus g01259, g01350, g02563, g00005, g00002, g02067, g01314, g01324. In both apostle Masses the 21 indexed items are the same as in the Missale Traiectense of 1495 as indexed in Usuarium (source 96), an agreement of index entries and not of wording; that book has no formulary for several apostles. The record's title 'Missal' covers this and the next three items only."
+    },
+    {
+     "locus": "Front pastedown, outer and inner side, volume IV; Back pastedown, inner and outer side, volume IV",
+     "text_language": "Latin",
+     "title": "Missal, Commune sanctorum: one martyr and bishop; one martyr; lessons for one martyr",
+     "persons": "",
+     "description": "One leaf in two halves with the Mass of one martyr and bishop from the end of its collect, a Mass of one martyr and two lessons for one martyr.",
+     "remarks": "Recto: Mass of one martyr and bishop from the end of the collect Votivos nos; rubric De vn[o] martyre no(n)? pontif[..], Inc. Letabitur iustus. Verso: end of that Mass; lessons Sap 4:7-15 and Sap 10:10-14, the second breaking off in verse 14 at 'non dereliquit illum: do-'. Recto = front pastedown outer side (upper half) with back pastedown inner side (lower half); verso = front pastedown inner side with back pastedown outer side. The halves are paired by text that runs from the foot of column a on the lower half to the head of column b on the upper half (column turns), and on the verso by the tail of a blue initial that continues across the cut. In the rubric the word printed 'no(n)?' is two letters with a stroke: 'no(n)' for the first reader and the research reader, 'ad' for both readers of the crop; that the Mass is of a martyr who is not a bishop rests more on its prayers (beati martyris tui N.) than on that word. Chants: Cantus g01360, g00012, g01294, g02233, g01632, g01357. Prayers as in the Missale Traiectense of 1495 as indexed in Usuarium (source 96) where it records them; epistle, alleluia, offertory and communion of the martyr's Mass differ from it, and the martyr and bishop stands before the martyr. Small later notes between the columns are not read."
+    },
+    {
+     "locus": "Back pastedown, outer and inner side, volume I",
+     "text_language": "Latin",
+     "title": "Missal, Commune sanctorum: lessons for several martyrs",
+     "persons": "",
+     "description": "Upper half of one leaf with seven lessons for several martyrs, three of them surviving only at their end.",
+     "remarks": "Inner side: end of Sap 3:1-8; Sap 5:16-20; end of Eccli 2:18-21; Prov 15:2-9. Outer side: end of Sap 10:17-20; 2 Cor 1:3-6; Heb 10:32-36. The lower half is not preserved. That the inner side is the recto is an inference from the rubric Sap[...] at its foot and the end of Sap 10:17-20 at the head of the outer side. The same seven lessons are among the nine for several martyrs in the Missale Traiectense of 1495 as indexed in Usuarium (source 96), in another order."
+    },
+    {
+     "locus": "Front pastedown, outer and inner side, volume I; Back pastedown, inner and outer side, volume II",
+     "text_language": "Latin",
+     "title": "Missal, Commune sanctorum: two gospels (for confessors, by comparison and position); one virgin and martyr; one virgin; lessons for virgins",
+     "persons": "",
+     "description": "One leaf in two halves, bound into two volumes, with two gospels, the first surviving only at its end, a Mass of one virgin and martyr, a Mass of one virgin and two lessons for virgins.",
+     "remarks": "Recto: Matt 24:46-47, the surviving passage of a gospel; Luke 11:33-36; De vna virgine et martyre, Inc. Gaudeamus omnes in domino. Verso: Mass under the rubric De vn[a] virgine no(n)? martyre, Inc. Dilexisti iusticiam; lessons Eccli 51:13-17 and Sap 7:30-8:2, breaking off at 'et quesiui michi'. That the two gospels are those for confessors is an assignment from comparison and position. Recto = volume I front pastedown outer side (upper half) with volume II back pastedown inner side (lower half); verso = volume I front pastedown inner side with volume II back pastedown outer side. The text continues across the physical cut at Luke 11:35-36 (recto) and Eccli 51:15-16 (verso), with one line hidden or cut at each join, and the communion Diffusa est runs from the foot of column a on the lower half to the head of column b on the upper half, a column turn. In the second rubric the word printed 'no(n)?' is two letters with a stroke: 'no(n)' for the first reader and the research reader, 'ad' for both readers of the crop; that the Mass is of a virgin who is not a martyr rests more on its prayers (beate N. virginis tue) than on that word. The alleluia verse of that Mass is read only as '[...] sponsa christi [...]'. Chants: Cantus g03366 (with N. for the saint), g01366, g02713, g01314, g00083. Prayers as in the Missale Traiectense of 1495 as indexed in Usuarium (source 96); several chants and lessons and the order of the two formularies differ from it."
+    },
+    {
+     "locus": "Front pastedown, inner and outer side, volume V; Back pastedown, inner and outer side, volume V",
+     "text_language": "Latin",
+     "title": "Martyrologium, with additions",
+     "persons": "Usuardus Sangermanensis",
+     "description": "One leaf in two halves, in long lines, with the entries for 28 June to 2 July, each preceded by a table of the moon's age under the letters a-t, with a calendar letter in the margin.",
+     "remarks": "Recto: 28 June (Quarto kl' Iulij. Luna.), Inc. Vigilia apostolorum petri et pauli; 29 June. Verso: 30 June; 1 July; 2 July, Expl. baptizati. sub nerone. Not part of the missal: the record's 'one column' pieces are a martyrology. Recto = front pastedown inner side (upper half) with back pastedown inner side (lower half); verso = the two outer sides, as the record says; the table for 30 June runs from the foot of the recto (letters a to f) to the head of the verso (g to t), a page turn. Compared with the base text of Usuard, ed. Sollerius (Acta Sanctorum Iunii VI, OCR), and with no other martyrology: 30 June has Ostiani episcopi (base text presbiteri); 1 July adds Eodem die octaua sancti iohannis baptiste, and no entry for Carilefus is read. 28 June and 2 July were not collated word for word. The first name in '[...]ici presbiteri et leonis subdiaconi' (30 June) is unresolved."
+    },
+    {
+     "locus": "Front pastedown, inner and outer side, volume VII",
+     "text_language": "Latin",
+     "title": "Martyrologium, with additions",
+     "persons": "Usuardus Sangermanensis",
+     "description": "Lower half of one leaf, in long lines, with the end of 27 May, the heading of 28 May, the end of 29 May and the entry for 30 May.",
+     "remarks": "Inner side: end of 27 May, Expl. doctoris gentis anglorum; heading of 28 May (Quinto kl' Iunij). Outer side: end of 29 May; 30 May (Tercio kalendas Iunij), Inc. Rome via aurelia: natale sancti felicis pape. The inner side precedes the outer side by the dates. 27 May adds Item depositio domni bede presbiteri et doctoris gentis anglorum, an addition that Sollerius reports from Antwerp, Utrecht, Leiden and Louvain copies and from the Utrecht and Lubeck-Cologne editions; Ragnulf is martyris, in agreement with the base text; the place name before him, at(t)rebatensi (?), is uncertain. Most of the first line of the outer side (29 May) is unresolved under a pasted tab and abrasion."
+    }
+   ],
+   "bibliography": [
+    "Missale Traiectense, 1495, Commune sanctorum, pp. 476-499, as indexed in Usuarium, source 96 (https://usuarium.elte.hu/book/96/view)",
+    "Usuardi Martyrologium, ed. J. B. Sollerius, Acta Sanctorum Iunii VI: 27 and 29 May, 29-30 June, 1 July (https://archive.org/details/actasanctorum26unse)",
+    "Cantus Index (https://cantusindex.org)",
+    "L. Scholte, Parochiale Bibliotheek te Limmen, Bijdragen voor de geschiedenis van het Bisdom van Haarlem 15 (1888), 386 ff. (host manuscript; the OCR searches found no mention of the pastedowns)"
+   ]
+  }
+ },
+ {
+  "id": "F-ynzq",
+  "record": "https://fragmentarium.ms/overview/F-ynzq",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-ynzq/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-ynzq/fol_1_r.jp2/full/240,/0/default.jpg",
+  "dimensions": "230 x 140 mm",
+  "order": 526,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 15.6",
+  "catalogue_title": "Missal",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Missal: end of a Mass with the formulary of the votive Mass of the Angels (epistle Apoc 19:10, gospel John 5:1-4, Secr. Hostias tibi domine laudis, Postco. Repleti domine benedictione celesti); Gloria in excelsis (end) and a second Gloria headed 'de sancta maria' with an interpolation corresponding to Spiritus et alme; the priest's preparation for Mass (psalm and versicle cues, prayer Suppliciter te domine deprecor) and eight washing and vesting prayers",
+  "note": "The four columns of the leaf are read and placed: the end of a Mass with the formulary of the votive Mass of the Angels (epistle Apocalypse 19:10, gospel John 5:1-4, secret Hostias tibi domine laudis, postcommunion Repleti domine benedictione celesti), named from these texts and not from a heading: the pair of prayers stands together in 172 Usuarium formularies, 169 of them the votive Mass of the Angels and 2 the vigil of St Michael, which remains possible, and the epistle and the gospel have counts of their own (an epistle from Apocalypse 19 is the votive Mass of the Angels in 68 of 82 entries, a gospel with 'probatica' in 54 of 74); the end of a Gloria and a second Gloria identified by its red heading 'de sancta / maria' and an interpolation corresponding to Spiritus et alme, read 'Spiritus(?) [...] orphanorum paraclite' ('et alme' is lost in a hole and supplied); the priest's preparation for Mass; and eight washing and vesting prayers under their headings. The readers named here are model sessions (Claude Fable 5.2), not palaeographers: a research reader compared the readings with Usuarium transcriptions, Cantus Index texts and the Clementine Vulgate; the coordinator reread the heading crop and saw red 'de sca' then the torn edge; two fresh readers given 11 neutral crops and a control, without transcription or source, gave the opening of the gospel, the secret's label and second line, the opening of the postcommunion, 'De sca', the preparation cues around one unresolved versicle, the sentence 'Exue me / domine ueterem hominem' that runs from one column to the next, and the alb, girdle and chasuble prayers. In the heading 'maria' is in the first reading only; in the interpolation 'orphanorum paraclite' is in the first reading, 'orphanorum' has one fresh reader and 'paraclite' none; 'Non ueniat [mihi] p.' has a bracketed word, and the last word of the gospel and the last line of the postcommunion are supplied. The leaf reads 'uestimento humilitatis et pacis ... lorica fortitudinis' in the alb prayer, 'Lumbos meos zona iusticie circumcinge' and 'nouum eum qui', all given by both fresh readers. The date (the catalogue's s. XV), the use and origin (Usuarium counts for the preparation and the vesting series point to no single use), the feast or weekday of the Mass and whether the leaf and nr. 15.5 (F-opd5) come from one manuscript (consistent on a 7.8 mm line pitch, 27 lines and two columns) are not claimed; the Strängnäs and Praemonstratensian books were seen as Usuarium index entries, van Kalveen's ordo in search snippets only, and the Rijksarchief's own finding aid was not checked.",
+  "verify": "https://usuarium.elte.hu/book/710/conspectuses#conspectus_801653",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "subtitle": "End of a Mass with the formulary of the votive Mass of the Angels; Gloria in excelsis (end) and a second Gloria headed 'de sancta maria' with an interpolation corresponding to Spiritus et alme; the priest's preparation for Mass and vesting prayers",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r, col. a",
+     "text_language": "Latin",
+     "title": "Mass with the formulary of the votive Mass of the Angels (end)",
+     "persons": "",
+     "description": "The end of a Mass with the formulary of the votive Mass of the Angels, from the end of the epistle to the postcommunion.",
+     "remarks": "Epistle Apoc 19:10 (end), gradual and alleluia by cue (Benedicite; In conspectu), gospel John 5:1-4, secret Hostias tibi domine laudis offerimus, postcommunion Repleti domine benedictione celesti. Inc. [..] Vide ne feceris. Conseruus sum. Expl. prodesse se[ntiamus auxilio]. No heading survives and none fixes the occasion; the Mass is named from its texts (the secret and postcommunion stand together in 172 Usuarium formularies, 169 of them the votive Mass de angelis and 2 the vigil of St Michael, which remains possible; the epistle and the gospel have separate counts). No offertory or communion is written. The postcommunion has 's(an)c(t)orum ange/[l]orum' where the Usuarium transcription of the Codex Pray has 'archangelorum'; its last line is placed with the source open. Complete column of 27 lines."
+    },
+    {
+     "locus": "fol. [1]r, col. b",
+     "text_language": "Latin",
+     "title": "Gloria in excelsis (end); Gloria in excelsis headed 'de sancta maria', with an interpolation corresponding to Spiritus et alme",
+     "persons": "",
+     "description": "The end of a Gloria in excelsis and, under a red heading, a second Gloria with added words after 'Domine fili unigenite ihesu christe'.",
+     "remarks": "The first Gloria survives from 'Q[uonia]m' to 'in gloria dei patris. Amen'. The second stands under a red heading 'de sancta / maria' and has an interpolation corresponding to Spiritus et alme (Cantus Index 509502.1), read 'Spiritus(?) [...] orphanorum paraclite'; it breaks off at 'agnus dei filius pa[tris]'. Lower 14 lines of the column. The second Gloria is identified by its heading, its place and the interpolation: 'de sancta' is clear, 'maria' stands on the next line at the torn edge and is in the first reading only, the word read as 'Spiritus' is doubtful, 'et alme' is lost in a hole and supplied, and 'orphanorum paraclite' is in the first reading ('orphanorum' also for one crop reader, 'paraclite' for neither)."
+    },
+    {
+     "locus": "fol. [1]v, col. a",
+     "text_language": "Latin",
+     "title": "Preparation of the priest for Mass",
+     "persons": "",
+     "description": "The priest's preparation for Mass, with psalm cues, versicle cues and the prayer Suppliciter te domine deprecor, followed by the heading and opening of the unvesting prayer.",
+     "remarks": "Psalm cues Quam dilecta, Benedixisti, Inclina, Credidi, Appropinquet; versicle cues Ego dixi, one unresolved, Non ueniat [mihi] p., Ab ocultis, Sacerdotes, Domine exaudi; prayer Suppliciter te domine deprecor sancte pater omnipotens eterne deus ut dum me famulum tuum ... digneris absoluere; then 'Exue me' under the heading 'Ad exuendas vest[es]'. Lower 13 lines of the column (lines 15-27); the upper 14 lines are lost. The prayer lacks 'qui es creator omnium rerum', which the Usuarium transcription of the Codex Pray has."
+    },
+    {
+     "locus": "fol. [1]v, col. b",
+     "text_language": "Latin",
+     "title": "Washing and vesting prayers",
+     "persons": "",
+     "description": "Eight washing and vesting prayers under their headings, from Exue me domine ueterem hominem to the chasuble prayer, which breaks off.",
+     "remarks": "Exue me domine ueterem hominem (continued from col. a); Largire sensibus nostris (Ad manuum ablu[tionem]); Humeros meos et pectus meum (Ad amictum); Indue me domine uestimento humilitatis et pacis (Ad albam); Lumbos meos zona iusticie circumcinge (Ad cingulum); Da domine uirtutem manibus meis (Ad manip[ulum]); Stola iusticie circumda ceruicem meam (Ad stolam); Indue me domine uestimento hu[..]tatis(?) caritatis et pacis et cir[..] (Ad casul[am]), breaking off. Complete column of 27 lines; the text runs on from the last line of col. a, which shows that the two pieces are the two columns of one leaf. The record's recto before verso is consistent with the text by line count; no join is read across the faces. Among 197 Usuarium sources with vesting prayers the alb and girdle prayers in this form are found only in the Strängnäs missal of 1487 (compared by opening words); this is a comparison of formularies and a count, not a variant of one prayer, and the use is not established. Layout (7.8 mm line pitch, 27 lines, two columns) is consistent with nr. 15.5 (F-opd5); the reference to nr. 2.5 and 2.6 in the description is probably a slip for nr. 15.5."
+    }
+   ],
+   "bibliography": [
+    "Usuarium (https://usuarium.elte.hu): Codex Pray, conspectus 801646, 801649, 801651, 801653, 801845; entries for the votive Mass de angelis and for the ceremony 'preparation and vesting for Mass'; Missale Strengnense 1487, p. 224, and Missale Praemonstratense 1510, p. 17 (index entries).",
+    "Cantus Index (https://cantusindex.org), g02712, g01429, g00455, 509502.1.",
+    "C. A. van Kalveen, 'Iste est modus communis celebrandi ca. 1500', Archief voor de geschiedenis van de Katholieke Kerk in Nederland 11 (1969), 103-114, at 107-108 (search snippets only)."
+   ]
+  }
+ },
+ {
+  "id": "F-ozuh",
+  "record": "https://fragmentarium.ms/overview/F-ozuh",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-ozuh/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-ozuh/fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "215 x 160 mm",
+  "order": 527,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.27",
+  "catalogue_title": "Noted breviary",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Noted Office hymns of the daily hours: Nocte surgentes (end, Cantus 008349), Ecce iam noctis (rubric In laudibus, 008297), Iam lucis orto sidere (008328), Nunc sancte nobis Spiritus (rubric Ad terciam, 008354), Rector potens verax Deus, strophes 1-2 (rubric Ad sextam, 008380)",
+  "note": "The leaf carries a noted hymn section, five hymns of the daily Office in the order of the hours; the hymns whose beginnings survive have their first strophe under music, and Nocte surgentes begins here in strophe 2: the end of Nocte surgentes, Ecce iam noctis under the rubric 'In laudibus', Iam lucis orto sidere across the two faces, Nunc sancte nobis Spiritus under 'Ad terciam' and Rector potens verax Deus under 'Ad sextam'; Matins and Prime for the first and third hymn are the standard assignments and are not rubrics on the leaf. The readers named here are model sessions (Claude Fable 5.2), not palaeographers: a research reader compared the readings with the Cantus Index texts, the coordinator made no separate image check, and two fresh readers given 11 neutral crops and two controls, without transcription or source, gave the three hours, the openings of Ecce iam noctis, Nunc sancte nobis and Rector potens, 'insonet uisum fouendo contega', 'omni gloria mundo. Amen.' and 'deus noster'. Nocte surgentes is placed by its second strophe, which is in the first reading and was not crop-tested; on the abraded verso the red word after each hour (ymnus?), 'refusus', 'pectori', '[se]culum', '[ign]ibus meridiem' and 'litium' are assisted or rest on the first reading and are marked so, and 'pacem' is in the first reading and is disputed by both fresh readers. The leaf reads 'omni gloria mundo' and 'deus noster' where the Cantus Index texts have 'per omnem gloria mundum' and 'deus nostri'. The date (the catalogue's s. XV), the use and origin (23 of 139 Cantus Index inventories with any of the hymns have all five, a count only), the day or season, and whether the hymns stood in a breviary or a hymnal are not claimed; the Rijksarchief's own finding aid was not checked.",
+  "verify": "https://cantusindex.org/id/008297",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "subtitle": "Noted hymn section (breviary or hymnal not determined): Nocte surgentes (end), Ecce iam noctis, Iam lucis orto sidere, Nunc sancte nobis Spiritus, Rector potens verax Deus; three hours named by rubric (In laudibus, Ad terciam, Ad sextam)",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r",
+     "text_language": "Latin",
+     "title": "Hymns Nocte surgentes (end), Ecce iam noctis, Iam lucis orto sidere (beginning)",
+     "persons": "",
+     "description": "The end of the hymn Nocte surgentes from strophe 2, the hymn Ecce iam noctis under the rubric In laudibus and the beginning of the hymn Iam lucis orto sidere.",
+     "remarks": "Inc. Ut pio regi pariter canentes cum suis [sanctis] ... omni gloria mundo. Amen. Rubric: In laudibus. Ecce iam noctis tenuatur umbra ... regna polorum. Prestet hoc nob[is]. Iam lucis orto sydere ... Expl. hauriat. Sint pura cordis [intima]. Ecce iam noctis and Iam lucis, whose beginnings survive here, have their first strophe under square notation; Nocte surgentes begins here in strophe 2. Cantus Index 008349, 008297, 008328. No rubric survives for the first hymn (Matins by the standard assignment) or for Iam lucis (Prime by the standard assignment); the line end before Iam lucis is cut away. Reads 'omni gloria mundo' and 'deus noster' where the Cantus Index texts have 'per omnem gloria mundum' and 'deus nostri'. About one line of text is lost at the foot, an estimate from the gap in strophe 3 of Iam lucis."
+    },
+    {
+     "locus": "fol. [1]v",
+     "text_language": "Latin",
+     "title": "Hymns Iam lucis orto sidere (end), Nunc sancte nobis Spiritus, Rector potens verax Deus",
+     "persons": "",
+     "description": "The end of the hymn Iam lucis orto sidere, the hymn Nunc sancte nobis Spiritus under the rubric Ad terciam and the first two strophes of the hymn Rector potens verax Deus under the rubric Ad sextam.",
+     "remarks": "Inc. [parc]itas. Ut cum dies abcesserit ... soli filio cum spiritu. Rubric: Ad terciam. [Nun]c sancte nobis spiritus unum patri cum filio ... Amen. Rubric: Ad sextam. [Rector poten]s uerax deus qui temperas rerum uic[es] ... Expl. [s]alutem corporum ueramque pacem(?) cor[dium]. Cantus Index 008328, 008354, 008380. The face is darkened and abraded below its first line; a red word after each of the two hours (ymnus?) is not settled, and several words inside the strophes are placed with the text of the hymn open; 'pacem' in the last line is in the first reading and is disputed by both crop readers. The recto and verso of the record are in the order of the text. The items are hymns only: a noted hymn section, which leaves breviary or hymnal open and neither confirms nor contradicts the title 'Noted breviary'."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index (https://cantusindex.org), 008349, 008297, 008328, 008354, 008380."
+   ]
+  }
+ },
+ {
+  "id": "F-1a1h",
+  "record": "https://fragmentarium.ms/overview/F-1a1h",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-1a1h/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-1a1h/134D19_justini_martyris_1592_0044.jpg/full/240,/0/default.jpg",
+  "dimensions": "",
+  "order": 528,
+  "institution": "Alkmaar, Regionaal Archief",
+  "shelfmark": "134 D 19",
+  "catalogue_title": "Missal",
+  "catalogue_date": "1101 – 1200 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Mass book (prayers in full, neumed chants, reading cues), sanctorale: Mass of St Michael; a collect ('[...con]fessionibus gloriosis circumdas et protegis'), cues and a postcommunion with no name on the strips; Mass of St Leodegar (collect); the end of a prayer ('... supplicatione(?) muniri'); Masses of St Quintin, of SS. Caesarius, Benignus, Eustachius and companions and of St Willibrord (with the collect of St Gregory by reference); a secret and Ad complendum ('Celestibus refecti sacramentis') with no name on the strips",
+  "note": "The two endleaf guards are strips, each cut across two leaves; that both come from one bifolium is a probable reconstruction (the Michael items stand in the order of one Mass over the two strips and the plural postcommunion naming Caesarius fits the joint collect, but no text runs across the cut, two other pairings rest on liturgical position and a later Cluny parallel, the cuts and folds were not measured, and the catalogue counts two partial bifolia). The saint is named on the strips for five Masses (Michael in the postcommunion, Quintin in rubric and collect, Caesarius, Benignus and Eustachius in the collect and Caesarius alone in the surviving postcommunion, Willibrord in the collect followed by a reference to St Gregory, Leodegar in the collect as far as 'leo.eg..ij'); three units carry no name on the strips and are described by their surviving words, with no feast assigned: a collect '[...con]fessionibus gloriosis circumdas et protegis' with cues and a postcommunion, the end of a prayer '... supplicatione(?) muniri' before Quintin, which by itself shows neither a feast nor a distinct Mass, and a secret and Ad complendum after Willibrord. A research reader compared the first reading and a reread with the Cantus Index texts, the machine-read text of Wilson's Gregorian sacramentary (1915) and Usuarium rows for the Cluny missal of 1510; the coordinator viewed 'Cesarij . Benigni . Eustachij . sociorumque eius' on canvas 2; two fresh readers given 10 neutral crops and a control gave 'Michaelis interuentione' and 'ut quod ho' in the Michael postcommunion (Wilson: 'intercessione', 'quos'), red 'QUINTINI', 'Cesarij . Benigni . Eustachij . sociorumque eius', 'intercedentibus beatis martiribus tuis Cesario', 'Willebrord' with 'Gregorio', and 'leo.eg..ij' with 'leodeg-' as first choice. The Caesarius prayers are in the plural; the surviving words of the collects of Leodegar and Quintin parallel the Gregorian collects of Clement and Hermes in Wilson's text, and Willibrord's collect survives as an incipit with a reference to St Gregory. Open: the letters before 'epi' in the Willibrord title ('[arch?]iep(iscop)i'), the rubric of the three martyrs beyond 'sociorumque eius', the Leodegar introit cue (unread) and the feasts of the three unnamed units. The order of the two leaves is an inference from the calendar. No page image of a comparison book was read; the date (the catalogue's twelfth century), the use and the origin are not claimed, the agreement with the printed Cluny missal in Usuarium (four correspondences, in a different order and without Willibrord) is a comparison only, and the Alkmaar archive's own catalogue and MMDC were not consulted.",
+  "verify": "https://archive.org/details/gregoriansacrame00cath/page/106/mode/1up",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Mass book with prayers, neumed chants and reading incipits: Masses of saints from St Michael to St Willibrord",
+   "subtitle": "Two strips, probably from one bifolium (a reconstruction; the record counts two partial bifolia); prayers in full, chants with staffless neumes, readings by incipit",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "Front endleaf guard, outer side (the block at the right when the text is upright); Front endleaf guard, inner side (inverted band, left); Back endleaf guard, inner side (right block)",
+     "text_language": "Latin",
+     "title": "Mass of St Michael",
+     "persons": "Michael archangelus",
+     "description": "Parts of the Mass of St Michael on both strips, from the collect to the Ad complendum.",
+     "remarks": "Collect [Deus qui miro ordine angelorum ministeria] hominumque dispensas, lesson cues Significavit deus and Fact(um)(?) est prelium in celo, gradual Benedicite dominum omnes angeli eius with verse Benedic anima mea, alleluia In(?) conspectu angelorum; communion [Be]nedicite(?) omnes angeli, Ad complendum Beati archangeli tui Michaelis interventione suffulti. On the probable reconstruction, first leaf, recto: strip 1 (front guard) holds the upper lines, strip 2 (back guard) the lower. The record counts 2 partial bifolia; that the two strips come from one bifolium is a probable reconstruction from the order of the items (here those of one Mass over both strips), and no text runs across the cut. The order of the two leaves is an inference from the calendar. Gregorian formulary (Wilson 1915, pp. 105-106); the postcommunion has interventione for intercessione and quod for quos. Chants: Cantus Index g02712, g02712a, g00455 or g01429, g00398."
+    },
+    {
+     "locus": "Front endleaf guard, inner side (left block); Back endleaf guard, inner side (inverted band, right); Back endleaf guard, outer side (the block of the reconstructed first leaf)",
+     "text_language": "Latin",
+     "title": "Collect, cues and postcommunion without a saint's name on the strips; Mass of St Leodegar (collect)",
+     "persons": "Leodegarius",
+     "description": "A collect, cues and a postcommunion that carry no saint's name on the strips, followed by a neumed cue and the collect of St Leodegar.",
+     "remarks": "Collect [...con]fessionibus gloriosis circumdas et protegis, cues Lingua sapientium, Sacerdotes eius, Illuc producam, Iudicabunt(?) sancti, Sint lumbi vestri, postcommunion ... ut quod pia devotione ger[imus]; then a neumed cue (unread) and the collect Deus qui nos annua beati Leo[d]eg[ar]ii martyris tui atque pontificis. On the probable reconstruction, first leaf, verso; the postcommunion on strip 2 is paired with the collect on strip 1 by position and by the Cluny parallel, not by running text. No name survives for the first unit: the same collect, cues and postcommunion form the Mass of Germanus and Remigius (1 October) in the Missale Cluniacense of 1510, Wilson prints the collect for Processus and Martinianus, and no feast is assigned here. Leodegar is named in the collect only; the middle letters of the name are covered. Chants: Cantus Index g01339, g01339a, g02217."
+    },
+    {
+     "locus": "Front endleaf guard, inner side (right block); Back endleaf guard, inner side (inverted band, left); Back endleaf guard, outer side (the block of the reconstructed second leaf)",
+     "text_language": "Latin",
+     "title": "End of a prayer; Mass of St Quintin; Mass of SS. Caesarius, Benignus, Eustachius and companions",
+     "persons": "Quintinus; Caesarius; Benignus; Eustachius",
+     "description": "The end of a prayer, the Mass of St Quintin and the opening of the Mass of SS. Caesarius, Benignus, Eustachius and companions.",
+     "remarks": "End of a prayer (... supplicatione(?) muniri); rubric Quintini m[artyris], introit Letabitur iustus in domino, collect Deus qui beatum Quintinum martirem tuum virtute constantie in passione roborasti, postcommunion ... ut quod debite servitutis celebramus officio; rubric [...] sociorumque eius [martyrum], introit cue [Cla]maverunt iusti, collect Deus qui nos annua beatorum martyrum tuorum Cesarii, Benigni, Eustachii sociorumque eius sollempnitate letificas. On the probable reconstruction, second leaf, recto. The words '... supplicatione(?) muniri' before Quintin identify neither a feast nor a distinct Mass. In the rubric of the joint Mass only sociorumque eius is secure; the names are taken from the collect. In the Usuarium database the joint Mass of the three martyrs with this introit stands in three printed missals (Cluny 1510, Saint-Remi of Reims 1556, Braga 1538); a comparison, not a use. Chants: Cantus Index g01294, g00113."
+    },
+    {
+     "locus": "Front endleaf guard, inner side (inverted band, right); Front endleaf guard, outer side (the block at the left when the text is upright); Back endleaf guard, inner side (left block)",
+     "text_language": "Latin",
+     "title": "Postcommunion of Caesarius and companions; Mass of St Willibrord; secret and Ad complendum without a saint's name on the strips",
+     "persons": "Willibrordus",
+     "description": "The postcommunion of Caesarius and companions, the Mass of St Willibrord and the secret, communion cue and Ad complendum of a Mass that carries no name on the strips.",
+     "remarks": "Postcommunion of Caesarius and companions (... intercedentibus beatis martiribus tuis Cesario ... omnia adversa mun[iamur]); rubric ending [arch?]iep(iscop)i, introit Sacerdotes eius induant salutare, collect Deus qui anime famuli tui Willebrordi with the note Require [in] s. Gregorio, cues Omnis pontifex, Ecce sacerdos, Elegit te dominus, Homo quidam; then secret ... munera nostra deprecantibus sanctis tuis tibi reddat accepta, communion cue Posuerunt(?), Ad complendum Celestibus refecti sacramentis et gaudiis. On the probable reconstruction, second leaf, verso. Only Caesarius is named in the surviving postcommunion, which is in the plural; all three martyrs are named in the collect. The red title before the Willibrord collect is a bishop's title; archi- is uncertain and the name in the rubric is not read. The last unit has the Gregorian secret and postcommunion of the Four Crowned Martyrs (Wilson 1915, p. 107); its heading is not on the strip and no feast is assigned. The Willibrord Mass differs from that of the Utrecht missal printed in 1495. Chants: Cantus Index g02264, g01332, g02352, g00472."
+    }
+   ],
+   "bibliography": [
+    "H. A. Wilson, The Gregorian Sacramentary under Charles the Great (London 1915), pp. 24, 89, 95, 98, 105-107, 109.",
+    "Missale Cluniacense (1510), Usuarium no. 5837, pp. 396-410 (https://usuarium.elte.hu/book/5837/view).",
+    "Missale Traiectense (1495), Usuarium no. 96, p. 461 (https://usuarium.elte.hu/book/96/view)."
+   ]
+  }
+ },
+ {
+  "id": "F-yzbj",
+  "record": "https://fragmentarium.ms/overview/F-yzbj",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-yzbj/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-yzbj/fol_1rA_nr_2_35_.jp2/full/240,/0/default.jpg",
+  "dimensions": "249 x 120 mm (physical reconstruction)",
+  "order": 529,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.34-2.35",
+  "catalogue_title": "Liturgical manuscript, with noted music",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Sequence Verbum Dei Deo natum (Analecta Hymnica 55, no. 188; Cantus Index ah55188 / 508009), strophes 1-4, 7-8 and 11-14 in parts, under a rubric reconstructed as Johannis ante portam latinam; noted Mass chant leaf containing a sequence",
+  "note": "Two strips of one leaf carry parts of the sequence Verbum Dei Deo natum on both faces, under a red rubric that survives as four part-words (Joh'is an~ / por- / tam lat / [..]nam.) and is reconstructed across the cut as Johannis ante portam latinam; the end of another chant before the rubric (dicant omnia.) is unidentified, so the leaf is described as a noted Mass chant leaf containing a sequence. The readers named here are model sessions (Claude Fable 5.2), not palaeographers: a research reader compared the image-only first reading with page images of Analecta Hymnica 55, pp. 211-214, the coordinator viewed the two halves of the rubric, and two fresh readers given 11 neutral crops and one control, without transcription or source, gave the name in the rubric (Jois with a stroke), por, tam, lat, [..]nam, vidit hoc, mundo propin, q-d sallant cum cythar (quid or quod open; the first reader allows a lost letter before sallant), the blue H with auri, sit ioannes and Quo iubente, after which the first reading has rigu- and the fresh readers regn- or regu-. Strophe 11 apparently follows strophe 8 here, without strophes 9 and 10 of the edition: the opening of 11 (H auri) is given by both fresh readers, while the end of 8 on the same line rests on the first reading (car[a]cteres); the rubbed line of strophe 3 is placed with the source open, and 'attent[..]', 'pena' and the d of 'prodijt' are queried. Every line is a part-line. The date (the catalogue's s. XV), the use and origin, the kind of book beyond a noted Mass chant leaf containing a sequence, and any relation to the Utrecht missal Münster 347, the one collated witness from which the edition reports strophes 9 and 10 missing, are not claimed; the Latin Gate assignment is in 7 of 44 Cantus Index entries, a count only.",
+  "verify": "https://archive.org/details/hymniineditilitu55drev/page/211",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Sequence Verbum Dei Deo natum, for St John before the Latin Gate",
+   "subtitle": "Noted Mass chant leaf containing the sequence Verbum Dei Deo natum under a rubric reconstructed as Johannis ante portam latinam",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1]r (nr. 2.35 and nr. 2.34)",
+     "text_language": "Latin",
+     "title": "End of an unidentified chant; rubric reconstructed as Johannis ante portam latinam; sequence Verbum Dei Deo natum, strophes 1-4",
+     "persons": "",
+     "description": "Line middles and line ends with the end of an unidentified chant, a two-line red rubric and parts of strophes 1-4 of the sequence Verbum Dei Deo natum.",
+     "remarks": "Readings: ... dicant omnia. ... nec factum nec crea[tum] ... vidit hoc attent[..](?) ... [Ioh]annes hominibu[s] ... mundo propin[..] ... [thro]no pro[d?]ijt; a round blue initial follows. Analecta Hymnica 55, no. 188; Cantus Index ah55188 / 508009. The rubric survives as four part-words on the two strips (Joh'is an~ / por- / tam lat / [..]nam.) and is reconstructed across the cut as Joh(ann)is an[te] portam lat[i]nam. Strophe 3 stands on a rubbed line and is placed with the text of the sequence open. The first word after the blue initial is not read. The recto and verso of the record are in the order of the text. The chant ending 'dicant omnia.' is unidentified; a second sequence or a sequentiary is not established."
+    },
+    {
+     "locus": "fol. [1]v (nr. 2.34-2.35)",
+     "text_language": "Latin",
+     "title": "Sequence Verbum Dei Deo natum, strophes 7-8 and 11-14",
+     "persons": "",
+     "description": "Line beginnings with parts of strophes 7-8 and 11-14 of the sequence Verbum Dei Deo natum.",
+     "remarks": "Readings: q-d sallant cum cythar[edis] ... sig[il]lo trinitatis ... [a word, unresolved] H auri[t] ... [vir]gin[..]le virtus serua[t] ... pena(?) sit ioannes si[ne] ... nat[..]is imperat ut et ... Quo iubente rigu-. In 'q-d' the abbreviation leaves quid or quod open, and the first reader allows a lost letter before 'sallant'. After 'Quo iubente' the first reading has 'rigu-' and both crop readers 'regn-' or 'regu-'. Strophe 11 apparently follows strophe 8 here, without strophes 9 and 10 of the edition (Iste custos virginis, Caeli cui sacrarium): the blue initial H of strophe 11 follows a word on the same line which, by the first reading (car[a]cteres), is the end of strophe 8; that word is not resolved by the crop readers. The leaf breaks off in strophe 14. Strophes 5-6 and the opening of 7 are lost between the faces, by inference from the edition's text."
+    }
+   ],
+   "bibliography": [
+    "Analecta Hymnica medii aevi 55, ed. Clemens Blume (Leipzig, 1922), no. 188, pp. 211-214.",
+    "Cantus Index (https://cantusindex.org), ah55188 and 508009."
+   ]
+  }
+ },
+ {
+  "id": "F-3bwi",
+  "record": "https://fragmentarium.ms/overview/F-3bwi",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-3bwi/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-3bwi/fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "320 x 72 mm",
+  "order": 530,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.8",
+  "catalogue_title": "Liturgical manuscript",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Mass book of missal type (unnoted chants, prayers, full readings): Mass of the Beheading of John the Baptist - Epistle Hebrews 11:37-39, Gradual Domine praevenisti (Cantus g01360), Alleluia V. Letabitur iustus (g02236), Gospel Mark 6:17-28; one leaf with F-acth",
+  "note": "The main column of the strip carries the end of the Epistle (Hebrews 11:37-39), the Gradual Domine praevenisti with its verse, the Alleluia verse Letabitur iustus and the Gospel of the beheading of John the Baptist (Mark 6:17-28) from recto to verso; this combination of Epistle, chants and Gospel identifies the feast, and the red rubric on a tab is read only as '[Decol?] / ioh(ann)is', its first word tentative. The readers named here are model sessions (Claude Fable 5.2), not palaeographers: a research reader compared the readings with Cantus Index texts, a web text of Hebrews, a modern web text of Mark and, for the prayers on the tabs, Usuarium opening words and search snippets; the coordinator viewed the rubric (faint: 'D[.]col' over 'ioh'is') and reread the Gospel opening 'In ill(o tempore): m[isit]'; two fresh readers given 11 neutral crops and one control, without transcription or source, gave 'preuenisti eum in benedicti[..]' and 'posuisti in capite eius' in the Gradual, 'Alleluia' with 'Letabitur' (not the line endings or the rest of the Alleluia verse), 'sunt. Circuie', and on the tabs '..e(m)pta', 'tribu', 'qui d..' and a tentative 'iohis'. The tab '[t]empta-' continues on F-acth as 'ti sunt' (both fresh readers on both strips), which with the same line positions, the succession of columns and the other line pairs strongly supports the reconstruction of the two records as two strips of one leaf; every item on the tabs (Introit, collects, Offertory, secrets, Communion, postcommunion) needs F-acth. Open: the first word of the rubric; the next column turn, where the tab has 'ii mor' in the first reading and 'mar' for both fresh readers and column b begins 'tati' for three readers, against the expected 'mor- / tui'; and several tab lines. The distance between the strips is not measured; the Gospel was compared only with a modern text, which gives no basis for a medieval recension, and its differences are not evaluated. The date (the catalogue's fifteenth century), the use and the origin are not claimed; Usuarium counts for the formulary are given as counts only, and the Rijksarchief's own finding aid was not checked.",
+  "verify": "https://cantusindex.org/id/g01360",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Mass book of missal type: Mass of the Beheading of John the Baptist",
+   "subtitle": "Strip of one leaf (the same leaf as Losse Aanwinsten 2.9, F-acth): Epistle, Gradual, Alleluia and Gospel in the main column; unnoted chants, prayers and full readings",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "liturgica": "Missal",
+   "content": [
+    {
+     "locus": "fol. [1]r, column b",
+     "text_language": "Latin",
+     "title": "Mass of the Beheading of John the Baptist: Epistle (end), Gradual, Alleluia, Gospel (beginning)",
+     "persons": "Iohannes Baptista",
+     "description": "The left part of each line of a column with the end of the Epistle (Hebrews 11:37-39), the Gradual Domine praevenisti with its verse, the Alleluia verse Letabitur iustus and the beginning of the Gospel (Mark 6:17-20).",
+     "remarks": "Readings: Hebrews 11:37-39 (\"[..]ti sunt. Circuie[runt in me]lotis: in pellibus ... Et hii omnes tes[...] dei probati. inue[...] christo ihesu domino nostro\"); Gr. Domine praevenisti, V. Vitam petiit; Alleluia V. Letabitur iustus; Mark 6:17-20 (\"In ill(o tempore): m[...] herodes ... iustum et sanctum et cu-\"). Left part of each line only. Both crop readers gave \"preuenisti eum in benedicti[..]\", \"posuisti in capite eius\" and \"Alleluia\" with \"Letabitur\". Cantus Index g01360, g01360a, g02236. Tabs on the gutter side carry line ends of column a: a red rubric read \"[Decol?] / ioh(ann)is\", its first word tentative, and part-words of the Introit verse, two collects and the opening of the Epistle (\"[t]empta-\", Hebrews 11:37). The line beginnings of column a are on Losse Aanwinsten 2.9 (F-acth), where the next line begins \"ti sunt\": this line turn, with the same line positions and the other pairs, strongly supports the reconstruction of the two numbers as two strips of one leaf. At the next column turn the readings (\"ii mor\" or \"mar\" on the tab, \"tati\" at the head of column b) do not give the expected \"mor- / tui\". The distance between the strips is not measured. The tag \"New Testament\" does not fit: the readings stand between chants and prayers of one Mass. The recto and verso of the record are in the order of the text."
+    },
+    {
+     "locus": "fol. [1]v, column a",
+     "text_language": "Latin",
+     "title": "Mass of the Beheading of John the Baptist: Gospel (continued)",
+     "persons": "Iohannes Baptista",
+     "description": "The right part of each line of a column with the continuation of the Gospel (Mark 6:20-28).",
+     "remarks": "Readings: Mark 6:20-28 (\"audito eo multa ... Caput iohannis ... des michi in disco ... Et decollauit [...]arcere: et attulit\"). Right part of each line only. Tabs carry line beginnings of column b, whose line ends are on Losse Aanwinsten 2.9 (F-acth): the last lines of the Gospel, \"nam de\" of the Offertory, probably Posuisti domine (Cantus Index g01298), after \"eius coro-\" on F-acth, and part-words of two secrets, the Communion Magna est gloria eius (g01261) and a postcommunion. The placing of the prayers on the tabs depends on F-acth. Use and origin not determined."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index (https://cantusindex.org), g01360, g01360a, g02236, g01298, g01261.",
+    "Usuarium (https://usuarium.elte.hu), entries for Ioannes Baptista (Decollatio), retrieved 5 December 2026."
+   ]
+  }
+ },
+ {
+  "id": "F-acth",
+  "record": "https://fragmentarium.ms/overview/F-acth",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-acth/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-acth/fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "320 x 74 mm",
+  "order": 531,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.9",
+  "catalogue_title": "Liturgical manuscript",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Mass book of missal type (unnoted chants, prayers, full readings), companion strip of F-3bwi: Mass of the Beheading of John the Baptist - Introit In virtute tua (Cantus g01290), collects, Epistle (Hebrews 11:36 the probable start, 11:37 read), end of the Gospel Mark 6:28-29, Offertory (probably Posuisti), secrets, Communion Magna est gloria eius (g01261), a postcommunion and a possible second postcommunion; one leaf with F-3bwi",
+  "note": "The strip keeps the line beginnings of one column on the recto and the line ends of one column on the verso: the Introit In virtute tua, two collects, the opening of the Epistle (Hebrews 11:37 read, 11:36 the probable start), the end of the Gospel (Mark 6:28-29), the Offertory (probably Posuisti), two secrets, the Communion Magna est gloria eius, a postcommunion and a last prayer that is a possible second postcommunion by position; the Mass is fixed by the main column of F-3bwi, whose tabs hold the other edge of the same lines ('[t]empta-' there, 'ti sunt' here, given by both fresh readers on both strips), which strongly supports the reconstruction of the two records as two strips of one leaf; this strip is the companion strip and takes its feast from F-3bwi. The readers named here are model sessions (Claude Fable 5.2), not palaeographers: a research reader compared the readings with Cantus Index texts, web texts of Hebrews and Mark, Usuarium opening words and search snippets of the prayers; the coordinator reread the Introit opening 'In uirtu[te]' and made no other image check; two fresh readers given 11 neutral crops and one control, without transcription or source, gave 'lapidati sunt. sec.. / ti sunt. in occision.', 'randa sol..', 'eius coro-', 'in terris', 'sede perpe', 'tue', 'pro quo' and 'as immol..'. The feast and the Offertory need F-3bwi (Gospel and rubric; 'nam de'); the name of John in the collect is uncertain on this strip, and there is a second set of prayers, including a secret with 'tue', whose governing noun is unread; a commemoration is possible, and its subject is unknown. Before 'eius coro-' the letters read ('-uit' or '-nit') do not plainly give 'capite', so the Offertory is probably Posuisti, by 'eius coro- / nam de' and its position. The collect reads 'sol[...]' for both fresh readers and 'soll[.]pnit[...]' in the first reading, probably sollemnitas, where the more often quoted form has 'festivitas'; the prayer before the Mass and the last prayer are placed with the source open and not identified, and for all the prayers the words attested in the comparison sources (opening and closing words, snippets) are distinct from the standard wording between them, which the research reader supplied from memory. The date (the catalogue's fifteenth century), the use and the origin are not claimed, and the Rijksarchief's own finding aid was not checked.",
+  "verify": "https://cantusindex.org/id/g01290",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "title": "Mass book of missal type: Mass of the Beheading of John the Baptist",
+   "subtitle": "Gutter-side strip of one leaf (the same leaf as Losse Aanwinsten 2.8, F-3bwi): line beginnings and line ends of the prayers, chants and readings",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "liturgica": "Missal",
+   "content": [
+    {
+     "locus": "fol. [1]r, column a",
+     "text_language": "Latin",
+     "title": "Mass of the Beheading of John the Baptist: Introit, collects, Epistle (beginning)",
+     "persons": "Iohannes Baptista",
+     "description": "Line beginnings of a column with the close of an unidentified prayer, the Introit In virtute tua, two collects and the opening of the Epistle.",
+     "remarks": "Readings, line beginnings only: the close of a prayer (\"B ea[...] ... [.]empnia re[...] ... pro quo ... as immol[...]\"), not identified; Introit In virtute tua with its psalm verse; a collect (\"... randa sol[...]\" for both crop readers, \"soll[.]pnit[...]\" in the first reading, probably sollemnitas); a second collect (\"Deu[s] ... [mi]racula ... uictoriam ... concede propici[us] ... [nata]licia colim[us] ... [ex]empla g[radiamur]\"); Epistle, Hebrews 11:37 with 11:36 the probable start (\"... lapidati sunt. sec[..] / ti sunt. in occision[.]\"). Bracketed supplements inside the prayers follow the standard wording, which the research reader supplied from memory apart from the opening and closing words and snippets seen in the comparison sources. Cantus Index g01290. The line ends of this column, with a red rubric read \"[Decol?] / iohannis\", are on the tabs of Losse Aanwinsten 2.8 (F-3bwi), where \"[t]empta-\" precedes \"ti sunt\" here: this strongly supports the reconstruction of the two numbers as two strips of one leaf, and the Epistle continues in column b there. The name of John in the first collect is uncertain on this strip. The margin of the strip is the gutter margin, as the catalogue's note of prickings in the inner margin implies; the recto and verso of the record are in the order of the text."
+    },
+    {
+     "locus": "fol. [1]v, column b",
+     "text_language": "Latin",
+     "title": "Mass of the Beheading of John the Baptist: Gospel (end), Offertory, secrets, Communion, postcommunion, a further prayer",
+     "persons": "Iohannes Baptista",
+     "description": "Line ends of a column with the end of the Gospel (Mark 6:28-29), the Offertory, two secrets, the Communion Magna est gloria eius, a postcommunion and the opening of a further prayer.",
+     "remarks": "Readings, line ends only: Mark 6:28-29 (\"[e]t dedit / [pu]ella dedit ... tulerunt ... [po]suerunt\"); Offertory (\"eius coro-\", continued \"nam de\" on F-3bwi: probably Posuisti domine); secret (\"... iohannis ... passione. ... in terris ... sede perpe- ... eius obtentu no- ... salutem.\"); a second secret (\"... tue ... perpetuum nobis ... [pro]uenire subsidium.\"); Communion Magna est gloria eius; postcommunion (\"... [soll]empnitas ... nobis pocius ...\"); the opening of a further prayer, a possible second postcommunion by position, not identified. Cantus Index g01298, g01261. There is a second set of prayers, including a secret with \"tue\", whose governing noun is unread; a commemoration is possible, and its subject is unknown. The red headings between the items are rubbed and unread. Traces of a thirtieth line below the ruling. Use and origin not determined."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index (https://cantusindex.org), g01290, g01298, g01261.",
+    "Usuarium (https://usuarium.elte.hu), entries for Ioannes Baptista (Decollatio), retrieved 5 December 2026."
+   ]
+  }
+ },
+ {
+  "id": "F-xl4t",
+  "record": "https://fragmentarium.ms/overview/F-xl4t",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-xl4t/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-xl4t/fol_1r.jp2/full/240,/0/default.jpg",
+  "dimensions": "312 x 225 mm (1 leaf)",
+  "order": 532,
+  "institution": "Antwerpen, Rijksarchief te Antwerpen",
+  "shelfmark": "Verzameling Losse Aanwinsten, nr. 2.6",
+  "catalogue_title": "Gradual",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Noted gradual, Mass chants placed by repertory among the Sundays after Pentecost (Sunday numerals not settled): chant series of In. Deus in loco sancto suo (Cantus g01183) with Alleluia V. Propitius esto (g01554) and Co. Honora dominum (g01187); Gr. Benedicam dominum (g01189); Gr. Liberasti nos (g01254), Alleluia V. Qui sanat contritos corde (g02144), Off. De profundis (g01257.1), Co. Amen dico vobis (g01258)",
+  "note": "The bifolium carries Mass chants under music in four stretches, which the repertory places among the Sundays after Pentecost: on fol. [1] the cues closing one Mass, the chant series of In. Deus in loco sancto suo (Gr. In deo speravit and Off. Exalta[bo] te as cues, Alleluia V. Propitius esto, Co. Honora dominum) and the start of the formulary that follows it there (Gr. Benedicam dominum V. In domino laudabitur); on fol. [2] Gr. Liberasti nos, Alleluia V. Qui sanat contritos corde, Off. De profundis and Co. Amen dico vobis. The readers named here are model sessions (Claude Fable 5.2), not palaeographers: a research reader compared the readings with the Cantus Index texts, the coordinator viewed the two Sunday rubrics and the first line of Propitius esto, and two fresh readers given 10 neutral crops and one control, without transcription or source, gave 'ceptabis sacrificium', the red 'dnica' on fol. [1]v, 'dominum', 'laudabitur ani', 'Euouae', 'Liberasti nos', 'nat ... et al' and 'quia'; the chants rest on their better lines in the first reading, which were not crop-tested. The two red Sunday numerals are not settled (first reading 'xi.' and 'xii?', allowing 'xiii' for the second; research reader 'xi' and 'xii'; both fresh readers 'vi' or 'vj' and 'vij'; coordinator x or v as the first sign), so no Sunday number is given as read; no surviving rubric says from what the Sundays are counted, and fol. [2] has no Sunday rubric; the second word of Propitius esto is 'ego' for both fresh readers and the verse stands on its following lines; one alleluia verse on fol. [1]r line 1 is placed only with the source open, the start of the second Mass on fol. [1]v and lines 4-5 of fol. [2]r are unread, and the connected reading of the two lines on fol. [2]v is the research reader's, with single words of it also crop-tested. As a lead only, not a use: Propitius esto in the Mass of Deus in loco is found in one indexed print, the Liège missal of 1499, among the 246 assignments queried in Usuarium, and in none of 24 Cantus Index inventories that have all four chants of the Mass. Date (the catalogue's s. XV), use and origin are not claimed, the relative order of the two leaves is a repertory inference, and a relation to nr. 2.5 (F-feyl) is possible and not claimed; the Rijksarchief's own finding aid was not checked.",
+  "verify": "https://cantusindex.org/id/g01183",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "subtitle": "Mass chants placed by repertory among the Sundays after Pentecost: In. Deus in loco sancto suo with Alleluia V. Propitius esto and Co. Honora dominum; Gr. Benedicam dominum; Gr. Liberasti nos, Alleluia V. Qui sanat, Off. De profundis, Co. Amen dico vobis. Sunday numerals not settled",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "liturgica": "Gradual (Mass chants; Sundays after Pentecost by repertory placement)",
+   "content": [
+    {
+     "locus": "fol. [1]r",
+     "text_language": "Latin",
+     "title": "Closing cues of a preceding Mass",
+     "persons": "",
+     "description": "The end of a chant and two cues that close a Mass.",
+     "remarks": "Readings: End of a chant (\"[..]us in regem or legem me[..]\"); cues Off. Ad te domine and Co. Acceptabis sacrificium (Cantus g01182). The first line is unidentified; with the source open it is placed as the end of Alleluia V. Attendite popule meus in legem meam (g02191), which is not a reading. The short cues are matched from their context."
+    },
+    {
+     "locus": "fol. [1]r-[1]v",
+     "text_language": "Latin",
+     "title": "Chant series of In. Deus in loco sancto suo",
+     "persons": "",
+     "description": "The chant series of the Mass that opens with the introit Deus in loco sancto suo, under a red Sunday rubric whose numeral is not settled.",
+     "remarks": "In. Deus in loco sancto suo (g01183), Ps. [Exsurgat] deus et dissipentur; Gr. In deo speravit (cue, g01184); Alleluia V. Propitius esto domine peccatis nostris nequando dicant gentes ubi est deus eorum (g01554); Off. Exalta[bo] te (cue); Co. Honora dominum de tua substantia (g01187), Expl. \"... et vino [torcularia] redundabunt\". The numeral is faint: 'xi.' in the first reading, 'vi' or 'vj' for both crop readers, x or v as its first sign for the coordinator; the Sunday number is not given as read, and no rubric says from what the Sundays are counted. The first line of the alleluia verse is rubbed; the verse is read from \"[pec]catis nostris\" onward, and its second word is \"esto\" in the first reading and \"ego\" for both crop readers. Lead only, not a use: this alleluia verse with this Mass is found in one indexed print, the Liège missal of 1499, among the 246 assignments queried in Usuarium, and in none of 24 Cantus Index inventories with all four chants of the Mass."
+    },
+    {
+     "locus": "fol. [1]v",
+     "text_language": "Latin",
+     "title": "Beginning of the formulary that follows (Gr. Benedicam dominum)",
+     "persons": "",
+     "description": "The beginning of the formulary that follows on fol. [1]v, with the gradual Benedicam dominum, under a red rubric \"dominica\" whose numeral is not settled.",
+     "remarks": "Red rubric \"dominica\" with the numeral \"[x or v]ij\"; an unread red rubric or cue; Gr. [Benedi]cam dominum in omni tempore V. In domino laudabitur anima mea (g01189); Alleluia, verse lost. The numeral is faint: 'xii?' in the first reading, which allows 'xiii', 'vij' for both crop readers, x or v as its first sign for the coordinator. The introit of this Mass is not read. The following leaf is lost."
+    },
+    {
+     "locus": "fol. [2]r-[2]v",
+     "text_language": "Latin",
+     "title": "Chants of a formulary with Gr. Liberasti nos, Off. De profundis, Co. Amen dico vobis (introit lost)",
+     "persons": "",
+     "description": "The end of an introit psalm, the gradual Liberasti nos, the alleluia verse Qui sanat contritos corde, the offertory De profundis and the communion Amen dico vobis.",
+     "remarks": "\"Euouae\" of an introit psalm; Gr. Liberasti nos domine (g01254), of its verse only \"tuo confitebimur in secula\" read; Alleluia V. [Qui sa]nat contritos corde et alligat contritiones eorum (g02144); Off. De profundis clamavi (g01257.1); Co. Amen dico vobis (g01258), continued on the first two lines of fol. [2]v. No Sunday rubric survives on this leaf. The two lines on fol. [2]v are faint, and their connected reading is the research reader's, with single words also crop-tested; nothing by the original scribe is seen below them, where a later hand added a Kyrie in staff notation. A faint entry in the top margin of fol. [2]r is unread. Fol. [1] and [2] are not consecutive leaves, a repertory inference from the place of their chants in the Sunday series; the record's order of leaves and faces agrees with the text."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index (https://cantusindex.org), g01182, g01183, g01184, g01554, g00668, g01187, g01189, g01254, g02144, g01257.1, g01258, consulted 5 December 2026.",
+    "Usuarium (https://usuarium.elte.hu), synopsis of alleluias and index of contents of Missale secundum usum insignis ecclesiae Leodiensis, Paris: Johannes Higman, 1499 (Weale-Bohatta 511), pp. 257-262 and 293-294, consulted 5 December 2026."
+   ]
+  }
+ },
+ {
+  "id": "F-qkyn",
+  "record": "https://fragmentarium.ms/overview/F-qkyn",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-qkyn/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-qkyn/fol_1_4r.jp2/full/240,/0/default.jpg",
+  "dimensions": "126 x 46 mm",
+  "order": 533,
+  "institution": "Antwerpen, Erfgoedbibliotheek Hendrik Conscience",
+  "shelfmark": "Fragm. 311 a-d",
+  "catalogue_title": "Breviary",
+  "catalogue_date": "1301 – 1350 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Unnoted Office book of breviary type, strips: on piece B, canvas 0, on the leaf reconstructed with C, the capitulum Potens est deus (2 Cor 9:8), versicle cues and the antiphon Extollens quaedam mulier (Cantus 002827), assigned from context and repertory to Vespers of the Third Sunday of Lent as its Magnificat antiphon (first or second Vespers open); other face and pieces A and D described, not identified",
+  "note": "The identification is for piece B, canvas 0, on the leaf reconstructed with C: piece B carries the capitulum Potens est deus (2 Cor 9:8), the versicle cues Esto nobis and Angelis suis, and the antiphon Extollens quaedam mulier written out as far as 'custodiunt' (first reading: 'Extol / [..]ens quedam mulier uocem de / [..]ba dixit. Beatus uenter qui te / [..]tauit? et ubera que suxisti / ... quinimmo beati qui / [illegible][..]bum? dei et custodiunt'). Piece C supplies an unplaced prayer ending and a rubric; the catalogue's physical join of B and C fits the line count and margins, and no text crosses it securely. Vespers of the Third Sunday of Lent is an assignment from context and repertory: of 129 Cantus Index entries for the antiphon, 118 assign it to that Sunday, and, as a separate count, 105 assign it to second Vespers; the blotted rubric before the antiphon settles neither 'Magnificat' nor first or second Vespers. The readers are model sessions (Claude Fable 5.2), not palaeographers: a research reader compared the readings with Cantus Index sample texts, Corpus Corporum search results and Google Books snippets (no page image of an edition was read), the coordinator made no separate image check, and two fresh readers given 11 neutral crops and one control, without transcription or source, both gave 'Extol', 'quedam mulier', 'Esto nob(is)', 'Angelis suis', the red 'ymn'', the rubrics 'Off'', 'Co'' and '[.]pl' coll'' and 'Sabbato lectio prima'; 'uocem', '[..]ba dixit. Beatus' and the red word before the antiphon rest on the first reading or are unsettled. The other face of B and C (a capitulum that may be 1 Cor 10:13, its last word unresolved; short responsory probably Servus tuus ego sum, Cantus 007645; collects Averte quaesumus domine iram tuam and Propitiare domine supplicationibus nostris; cue Sede a dextris; a hymn rubric) is listed as probable with no day or hour stated. Piece A (Mass cue rubrics with an Exodus lesson and a Matthew gospel, a prayer for which Deus qui nos formam humilitatis is a possible parallel, lessons from Exodus 2:24-3:2 with '[..]bauit eos' where the comparison text has 'cognovit eos') and piece D (rubric Sabbato lectio prima) are described, not identified; a weekday for piece A is only a suggestion placed with the source open. Date (the catalogue's 1301-1350), use, origin, monastic or secular cursus, face order and the unity of the four strips beyond the catalogue's grouping are not claimed; Usuarium and printed breviaries or missals were not consulted.",
+  "verify": "https://cantusindex.org/id/002827",
+  "examined": "2026-12-05",
+  "identified_on": "2026-12-05",
+  "kind": "liturgy",
+  "fragmentarium": {
+   "subtitle": "Piece B, canvas 0, on the leaf reconstructed with C: antiphon Extollens quaedam mulier, assigned from context and repertory to Vespers of the Third Sunday of Lent; Mass cues and lessons from Exodus (piece A)",
+   "tags": [
+    "Topic: Liturgy"
+   ],
+   "content": [
+    {
+     "locus": "fol. [1-4]r, pieces B and C",
+     "text_language": "Latin",
+     "title": "Capitulum, versicle cues and antiphon Extollens quaedam mulier (Vespers of the Third Sunday of Lent, from context and repertory)",
+     "persons": "",
+     "description": "On piece B a capitulum (2 Cor 9:8), two versicle cues and the antiphon Extollens quaedam mulier, and on piece C the end of a prayer and a red rubric.",
+     "remarks": "Piece B: capitulum Potens est deus omnem gratiam abundare facere in vobis (2 Cor 9:8); versicle cues Esto nobis and Angelis suis; antiphon, first reading 'Extol / [..]ens quedam mulier uocem de / [..]ba dixit. Beatus uenter qui te / [..]tauit? et ubera que suxisti / ... quinimmo beati qui / [illegible][..]bum? dei et custodiunt' (Cantus Index 002827). Piece C: end of a prayer ([...] gloriemur?) and a red rubric of eight lines ending lectio prima (?), neither placed. The identification is for piece B on this face. Vespers of the Third Sunday of Lent is an assignment from context and repertory: the antiphon is assigned to that Sunday in 118 of 129 Cantus Index entries and, as a separate count, to second Vespers in 105; the red word before the antiphon is blotted and settles neither 'Magnificat' nor first or second Vespers. Pieces B and C make one column of about 26 lines, as the record says; the join fits the line count and margins, and no text crosses it securely. The capitulum has no 'autem' after 'Potens est', which the comparison text of the verse has (first reading, not crop-tested). Which face of the leaf came first is not established, and the day and hour of the other face are open."
+    },
+    {
+     "locus": "fol. [1-4]v, pieces B and C",
+     "text_language": "Latin",
+     "title": "Capitulum, short responsory, collects and cues of an hour or hours, day not stated",
+     "persons": "",
+     "description": "The end of a capitulum, a short responsory, two collects, a cue and a hymn rubric of an hour or hours, with no day stated.",
+     "remarks": "Items: End of a capitulum, perhaps 1 Cor 10:13 (?); short responsory, probably Servus tuus ego sum, with verse ut discam mandata tua (Cantus Index 007645); collect Averte quesumus domine iram tuam propiciatus a nobis; rubric Ad [...] and a unit not read; collect Propiciare domine supplicationibus nostris et animarum nostrarum medere languoribus; cue Sede a dextris; a hymn rubric with an unread cue. Probable items; the hour rubric is not read and no day is stated on this face. The last word of the first capitulum is unresolved. Collects compared with search results and snippets only (Liber sacramentorum under Gregory I; missals of Canterbury St Augustine's, York and Hereford, where Propitiare is the prayer over the people on Tuesday after the Second Sunday of Lent); the leaf has no 'in' before 'tua semper benedictione'."
+    },
+    {
+     "locus": "fol. [1-4]v and fol. [1-4]r, piece A",
+     "text_language": "Latin",
+     "title": "Mass cues, collects and lessons from Exodus, day not established",
+     "persons": "",
+     "description": "Red rubrics for a Mass with unread cues and a prayer headed coll' on one side, and lessons from Exodus 2:24-3:2 on the other.",
+     "remarks": "On the side labelled verso: red rubrics for a Mass (Int' misse, Epl' exodi, Gr', Ew' s' math', Off', Co', super populum coll') with black cues that are not read, and a prayer headed coll', for which Deus qui nos formam humilitatis ieiunando et orando is a possible parallel. On the side labelled recto: lessons from Exodus, [...] Ysaac et Iacob respexit dominus filios Israel [..]bauit eos (Exod 2:24-25) and Moyses autem pascebat oves Iethro ... de medio rubi (Exod 3:1-2); the lower lines are not read. The Office book gives the day's Mass by cues. The day is not established: the black cues are not read. The prayer is a possible parallel only: it rests on a few uncertain words of the first reading, and its last line read, 'presentem(?) et futuram(?)', is unexplained. Exod 2:25 has '[..]bauit eos' where the Missale mixtum text compared has 'cognovit eos'. The order of the two faces is not established."
+    },
+    {
+     "locus": "fol. [1-4]v, piece D",
+     "text_language": "Latin",
+     "title": "Foot of a page",
+     "persons": "",
+     "description": "One line, by inference the last line of two columns, with the red rubric Sabbato lectio prima.",
+     "remarks": "Not placed; the black text is not read and the Saturday is not shown. The piece lies upside down on both images."
+    }
+   ],
+   "bibliography": [
+    "Cantus Index (https://cantusindex.org), 002827, 007645, 004853.",
+    "Corpus Corporum full-text search: the text of 2 Cor 9:8 as quoted at Ambrosiaster's commentary on the verse; Liber sacramentorum under Gregory I (Averte quaesumus domine iram tuam); Missale mixtum (Exod 2:24-3:2). Search results, no page taken.",
+    "M. Rule (ed.), The Missal of St Augustine's Abbey, Canterbury (Cambridge 1896), Tuesday after the Second Sunday of Lent: Propitiare domine supplicationibus (seen as a search snippet, page not taken).",
+    "H. A. Wilson (ed.), The Gelasian Sacramentary (Oxford 1894): Deus qui nos formam humilitatis (seen as a search snippet, page not taken)."
+   ]
+  }
  }
 ]
