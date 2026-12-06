@@ -46,6 +46,7 @@ table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
 article table { border-collapse:collapse; margin:12px 0 18px; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
 article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
 article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
 article code, article pre { font-family:var(--mono); font-size:14px; }
 article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
 article ul { padding-left:22px; } article li { margin-bottom:6px; }
@@ -362,10 +363,13 @@ def record_fields(r):
            + row("Liturgica", f.get("liturgica")) + row("Tags", "; ".join(f.get("tags", [])))
            + row("Dated", f.get("dated")) + row("Places", "; ".join(f.get("places", []))))
     for n, it in enumerate(f.get("content", []), 1):
-        out += f'<tr><th colspan="2">{f"Content item {n}" if len(f["content"]) > 1 else "Content item"}</th></tr>'
+        out += f'<tr class="item"><th colspan="2">{f"Content item {n}" if len(f["content"]) > 1 else "Content item"}</th></tr>'
         out += "".join(row(k, it.get(v)) for k, v in (("Locus", "locus"), ("Text language", "text_language"), ("Title", "title"),
                                                       ("Persons", "persons"), ("Content description", "description"), ("Remarks", "remarks")))
-    out += "".join(row("Bibliography", b) for b in f.get("bibliography", []))
+    bib = f.get("bibliography", [])
+    if bib:
+        out += ('<tr class="item"><th colspan="2">Bibliography</th></tr>'
+                + "".join(f'<tr><td colspan="2">{html.escape(b)}</td></tr>' for b in bib))
     return f"<details><summary>Fields for the Fragmentarium record</summary><article><table>{out}</table></article></details>"
 
 
