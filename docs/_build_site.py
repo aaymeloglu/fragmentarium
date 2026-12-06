@@ -316,7 +316,7 @@ def build_burndown(done):
         elif d:
             st, key = 'Examined; not identified', "examined"
         else:
-            st, key = '<span class="badge none" style="opacity:.5">open</span>', "open"
+            st, key = '<span style="color:var(--muted)">Open</span>', "open"
         counts[key] += 1
         century = re.search(r"(\d+)(?:st|nd|rd|th)", r.get("century", ""))
         trs.append("<tr>"
@@ -336,17 +336,17 @@ def build_burndown(done):
             + sortable(6, "Status", "num").replace("<th ", "<th data-filter ")
             + '<span class="filter"><button type="button" aria-haspopup="true" aria-expanded="false" aria-label="Filter by status">▾</button>'
             f'<div class="menu" hidden>{menu}<button class="all" type="button">Show all</button></div></span></th></tr></thead>')
-    body = ("<h1>Burndown</h1>"
+    body = ("<h1>Research progress</h1>"
             f'<p class="lede">All {len(rows) - extra} Fragmentarium records whose title or summary says “unidentified”, “unknown” or the same in another language, '
-            f'or whose title names only a kind of text (“Legal text”, “Sermones”, “Commentary on the Psalms”) (sweep of '
-            f'{src.name[13:23]}), and {extra} worked records catalogued only by type, ranked by a rough priority: Latin, large, 13th to 16th century, and a genre that was '
-            f'likely printed score highest, because those are the ones a search can settle. {n_done} worked so far. '
+            f'or whose title names only a kind of text (“Legal text”, “Sermones”, “Commentary on the Psalms”) (catalogue as of '
+            f'{src.name[13:23]}), and {extra} researched records catalogued only by type, ranked by a rough priority: Latin, large, 13th to 16th century, and a genre that was '
+            f'likely printed score highest, because those are the ones a search can settle. {n_done} researched so far. '
             f'Size sorts by area. Liturgical and biblical books (“Missal”, “Antiphonal”) are not listed. '
             f'<a href="index.html">Back to results</a>.</p>'
             '<p class="shown" id="shown"></p>'
             '<table class="idx sortable burndown">' + head + "<tbody>"
             + "".join(trs) + "</tbody></table>" + SORT_JS + FILTER_JS)
-    (DOCS / "burndown.html").write_text(page("Burndown · Fragmentarium", body))
+    (DOCS / "burndown.html").write_text(page("Research progress · Fragmentarium", body))
     return len(rows), n_done
 
 
