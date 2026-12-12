@@ -1,0 +1,17 @@
+{
+  "captured_at": "2026-12-12T22:20:01.308318+00:00",
+  "first_reading": "systematic-2026-12-12-image-only",
+  "first_sha256": "97106fcfb5b434bc6e334cb0758e7049fce167284b29fde8232872f159ceea8f",
+  "fragment": "F-3p1e",
+  "id": "systematic-2026-12-12-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex, assisted comparison",
+  "reason": "The three successive antiphons in Utrecht help interpret broken words on either side of the change of chant and test the adjacent column.",
+  "schema_version": 1,
+  "sources": [
+    "Utrecht, Universiteitsbibliotheek, Ms. 406 (3 J 7), f. 171r, image 345.",
+    "Cantus Database, NL-Uu 406, f. 171r, nos. 10–12, chant records 496469–496471 (Cantus IDs 202845, 202991, 003591)."
+  ],
+  "text": "Selected source-assisted reading. Native boxes give left, top, right and bottom. Brackets supply letters and question marks mark doubt.\nCanvas 1, Back, 2704,0,3974,1500, detail 005\n2–3 …us exultat … (Christ)o in / … alleluia(?)\n4–5 Euouae [M]agnu(m)(?) triu(m) / phu(m) elegit(?) in secula …\nThe short word before Christ and the name after secula are unclear. Earlier crop readers disagree on the verb.\nCanvas 1, Back, 3980,240,5100,830, adjacent column checked outside the independent packet\negri veniunt … / … Euouae, red initial, R at the side.\nCanvas 0, Front, 2969,0,4103,1501, detail 002\nCosme et damiani … Ad mag(nificat) a(ntiphona) … [C]osmas et …\nThe continuation of this antiphon is unresolved.\n",
+  "text_sha256": "356c552f959724a49716a482df869dbb7692f646ade62e418bddf89d1073f75c"
+}
