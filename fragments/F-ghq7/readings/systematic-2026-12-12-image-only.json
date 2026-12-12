@@ -1,0 +1,42 @@
+{
+  "captured_at": "2026-12-12T22:07:52.168912+00:00",
+  "fragment": "F-ghq7",
+  "id": "systematic-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "415f7c220f6b4754b4152fe4f8fac4b16521bd37b6457118398af1ab8fc3ef7e",
+        "source": "https://fragmentarium.ms:443/loris/F-ghq7/Flesh_side.jpg/full/5376,/0/default.jpg (canvas 0, Flesh_side): whole image 5376x4257 reduced to 1150x911 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "de8ad85259e3887ab70da5253202788290dbd1314d7e687f7bc0775ed0c45706",
+        "source": "https://fragmentarium.ms:443/loris/F-ghq7/Flesh_side.jpg/full/5376,/0/default.jpg (canvas 0, Flesh_side): native-pixel box 322,383,4354,2528; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "51883d9f2d54fa1c23ea899032f1f3e3a52e70dc88ef3a6261f1be9ff2c447f5",
+        "source": "https://fragmentarium.ms:443/loris/F-ghq7/Hair_side.jpg/full/5360,/0/default.jpg (canvas 1, Hair_side): whole image 5360x4242 reduced to 1150x910 for layout"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "69b64b6a3f6902341bd019f0f75b67cccba9860c0a293b49db388693e5915ae5",
+        "source": "https://fragmentarium.ms:443/loris/F-ghq7/Hair_side.jpg/full/5360,/0/default.jpg (canvas 1, Hair_side): native-pixel box 1018,381,4770,2519; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "06633fb594dffada0ee942b1c1096316c2c6420de1f940eaa2a51ef03821748f",
+        "source": "https://fragmentarium.ms:443/loris/F-ghq7/Hair_side.jpg/full/5360,/0/default.jpg (canvas 1, Hair_side): native-pixel box 1018,2060,4770,4199; unrotated grid position column 1 of 1, row 2 of 2"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Systematic pilot 2026-12-12, separate session per packet (packet-08)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nimage-001.jpg and image-003.jpg show upright writing in one broad column on what appear to be opposite faces of the same cut and folded leaf. The writing continues across the lower folds. There are approximately 20 physical lines on each face. The first face is very abraded. The second has occasional larger capitals with traces of red, particularly within the text. No distinct running title, rubric, sustained underlining, interlinear gloss or marginal commentary is visible. The writing appears continuous, with quotations embedded in the prose.\n\nimage-002.jpg enlarges the upper portion of image-001.jpg. image-004.jpg and image-005.jpg enlarge successive portions of image-003.jpg. The first two lines of image-005.jpg repeat lines 9–10 of image-004.jpg. The last, partial line of image-004.jpg also appears in image-005.jpg.\n\nAll five images are visible. None is missing.\n\nTRANSCRIPTION\n\nLine numbers count from the uppermost visible writing, including partial lines. Parentheses indicate proposed expansions. Question marks indicate uncertain readings. Quotation marks distinguish apparent citations from surrounding prose.\n\nimage-002.jpg — upper face, discontinuously legible prose\n\nimage-002.jpg 01 [illegible] uolunt? [illegible]\nimage-002.jpg 02 Violenta? [illegible] peccat? [illegible]\nimage-002.jpg 03 dissolute? [illegible] ma [illegible] tute? [illegible]\nimage-002.jpg 04 rebelles ne [illegible] nos [illegible]\nimage-002.jpg 05 et seruet? ill[illegible] causa? namq(ue)? [illegible] uel\nimage-002.jpg 06 sunt peccata? cog[illegible] ne [illegible] habeat? [illegible] ent\nimage-002.jpg 07 que? p(ro) pueros? [illegible] alis? [illegible]\nimage-002.jpg 08 [illegible] a matre? [illegible] ei [illegible] sua\nimage-002.jpg 09 [illegible] lac [illegible] gau[illegible] ut [illegible] fonte? [illegible]\nimage-002.jpg 10 exquirat? [illegible] pietat[illegible]\n\nimage-004.jpg — continuous prose concerning oil, followed by apparent citations and a transition\n\nimage-004.jpg 01 [illegible] hanc? no[illegible] uasis? [illegible] prudentes uir-\nimage-004.jpg 02 gines. (er)g(o)? [illegible] olei? in uasis sumpserunt. habuit eni(m) oleum\nimage-004.jpg 03 misericordie ⁊ caritatis [illegible] deuotoꝝ? [illegible] p(atet)? exemplū illius\nimage-004.jpg 04 samaritani qui saucio cor(por)i uinu(m) ⁊ oleū infundēs uulnera\nimage-004.jpg 05 alligauit habuerunt oleū leticie quo ear(um) sponsus xps̄ p(re) par-\nimage-004.jpg 06 ticipibus suis. Vnctus est [illegible] psalle? [illegible] qui [illegible] facie?\nimage-004.jpg 07 nouit mistica? facit? [illegible] quos dicit euan[illegible] “Cu(m) ieiuna-\nimage-004.jpg 08 tis nolite fi(eri)? [illegible] ypocrite tristes” et “Vnge caput tuū oleo.” Omnib(us)?\nimage-004.jpg 09 i(n) eccl(esi)a militante habuerunt oleū cathecuminor(um) p(er) fidei recepcionē\nimage-004.jpg 10 oleū crismatis p(er) confirmacionē. oleū infirmor(um) i(n) mortis\n\nimage-005.jpg — continuation, citation and direct address\n\nimage-005.jpg 01–02 [overlap with image-004.jpg 09–10]\nimage-005.jpg 03 extrema? Vnctione [illegible] habuerunt oleū s(an)c(tu)m p(er) bonam\nimage-005.jpg 04 op(er)acionē. quo dauid rex unctus e(st). de quo lo(quitur)? in ps(almo) “Inueni\nimage-005.jpg 05 dauid seruū oleo s(an)c(t)o unxi eu(m).” Hoc igit(ur) oleū. Virgines in\nimage-005.jpg 06 uasis suis acceperunt obuiamq(ue)? suo sponso ierūt et cu(m) eo\nimage-005.jpg 07 celestes nuptias intrauerūt. Nos (er)g(o)? sorores ⁊ filie p(re)ca-\nimage-005.jpg 08 rissime. [illegible] obseruacionis ⁊ caritatis [illegible]\nimage-005.jpg 09 [illegible] fructuosa? [illegible] eius? [illegible]\nimage-005.jpg 10 iacob lapidem [illegible] lapide(m) angularem\nimage-005.jpg 11 ubi desup(er)? [illegible] eum [illegible] d(omi)no reddistis?\n\nLIMITATIONS\n\nThe quotation boundaries are tentative editorial distinctions. No unequivocal scribal deletions or additions are visible. Abrasion, holes, staining and missing material interrupt numerous letters. The lower half of image-001.jpg remains largely unread. A native-resolution lower crop of that face would be useful. The overview images have not been transcribed again. This is an unverified image reading.",
+  "text_sha256": "6660fae892271da76e5d8bd5a2aa7405259d7971e6a3df35e5a23e4fe46c5159"
+}
