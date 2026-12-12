@@ -1,0 +1,87 @@
+{
+  "captured_at": "2026-12-12T23:48:31.051172+00:00",
+  "fragment": "F-exbj",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "77ed0c748dc0f124f7972076331d5972d97b8794ed35ce028868b6a1c8abe2a5",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1r.jpeg/full/6308,/0/default.jpg (canvas 0, fol. [1]r): whole image 6308x9941 reduced to 730x1150 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "ab80f3fab6ba563ae943871eae67c3a27ecea465f7e3dd0a858e03f77d295218",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1r.jpeg/full/6308,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 315,596,3423,2600; unrotated grid position column 1 of 2, row 1 of 2"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "19c7f840d809a380836d34e82528db903edf17d2951e204a7ee45fcdfe9d4d3d",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1r.jpeg/full/6308,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 2757,596,5866,2600; unrotated grid position column 2 of 2, row 1 of 2"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "3a73ecd7e7639b177ee481b6b802a6f4a1bf365f0c3c510daa6647b7a8ce01be",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1r.jpeg/full/6308,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 315,2170,3423,4175; unrotated grid position column 1 of 2, row 2 of 2"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "f0ba7915e43e968b7dbe7118fa8972cbc413381b846c3054b1601c22e27248e0",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1r.jpeg/full/6308,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 2757,2170,5866,4175; unrotated grid position column 2 of 2, row 2 of 2"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "3f74858a4a786b3295e2bbcac9e5a4d0b9290c05c3b7fdf1e57ae4aa55a99a37",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1v.jpeg/full/6272,/0/default.jpg (canvas 1, fol. [1]v): whole image 6272x9961 reduced to 724x1150 for layout"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "d81fa6a4e65ca8c13250c5c2bf29e0ade61c6c412a31553389a05520163e368e",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1v.jpeg/full/6272,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 188,5578,3383,7362; unrotated grid position column 1 of 2, row 1 of 2"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "4d619a03404f3a139fd23d03d1f31cd5b47e67c9a46337333f52571b6ba28f93",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1v.jpeg/full/6272,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 2699,5578,5895,7362; unrotated grid position column 2 of 2, row 1 of 2"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "ade5a2f251cb8c2ce8643e944eac3fce7df40f82dcd1f5bf6e73f255fe71819e",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1v.jpeg/full/6272,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 188,6980,3383,8765; unrotated grid position column 1 of 2, row 2 of 2"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "40ae614787dcd4c13700d96e901257adc0d0b95b22cecd944651f15ade06c547",
+        "source": "https://fragmentarium.ms:443/loris/F-exbj/fol_1v.jpeg/full/6272,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 2699,6980,5895,8765; unrotated grid position column 2 of 2, row 2 of 2"
+      },
+      {
+        "name": "image-011.jpg",
+        "sha256": "afb040efeac89ae12bbe78ad6d20c707a8f4379083249935a8415ade16204058",
+        "source": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hLzVFLzdBL0M1L0ZBLzM4L0ExLzM3Lzg4L0Y0L0VGLzIyL0E3Lzk0LzRCLzM4LzFFLzkxMDAwMDY5MDUzNV8yMDIyXzAwMDVfTUEuanBnIiwicmVwX2lkIjoiMTIyNzYzNDY5NjAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/1594,/0/default.jpg (canvas 6, fragm C r): whole image 1594x2435 reduced to 753x1150 for layout"
+      },
+      {
+        "name": "image-012.jpg",
+        "sha256": "09fc824c5153a1fe9811b64434cf73fe8fdcdf5eb771ee732461d5ec145515a3",
+        "source": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hLzVFLzdBL0M1L0ZBLzM4L0ExLzM3Lzg4L0Y0L0VGLzIyL0E3Lzk0LzRCLzM4LzFFLzkxMDAwMDY5MDUzNV8yMDIyXzAwMDVfTUEuanBnIiwicmVwX2lkIjoiMTIyNzYzNDY5NjAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/1594,/0/default.jpg (canvas 6, fragm C r): native-pixel box 31,24,1562,1655; unrotated grid position column 1 of 1, row 1 of 1"
+      },
+      {
+        "name": "image-013.jpg",
+        "sha256": "2374ae31254dd966dd637258a912a7115c041df27a91323390957454606b552b",
+        "source": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hLzVFLzdBL0M1L0ZBLzM4L0ExLzM3Lzg4L0Y0L0VGLzIyL0E3Lzk0LzRCLzM4LzFFLzkxMDAwMDY5MDUzNV8yMDIyXzAwMDZfTUEuanBnIiwicmVwX2lkIjoiMTIyNzYzNDY5NjAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/1594,/0/default.jpg (canvas 7, fragm C v): whole image 1594x2435 reduced to 753x1150 for layout"
+      },
+      {
+        "name": "image-014.jpg",
+        "sha256": "76424b45eb496db3f5e38101ad9a4c665ab0726e2715f33f8b6c3359019103e5",
+        "source": "https://eu-img02.ext.exlibrisgroup.com/iiif/2/eyJyZWdpb24iOiJldS1jZW50cmFsLTEiLCJidWNrZXQiOiJldS1zdDAxLmV4dC5leGxpYnJpc2dyb3VwLmNvbSIsImtleSI6IjMyUlVHX0lOU1Qvc3RvcmFnZS9hbG1hLzVFLzdBL0M1L0ZBLzM4L0ExLzM3Lzg4L0Y0L0VGLzIyL0E3Lzk0LzRCLzM4LzFFLzkxMDAwMDY5MDUzNV8yMDIyXzAwMDZfTUEuanBnIiwicmVwX2lkIjoiMTIyNzYzNDY5NjAwMDkxNjEiLCJpbnN0YW5jZSI6ImV1MDYiLCJpbnN0aXR1dGlvbiI6IjMyUlVHX0lOU1QiLCJ3aWR0aCI6bnVsbCwiaGVpZ2h0IjpudWxsLCJ3bUtleSI6bnVsbCwid21XaWR0aCI6bnVsbCwid21IZWlnaHQiOm51bGwsIndtUG9zaXRpb24iOm51bGwsIndtUmVwZWF0IjpmYWxzZX0%3D/full/1594,/0/default.jpg (canvas 7, fragm C v): native-pixel box 31,24,1562,1655; unrotated grid position column 1 of 1, row 1 of 1"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-26)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nimage-001.jpg and image-006.jpg show upright writing in one broad column on each face. No running title is apparent. The first face begins with a large looped initial touched with red. Smaller capitals have red strokes. There are red underlines and, farther down, several thin dark underlines. An interlinear correction is visible near the beginning. No substantial separate marginal gloss is clear. Short underlined passages followed by explanatory prose suggest lemmata and commentary. This is tentative. The detached piece appears at upper right on the first face and upper left on the other.\n\nAll fourteen images are visible. None missing.\n\nREADING\n\nPhysical lines counted from the top, including partly visible written lines. The paired left and right details overlap horizontally. Successive pairs also overlap vertically. Repeated words below locate the joins. Abbreviation signs are approximate. Parentheses expand abbreviations. A question mark marks a doubtful reading.\n\nOpening and list, left portion\n\nimage-002.jpg 01 Sciendū ꝙ publius ouidi[illegible]s naso poeta famosus\nimage-002.jpg 02 multos libros de quorū [illegible] nō curo. inter quos\nimage-002.jpg 03 Ibim? librū vnū. ep(isto)larū librū vnū Sine ti\nimage-002.jpg 04 De Remedio amoris libros duos / De fastis\nimage-002.jpg 05 Pōtho? libros [deletion] et methamorphoseos. qui\nimage-002.jpg 06 Illud sūt? mᵢ? mutate ter quinqꝫ volumē forme\nimage-002.jpg 07 Vel hos? a metha q(uo)d est trans et morphosis\nimage-002.jpg 08 Volumē agit(ur) de trāsmutat(i)o(ne) formarū Vel substā\n\nimage-002.jpg 05 Interlinear addition above the struck-through word after libros reads quatuor. The erased or cancelled reading looks like vnū? The words on line 06 are underlined in red.\n\nOpening and list, corresponding right portion\n\nimage-003.jpg 01 poeta famosus qui fuit tempore octau[illegible] [illegible]sto scripsit\nimage-003.jpg 02 ro. inter quos scripsit de nuce lib[illegible] . Inuectiones iij\nimage-003.jpg 03 nū Sine titulo libros tres / De a[illegible]andi libros tres\nimage-003.jpg 04 os / De fastis libros .vj. De tris[illegible] libros quinqꝫ / De\nimage-003.jpg 05 rphoseos. qui in hoc volumē continet? libros [illegible]\nimage-003.jpg 06 olumē forme Et dicit(ur) hec methamorphosis [illegible]\nimage-003.jpg 07 t morphosis q(uo)d est mutatio. et [illegible]\nimage-003.jpg 08 ū Vel substāciarū in noua corp(or)a / [illegible] possūnt in [illegible]\n\nLine 06 changes from underlined quotation to unlined explanation at Et.\n\nDivision of the text and explanation, left portion\n\nimage-004.jpg 02 ad modū ablati(ui). In p(ri)m° ig(itur)? hui(us) p(ri)mi libri a\nimage-004.jpg 03 Dū dicit In noua fert a(nim)us etc Inuocat Dū d\nimage-004.jpg 04 illā claus(ul)ā. nā vos mutastis et illas / Narrat\nimage-004.jpg 05 [illegible] oportunā? quā incipit a creacione mūdi\nimage-004.jpg 06 Dicēns In p(ri)ncipio creauit d(eu)s celū et terrā gen(esis) i°.\nimage-004.jpg 07 doctoris S(ed) s(ecun)dū opinionē ph(ilosoph)orū quorūd(am) et\nimage-004.jpg 08 nichilo S(ed) dicit an(te) creacionē mūdi fuisse\nimage-004.jpg 09 que vocauerūt q(uo)dd(am) cōfusū chaos. q(ui)d autē sit\nimage-004.jpg 10 [illegible] ortodoxa veritas h(abe)t d(eu)m o(mni)a creasse ex ni\n\nThe red-underlined lemma on 03 runs from In noua through etc. Dū dicit and Inuocat belong to the framing prose. Line 06 appears to introduce another quotation.\n\nCorresponding right portion\n\nimage-005.jpg 02 p(ri)mi libri actor tria facit / proponit inuocat narrat propo\nimage-005.jpg 03 uocat Dū dicit Dij ceptis etc et facit ibi parenthesim pon\nimage-005.jpg 04 illas / Narrat cū dicit an(te) mare et terras et q(uo)d etc quia [illegible]\nimage-005.jpg 05 one mūdi Sicut moises incipit genesim a p(ri)ncipio mūdi\nimage-005.jpg 06 terrā gen(esis) i°. S(ed) iste actor n[illegible] loquit(ur) hic more catholi\nimage-005.jpg 07 quorūd(am) et poetarū gentiliū / q[illegible] mu[illegible]\nimage-005.jpg 08 mūdi fuisse quatuor elemēta simul cōmixta in vnū [illegible]\nimage-005.jpg 09 s. q(ui)d autē sit chaos vid(e) catholico(n) papiā et alios. S\nimage-005.jpg 10 reasse ex nichilo. T[illegible] ꝑsequitur dicēns q(ua)lit(er) d(eu)s segrega\n\nOther face, lower narrative transition, left portion\n\nimage-007.jpg 01 ꝙ strauerat illū imane(m) serpentē. Vol[illegible]\nimage-007.jpg 02 [illegible] amare et ard[illegible] intollerabili ardore Daphnes nīphe. qua\nimage-007.jpg 03 [illegible] mutauerit in arborē laurū. que est arbor phebi et tutele de\nimage-007.jpg 04 [illegible] filie ynachi quā Iupit(er) vitiauit et mutauit in vacā ne\nimage-007.jpg 05 [illegible] suspicāns yo nō ēē verā vaccā petiit Iouē vaccā sibi da\nimage-007.jpg 06 qui h(ab)uit cētū oculos / quā pat(er)? diu q(ue)sitā tādē repper\nimage-007.jpg 07 [illegible] yo. pede suo lit[illegible] scriptis in [deletion?] arena p\nimage-007.jpg 08 [illegible] pristina solita?\n\nCorresponding right portion, red-stroked enlarged D on 03\n\nimage-008.jpg 02 nes nīphe. quā infestissime? ꝑsequēdo inuocauit? [illegible]\nimage-008.jpg 03 ebi et tutele dedicata. Deinde actor ꝑsequitur narra\nimage-008.jpg 04 auit in vacā ne Iuno ꝑciperet stuprū cōmissū [illegible] maritū suū\nimage-008.jpg 05 uē vaccā sibi dari in mun(us) q(uo)d cū Iupiter fecisset Iuno ipsā custodiēdā\nimage-008.jpg 06 sitā tādē repperit casualiter in littore suo. Recognouit eā\nimage-008.jpg 07 in [deletion?] arena p(at)ri indicasset se sic ēē mutatā in vaccā [illegible]\nimage-008.jpg 08 pristina solita / Vn(de) Iupiter nō diuti(us) passus calamitatem yo\nimage-008.jpg 09 oculos sōnū induxit. et eū necauit. Cuius [illegible] oculos\n\nClosing passage, left portion\n\nimage-009.jpg 01 [illegible] ad lit(us) nili et ibi restitit [illegible] genib(us) quos\nimage-009.jpg 02 [illegible] valuit q(ue)relab(atur)? Ioui et supplicādo vt finē su\nimage-009.jpg 03 [illegible] suā et penates iurāns q(uo)d ne[illegible] sibi foret cau\nimage-009.jpg 04 [illegible] yo ressumpsit p(ri)stinā formā et postea effecta est dea\nimage-009.jpg 05 [illegible] ali(us) fili(us) pheton [illegible] genit(us) sole et climene.\nimage-009.jpg 06 [illegible] sup(er)biā pheto(n)is? eo ꝙ iactabat se natū\nimage-009.jpg 07 [illegible] q(ue)rit(ur)? mātri sue. Vn(de) mota et tristis\nimage-009.jpg 08 [illegible] filiū suū ad domū patris sui\n\nClosing passage, corresponding right portion\n\nimage-010.jpg 01 [illegible] quos potuit gemit(us) emisit. et lacrimādo leuauit\nimage-010.jpg 02 ādo vt finē suorum malorū faceret / Vn(de) mot(us) Iupiter amplexans\nimage-010.jpg 03 sibi foret cau(sa) doloris Rogauit ipsā vt penas ipsi yo dimitteret\nimage-010.jpg 04 ea effecta est dea de qua et Ioue p(at)re nat(us) est epaphus [illegible]\nimage-010.jpg 05 et climene. [illegible] et etate [illegible] epaphus eo ꝙ erat nepos\nimage-010.jpg 06 tabat se natū de deo phebo p(at)re suo. Dixit phetoni [illegible]\nimage-010.jpg 07 mota et tristis mater sua climene volēs certo experimēto [illegible]\nimage-010.jpg 08 domū patris sui sc(ilicet) phebi. Et in h(oc) terminatur p(ri)m(us) liber.\n\nDetached piece, separately photographed\n\nimage-011.jpg repeats image-012.jpg at smaller scale. Its four lines overlap the upper right of image-003.jpg.\n\nimage-012.jpg 01 [illegible]sto scripsit\nimage-012.jpg 02 [illegible] . Inuectiones iij\nimage-012.jpg 03 [illegible]di libros tres\nimage-012.jpg 04 [illegible]s quinqꝫ / De\n\nimage-013.jpg repeats image-014.jpg at smaller scale. The opposite face has five partial lines.\n\nimage-014.jpg 01 Dabat fruges fluuā?\nimage-014.jpg 02 etate argētea fr[illegible] et ca\nimage-014.jpg 03 est a(n)n(us)? Duab(us). et [illegible]\nimage-014.jpg 04 h[illegible]a viꝫ Vn(de) dicit de [illegible]\nimage-014.jpg 05 In quorū locū [illegible]\n\nLIMITATIONS\n\nUnverified image reading. The middle and bottom of image-001.jpg and the upper and middle portions of image-006.jpg remain largely unread. Higher-resolution adjoining crops of those portions would help establish continuity. Tears, displaced edges, stains and missing material interrupt individual lines. The small detached piece has no independently visible column boundary. Its position on the second face is tentative. No missing wording has been reconstructed across the larger losses.",
+  "text_sha256": "70225799ca9a301ab6fa06fa1bee396f8ad041f1ed926282e9eb4ddfb94a6090"
+}

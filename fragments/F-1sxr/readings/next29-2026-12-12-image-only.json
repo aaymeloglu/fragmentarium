@@ -1,0 +1,77 @@
+{
+  "captured_at": "2026-12-12T23:48:31.036726+00:00",
+  "fragment": "F-1sxr",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "fb31040220b11f05a981b7d6ca7b519713413f0254b69db025dbea358bf2250a",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_7_R_129_033.jp2/full/5293,/0/default.jpg (canvas 0, Rara_musik_L_46_7_R_129_033): whole image 5293x5751 reduced to 1058x1150 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "4f1374cfb3057082dbc9ae533e016df08f848f28ee1a641e8a910243e25c868a",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_7_R_129_033.jp2/full/5293,/0/default.jpg (canvas 0, Rara_musik_L_46_7_R_129_033): native-pixel box 0,172,5293,3134; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "f5281717291772693d3646d91261cb9b3cd91499c1e66eb843f84635eb047404",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_7_R_129_033.jp2/full/5293,/0/default.jpg (canvas 0, Rara_musik_L_46_7_R_129_033): native-pixel box 0,2500,5293,5463; unrotated grid position column 1 of 1, row 2 of 2"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "f31093e10abd5072ce5cd21653cc89cd6aab8a3f3d5c0d7595bd44572041c7e7",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_7_R_129_034.jp2/full/5293,/0/default.jpg (canvas 1, Rara_musik_L_46_7_R_129_034): whole image 5293x5846 reduced to 1041x1150 for layout"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "bc9674524f3a6526cb941bb67c1343ecdcbe21828edc4683af508952aedc83b5",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_7_R_129_034.jp2/full/5293,/0/default.jpg (canvas 1, Rara_musik_L_46_7_R_129_034): native-pixel box 0,175,5293,3186; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "09489062e612d0fd0ba99aba045a50ad130d53cfd4b4b5ae51d2484714c72908",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_7_R_129_034.jp2/full/5293,/0/default.jpg (canvas 1, Rara_musik_L_46_7_R_129_034): native-pixel box 0,2541,5293,5553; unrotated grid position column 1 of 1, row 2 of 2"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "14a429aa82333160c917e63733c1e0fd1f86028cba6ab6aa4015dfa39d5172f5",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_8_R_128_011.jp2/full/8594,/0/default.jpg (canvas 2, Rara_musik_L_46_8_R_128_011): whole image 8594x5277 reduced to 1150x706 for layout"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "82f0231d78239869b2f9b02902a65820d430b9eb7aae8b3869f2aa27dd6adfe5",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_8_R_128_011.jp2/full/8594,/0/default.jpg (canvas 2, Rara_musik_L_46_8_R_128_011): native-pixel box 0,0,4812,4485; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "737eb292c20e3599d9ee2d4fa38ecce10ee1056c26a71eb864144ea491ca7127",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_8_R_128_011.jp2/full/8594,/0/default.jpg (canvas 2, Rara_musik_L_46_8_R_128_011): native-pixel box 3781,0,8594,4485; unrotated grid position column 2 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "b74933514b9067d2af47da5ca7c752048a1402138a8a4fcdce9516c28072ecdf",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_8_R_128_012.jp2/full/8594,/0/default.jpg (canvas 3, Rara_musik_L_46_8_R_128_012): whole image 8594x5277 reduced to 1150x706 for layout"
+      },
+      {
+        "name": "image-011.jpg",
+        "sha256": "4fd080b70fa20a1b23ee624d9b1ee203ed82bd08063fb50f1e56e4605be90bdb",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_8_R_128_012.jp2/full/8594,/0/default.jpg (canvas 3, Rara_musik_L_46_8_R_128_012): native-pixel box 0,0,4812,3799; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-012.jpg",
+        "sha256": "9181eb7974d3b6dfed9ec4d2a36c632becc5644aed4c93f7f9b77014ce9c3e5b",
+        "source": "https://fragmentarium.ms:443/loris/F-1sxr/Rara_musik_L_46_8_R_128_012.jp2/full/8594,/0/default.jpg (canvas 3, Rara_musik_L_46_8_R_128_012): native-pixel box 3781,0,8594,3799; unrotated grid position column 2 of 2, row 1 of 1"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-12)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nAll twelve images are visible. None missing. No prior proposed identification or transcription was supplied.\n\nimage-001.jpg and image-004.jpg show upright, irregularly torn fragments with one surviving block of printed text each. Their outlines and diagonal creases appear reversed. Spaced capitals above the body text appear to be running titles. Both lateral edges interrupt the prose.\n\nimage-002.jpg and image-003.jpg enlarge the upper and lower portions of image-001.jpg. image-005.jpg and image-006.jpg similarly enlarge image-004.jpg.\n\nimage-007.jpg and image-010.jpg show upright, horizontally extended fragments, each with two distinct text blocks separated by a broad blank interval. They may represent separate pages. Their reading sequence is uncertain. Short isolated words below the blocks appear to be catchwords. A separate B 3 appears below the right block in image-010.jpg.\n\nimage-008.jpg and image-009.jpg enlarge the left and right blocks of image-007.jpg. image-011.jpg and image-012.jpg do likewise for image-010.jpg.\n\nThe lettering is predominantly roman type, with long s and ligatures. No distinct colored rubrics, enlarged decorative initials, deliberate underlining or clearly legible interlinear glosses are apparent. Faint marks beside the upper right text in image-009.jpg may be marginal writing. I cannot resolve them. No unmistakable textual deletion or insertion is visible.\n\nTRANSCRIPTION\n\nLines are counted from the top of each detail, including identifiable partial lines. … indicates loss beyond an edge. A question mark marks a doubtful reading. Abbreviation marks are retained. I have not expanded them. The overview photographs are not transcribed separately.\n\nFIRST FRAGMENT\n\nimage-002.jpg — Upper portion, running title and following prose\n\nimage-002.jpg 01  S[illegible]RMON DE\nimage-002.jpg 02  …ne. En ceſte maniere Ab…\nimage-002.jpg 03  …ut agreable à Dieu; car pou…\nimage-002.jpg 04  …plaire, il ne craignit point de…\nimage-002.jpg 05  …dre ſon fils, & ne refuſa de c…\n\nimage-003.jpg — Lower portion, continuation and direct address\n\nLines 01–02 overlap image-002.jpg 04–05.\n\nimage-003.jpg 03  …mettre vn parricide. Toy qu…\nimage-003.jpg 04  …veux perdre ton fils par la loy…\nimage-003.jpg 05  …condition de la nature, que feroi?…\nimage-003.jpg 06  …ſi? on te commandoit de le tuer…\nimage-003.jpg 07  La crainte de Dieu & la foy te doi?…\n\nThe crease and torn lower edge obscure a further line. Only scattered letter portions survive.\n\nSECOND FACE\n\nimage-005.jpg — Upper portion and running title\n\nimage-005.jpg 01  S. CYPRIAN.\nimage-005.jpg 02  …ſtes ont touſiours eſté pou…\nimage-005.jpg 03  & munis de ceſte patience…\nimage-005.jpg 04  …poſtres pareillement ont tenu…\nimage-005.jpg 05  …doctrine de la loy du Sei-\n\nimage-006.jpg — Lower portion and transition into quotation\n\nLines 01–02 overlap image-005.jpg 04–05.\n\nimage-006.jpg 03  …r, de ne murmurer point és…\nimage-006.jpg 04  …erſitez, mais ſupporter con-\nimage-006.jpg 05  …mment & patiemment tout ce…\nimage-006.jpg 06  …ui leur aduiendra, comme il eſ…\nimage-006.jpg 07  …ſcrit, Le ſacrifice à Dieu c’eſt vn…\nimage-006.jpg 08  …eſprit tro…\n\nThe apparent quotation begins with Le ſacrifice on line 07. The preceding words introduce it. The lower diagonal tear cuts through line 08.\n\nWIDER FRAGMENT — FIRST FACE\n\nimage-008.jpg — Left block, connected comparisons\n\nimage-008.jpg 01  …ns encourent enſemble\nimage-008.jpg 02  …eſme ruine & deſolation par\nimage-008.jpg 03  la priſe d’icelle. Quãd les nues clai-\nimage-008.jpg 04  res & ſerenes tiennent les eaux du\nimage-008.jpg 05  Ciel ſuſpendues, la ſechereſſe eſt\nimage-008.jpg 06  commune à tous. Et quand les ro-\nimage-008.jpg 07  chers briſent le vaiſſeau, le naufra-\nimage-008.jpg 08  [illegible]e eſt ſans exception cõmun à tous\nimage-008.jpg 09  ceux, qui ſont en meſme nauire.\nimage-008.jpg 10  Ne plus ny moins auſſi la douleur\nimage-008.jpg 11  des yeux, l’ardeur des fiéures, & la\nimage-008.jpg 12  debilitation de tous les membres\n\nIsolated below the block\n\nimage-008.jpg 13  nous\n\nimage-009.jpg — Right block, citation chain\n\nApparent end of preceding quotation\n\nimage-009.jpg 01  …[illegible]. Dieu ne m?…\nimage-009.jpg 02  point le cœur contrict & humilié.\n\nIntroductory prose and first citation, beginning with Le on line 04\n\nimage-009.jpg 03  Et ailleurs le ſainct Eſprit nous ad-\nimage-009.jpg 04  monneſte par Moyſe en diſant, Le\nimage-009.jpg 05  Seigneur ton Dieu t’affligera &\nimage-009.jpg 06  t’enuoyera la famine, & lors ſera\nimage-009.jpg 07  connu & manifeſté en toy, ſi tu au-\nimage-009.jpg 08  ras bien gardé ſes cõmandemens,\n\nTransition and second citation, beginning with Le Seigneur on line 09\n\nimage-009.jpg 09  ou non. Et derechef, Le Seigneur\nimage-009.jpg 10  voſtre Dieu vous tente, à fin qu’il\nimage-009.jpg 11  ſçache, ſi vous aimez Dieu de tout\nimage-009.jpg 12  voſtre cœur & de toute voſtre\n\nIsolated below the block\n\nimage-009.jpg 13  ame.\n\nPossible marginal addition beside line 02\n\nimage-009.jpg 02 margin  [illegible]\n\nWIDER FRAGMENT — OTHER FACE\n\nimage-011.jpg — Left block, connected alternatives and exhortation\n\nimage-011.jpg 01  …preſt & diſp?…\nimage-011.jpg 02  choſes: ſoit que tu viennes à per-\nimage-011.jpg 03  dre tes biens, ſoit que tu ſois tour-\nimage-011.jpg 04  menté en tes membres par longues\nimage-011.jpg 05  & cruelles maladies, ſoit qu’il t’ad-\nimage-011.jpg 06  uienne vne triſte & funeſte ſepara-\nimage-011.jpg 07  tion d’auec ta femme, tes enfans &\nimage-011.jpg 08  tes plus chers amis, que ces choſes\nimage-011.jpg 09  ne te ſoient point comme ſcanda-\nimage-011.jpg 10  les, ains comme cõbats; & qu’elles\nimage-011.jpg 11  n’affoibliſsẽt point la foy du Chre-\nimage-011.jpg 12  ſtien, mais que pluſtoſt elles mon-\n\nIsolated below the block\n\nimage-011.jpg 13  ſtrent\n\nimage-012.jpg — Right block, question opening and connecting prose\n\nimage-012.jpg 01  mais, que y a-il en ce m?…\nimage-012.jpg 02  ne nous ſoit commun auec…\nimage-012.jpg 03  les hommes, tant que nous partici-\nimage-012.jpg 04  pons encores à ceſte chair, ſelon\nimage-012.jpg 05  la loy de noſtre premiere natiuité…\nimage-012.jpg 06  Tandis que nous viuons icy nous\nimage-012.jpg 07  ſommes conioints auec le genre?\nimage-012.jpg 08  humain par la conformité d’vn…\nimage-012.jpg 09  meſme chair, mais nous en ſom-\nimage-012.jpg 10  mes ſeparez d’eſprit. Parquoy, iuſ-\nimage-012.jpg 11  qu’à ce que ce corps corruptible\nimage-012.jpg 12  veſte l’incorruption, & que ceſte\n\nSeparate lower marks\n\nimage-012.jpg 13 center  B 3\nimage-012.jpg 13 right   mor-\n\nLIMITATIONS\n\nThe selected spans cover most surviving main text. Unread areas include displaced or folded lettering beneath image-003.jpg, traces below image-006.jpg, faint marginal marks, and incomplete lettering along the torn upper edges. Narrow portions of neighboring blocks in the detailed views duplicate material elsewhere.\n\nA clearer view of the folded lower edge and adjacent surviving text above the wider fragment would help resolve the losses and establish reading order. The distinction between introductory prose and quotations is tentative. No separate commentary block is securely visible.\n\nUnverified image-only reading.",
+  "text_sha256": "291bd5f57d34301ed870e177d3a269dc3015daf7dae9c6c61b4b01e9eca4547d"
+}
