@@ -1,0 +1,17 @@
+{
+  "captured_at": "2026-12-12T21:08:22.073920+00:00",
+  "first_reading": "liturgy1-2026-12-04-image-only",
+  "first_sha256": "842a7eaf6e92094d9cefc498ad8d579bb6ccf220c9b08fe16a50ac493d4f5274",
+  "fragment": "F-ache",
+  "id": "liturgy1-2026-12-04-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex, assisted liturgical comparison",
+  "reason": "Recheck of flaked prayer text and red rubric against the two 3 May collects. Full incipits and date supplied from parallels.",
+  "schema_version": 1,
+  "sources": [
+    "Breviarium ad usum Sacri ac Canonici Ordinis Praemonstratensis, Festa Maii, p. 473 (https://www.e-rara.ch/download/pdf/17053232.pdf#page=9).",
+    "USUARIUM, book 6612, 3 May, pp. 259–260 (https://usuarium.elte.hu/book/6612/conspectuses)."
+  ],
+  "text": "Fol. [1]r, canvas 0, right column. Boxes give left, top, right and bottom. Slashes mark line ends, brackets mark loss or illegibility and parentheses mark expansions. These are selected readings. The complete prayer titles come from the comparisons.\n\n- 7150,2450,8800,3500. *D[…] precla / ra saluti[…] cru / cis inuen[…] / tue miracula […] / cede ut uitalis ligni / […] eterne uite suffrag[…] / […] quamur*. The damaged third line is consistent with *inuention[e]*. The ending cannot be read securely.\n- 7150,3460,8770,3770. Red rubric, *[…] de martirib(us) alexandro / euentio et theodolo […]*.\n- 7150,3900,8820,4890. Second prayer, *[…] ut qui s(an)c(t)orum tuor[…] ale[…] / […]dri euentii(?) atq(ue) […]*. Farther down, *imminentibus … liberemur*. The names are clearer in red.\n",
+  "text_sha256": "47f3d2695f0808de1774082e5fd0970c36a730c3549843289aba6dc7de2db345"
+}

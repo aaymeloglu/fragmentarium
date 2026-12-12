@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAL 2318 · F-v6la</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://fragmentarium.ms/overview/F-v6la">Fragmentarium record</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/F-v6la">folder on GitHub</a></nav><main id="main"><h1>NAL 2318 <span style='font-size:.6em;color:var(--muted)'>(F-v6la)</span></h1><p class="lede">Paris, Bibliothèque nationale de France · catalogued as Sermones, 1301 – 1350 CE</p><p><b>Six sermons for the Assumption of Mary, also in Innsbruck, ULBT, Cod. 708, ff. 133va–137rb and 125rb–129va (selected passages)</b></p><p>Six Assumption sermon texts match Innsbruck, ULBT, Cod. 708 in two groups of three with the groups reversed. The Innsbruck catalogue assigns the two Astitit regina sermons to Petrus de Limoges and Petrus Berengarii respectively. The other authors, the boundary on f. 62v and the relationship between witnesses remain open.</p><p><a href="https://ulb-digital.uibk.ac.at/urn/urn:nbn:at:at-ubi:5-4050">Matching edition passage</a> · <a href="https://fragmentarium.ms/overview/F-v6la">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-12">2026-12-12</time>.</p><p><img src="https://gallica.bnf.fr/iiif/ark:/12148/btv1b105485233/f135/full/600,/0/native.jpg" alt="Fragment NAL 2318, Paris, Bibliothèque nationale de France" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>Six sermons for the Assumption in Paris, BnF, NAL 2318, ff. 60–63</h2>
+<p><b>Identified with high confidence.</b> Six passages in these four leaves match six sermons in <a href="https://ulb-digital.uibk.ac.at/urn/urn:nbn:at:at-ubi:5-4050">Innsbruck, Universitäts- und Landesbibliothek Tirol, Cod. 708</a>. The two sermons on <i>Astitit regina</i> make a useful test. They take the same biblical verse but develop different arguments, and Paris preserves both developments in order.</p>
+<p><b>Reading and verification.</b> A model inspected all eight Paris faces and compared the selected passages below with manuscript images from Innsbruck. The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/fragments/F-v6la/readings/generic1-2026-11-24-image-only.json">image-only reading</a> is unverified machine text. The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/fragments/F-v6la/readings/generic1-2026-11-24-source-assisted.json">source-assisted excerpts</a> give the readings used here. The comparisons cover portions of the six sermons. No human palaeographer has checked these readings.</p>
+<h3>The leaves and the sequence</h3>
+<p><a href="https://fragmentarium.ms/description/F-v6la/2926">Laura Albiero’s description</a> records <i lang="la">Sermones</i>, parchment, 230 × 150 mm, first half of the fourteenth century, with marginal divisions and selected incipits. The leaves are part of a <a href="https://archivesetmanuscrits.bnf.fr/ark:/12148/cc70530b">BnF miscellany</a>. The inverted legal note on f. 62 is outside the identification.</p>
+<p>The <a href="https://manuscripta.at/hs_detail.php?ID=29380">Innsbruck catalogue</a> groups ff. 123va–153va under the Assumption. Paris first follows the sermons beginning at 133va, 135ra and 136va, then those at 125rb, 127rb and 129rb. Other sermons intervene in Innsbruck between the groups. This identifies the individual texts even though the two collections arrange them differently. Excerpting or a common intermediary remains possible.</p>
+<h3>Comparison by passage</h3>
+<p>The Paris references mark sample passages, not sermon boundaries. Boxes give left, top, right and bottom in the full Gallica image. Italics give selected Paris words in normalized spelling, with selected expansions in parentheses and omissions marked by ellipses. The prose summarizes the comparison with Innsbruck.</p>
+<h4>1. Quis dabit mihi pennas</h4>
+<p><a href="https://gallica.bnf.fr/ark:/12148/btv1b105485233/f135.item">Paris 60ra</a>, box 340,1930,1350,3030, alongside <a href="https://ulb-digital.uibk.ac.at/ulbtirolhds/content/pageview/9257887">Innsbruck 134ra</a>. The sermon begins at 133va in Innsbruck.</p>
+<p><i lang="la">ad cavendu(m) insidias … p(en)na structionis(?) … herodii et accipitris</i></p>
+<p>Both distinguish the uses of wings in flight, first to avoid snares, then to reach heights. Proverbs on the net, the psalm on ascending and taking wings, and Job on the ostrich, heron and hawk follow in order. The discussion of Job belongs to the distinction between wings to discard and wings to take on. Paris lacks the beginning. The title comes from the second of two sermons on this verse in Innsbruck, beginning at 133va.</p>
+<h4>2. Surge Domine in requiem tuam</h4>
+<p><a href="https://gallica.bnf.fr/ark:/12148/btv1b105485233/f137.item">Paris 61ra</a>, box 380,2000,1440,3020, alongside <a href="https://ulb-digital.uibk.ac.at/ulbtirolhds/content/pageview/9258277">Innsbruck 136rb</a>. The sermon begins at 135ra in Innsbruck.</p>
+<p><i lang="la">iustitia in exemplis … in sacramentis … redemptio in tormentis</i></p>
+<p>Look for the gloss on wisdom, justice, sanctification and redemption. Exempla, sacraments and torments occur in that order. A second division cites Ecclesiasticus 24, Luke 2 and the end of Ruth. Both then explain the word <i lang="la">tue</i> through the action of the Trinity. Innsbruck compresses the passage before those three citations. The ark’s material, decoration and contents also occur in Paris 60v and Innsbruck 135ra.</p>
+<h4>3. <span lang="la">Quae est ista quae</span> ascendit de deserto</h4>
+<p><a href="https://gallica.bnf.fr/ark:/12148/btv1b105485233/f137.item">Paris 61rb</a>, box 1420,2000,2540,3020, alongside <a href="https://ulb-digital.uibk.ac.at/ulbtirolhds/content/pageview/9258278">Innsbruck 136vb</a>. The sermon begins at 136va in Innsbruck.</p>
+<p><i lang="la">ex quadruplici admiratione … ex loco … ex ducatu … propter novitatem ascendentis</i></p>
+<p>The angels’ astonishment divides four ways. Who ascends, from where, in what manner, and with whose guidance? Both then single out the novelty of the person ascending and say no such woman had ascended or would ascend. The theme starts at the foot of Innsbruck 136va. The passage compared starts immediately after the theme. Paris appears to include <i lang="la">ita</i> where Innsbruck proceeds straight to <i lang="la">et</i>.</p>
+<h4>4. Astitit regina · first treatment</h4>
+<p><a href="https://gallica.bnf.fr/ark:/12148/btv1b105485233/f140.item">Paris 62va</a>, box 300,1900,1330,2850, alongside <a href="https://ulb-digital.uibk.ac.at/ulbtirolhds/content/pageview/9257858">Innsbruck 127ra</a>. The sermon begins at 125rb in Innsbruck.</p>
+<p><i lang="la">aurum ubicumque est aurum est … ita tota Maria aurea fuit … in statua vero Babilonis … fictilis … ferrea</i></p>
+<p>Gold is gold throughout. Mary is wholly golden. The Babylonian statue, in contrast, has parts of clay and iron. Both turn to the sun, its heat, Matthew 5 and the light of the moon in Isaiah 30, then say all this falls short. The Innsbruck catalogue assigns the sermon beginning at 125rb to Petrus de Limoges, citing Schneyer IV, p. 698, no. 111. Its next sermon begins in 127rb.</p>
+<h4>5. Astitit regina · second treatment</h4>
+<p><a href="https://gallica.bnf.fr/ark:/12148/btv1b105485233/f141.item">Paris 63ra</a>, box 140,265,1220,1605, alongside <a href="https://ulb-digital.uibk.ac.at/ulbtirolhds/content/pageview/9257860">Innsbruck 127vb</a>. The sermon begins at 127rb in Innsbruck.</p>
+<p><i lang="la">ad avertenda(m) ira(m) sive pena(m) … arcu celesti … aquosa … solis radiis illustrata</i></p>
+<p>The queen turns away anger or punishment like the bow after the Flood. Both describe the cloud, the sun’s rays and the colors of water and fire, then interpret the image in terms of Mary’s humility and charity. The wording varies. Just before this, Paris 62vb and Innsbruck 127va share the advocate, access through the queen and the mercy seat over the ark. The Innsbruck catalogue assigns this second sermon, beginning at 127rb, to <span lang="la">Petrus Berengarii</span>, citing Schneyer IV, p. 616, no. 227.</p>
+<h4>6. Mirabiles <span lang="la">elationes maris</span></h4>
+<p><a href="https://gallica.bnf.fr/ark:/12148/btv1b105485233/f142.item">Paris 63vb</a>, box 1240,1600,2260,2960, alongside <a href="https://ulb-digital.uibk.ac.at/ulbtirolhds/content/pageview/9257870">Innsbruck 129va</a>. The sermon begins at 129rb in Innsbruck.</p>
+<p><i lang="la">in morte filii … Nolite me vocare Noemi … ad largitatem … desponsata … fabro … dialogo quem habuit cum angelo</i></p>
+<p>After the opening in Innsbruck 129rb, both move from salt to bitterness, the death of the Son, Naomi, and the outpouring of waters. The elevations of the sea become signs of Mary’s humility. Both illustrate this with her marriage to a carpenter and then her dialogue with the angel. Paris breaks off there. Innsbruck continues.</p>
+<h3>Attribution</h3>
+<p>The two names come from the Innsbruck catalogue for the respective sermons. The Schneyer entries were not checked directly. The matches leave the authorship of the remaining four sermons, the precise division on f. 62v and the relationship between the copies open.</p></article></details><details><summary>Fields for the Fragmentarium record</summary><article><div class="scroll" role="group" aria-label="Fields for the Fragmentarium record" tabindex="0"><table><tr><th>Title</th><td>Sermones in assumptione <span lang="la">Beatae Mariae Virginis</span></td></tr><tr class="item"><th colspan="2">Content item 1</th></tr><tr><th>Locus</th><td>fol. 60ra (sample)</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Quis dabit mihi pennas</td></tr><tr><th>Content description</th><td>Uses of wings in flight, then wings to discard or take on. The beginning is missing in Paris.</td></tr><tr><th>Remarks</th><td>Innsbruck, ULBT, Cod. 708, beginning at 133va, parallel at 134ra. The second sermon on this verse in Innsbruck.</td></tr><tr class="item"><th colspan="2">Content item 2</th></tr><tr><th>Locus</th><td>fol. 61ra (sample)</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Surge Domine in requiem tuam</td></tr><tr><th>Content description</th><td>Material, decoration and contents of the ark, then a gloss on wisdom, justice, sanctification and redemption.</td></tr><tr><th>Remarks</th><td>Innsbruck, ULBT, Cod. 708, beginning at 135ra, parallel at 136rb.</td></tr><tr class="item"><th colspan="2">Content item 3</th></tr><tr><th>Locus</th><td>fol. 61rb (sample)</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Quae est ista quae</span> ascendit de deserto</td></tr><tr><th>Content description</th><td>Four aspects of the angels’ astonishment followed by the novelty of the person ascending.</td></tr><tr><th>Remarks</th><td>Innsbruck, ULBT, Cod. 708, beginning at 136va, parallel at 136vb.</td></tr><tr class="item"><th colspan="2">Content item 4</th></tr><tr><th>Locus</th><td>fol. 62va (sample)</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Astitit regina · first treatment</td></tr><tr><th>Content description</th><td>Mary as gold throughout, the mixed materials of the Babylonian statue, then the sun and the moon.</td></tr><tr><th>Remarks</th><td>Innsbruck, ULBT, Cod. 708, beginning at 125rb, parallel at 127ra. The Innsbruck catalogue attributes this sermon to Petrus de Limoges (Schneyer IV, p. 698, no. 111).</td></tr><tr class="item"><th colspan="2">Content item 5</th></tr><tr><th>Locus</th><td>fol. 63ra (sample)</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Astitit regina · second treatment</td></tr><tr><th>Content description</th><td>The queen as advocate, the mercy seat over the ark, then the rainbow as an image of intercession.</td></tr><tr><th>Remarks</th><td>Innsbruck, ULBT, Cod. 708, beginning at 127rb, parallel at 127vb. The Innsbruck catalogue attributes this sermon to <span lang="la">Petrus Berengarii</span> (Schneyer IV, p. 616, no. 227). The precise transition in Paris is uncertain.</td></tr><tr class="item"><th colspan="2">Content item 6</th></tr><tr><th>Locus</th><td>fol. 63vb (sample)</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Mirabiles <span lang="la">elationes maris</span></td></tr><tr><th>Content description</th><td>Bitterness, Naomi and the waters, then the humility of Mary in her marriage and her dialogue with the angel. Paris breaks off.</td></tr><tr><th>Remarks</th><td>Innsbruck, ULBT, Cod. 708, beginning at 129rb, parallel at 129va.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Innsbruck, Universitäts- und Landesbibliothek Tirol, Cod. 708, ff. 125rb–129va and 133va–137rb (selected passages).</td></tr><tr><td colspan="2">Manuscripta.at, Innsbruck Cod. 708, Sermones in assumptione Mariae (https://manuscripta.at/hs_detail.php?ID=29380).</td></tr></table></div></article></details></main>
+<footer><p class="credit">Images are served by the holding libraries through IIIF and are not stored in this repository; rights remain with the institutions named on each Fragmentarium record. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
