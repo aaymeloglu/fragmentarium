@@ -41,9 +41,17 @@ table.idx .where { color:var(--muted); font-size:14px; }
 table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
 .badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
 .badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 .crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
 .credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
-article table { border-collapse:collapse; margin:12px 0 18px; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
 article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
 article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
 article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
@@ -57,9 +65,10 @@ table.sortable th { white-space:nowrap; }
 th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
 table.burndown td:first-child { white-space:nowrap; }
 th .filter { position:relative; display:inline-block; margin-left:6px; }
-th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0 2px; cursor:pointer; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
 th.filtered, th.filtered .filter > button { color:var(--accent); }
-.menu { position:absolute; right:0; top:22px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
 .menu[hidden] { display:none; }
 .menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
 .menu label:hover { background:var(--bg); }
@@ -68,22 +77,271 @@ th.filtered, th.filtered .filter > button { color:var(--accent); }
 .shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
 .controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
 .controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
-.controls input { flex:1 1 260px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
 .controls .shown { margin:0; }
-@media (max-width:700px) { body { font-size:16px; } table.idx th.thumb, table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
 """
 
 
-def page(title, body, crumbs=""):
+def page(title, body, crumbs="", foot=""):
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
 <style>{STYLE}</style></head>
-<body><div class="wrap">{crumbs}{body}
-<p class="credit">Images are served by the holding libraries through IIIF and are not stored in this repository; rights remain with the institutions named on each Fragmentarium record. Source and data: <a href="{REPO}">{REPO}</a>.</p>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap">{crumbs}<main id="main">{mark_notes(body)}</main>
+<footer>{foot}<p class="credit">Images are served by the holding libraries through IIIF and are not stored in this repository; rights remain with the institutions named on each Fragmentarium record. Source and data: <a href="{REPO}">{REPO}</a>.</p></footer>
 </div></body></html>
 """
+
+
+# --- language of quoted text -------------------------------------------------------------------
+# Reports quote Latin (and, for charters, German) inside English prose. Each italic span, quotation,
+# transcription block and table cell is tested, and tagged only when the words themselves settle it:
+# a word list and inflectional endings for Latin, function words and spellings for German. Anything
+# unsettled stays untagged, since a wrong language is worse for a screen reader than none.
+STOP = set("""the of and to for with from by on or are was were this that these those her its not but it be been which who
+ their there here have had after before between under over into one two three all any both each other only same such than then very
+ thus plus drum combat acrobat estate basis thesis analysis emphasis paris louis denis francis
+ der das und für zur zum von vom im über ein eine einer eines einem einen nach auf aus bei mit zu den dem ist sind wird oder nicht auch als
+ van het een ende voor naar op niet dat ons hem wel sinen ic sijn
+ le la les du sur pour dans une aux au ou où avec sans ses son sa leur ce cette
+ il lo gli di del della dello dei degli delle nel nella con dal dalla che
+ el los las y al por para
+ college library museum university press journal review studies study medieval history manuscript manuscripts catalogue catalog saint
+ missal breviary psalter sacramentary gospel gospels bible book books volume letters latin german dutch french italian english greek
+ church court order orders text texts edition notes note end red blue line lines leaf fol recto verso column
+ illegible cropped cancelled erased above below margin blank lost hole torn word words letter letters unresolved rubric initial
+ trimmed damaged right left top bottom
+ william john peter paul thomas robert richard henry charles""".split())
+LATIN = set("""et est non ad ut cum sed ex ab enim autem quia quod sunt eius super sicut nos vos ego hoc hic haec hec ille illa illud iste ista
+ ipse ipsa ipsum nec neque vel uel aut atque ac etiam sive seu ergo igitur tamen nunc iam tunc ubi ubique unde ita sic quam quem quos quas
+ quo qua qui cui cuius quis quid quae que inter ante post sine pro contra apud propter secundum usque nisi quoque cumque vero quidem ibi
+ inde item idem eadem eam eum eos eas illi isti eo
+ omnis omnes omnia omnium omnibus omnem omni deus dei deo deum dominus domini domino dominum domine sanctus sancti sancte sancta sanctum
+ sanctorum sanctis sanctos beatus beati beata beate beatae pater patris patrem patri filius filii filium filio spiritus spiritu rex
+ regis regem lex legis legem liber libri libro librum libros sermo sermones sermonem sermonum homo hominis hominem homines hominum
+ nobis vobis mihi michi tibi sibi meus mea meum mei meam meo tuus tua tuum tui tuam tuo tuis tue tuos tuorum suus sua suum sui suam suo
+ suis noster nostra nostrum nostri nostris nostro nostram nostre nostras vestri vestrum
+ esse fuit erat erant erit sit sint fecit fecisti dixit dicit dicitur dicta ait vidit venit vivit ecce amen alleluia christus christi
+ christo christum iesus iesu ihesus ihesu mariae marie petri ecclesia ecclesiae ecclesie ecclesiam episcopi episcopus martyris
+ martyrum virginis virgo apostoli apostolorum sacerdos sacerdotes omnipotens sempiterne dilectissimi
+ summa glossa ordinaria legenda aurea biblia sacra postilla lectura tabula expositio tractatus opus operis historia vita speculum
+ decretum decreti decretorum decretalium corpus iuris canonici civilis missale breviarium graduale antiphonale psalterium libellus
+ quaestio quaestiones questio questiones sententiae sententiarum commentaria commentarius epistola epistolae epistolas evangelium
+ evangelia evangelii homilia homiliae analecta hymnica regesta digesta codex dominica feria officio officia aevi
+ prima primo primum primus secunda secundo secundus tertia tertio tertius quarta quarto sexta nona unum unus duo tres quattuor quinque
+ sex septem octo novem decem duodecim magna magnum magnus bona bonum bonus mala malum
+ caelum caeli caelo celi celum celo terra terram terrae anima animae animam cor corde cordis verbum verbi verba lux lumen lumine nomen
+ nomine gratia gratiam misericordia misericordiam gloriam laus laudes dies diem nocte nox hodie semper miserere exaudi audi audite
+ venite veni ora orate libera salva salve ave benedic benedicite benedictus benedicta laudate cantate confitemini iubilate exsultate
+ gaudete gaudeamus excita domus domum domo populus populi populum populo gentes gentium angelus angeli angelorum mundi mundo mundum
+ saecula saeculorum seculorum salus salutis salutem pax pacem pace vitae vitam vite mortis mortem morte peccata peccatorum peccatum
+ fides fidei fidem fide spes caritas caritatem veritas veritatem iustitia iustitiam potestas potestatem potentiam facies faciem facie
+ quando quomodo quare cur num utrum circa extra infra supra intra iuxta prope coram ultra bene male multum magis minus satis sub
+ adhuc quasi scilicet nemo fratres frater fratrum carissimi vir viri virum mulier mulieris rei rem res rerum causa causam causae genus
+ generis pars partem partis parte locus loci loco locum tempus temporis tempore annus anni anno annos annis mensis hora horam horae
+ monte lapides lapide felix flos ars finis mens aqua via vias patrologia latina graeca
+ fit dico dicis dicunt dicere dicens dixi oportet debet debent potest possunt possit habet habent habere facit faciunt facere fieri
+ videtur patet sequitur nota queritur quaeritur respondeo respondet incipit explicit alter alterum aliud alia alii aliis aliquid
+ erga ipsum ipso ipsi ipsis ipsam principio natura naturam crux crucem crucis salue siue uero uidelicet videlicet mane nihil nichil
+ nulla nullus nullum tantum tanta tantam totum tota totam talis tale tales modo modum forma formam materia materiam ratio rationem
+ ratione exemplum capitulum capitulo titulus titulo rubrica textus lectio lectionem oratio orationem antiphona responsorium
+ versus psalmus psalmo hymnus introitus offertorium communio collecta praefatio missa missam officium vesperas matutinum
+ oremus dominum iesum sanctam sancto sanctae beato beatum virgo virginem mater matris matrem filia filiam sponsa
+ nostrum uester uestri uobis uos michi nichilominus propterea deinde postea antea interim simul statim iterum saepe sepe
+ numquam nunquam semper ubicumque quicumque quodcumque quaecumque qualis quantum quot tot adeo ideo idcirco quapropter
+ primo secundo tertio quarto quinto sexto septimo octavo nono decimo""".split())
+NEUTRAL = set("""de in a e o i per si se me te tu es id dum des die is his an at has ne da hi maria anna iacob jacob israel david ierusalem jerusalem sion syon opera
+ corona gloria data media una ss s d m n l v x c ii iii iv vi vii viii ix xi xii xiii xiv xv""".split())
+ENDING = re.compile(r"(?:\w{2}(?:orum|arum|ibus|ntur|ensis|enses|ionis|ionem|iones|ionibus|tatis|tatem|oris|orem|isti|ntes|ntem|ntis|ndi|ndum|ndis|itas|tudo|bant|sset|bilem|[ae]uit|ebat|abat|tiam)"
+                    r"|\w{3}(?:tur|ium|mus|unt|vit|tio|xit|bus)|\w{4}(?:liter|que)|\w{2}(?:ius|ii|ae|um|us)|\w{3}is|\w+issim\w+)$")
+NOT_ENDING = re.compile(r"(?:ous|aus|ismus|[tbhd]nis|ennis|ois|ais|ique|ount|thum|tion)$")
+FOREIGN = re.compile(r"(?!kal|kar|kyr)\w*k|[wäöüßéèêëçàâôîïûùñøåœ'’]|sch(?!ol|ism|em|a)|(?:y|ing|tion|ness|ment|ly|ed|ous|ism|ful|ght|ck|sh|ll|ld|rd|nd|ng|wn|gh|ough|eit|ung)$")
+GERMAN = set("""und vnd vnnd unnd der die das daz den dem des zu ze von vonn mit auch ouch wir ich sein seiner oder nach als ir vnser unser
+ vnnser für fur vmb umb auf auff vf ain ainen ainem ainer ein einen einem einer ist sind hat haben so wie bey bei durch nit nicht sol
+ soll sollen wellen sy sie zur zum vom über aus""".split())
+NOT_GERMAN = STOP - GERMAN - {"was", "had", "het"} | {"nederlanden", "nederlandse", "nederland"}
+GERMAN_SHAPE = re.compile(r"[äöüß]|sch|tz|ck|(?:ung|heit|keit|lich|ig|en|er)$|^v[nm]")
+TITLE_ARTICLE = re.compile(r"(?:Die|Der|Das|Des|Den|Dem|Ein|Eine|Het|Le|La|Les|Il|Lo|The)\s+[A-ZÄÖÜ]")
+EDITORIAL = re.compile(r"\((?:red|blue|sic|\?)[^)]*\)|\{[^}]*\}|\[[^\]]*\b(?:red|blue|rubric|initial|hole|fold|gap|line|interlinear|margin|"
+                       r"above|cropped|trimmed|illegible|erased|cancelled|blank|lost)\b[^\]]*\]", re.I)
+NUMERAL = re.compile(r"\w?[ivxlcdm]{2,}")  # roman numerals and sigla built on them
+CORE_ENGLISH = set("the of and with from to for are was this that which by".split())
+# Latin words that are also English ones: alone they settle nothing.
+ENGLISH_TOO = set("item post super extra ultra circa minus male sex pro contra bonus corpus genus locus opus".split())
+# Latin words an English sentence about a manuscript uses: a run made only of these is left alone.
+ENGLISH_PROSE = ENGLISH_TOO | set("""incipit explicit fit genesis vita codex versus via status apparatus vellum bifolium folium
+ medium synopsis siglum sigla""".split())
+# Latin words that Italian or French also has: on a page whose manuscript text is Italian or French they settle nothing.
+ROMANCE_TOO = frozenset("""non qui que et est sua suo sui mea tua terra anima vita via causa prima bona mala gratia hora ora ave
+ salve veni pace morte parte corde fide ante contra quando""".split())
+# Set per page from the record's text languages. German is not offered where the manuscript text is Dutch, which the
+# German test cannot tell apart.
+offer_german, shared = True, frozenset()
+
+
+def page_languages(row=None):
+    global offer_german, shared
+    named = " ".join(it.get("text_language") or "" for it in ((row or {}).get("fragmentarium") or {}).get("content", []))
+    offer_german = "Dutch" not in named
+    shared = ROMANCE_TOO if "Italian" in named or "French" in named else frozenset()
+
+
+def words(s):
+    """Lower-case words of a quotation, with expansions and supplied letters closed up: d(omi)n(u)s -> dominus."""
+    s = re.sub(r"\bde of\.(?: del\.)?", "de officio ", EDITORIAL.sub(" ", html.unescape(s)))  # legal citation, not "of"
+    return re.findall(r"[^\W\d_]+(?:['’][^\W\d_]+)?", re.sub(r"[()\[\]?]", "", s).lower())
+
+
+def kind(w):
+    """L: Latin by word list or ending; n: could be several languages; X: not Latin; u: no evidence."""
+    if w in NEUTRAL or w in shared or len(w) == 1:
+        return "n"
+    if w in LATIN:
+        return "L"
+    if NUMERAL.fullmatch(w):
+        return "n"
+    if w in STOP or FOREIGN.search(w):
+        return "X"
+    if ENDING.search(w) and not NOT_ENDING.search(w):
+        return "L"
+    return "u"
+
+
+def language(s):
+    """'la', 'de' or None for a span that is a quotation, title or reading and nothing else."""
+    ws = words(s)
+    if not ws or TITLE_ARTICLE.match(s.strip()) and not all(w in GERMAN or GERMAN_SHAPE.search(w) for w in ws[:2]):
+        return None
+    ks = [kind(w) for w in ws]
+    strong, unknown, other = ks.count("L"), ks.count("u"), ks.count("X")
+    if TITLE_ARTICLE.match(s.strip()) or len(ws) == 1 and ws[0] in ENGLISH_TOO:
+        latin = False
+    elif not other:
+        # A short span needs most of its words settled; a longer one is settled by a quarter of them.
+        latin = (strong >= 1 and unknown <= strong + (strong + unknown >= 3)
+                 or strong + unknown >= 6 and strong >= 0.25 * (strong + unknown))
+    else:
+        # A long passage may hold a stray abbreviation or editor's word, never English function words.
+        latin = (len(ws) >= 12 and other <= 0.05 * len(ws) and strong >= 0.35 * (strong + unknown)
+                 and not CORE_ENGLISH.intersection(ws))
+    if latin:
+        return "la"
+    function = sum(w in GERMAN for w in ws)
+    shaped = sum(w not in GERMAN and bool(GERMAN_SHAPE.search(w)) for w in ws)
+    if (offer_german and len(ws) >= 3 and function >= 1 and (shaped or function >= 3) and function + shaped >= 0.5 * len(ws)
+            and strong <= 0.25 * len(ws) and not any(w in NOT_GERMAN for w in ws)):
+        return "de"
+    return None
+
+
+WORD = re.compile(r"[^\W\d_]+(?:\([^\W\d_]+\)[^\W\d_]*)*")
+
+
+def latin_runs(text):
+    """Wrap runs of Latin inside English prose: at least two adjacent words, each Latin on its own evidence."""
+    out, pos = [], 0
+    tokens = []
+    for m in WORD.finditer(text):
+        w = (words(m.group()) or [""])[0]
+        tokens.append((m.start(), m.end(), kind(w) if w else "u", w))
+    i = 0
+    while i < len(tokens):
+        j = i
+        while j < len(tokens) and tokens[j][2] in "Ln" and (j == i or text[tokens[j - 1][1]:tokens[j][0]] == " "):
+            j += 1
+        a, b = i, j
+        while a < b and tokens[a][2] == "n" and not (text[tokens[a][0]:tokens[a][1]] in ("De", "In") and b - a > 1):
+            a += 1
+        while b > a and tokens[b - 1][2] == "n":
+            b -= 1
+        latin = [t[3] for t in tokens[a:b] if t[2] == "L"]
+        if len(latin) >= 2 and not ENGLISH_PROSE.issuperset(latin):
+            out += [text[pos:tokens[a][0]], '<span lang="la">', text[tokens[a][0]:tokens[b - 1][1]], "</span>"]
+            pos = tokens[b - 1][1]
+        i = max(j, i + 1)
+    return "".join(out) + text[pos:]
+
+
+QUOTED = re.compile(r'"([^"]*)"|“([^”]*)”|(?<![\w(])\'(?=\w)([^\']+?)(?<=\S)\'(?!\w)')
+
+
+def prose_lang(text, runs=True):
+    """Text between tags: tag whole quotations where the words settle the language, then Latin runs in what is left."""
+    rest = latin_runs if runs else str
+    out, pos = [], 0
+    for m in QUOTED.finditer(text):
+        inner = next(g for g in m.groups() if g is not None)
+        lang = len(inner) >= 3 and language(inner)
+        if lang:
+            start = m.start() + 1
+            out += [rest(text[pos:start]), f'<span lang="{lang}">', inner, "</span>"]
+            pos = start + len(inner)
+    return "".join(out) + rest(text[pos:])
+
+
+def mark_lang(fragment, runs=True):
+    """Add lang to the italics, quotations and Latin runs of one rendered block."""
+    parts = re.split(r"(<[^>]+>)", fragment)
+    closed = []  # end tags of open <code> and of elements already given a language: their text is left alone
+    rest = latin_runs if runs else str
+    quoting = False  # a "..." quotation opened before a tag and not yet closed
+    for n, part in enumerate(parts):
+        if n % 2:
+            if part == "<i>":
+                end = next((k for k in range(n + 2, len(parts), 2) if parts[k] == "</i>"), None)
+                lang = end and language(re.sub(r"<[^>]+>", "", "".join(parts[n + 1:end])))
+                if lang:
+                    parts[n] = f'<i lang="{lang}">'
+                    closed.append((end, "</i>"))
+            elif part.startswith("<code"):
+                closed.append((None, "</code>"))
+            elif closed and part == closed[-1][1] and closed[-1][0] in (None, n):
+                closed.pop()
+        elif part and closed:
+            quoting ^= part.count('"') % 2
+        elif part:
+            head = tail = ""
+            if quoting:
+                inner, mark, part = part.partition('"')
+                head, quoting = rest(inner) + mark, not mark
+            if part.count('"') % 2:
+                part, mark, inner = part.rpartition('"')
+                tail, quoting = mark + rest(inner), True
+            parts[n] = head + prose_lang(part, runs) + tail
+    return "".join(parts)
+
+
+# An editor's note inside a tagged reading ("[red initial]", "{red, unread}") is English. A bracket that touches a letter
+# is an expansion or a supplied reading ("[for]matur") and is left alone.
+NOTE = re.compile(r"(?<!\w)(?:\[[^\[\]<>]*\]|\{[^{}<>]*\}|\([^()<>]*\))(?!\w)")
+NOTE_WORD = re.compile(r"\b(?:the|with|from|this|red|blue|brown|lines?|right|left|margin|text|image|canvas|page|caret|read|unread|omitted|"
+                       r"heading|rubric|initial|gloss|words?|uncertain|unresolved|illegible|signs?|stroke|above|below|abraded|erased|"
+                       r"cancelled|cropped|trimmed|hole|blank|lost|torn|smudged|hand)\b")
+NOTE_PART = re.compile(r"((?:,|:|(?<!&amp)(?<!&quot)(?<!&lt)(?<!&gt);)\s*)")
+
+
+def mark_notes(body):
+    """Mark the English part of editors' notes inside Latin and German readings: in "[cum, above the line]" not the cum."""
+    def note(m):
+        parts = NOTE_PART.split(m.group()[1:-1])
+        return m.group()[0] + "".join(f'<span lang="en">{x}</span>' if NOTE_WORD.search(x) else x for x in parts) + m.group()[-1]
+    return re.sub(r'(<(i|span|pre|blockquote) lang="(?:la|de)">)(.*?)(</\2>)',
+                  lambda m: m.group(1) + NOTE.sub(note, m.group(3)) + m.group(4), body, flags=re.S)
+
+
+def cell_lang(cell):
+    """A table cell that is one reading, optionally after a short locator ('p. 114.5-9: ...'), is tagged whole."""
+    if "<" in cell:
+        return mark_lang(cell, runs=False)
+    head, sep, rest = cell.partition(": ")
+    if not sep or len(head) > 60:
+        head, rest = "", cell
+    lang = len(words(rest)) >= 3 and language(rest.strip('"“” '))
+    return f'{head}{sep}<span lang="{lang}">{rest}</span>' if lang else mark_lang(cell, runs=False)
 
 
 # --- a small Markdown subset: headings, paragraphs, lists, pipe tables, fenced code, blockquotes, inline code/bold/italic/links
@@ -111,7 +369,7 @@ def inline(s, base=""):
 
 def md_to_html(text, base=""):
     def inline_(x):
-        return inline(x, base)
+        return mark_lang(inline(x, base))
     out, i, lines = [], 0, text.splitlines()
     while i < len(lines):
         ln = lines[i]
@@ -119,7 +377,9 @@ def md_to_html(text, base=""):
             j = i + 1
             while j < len(lines) and not lines[j].startswith("```"):
                 j += 1
-            out.append("<pre>" + html.escape("\n".join(lines[i + 1:j])) + "</pre>")
+            code = "\n".join(lines[i + 1:j])
+            lang = language(code)
+            out.append((f'<pre lang="{lang}">' if lang else "<pre>") + html.escape(code) + "</pre>")
             i = j + 1
             continue
         m = re.match(r"^(#{1,4})\s+(.*)$", ln)
@@ -138,12 +398,16 @@ def md_to_html(text, base=""):
                 head, body = cells[0], cells[2:]
             else:
                 head, body = None, cells
-            t = ["<table>"]
+            # A wide table scrolls inside its own box, which the keyboard can reach; its column headings name it.
+            named = [re.sub(r"<[^>]+>", "", inline(c, base)) for c in head if c.strip()]
+            label = "Table: " + ", ".join(named) if named else "Table"
+            t = [f'<div class="scroll" role="group" aria-label="{html.escape(html.unescape(label))}" tabindex="0"><table>']
             if head:
-                t.append("<tr>" + "".join(f"<th>{inline_(c)}</th>" for c in head) + "</tr>")
+                # A corner cell with no heading is a plain cell, not an empty header.
+                t.append("<tr>" + "".join(f"<th>{inline_(c)}</th>" if c.strip() else "<td></td>" for c in head) + "</tr>")
             for r in body:
-                t.append("<tr>" + "".join(f"<td>{inline_(c)}</td>" for c in r) + "</tr>")
-            t.append("</table>")
+                t.append("<tr>" + "".join(f"<td>{cell_lang(inline(c, base))}</td>" for c in r) + "</tr>")
+            t.append("</table></div>")
             out.append("".join(t))
             continue
         if re.match(r"^\s*[-*]\s+", ln):
@@ -169,7 +433,9 @@ def md_to_html(text, base=""):
             while i < len(lines) and lines[i].startswith(">"):
                 q.append(lines[i].lstrip("> "))
                 i += 1
-            out.append("<blockquote>" + inline_(" ".join(q)) + "</blockquote>")
+            quote = inline(" ".join(q), base)
+            lang = language(re.sub(r"<[^>]+>", "", quote))
+            out.append(f'<blockquote lang="{lang}">{quote}</blockquote>' if lang else f"<blockquote>{mark_lang(quote)}</blockquote>")
             continue
         if not ln.strip():
             i += 1
@@ -181,6 +447,8 @@ def md_to_html(text, base=""):
         out.append("<p>" + inline_(" ".join(para)) + "</p>")
     return "\n".join(out)
 
+
+SORT_MARK = '<span aria-hidden="true">↕</span>'
 
 SORT_JS = """<script>
 document.querySelectorAll('table.sortable th[data-col]').forEach(function(th){
@@ -202,19 +470,22 @@ FILTER_JS = """<script>
 (function(){
   var th=document.querySelector('th[data-filter]'); if(!th) return;
   var t=th.closest('table'), c=+th.dataset.col, btn=th.querySelector('.filter > button'), menu=th.querySelector('.menu');
-  var boxes=Array.from(menu.querySelectorAll('input')), shown=document.getElementById('shown');
+  var boxes=Array.from(menu.querySelectorAll('input')), shown=document.getElementById('shown'), empty=document.getElementById('no-results');
   function apply(){
     var on=boxes.filter(function(b){return b.checked;}).map(function(b){return b.value;}), n=0, rows=t.tBodies[0].rows;
     for(var i=0;i<rows.length;i++){var ok=on.indexOf(rows[i].cells[c].dataset.status)>=0; rows[i].hidden=!ok; if(ok) n++;}
     th.classList.toggle('filtered', on.length<boxes.length);
-    shown.textContent='Showing '+n+' of '+rows.length+(on.length<boxes.length?' ('+on.join(', ')+')':'');
+    shown.textContent='Showing '+n+' of '+rows.length+' records'+(on.length<boxes.length&&on.length?' ('+on.join(', ')+')':'')+'.';
+    empty.hidden=n!==0;
   }
+  function close(){menu.hidden=true; btn.setAttribute('aria-expanded','false');}
   boxes.forEach(function(b){b.addEventListener('change',apply);});
   menu.querySelector('button.all').addEventListener('click',function(){boxes.forEach(function(b){b.checked=true;}); apply();});
   btn.addEventListener('click',function(e){e.stopPropagation(); menu.hidden=!menu.hidden; btn.setAttribute('aria-expanded',!menu.hidden);});
   menu.addEventListener('click',function(e){e.stopPropagation();});
-  document.addEventListener('click',function(){menu.hidden=true; btn.setAttribute('aria-expanded','false');});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'){menu.hidden=true; btn.setAttribute('aria-expanded','false');}});
+  document.addEventListener('click',close);
+  // Escape closes the menu and hands focus back to the button that opened it.
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){close(); btn.focus();}});
   apply();
 })();
 </script>"""
@@ -223,7 +494,7 @@ FILTER_JS = """<script>
 INDEX_JS = """<script>
 (function(){
   var q=document.getElementById('q'), holding=document.getElementById('holding'), kind=document.getElementById('kind');
-  var rows=Array.from(document.querySelectorAll('table.idx tbody tr')), shown=document.getElementById('shown');
+  var rows=Array.from(document.querySelectorAll('table.idx tbody tr')), shown=document.getElementById('shown'), empty=document.getElementById('no-results');
   function apply(){
     var words=q.value.toLowerCase().split(/\\s+/).filter(Boolean), n=0;
     rows.forEach(function(r){
@@ -232,7 +503,8 @@ INDEX_JS = """<script>
         &&words.every(function(w){return text.indexOf(w)>=0;});
       r.hidden=!ok; if(ok) n++;
     });
-    shown.textContent=n===rows.length?rows.length+' shown':'Showing '+n+' of '+rows.length;
+    shown.textContent='Showing '+n+' of '+rows.length+' fragments.';
+    empty.hidden=n!==0;
   }
   [q,holding,kind].forEach(function(el){el.addEventListener('input',apply);});
   apply();
@@ -327,13 +599,13 @@ def build_burndown(done):
                    f'<td data-sort="{r.get("area_mm2") or ""}">{html.escape(r["dimensions_mm"][:24])}</td><td>{r["priority"]}</td>'
                    f'<td data-status="{key}" data-sort="{list(statuses).index(key)}">{st}</td></tr>')
     sortable = lambda col, label, kind="": (f'<th data-col="{col}" aria-sort="none"{f" data-type=\"{kind}\"" if kind else ""}>'
-                                            f'<button class="sort" type="button">{label} ↕</button>')
+                                            f'<button class="sort" type="button">{label} {SORT_MARK}</button>')
     menu = "".join(f'<label><input type="checkbox" value="{key}" checked> {name}<span class="count">{counts[key]}</span></label>'
                    for key, name in statuses.items())
     head = ("<thead><tr>" + sortable(0, "ID") + "</th>" + sortable(1, "Fragment · catalogue title") + "</th>"
             + sortable(2, "Century", "num") + "</th>" + sortable(3, "Lang.") + "</th>"
             + sortable(4, "Size (mm)", "num") + "</th>"
-            + '<th data-col="5" aria-sort="descending" data-type="num"><button class="sort" type="button">Priority ↕</button></th>'
+            + '<th data-col="5" aria-sort="descending" data-type="num"><button class="sort" type="button">Priority ' + SORT_MARK + '</button></th>'
             + sortable(6, "Status", "num").replace("<th ", "<th data-filter ")
             + '<span class="filter"><button type="button" aria-haspopup="true" aria-expanded="false" aria-label="Filter by status">▾</button>'
             f'<div class="menu" hidden>{menu}<button class="all" type="button">Show all</button></div></span></th></tr></thead>')
@@ -344,9 +616,10 @@ def build_burndown(done):
             f'likely printed score highest, because those are the ones a search can settle. {n_done} researched so far. '
             f'Size sorts by area. Liturgical and biblical books (“Missal”, “Antiphonal”) are not listed. '
             f'<a href="index.html">Back to results</a>.</p>'
-            '<p class="shown" id="shown"></p>'
-            '<table class="idx sortable burndown">' + head + "<tbody>"
-            + "".join(trs) + "</tbody></table>" + SORT_JS + FILTER_JS)
+            '<p class="shown" id="shown" role="status"></p>'
+            '<div class="scroll menus" role="region" aria-label="Records" tabindex="0"><table class="idx sortable burndown">' + head + "<tbody>"
+            + "".join(trs) + '</tbody></table><p class="empty" id="no-results" hidden>No records match this filter. Choose a status or show all.</p></div>'
+            + SORT_JS + FILTER_JS)
     (DOCS / "burndown.html").write_text(page("Research progress · Fragmentarium", body))
     return len(rows), n_done
 
@@ -357,7 +630,7 @@ def record_fields(r):
     if not f:
         return ""
     def row(label, value):
-        return f"<tr><th>{label}</th><td>{html.escape(value)}</td></tr>" if value else ""
+        return f"<tr><th>{label}</th><td>{prose_lang(html.escape(value, quote=False))}</td></tr>" if value else ""
     out = (row("Title", f.get("title")) + row("Subtitle", f.get("subtitle"))
            + row("Persons", "; ".join(f"{p['role']}: {p['name']}" for p in f.get("persons", [])))
            + row("Liturgica", f.get("liturgica")) + row("Tags", "; ".join(f.get("tags", [])))
@@ -370,7 +643,8 @@ def record_fields(r):
     if bib:
         out += ('<tr class="item"><th colspan="2">Bibliography</th></tr>'
                 + "".join(f'<tr><td colspan="2">{html.escape(b)}</td></tr>' for b in bib))
-    return f"<details><summary>Fields for the Fragmentarium record</summary><article><table>{out}</table></article></details>"
+    return ('<details><summary>Fields for the Fragmentarium record</summary><article>'
+            f'<div class="scroll" role="group" aria-label="Fields for the Fragmentarium record" tabindex="0"><table>{out}</table></div></article></details>')
 
 
 def build():
@@ -387,16 +661,19 @@ def build():
     kinds = sorted(Counter(r["kind"] for r in published).items(), key=lambda kn: list(KINDS).index(kn[0]))
     rows = []
     for r in ordered:
+        page_languages(r)
         rows.append(
             f'<tr data-holding="{html.escape(r["institution"])}" data-kind="{r["kind"]}">'
-            f'<td class="thumb"><a href="{r["id"]}.html"><img src="{html.escape(r["thumbnail"])}" alt="{r["id"]}" loading="lazy"></a></td>'
+            # The picture repeats the shelfmark link beside it, so it is kept out of the tab order and the accessibility tree.
+            f'<td class="thumb"><a href="{r["id"]}.html" tabindex="-1" aria-hidden="true"><img src="{html.escape(r["thumbnail"])}" alt="" loading="lazy"></a></td>'
             f'<td><a href="{r["id"]}.html"><b>{html.escape(r["shelfmark"])}</b></a><br><span class="where">{html.escape(r["institution"])}</span>'
             f'<br><span class="cat">Catalogued as: {html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</span>'
             f'<br><span class="where"><a href="{r["record"]}">{r["id"]}</a></span></td>'
-            f'<td>{html.escape(r["identification"])}<br><span class="where">{KINDS[r["kind"]]}</span></td>'
+            f'<td>{prose_lang(html.escape(r["identification"], quote=False))}<br><span class="where">{KINDS[r["kind"]]}</span></td>'
             f'<td data-sort="{r["identified_on"]}"><time datetime="{r["identified_on"]}">{r["identified_on"]}</time></td>'
             '</tr>'
         )
+    page_languages()
     body = (
         "<h1>Fragmentarium: identifying the unidentified</h1>"
         f'<p class="lede">{len(published)} identifications of medieval manuscript fragments catalogued on '
@@ -407,22 +684,27 @@ def build():
         '<div class="controls"><input id="q" type="search" placeholder="Search shelfmark, author, work" aria-label="Search">'
         f'<select id="holding" aria-label="Holding"><option value="">All holdings</option>{options(holdings)}</select>'
         f'<select id="kind" aria-label="Kind"><option value="">All kinds</option>{options(kinds, KINDS)}</select>'
-        '<p class="shown" id="shown"></p></div>'
-        '<table class="idx sortable"><thead><tr><th class="thumb"></th><th data-col="1" aria-sort="none"><button class="sort" type="button">Fragment ↕</button></th>'
-        '<th>Identification</th><th data-col="3" aria-sort="descending"><button class="sort" type="button">Date identified ↕</button></th></tr></thead><tbody>'
+        '<p class="shown" id="shown" role="status"></p></div>'
+        '<div class="scroll" role="region" aria-label="Identifications" tabindex="0">'
+        '<table class="idx sortable"><thead><tr><td class="thumb"></td>'
+        f'<th data-col="1" aria-sort="none"><button class="sort" type="button">Fragment {SORT_MARK}</button></th>'
+        f'<th>Identification</th><th data-col="3" aria-sort="descending"><button class="sort" type="button">Date identified {SORT_MARK}</button></th></tr></thead><tbody>'
         + "".join(rows)
-        + "</tbody></table>" + SORT_JS + INDEX_JS
-        + f'<p class="credit">{len(data)} fragments examined. Dates record the original identification, not later reviews. '
-        f'<a href="burndown.html">Research progress</a> · <a href="{REPO}/blob/main/data/fragments.json">Research ledger</a>.</p>'
+        + '</tbody></table></div><p class="empty" id="no-results" hidden>No fragments match these filters. Change the search or choose another holding or kind.</p>'
+        + SORT_JS + INDEX_JS
     )
-    (DOCS / "index.html").write_text(page("Fragmentarium: identifying the unidentified", body))
+    foot = (f'<p class="credit">{len(data)} fragments examined. Dates record the original identification, not later reviews. '
+            f'<a href="burndown.html">Research progress</a> · <a href="{REPO}/blob/main/data/fragments.json">Research ledger</a>.</p>')
+    (DOCS / "index.html").write_text(page("Fragmentarium: identifying the unidentified", body, foot=foot))
     for r in ordered:
         md = (ROOT / "fragments" / r["id"] / "README.md").read_text()
-        crumbs = f'<div class="crumbs"><a href="index.html">All identifications</a> · <a href="{r["record"]}">Fragmentarium record</a> · <a href="{REPO}/tree/main/fragments/{r["id"]}">folder on GitHub</a></div>'
+        page_languages(r)
+        alt = html.escape(f"Fragment {r['shelfmark']}, {r['institution']}")
+        crumbs = f'<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="{r["record"]}">Fragmentarium record</a> · <a href="{REPO}/tree/main/fragments/{r["id"]}">folder on GitHub</a></nav>'
         head = (
             f"<h1>{html.escape(r['shelfmark'])} <span style='font-size:.6em;color:var(--muted)'>({r['id']})</span></h1>"
             f'<p class="lede">{html.escape(r["institution"])} · catalogued as {html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</p>'
-            f"<p><b>{html.escape(r['identification'])}</b></p>"
+            f"<p><b>{prose_lang(html.escape(r['identification'], quote=False))}</b></p>"
             f'<p>{html.escape(r["note"])}</p>'
             # A document with no outside record keeps the catalogue record as `verify`; it has no edition link.
             # An archival document's `verify` is a record of the act (edition, regest, register), not a passage.
@@ -430,9 +712,10 @@ def build():
                if r["verify"] != r["record"] else "<p>")
             + f'<a href="{html.escape(r["record"])}">Manuscript images</a></p>'
             f'<p class="where">Identified <time datetime="{r["identified_on"]}">{r["identified_on"]}</time>.</p>'
-            f'<p><img src="{html.escape(r["thumbnail"].replace("/240,/", "/600,/"))}" alt="{r["id"]}" style="max-width:100%;border:1px solid var(--rule)"></p>'
+            f'<p><img src="{html.escape(r["thumbnail"].replace("/240,/", "/600,/"))}" alt="{alt}" style="max-width:100%;border:1px solid var(--rule)"></p>'
         )
         (DOCS / f"{r['id']}.html").write_text(page(f"{r['shelfmark']} · {r['id']}", head + "<details><summary>Readings and comparison details</summary><article>" + md_to_html(md, f"fragments/{r['id']}") + "</article></details>" + record_fields(r), crumbs))
+    page_languages()
     build_burndown({r["id"]: r for r in data})
     (DOCS / ".nojekyll").write_text("")
     return published
