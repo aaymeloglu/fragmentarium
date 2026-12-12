@@ -1,0 +1,82 @@
+{
+  "captured_at": "2026-12-12T23:50:39.993853+00:00",
+  "fragment": "F-j0wm",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "06c9c66b926cb177bc0f45ba8c2e6861c8336a66ac3f722df641bb7b3dcaa9c0",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002r.jp2/full/2007,/0/default.jpg (canvas 0, Brachetta fascicolo 35a_F5): whole image 2007x7988 rotated 270 degrees counterclockwise and reduced to 1150x289 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "d43f9adfe9b077b57b151468069db81571e8383c39d538afd6b45e3a863746dd",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002r.jp2/full/2007,/0/default.jpg (canvas 0, Brachetta fascicolo 35a_F5): native-pixel box 401,0,742,2079, rotated 270 degrees counterclockwise; unrotated grid position column 1 of 1, row 1 of 4"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "78875be42415617281e4cf21ea8dd5053282ad31b3868408511238cf91c5d6e9",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002r.jp2/full/2007,/0/default.jpg (canvas 0, Brachetta fascicolo 35a_F5): native-pixel box 401,1634,742,3936, rotated 270 degrees counterclockwise; unrotated grid position column 1 of 1, row 2 of 4"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "0763eb65c58cf22b2fa03be9a3fd5c012f318bf72e5359a3daae7234db10e853",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002r.jp2/full/2007,/0/default.jpg (canvas 0, Brachetta fascicolo 35a_F5): native-pixel box 401,3491,742,5793, rotated 270 degrees counterclockwise; unrotated grid position column 1 of 1, row 3 of 4"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "8adca152c575055aecfd9007cd8f4c5feb5b497e47096bd93e9c82e384d8c287",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002r.jp2/full/2007,/0/default.jpg (canvas 0, Brachetta fascicolo 35a_F5): native-pixel box 401,5348,742,7428, rotated 270 degrees counterclockwise; unrotated grid position column 1 of 1, row 4 of 4"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "6209585d1df203b921578dfc58bd302f3b0fbdccc0566e4f1b40a00afd866892",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002v.jp2/full/2007,/0/default.jpg (canvas 1, Brachetta fascicolo 35b_F5): whole image 2007x7988 rotated 90 degrees counterclockwise and reduced to 1150x289 for layout"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "fe0e12d7a2f7dfcee426a6e16e854a7b34a8717401df02d7ab31379eb3a87e3d",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002v.jp2/full/2007,/0/default.jpg (canvas 1, Brachetta fascicolo 35b_F5): native-pixel box 1485,0,1806,2079, rotated 90 degrees counterclockwise; unrotated grid position column 1 of 1, row 1 of 4"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "ebc56ffe4ba960458ca0f41264e47479e49d892dc603d480969b550b3a803f4a",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002v.jp2/full/2007,/0/default.jpg (canvas 1, Brachetta fascicolo 35b_F5): native-pixel box 1485,1634,1806,3936, rotated 90 degrees counterclockwise; unrotated grid position column 1 of 1, row 2 of 4"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "40e2e7b93ea71bfdd1da28a4af202d3daa641c046104b4d86e37bca9a303011e",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002v.jp2/full/2007,/0/default.jpg (canvas 1, Brachetta fascicolo 35b_F5): native-pixel box 1485,3491,1806,5793, rotated 90 degrees counterclockwise; unrotated grid position column 1 of 1, row 3 of 4"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "db1ea57677459b5d3d1f98ad990041613ae823b60f3d0c12e0d0bae53862c65e",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002v.jp2/full/2007,/0/default.jpg (canvas 1, Brachetta fascicolo 35b_F5): native-pixel box 1485,5348,1806,7428, rotated 90 degrees counterclockwise; unrotated grid position column 1 of 1, row 4 of 4"
+      },
+      {
+        "name": "image-011.jpg",
+        "sha256": "ccb2ffd11aabc4c4743b51d8844b2394c80a737b8eed029950635ceac28439f8",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_e006.jp2/full/8268,/0/default.jpg (canvas 4, Controguardia posteriore_F4-F5): whole image 8268x11640 rotated 180 degrees counterclockwise and reduced to 817x1150 for layout"
+      },
+      {
+        "name": "image-012.jpg",
+        "sha256": "7098dc7d2d4e8cd44c58f49be93bd14c86f97b2797c5a9b8c40c96ce65ae3b94",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_e006.jp2/full/8268,/0/default.jpg (canvas 4, Controguardia posteriore_F4-F5): native-pixel box 248,10767,1822,11232, rotated 180 degrees counterclockwise; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-013.jpg",
+        "sha256": "923de9cd1b955906b3a22d7620aa8814e9127925d2ab20c5c3a31a79313275e7",
+        "source": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_e006.jp2/full/8268,/0/default.jpg (canvas 4, Controguardia posteriore_F4-F5): native-pixel box 1484,10767,3059,11232, rotated 180 degrees counterclockwise; unrotated grid position column 2 of 2, row 1 of 1"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-15)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nimage-001.jpg. A narrow strip of manuscript along the upper binding edge. The handwriting is upright as displayed. The printed text below runs at right angles to it. Several short blocks of writing, with fine vertical and horizontal ruling, brown ink and occasional red strokes.\n\nimage-002.jpg through image-005.jpg. Overlapping details of this strip, proceeding from right to left. The apparent left-to-right order is 005, 004, 003, 002. There is a considerable interval between the writing in 004 and 003. Some letters have red highlighting. There are horizontal strokes through or beneath words, particularly in 004. Their function is uncertain.\n\nimage-006.jpg. Another narrow horizontal strip, again with upright handwriting and sideways print. Two separated pairs of apparent columns. Red highlighting and a larger red initial are visible.\n\nimage-007.jpg through image-010.jpg. Details of this strip, proceeding from left to right. Thin column boundaries and ruled baselines are particularly clear. The large red initial in 009 has an internal ornament. A small mark or annotation stands in the blank space to its left.\n\nimage-011.jpg. A larger view of a binding board with a sideways, two-column printed leaf bearing large coloured initials. A short piece of upright manuscript is exposed at the upper right, with further very narrow remnants along the right edge.\n\nimage-012.jpg and image-013.jpg. Overlapping details of the upper manuscript strip in 011, with 013 on the left. Larger, more angular writing than in the preceding details. Red marks and a possible red paragraph sign. The right end is folded or overlapped.\n\nNo secure running title, extended rubric, question heading or interlinear gloss is visible. The red marks may distinguish textual divisions or citations. The surviving layout does not establish a distinction between main text and commentary.\n\nTRANSCRIPTION\n\nUnverified reading. Numbers count visible writing rows from the top of each detail, including partially exposed rows. A bar represents a visible abbreviation stroke where practicable. Parentheses give proposed expansions. A question mark follows a doubtful reading. [illegible] includes writing lost at the edges of the exposed strip.\n\nFIRST STRIP\n\nLeft-hand block\n\nimage-005.jpg 1  re misit? ꝯ? dyab[illegible]us? seminauit\nimage-005.jpg 2  zizania .s. h[illegible]es errores suo[illegible]\n\nThe brown-orange damaged area crosses both lines. The beginning of line 2 is unusually compressed.\n\nNext block\n\nimage-004.jpg 1  ep̄? [illegible] q[illegible] gr̄atiam? acci[illegible]\nimage-004.jpg 2  ⁊ [illegible] spū? ad eu. [illegible] q̄re? h̄? v\n\nA strong horizontal stroke crosses several letters at the beginning of line 2. Possible cancellation, but the underlying letters cannot be securely separated. The writing at the extreme left repeats the end of image-005.jpg.\n\nBlock beyond the broad blank interval\n\nimage-003.jpg 1  [illegible] ap̄? [illegible] in pectore? p[illegible]\nimage-003.jpg 2  v̄ba? ad heliciendū(m)? lac exprim[illegible]\nimage-003.jpg 3  [illegible]\n\nRed strokes descend from the first row. Only the tops of a few letters of the third row survive. The first word of line 2 might instead be an abbreviated vbera?.\n\nRight-hand block\n\nimage-002.jpg 1  nē? gl[illegible]am? v? adulatorū(m)? . D[illegible]it? ei?\nimage-002.jpg 2  [illegible] uenturam? . Itē(m)? ī(n) proue[illegible]\n\nThe first word of line 1 also appears at the right of image-003.jpg. There is a red horizontal stroke over the latter part of line 1 and a red vertical stroke at the apparent opening Itē on line 2.\n\nSECOND STRIP\n\nLeft-hand column\n\nimage-007.jpg 1  [illegible] corpore? [illegible]\nimage-007.jpg 2  bemꝰ? eū(m) seq̄(ui)? spūali[illegible] . quia? seq̄m̄?\nimage-007.jpg 3  cū(m) ip̄e (ipse) nos monet? dic[illegible]s . [illegible]\n\nA red stroke begins near the obscured end of line 3.\n\nNext column\n\nimage-008.jpg 1  deū(m)? . [illegible] electa? Iacobꝰ? . Cōfitēī (Confitemini)? al\nimage-008.jpg 2  terutrū(m) pct̄a (peccata)? [illegible] . Quia? g[illegible] debe\nimage-008.jpg 3  [illegible]\n\nThe apparent citation beginning Cōfitēī continues across the physical line break. Quia? has a red-marked opening and may begin a separate passage. A pale patch obscures part of line 1. The far left repeats image-007.jpg.\n\nColumn with enlarged initial\n\nimage-009.jpg 1  [illegible]\nimage-009.jpg 2  uio? . Iō? octāū? In capit[illegible] . Eadē(m)?\nimage-009.jpg 3  [E?]xiit q(ui)? seminat sē(men)? . Sup̄?\n\nLine 1 consists of traces immediately beneath the covering edge. Line 3 is the clearest apparent new opening. The lower portion of the red initial and the following writing is concealed.\n\nSeparate marginal mark\n\nimage-009.jpg 2  f ii?\n\nRight-hand column\n\nimage-010.jpg 1  q[illegible] labꝰ? [illegible] tē? . [illegible] eius gratiā? cre\nimage-010.jpg 2  dendo ⁊ ꝓ (pro) dono īcarnatiōis (incarnationis) gr̄as (gratias)?\nimage-010.jpg 3  [illegible]\n\nThe end of the preceding column recurs at the extreme left. The division cre / dendo is tentative. The third row is almost entirely covered.\n\nTHIRD STRIP\n\nLeft portion\n\nimage-013.jpg 1  [illegible] mediat̄? in nat[illegible]\nimage-013.jpg 2  uere? dꝰ (deus)? [red sign] ai? enim\n\nRight portion\n\nimage-012.jpg 1  in nat[illegible] eu[illegible]\nimage-012.jpg 2  [illegible] enim filii? dei ⁊ [illegible] etur?\nimage-012.jpg 3  [illegible]\n\nThe words in nat[illegible] and enim overlap the preceding detail. A fold interrupts the writing following dei. Red ink occurs above and beside the obscured letters. No secure deletion or inserted word can be distinguished here.\n\nCOVERAGE AND LIMITATIONS\n\nAll thirteen supplied images are visible. Images not visible: none.\n\nThe three overview images were used for layout and overlap. I selected the exposed manuscript rows, particularly the possible citation in image-008.jpg, the enlarged opening in image-009.jpg and the connecting prose in image-010.jpg. The sideways printed material and the minute remnants down the board edge in image-011.jpg remain unread.\n\nOnly two or three rows are exposed in each detail, frequently with the upper or lower halves concealed. Eight connected lines per detail are unavailable. The original column sequence and the relationship between the three strips remain uncertain. A wider view exposing more manuscript above and below these rows, especially below the red initial in image-009.jpg, would be the most useful additional evidence.",
+  "text_sha256": "d9d94601c80aab0e2e767568587bb594bc2003e21d2b60e73b14760b8aa4a4c4"
+}
