@@ -1,0 +1,67 @@
+{
+  "captured_at": "2026-12-12T23:49:09.700664+00:00",
+  "fragment": "F-664n",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "8bc935a4637ecc24bd5ff8d122e47a43a4be7afec6d0d57f490f97da0194ce65",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_8_r.jp2/full/3215,/0/default.jpg (canvas 0, fol. [1]r): whole image 3215x4297 reduced to 860x1150 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "8236ddd8f4d577d1efdebc03c25553ccf3c51bb28a184666ea0d0abb74d187c0",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_8_r.jp2/full/3215,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 321,343,1833,1706; unrotated grid position column 1 of 2, row 1 of 3"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "38c4b625408d257097e459128d45e7e8ebd0ee9f1a914335afd4cb32080e67ac",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_8_r.jp2/full/3215,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 1509,343,3022,1706; unrotated grid position column 2 of 2, row 1 of 3"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "6a1ea3b880abbb5ee21a4835c40c8330a11967619e9228d6117e34db1bc4ab55",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_8_r.jp2/full/3215,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 321,1414,1833,2924; unrotated grid position column 1 of 2, row 2 of 3"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "16e40b9ffacca9f50e7db361e2c838b7c5206f195f3f14ca30079babdfbab09d",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_8_r.jp2/full/3215,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 1509,1414,3022,2924; unrotated grid position column 2 of 2, row 2 of 3"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "086f188ffcf79081d5c02a799654b9a5dafc42bcc65dff6155b7becd111ddd1f",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_8_r.jp2/full/3215,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 321,2632,1833,3996; unrotated grid position column 1 of 2, row 3 of 3"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "da2540bd769a48c6b232c313ab62d561f003dc9822c39061231c703d680941c7",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_8_r.jp2/full/3215,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 1509,2632,3022,3996; unrotated grid position column 2 of 2, row 3 of 3"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "772e2f073dd247abd745cbab0da7824f2211f0684cdc08ec15a44b4461226015",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_7_r.jp2/full/2292,/0/default.jpg (canvas 1, fol. [2]r): whole image 2292x4110 reduced to 641x1150 for layout"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "1f0e5bb5d27f6dda89442bb31028874f3bdd36b63d684cfe512be0930ad00246",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_7_r.jp2/full/2292,/0/default.jpg (canvas 1, fol. [2]r): native-pixel box 91,534,2154,2168; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "78adb5ae8300a3b3553a490b1ce796e5a51bfa1366c8b44506e7d36e9755df3a",
+        "source": "https://fragmentarium.ms:443/loris/F-664n/fol_7_r.jp2/full/2292,/0/default.jpg (canvas 1, fol. [2]r): native-pixel box 91,1817,2154,3452; unrotated grid position column 1 of 1, row 2 of 2"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-05)",
+  "text": "IMAGE-ONLY SURVEY\n\nimage-001.jpg shows an upright leaf with two narrow columns of brown writing, a broad lower margin and occasional red strokes through enlarged letters and red paragraph marks. Folded material obscures the left edge. Smaller, paler writing runs approximately at right angles across the upper central and right areas, with several much larger dark letters. There is further writing on an exposed strip at right. The relationship of these layers is uncertain. No clear running title or continuous red heading is visible.\n\nimage-002.jpg through image-007.jpg are overlapping details of this view, in three successive pairs. image-008.jpg shows a narrow upright handwritten column beside a strip of much more regular black lettering running sideways. There appears to be an underlined phrase near the top and further red-marked divisions. image-009.jpg and image-010.jpg enlarge overlapping portions of this column. No secure interlinear glosses or systematic distinction between text and commentary can be established.\n\nAll ten images are visible. None missing.\n\nREADING\n\nNumbers count visible lines from the top within the indicated column, including partial lines. Counts are approximate where the surface is broken. A question mark follows a doubtful reading. Parentheses give expansions. Separate extracts marked as possible quotations are distinguished by wording or visible emphasis, provisionally.\n\nimage-002.jpg — left column, upper narrative and transition\n\nimage-002.jpg 05 [illegible] patri [illegible] sua\nimage-002.jpg 06 et frag[illegible] in frustra\nimage-002.jpg 07 discipulis suis ut appo\nimage-002.jpg 08 nerent [illegible] b(ea)ti? illā\nimage-002.jpg 09 [illegible] Ista pars? [illegible]\nimage-002.jpg 10 [illegible] cotidiā? in ali[illegible] Et\nimage-002.jpg 11 p(ro) salute fideliū [illegible]\nimage-002.jpg 12 [illegible] ille panis [illegible] corpus\nimage-002.jpg 13 [illegible] uitā tribuit [illegible] et\nimage-002.jpg 14 [illegible] uitā [illegible] q(uod) discipuli\nimage-002.jpg 15 [illegible] panes pisciculos q(uo)s sibi\n\nimage-002.jpg — transverse writing, separate\n\nimage-002.jpg 01 [illegible] nouum? [illegible]\n\nThe large dark word lies across several much fainter lines. Their beginnings and direction of continuation are uncertain.\n\nimage-003.jpg — right column, surviving central strip\n\nimage-003.jpg 12 [illegible] signat q(uod) [illegible]\nimage-003.jpg 13 [illegible] colimus? tran[illegible]\nimage-003.jpg 14 [illegible] nos gr(ati)a [illegible]\nimage-003.jpg 15 [illegible] mento sui cibi?\nimage-003.jpg 16 [illegible] x [illegible] q(uod) hom[illegible]\nimage-003.jpg 17 [illegible] notanda p(rimu)m q(uod)\nimage-003.jpg 18 [illegible] d(omi)n(i) n(ost)ri ih(es)u xp(ist)i\nimage-003.jpg 19 ad saluandū [illegible]\nimage-003.jpg 20 [illegible] p(er) ipso? [illegible]\n\nThe pale transverse block and large dark transverse letters below it are separate from this extract. Several fine strokes cross the pale writing. I cannot distinguish cancellation from overlapping writing there.\n\nimage-004.jpg — left column, red-marked transition and narrative\n\nimage-004.jpg 18 ¶ [illegible] q(uod) discipuli acceperū(t)\nimage-004.jpg 19 [illegible] panes et pisciculos de ma\nimage-004.jpg 20 [illegible]ibus xp(ist)i apposuerūt turbe et\nimage-004.jpg 21 [illegible]anducātes satiati s(un)t Deinde\nimage-004.jpg 22 [illegible] q(ui)a? questione de mādūco?\nimage-004.jpg 23 [illegible] sustulerūt fragmenta q(ue) sup(er)\nimage-004.jpg 24 [illegible] et impleuerūt septē spor\nimage-004.jpg 25 [illegible]as Dein(de) po[illegible] numerū?\nimage-004.jpg 26 [illegible] fuerūt quatuor milia hom(inum)\n\nimage-005.jpg — right column, explanatory prose. Left portions also visible in image-004.jpg.\n\nimage-005.jpg 09 p(ri)mo q(uod) non statim [illegible]\nimage-005.jpg 10 sed paciēter exspectat [illegible]\nimage-005.jpg 11 reuocat ulcisci? dissimulat [illegible]\nimage-005.jpg 12 [illegible] pecc(at)is? liberat gr(ati)am donat\nimage-005.jpg 13 et data multiplicat multiplica\nimage-005.jpg 14 ta cōseruat et in celo p(re)miat\nimage-005.jpg 15 Vn(de) si statim peccā[illegible] dauid?\nimage-005.jpg 16 [illegible] petr(us) paul(us) et alii?\nimage-005.jpg 17 plures in inferno arderēt et in celo\nimage-005.jpg 18 [illegible] q(uod) peccator dic(it)?\n\nimage-006.jpg — left column foot. Lines 1–3 overlap image-004.jpg 24–26.\n\nimage-006.jpg 04 [illegible]ceptis paruulis et mulieribus\nimage-006.jpg 05 [illegible] nō sūt expressi\nimage-006.jpg 06 [illegible] uiri et forte pl(us) q(uam)\nimage-006.jpg 07 [illegible] hom(in)es et expleta questio[illegible]\n\nimage-007.jpg — right column foot, with left ends from image-006.jpg and upper overlap from image-005.jpg\n\nimage-007.jpg 01 pane q(uo) uescit(ur) et [illegible] dat\nimage-007.jpg 02 sibi [illegible] bona t(em)p(or)alia nō sol(um) ne\nimage-007.jpg 03 cessaria sed eciam [illegible] magnas opes\nimage-007.jpg 04 ut p(er) hoc in amore sui [illegible]\nimage-007.jpg 05 [illegible] 4º miseret(ur) peccatori q(uod) statim\nimage-007.jpg 06 ut cōfess(us)? ē(st) et penitet [illegible] ad gr(a)\nimage-007.jpg 07 tiam suscipit offensam cito re\nimage-007.jpg 08 mittit et iniurias p(er) [illegible] remissionē\n\nimage-008.jpg — uppermost apparent underlining, possible lemma\n\nimage-008.jpg 01 [illegible] surge et ambula?\n\nimage-009.jpg — upright column, red-marked opening\n\nimage-009.jpg 07 Illis aut(em) non credentib(us)\nimage-009.jpg 08 [illegible]it eis x(pistu)s q(uod) [illegible]\nimage-009.jpg 09 [illegible]endo uobis [illegible] signū q(uod)\nimage-009.jpg 10 [illegible] ho(mo) et fili(us) hom(in)is [illegible]\nimage-009.jpg 11 [illegible] potestatē dimit[illegible]\nimage-009.jpg 12 [illegible] Et hiis dictis [illegible]\nimage-009.jpg 13 [illegible] iacenti in lecto dixit\n\nPossible direct speech\n\nimage-009.jpg 14 [illegible]e tolle lectū tuū in q(u)o iaces et\nimage-009.jpg 15 [illegible] et san(us)? in domū tuā\n\nimage-010.jpg — lower upright column, possible lemma\n\nimage-010.jpg 15 Confide fili remittūt(ur) [illegible] pecc(at)a [illegible]\n\nFollowing red-marked prose\n\nimage-010.jpg 16 ¶ Et sc(iendum)? q(uod) turbe [illegible] mirando\nimage-010.jpg 17 [illegible] erat et tam gr[illegible]\nimage-010.jpg 18 [illegible] uidentes timuerūt [illegible]\nimage-010.jpg 19 timore reuerē[illegible] et gl[illegible]\nimage-010.jpg 20 [illegible] uocib(us) et manib(us)\nimage-010.jpg 21 [illegible]auerūt deū q(ui) dedit p[illegible]\n\nLIMITATIONS\n\nUnverified image reading. The last several lines of image-009.jpg recur at the top of image-010.jpg. I have left the sideways black strip, outer slips, remaining transverse additions and most intervening prose unread. Folds, holes, abrasion and loss of both line ends affect the readings. No unequivocal deletion or insertion into the upright text is apparent. Column succession and the boundaries of quotations remain tentative. A wider view of image-008.jpg and adjacent crops exposing the concealed column edges would help.",
+  "text_sha256": "bfb1340419f361f6373446d1d08e79d4b4e32a348ebcbbfd4ae75561fc606cc7"
+}
