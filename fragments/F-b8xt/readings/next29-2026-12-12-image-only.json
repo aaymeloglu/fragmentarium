@@ -1,0 +1,67 @@
+{
+  "captured_at": "2026-12-12T23:46:56.026635+00:00",
+  "fragment": "F-b8xt",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "fb5308235add4fd6745a3592a6dfa8344f8cd9b199079e5ac12a1cfd71179ca7",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_r.jp2/full/2759,/0/default.jpg (canvas 0, fol. [1]r): whole image 2759x4161 reduced to 763x1150 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "8e6595f820d5baf5e599467eff4910e2925f994d43a6741406ca80215b84689e",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_r.jp2/full/2759,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 220,374,1548,1678; unrotated grid position column 1 of 2, row 1 of 2"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "924e78d9782d0448408e2bd7aeb7f3d244cb1eedbd577566186fa49a491bc158",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_r.jp2/full/2759,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 1264,374,2593,1678; unrotated grid position column 2 of 2, row 1 of 2"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "27cd8503a753bf71b0c02a7a44daa1926cfcd82c9091230151ea9129678f4512",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_r.jp2/full/2759,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 220,1399,1548,2704; unrotated grid position column 1 of 2, row 2 of 2"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "aaa3428d1f393ddb4666298fde8a0a891a415a70b0f431c1e124c83431ec6e21",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_r.jp2/full/2759,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 1264,1399,2593,2704; unrotated grid position column 2 of 2, row 2 of 2"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "95f4c9ba9344a5cc6388a9525c23f900f766345323387e69b1199e593cb6d54a",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_v.jp2/full/2778,/0/default.jpg (canvas 1, fol. [1]v): whole image 2778x4156 reduced to 769x1150 for layout"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "27c0645f0680feb799d0bfbd6f64008b7dbcdfbaa6e8ba30878459bfd81a05c0",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_v.jp2/full/2778,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 166,1454,1503,2757; unrotated grid position column 1 of 2, row 1 of 2"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "25603712415513d3723fab63ccfd69dc0396d4c330a963759deb66ad2a917a74",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_v.jp2/full/2778,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 1217,1454,2555,2757; unrotated grid position column 2 of 2, row 1 of 2"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "05e7e547a7fab44357a1b7f467a6e53b100b9239ac8c1275407873f2564b4e93",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_v.jp2/full/2778,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 166,2477,1503,3781; unrotated grid position column 1 of 2, row 2 of 2"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "befb1b8044cbe70aef893086ab9a89ba5c195ad8db61a08327fcb462bf457109",
+        "source": "https://fragmentarium.ms:443/loris/F-b8xt/fol_1_v.jp2/full/2778,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 1217,2477,2555,3781; unrotated grid position column 2 of 2, row 2 of 2"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-02)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nimage-001.jpg and image-006.jpg show upright, apparently opposite faces of one damaged leaf. Each has two narrow columns of brown writing, broad lower margins and a horizontal fold. The large lateral loss changes sides. No clear running title, coloured rubric, sustained underlining or separate marginal gloss is visible. There are indented opening lines in image-002.jpg, a larger P in image-004.jpg, several prominent C-like initials and doubled oblique division strokes. Some writing is rubbed away. Small supralinear signs appear mostly to be abbreviations. I cannot securely distinguish interlinear glosses or a separate commentary hand. The divisions may mark questions, arguments and responses within continuous prose.\n\nTRANSCRIPTION\n\nUnverified. Numbers count physical lines within the selected column from the top of each detail, including clipped first lines. ꝑ, bars, superscripts and ʒ approximately represent visible signs. Parentheses supply tentative expansions. Question marks flag doubtful readings. The divisions below describe selections, not supplied manuscript headings.\n\nFirst face, left column, opening and following argument\n\nimage-002.jpg 01 Vtr(um) o(mn)is or(ati)o diff(inici)o dici mereat(ur)\nimage-002.jpg 02 qua q(uo)d q(ui)d e(st) a nobis [illegible] iudica(tur)?\nimage-002.jpg 03 Ad p(rimu)m sic ꝓcedit(ur). vi(detu)r q(uod) talis nō\nimage-002.jpg 04 sit [illegible] p(otes)t spēs sbē? diffini(ri)\nimage-002.jpg 05 ꝑ extrīca? 7 ꝑ quas eius nō cōpetit vera\nimage-002.jpg 06 diffᵒ n(ec) q(uo)d q(ui)d erat eē assūp(tu)m p(robatu)ʒ q(uia) hō\nimage-002.jpg 07 diffit(ur)? q(uod) e(st) quid cōpositū ex anā rātli\nimage-002.jpg 08 7 corꝑe organico ph(ysi)co ut q(uod) e(st) al?\nimage-002.jpg 09 nōble? creatū a deo [illegible] // 2ᵒ\n\nFirst face, right column, sequence of arguments\n\nimage-003.jpg 10 q(uod) diffᵒ ꝑdicta nō cōueniat? accidbʒ\nimage-003.jpg 11 pʒ q(uia) diffᵒ p(rim)o 7 adēq(ua)te d(ebet) dic(er)e\nimage-003.jpg 12 eēn(ci)āʒ diff(ini)ti s(ecundu)m diffᵒ boe? [illegible]\nimage-003.jpg 13 eo q(uod) in diff(inici)ōe cōtinēt(ur) ea q(ue) ꝑtinē(t)\nimage-003.jpg 14 ad eēn(ci)āʒ diff(ini)ti s(ed) accid(ens) s(em)p(er) indiget\nimage-003.jpg 15 diff(ini)ri ꝑ aliq(ui)d additū extrīsecū s(cilicet) ꝑ sua?\nimage-003.jpg 16 [illegible] // Eo? 2ᵒ q(uia) diffᵒ debʒ dici sim(pli)c(iter)?\nimage-003.jpg 17 vnū s(ed) accid(ens) diffᵒ īplici(t)ʳ [illegible] formā?\nimage-003.jpg 18 accidēs 7 sbūm q(ue) nō sunt aliq(ui)d vere\nimage-003.jpg 19 vnū // Eo? 3ᵒ q(uod) vera diffᵒ d(ebet) dari\n\nFirst face, left column, enlarged P and transition\n\nimage-004.jpg 14 Pro det(er)mi(n)ac(i)ōe h[illegible] q(ue) sūt sup[illegible] phō\nimage-004.jpg 15 e(st) adu(er)tēd(um) q(uod) ph(ilosoph)us sic 7 ex caus(is)? prius\nimage-004.jpg 16 inquirit? q(ui)d e(st) hoc q(uo)d d(icitu)r q(uo)d q(ui)d erat eē Et\nimage-004.jpg 17 2ᵒ quor(um) e(st) q(uo)d q(ui)d erat eē [illegible]\nimage-004.jpg 18 ꝓcedō? sunt duo ꝓnotanda p(rimu)m e(st) q(uod) s(ecundu)m\nimage-004.jpg 19 ph(ilosophu)m hīc [illegible] tāq(uam) idē īportāt? s(cilicet) eēn(ci)a\nimage-004.jpg 20 q(ui)ditas q(uo)d q(ui)d erat eē 7 id q(uo)d ꝑ diffōʒ s(ignificatu)r?\nimage-004.jpg 21 7 q(uia) ens multē dicit(ur) nō s(ecundu)m puro eqūōʒ?\nimage-004.jpg 22 s(ed) s(ecundu)m analogiā q(ue) e(st) s(ecundu)m prius 7 posteri(us)\n\nFirst face, right column, C-like opening and examples\n\nimage-005.jpg 15 Cor(ollari)ū? de accidbʒ ubi ḡo? de aliquo [illegible]\nimage-005.jpg 16 q(ue)rit(ur) n̄ vid(etu)r q(uod) [illegible] 7 abs(olu)te pʒ\nimage-005.jpg 17 ubi ḡo? q(uia) si q(ue)rat(ur) quid e(st) hō 7 r(espondeat)ur?\nimage-005.jpg 18 an(ima)l [illegible] q(uia) e(st) in genere sbē id solū\nimage-005.jpg 19 d(ici)t q(ui)d e(st) hō s(ed) [illegible] abs(olu)te h(abe)t q(ui)d id e(st)\nimage-005.jpg 20 sb(am)? S(ed) cū q(ue)rit(ur) q(ui)d e(st) albedo 7 r(espondeat)ur?\nimage-005.jpg 21 q(uod) e(st) color a color h(abe)t sic(ut)? quid e(st)\nimage-005.jpg 22 albedo t(ame)n nō abs(olu)te h(abe)t quid e(st) s(ed) q(ua)le?\n\nSecond face, left column, C-like opening below fold\n\nimage-007.jpg 16 Cor(ollari)ū? q(uam)uis to(tu)m q(uo)d dicit(ur) simū\nimage-007.jpg 17 7 aq(uil)ū? nō diffiniāt(ur)? ꝑ additiō\nimage-007.jpg 18 t(ame)n q(uo)d q(ui)d erat eē 7 diffᵒ nō sim(ili)ʳ? eis?\nimage-007.jpg 19 ꝓprie pʒ q(uia) p(ri)ma facie poss(Et)? videri\nimage-007.jpg 20 q(uod) q(uia) simū d(ici)t cauitatē cū naso 7 nasʒ\nimage-007.jpg 21 cauʒ d(ici)t [illegible] eandē q(uod) ibi eē vera diffᵒ\nimage-007.jpg 22 absqʒ addito 7 ita de aliis accidbʒ\nimage-007.jpg 23 det(er)mi[illegible] sbūm includēbʒ q(ue) a phō\nimage-007.jpg 24 vocant(ur) accid(enti)a copulata poss(Et)? id\n\nSecond face, right column, numbered transition\n\nimage-008.jpg 12 explicans h[illegible] q(uo)d q(ui)d e(st) d[illegible] dicit diffᵒ\nimage-008.jpg 13 // 2ᵒ Ad diffᵒ 7 diff(ini)tū dicit(ur) idē s(ed) diu[illegible]\nimage-008.jpg 14 [illegible] explicitū 7 inplicitū [illegible]\nimage-008.jpg 15 q(uo)d ex genere 7 drā q(ue) sunt p(ar)tes diffōis\nimage-008.jpg 16 7 implicite ponit(ur) in diff(ini)to 7 ꝑ q(u)ibus?\nimage-008.jpg 17 orō [deleted: explici?] explicite dicēs q(uo)d quid e(st)\nimage-008.jpg 18 aut h[illegible] aliq(uid) nōis? dʒ [illegible] // 3ᵒ\nimage-008.jpg 19 nō tales orōes sunt diffōes [illegible] e(st) loq(ui)?\n\nSecond face, left column, continuation after overlap\n\nimage-009.jpg 05 apparē s(ed) h(ic)? oppositū pʒ q(uia) diff(ini)tio ꝓprie\nimage-009.jpg 06 e(st) [illegible] simitatis [illegible] sbūm se\nimage-009.jpg 07 h(abe)t ut additū extrīsecū // Eo? 2ᵒ q(uia)\nimage-009.jpg 08 hoc to(tu)m s(cilicet) cauitas 7 nasʒ nō est\nimage-009.jpg 09 aliq(ui)d ꝑ se? vnū s(ed) q(uo)d q(ui)d erat eē 7 diffᵒ\nimage-009.jpg 10 designat ad quid? verū vnū eēn(ci)āʒ\n\nSecond face, right column, closing examples and citation\n\nimage-010.jpg 02 ex [illegible] cōponi? Aliud e(st) astrū patiēs\nimage-010.jpg 03 eclipsim t(er)ra dyame[illegible] interposita int(er)\nimage-010.jpg 04 ipsam 7 solē / Simū e(st) nasʒ cauʒ 7 c(etera)\nimage-010.jpg 05 de relatiuis 7 ꝑ q(u)ibus? q(ua)l(is)? orō explicās\nimage-010.jpg 06 hoʒ? aut q(uo)d q(ui)d e(st) nōis? vi(detu)r diffᵒ dicēda\nimage-010.jpg 07 s(ecundu)m phō 2ᵒ post(er)ior(um) diffōʒ passiōis vocat\nimage-010.jpg 08 q(ui)d quid e(st) 7 ꝓp(ter) quid e(st) [illegible] / huic oppositū\nimage-010.jpg 09 e(st) ph(ilosoph)us in l(itte)ra 7 patebit in ꝓcessu\n\nLIMITATIONS\n\nAll ten images visible. None missing. image-001.jpg and image-006.jpg used for layout only. Overlapping pairs are 002/004, 003/005, 007/009 and 008/010. Repeated boundary lines are not additional text. The deletion in 008 is visible as horizontal cancellation. No secure separate addition identified. Unselected passages, especially the fold, torn areas and upper second-face columns, remain unread. Higher-resolution adjacent crops there would help. Column succession is provisional. No securely separable quoted lemma identified.",
+  "text_sha256": "9020d7ec781beda8432e9551a7cfaa5c0778a1e265a2f92861cc224b9e078f1f"
+}
