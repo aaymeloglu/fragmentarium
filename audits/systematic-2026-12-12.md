@@ -9,14 +9,14 @@ The [screening queue](revisit-queue-2026-12-12.csv) captures all 324 unresolved 
 | reading · recover words obscured by damage or script | 80 | 3 | 1 | 33% |
 | witness · check a particular other copy or edition | 52 | 5 | 1 | 20% |
 | version · distinguish a source from a reworking | 48 | 5 | 1 | 20% |
-| coverage · place more pieces or a second text | 16 | 3 | 1 | 33% |
+| coverage · place more pieces or a second text | 16 | 3 | 2 | 67% |
 | search · pursue distinctive wording or a related fragment | 59 | 4 | 0 | 0% |
 | object · resolve shelfmark, host or image identity | 6 | 0 | | |
 | document · recover parties and action | 47 | 0 | | |
 | music · compare musical sources | 16 | 0 | | |
-| **All** | **324** | **20** | **4** | **20% of pilot** |
+| **All** | **324** | **20** | **5** | **25% of pilot** |
 
-Four of 17 partial entries reached identified. Of three previously unidentified, two became partial on evidence of a probable shared leaf. This counts once as a reconstruction and zero times as a text identification. The third remains unidentified. The ledger now has 214 partial and 106 unidentified.
+Five of 17 partial entries reached identified. Three gained decisive new textual evidence. Two already had the same matches in November and now have narrower publication claims. Their original identification dates are retained. Of three previously unidentified, two became partial on evidence of a probable shared leaf. This counts once as a reconstruction and zero times as a text identification. The third remains unidentified. The ledger now has 213 partial and 106 unidentified.
 
 The pilot deliberately favoured testable leads, with some poor images and linked pieces. It cannot estimate a success rate for the whole queue or isolate the effect of a model change. Access to sources, comparison across records and narrower claims all contributed. F-voqv failed on both Leipzig images. F-4x8s took its place in the coverage group. Neither missing scans nor the four recent checks from PR 110 enter the denominator.
 
@@ -26,12 +26,15 @@ The obstacle records one judgement about the next useful step. Search also cover
 
 Each pilot record has a separate unverified image-only model reading in its readings directory under the prefix systematic-2026-12-12. The packets use overviews and selected details. Readers had no catalogue or candidate text. Readings were preserved before source comparison for that record. The comparisons below and in the linked reports used prior work and sources. All readers and the coordinator were models. The pilot tests identification, without an independent human transcription as a reference.
 
-### Four identifications
+The [input supplement](systematic-2026-12-12-inputs.json) records the instructions appended to the principal packet prompts. It also preserves the two later crop checks for Alkmaar, including the complete responses, image hashes, source boxes and the Antwerp control. These checks were archived after comparison. The original readings are unchanged.
+
+### Five identifications
 
 - [F-ss0e](../fragments/F-ss0e/README.md) · The earlier snippet on forgiveness now extends to a two-face match. The [1502 sermon opening](https://archive.org/details/bub_gb_G8p1HizSrY0C/page/n692/mode/1up) explains the recto. The verso includes Isaiah 55:7 where the print moves straight to Jeremiah. The eleventh-century date conflicts with the named preacher. No redating or authorship claim.
 - [F-3p1e](../fragments/F-3p1e/README.md) · An independent reader recovered the end of the chant preceding *Magnum triumphum*. The coordinator checked the order of all three remnants against [Utrecht 406, f. 171r](https://objects.library.uu.nl/reader/1874-327915?page=345). In a separate five-crop check the reader recovered the control's *culpa redarguit* from F-ss0e and parts of the chant transition, with disagreement over *elegit* and *egri veniunt*. The Lambert passage is the claim. Other proposed feasts and exact melody remain outside it.
-- [F-s7q4](../fragments/F-s7q4/README.md) · The Munich parallel was already known here. Fresh readings recover the four wonders and the four reasons, the transition between them and the boundary of the first sermon. The [comparison at f. 56ra](https://www.digitale-sammlungen.de/de/view/bsb00082385?page=116) and the shared close justify identifying that sermon alone. No author or identity for the following sermon is inferred.
-- [F-d71j](../fragments/F-d71j/README.md) · Stams Frg. 104, 104_2 and 104_3 only. Hanska's folio reference led to [Borgh. 180, f. 107vb](https://digi.vatlib.it/view/MSS_Borgh.180/0218), where the poisoned tongue, sword, two *Sagitta* lines and turn to Acts identify the damaged column as *Mitte Lazarum*. The Vatican copy has the same surrounding sermons. Printed Klosterneuburg catalogue headings support the Conrad of Saxony attribution. No usable text on 104_1 and no secure match for 104_4 to 104_6 even at the corresponding Vatican item numbers.
+- [F-s7q4](../fragments/F-s7q4/README.md) · The [28 November comparison](f-s7q4-reopen-2026-11-28.md) already established this match. Fresh readings recover the four wonders and the four reasons, the transition between them and the boundary of the first sermon. The [comparison at f. 56ra](https://www.digitale-sammlungen.de/de/view/bsb00082385?page=116) and the shared close justify identifying that sermon alone. No author or identity for the following sermon is inferred.
+- [F-d71j](../fragments/F-d71j/README.md) · Stams Frg. 104, 104_2 and 104_3 only. Hanska's folio reference led to [Borgh. 180, f. 107vb](https://digi.vatlib.it/view/MSS_Borgh.180/0218), where the poisoned tongue, sword and two *Sagitta* lines identify the damaged column as *Mitte Lazarum*. The turn to Acts is clear in the Vatican copy and tentative in Stams. The Vatican copy has the same surrounding sermons. Printed Klosterneuburg catalogue headings support the Conrad of Saxony attribution. No usable text on 104_1 and no secure match for 104_4 to 104_6 even at the corresponding Vatican item numbers.
+- [F-4x8s](../fragments/F-4x8s/README.md) · The [9 November comparison](stams-revisit-3-2026-11-09.md) established the *Codex Iustinianus* on 152-2. The coordinator rechecked both faces against [Krueger, p. 341](https://archive.org/details/corpusiuriscivil02krueuoft/page/341/mode/1up). As with F-d71j, one securely identified constituent can stand even when adjacent pieces remain unknown. The independent December details of 152-1 yielded too little text to extend the claim.
 
 Shelfmark checks included the Antwerp library and MMFC, the Alkmaar archive and box number, the Stams catalogues, Handschriftencensus for the German sermons and searches for Frg. 104 under its own number and Hs. 228. No prior publication identifying these specific passages on these objects surfaced. This is a limit of the checks, with no priority claim.
 
@@ -54,7 +57,6 @@ Shelfmark checks included the Antwerp library and MMFC, the Alkmaar archive and 
 ### Coverage and difficult readings
 
 - **F-67mf** · The unnotated strip yields John 17:7–8, *ascensione domini* and P again. Thread obscures the opening of the rubric. The letter alone cannot establish Acts 1. IIv has no scan. Searching the catalogue's dilemma with *humanis legibus subiacere*, *milites* and *sacerdotibus* produced shared exegetical language, including a Hesse snippet, without the distinctive full sequence.
-- **F-4x8s** · The new sample of 152-1 yielded no sustained sequence to extend the [Codex comparison](https://archive.org/details/corpusiuriscivil02krueuoft/page/341) from 152-2. The comparison on 152-2v already stood. The main strip remains unplaced.
 - **F-hi8u** · No secure prose on the new details to align with the [Froben print, image 156](https://www.digitale-sammlungen.de/en/view/bsb10943074?page=156), around *medicamenta non requiras*. Show-through affects both sides. The earlier rubric reading stands as a lead.
 - **F-qnuy** · The newly sampled verso is too faint. The proposed *frigiditas* and *calor* on the recto are uncertain on inspection. Pairing them with *iuvenes liberales* or Godfrey's name did not yield distinctive agreement. The previous argument parallel to Quodlibet V, q. 12 still lacks a verbal match.
 

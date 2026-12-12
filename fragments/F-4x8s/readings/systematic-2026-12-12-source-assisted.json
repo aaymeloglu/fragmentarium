@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-12-12T22:30:38.620893+00:00",
+  "first_reading": "stams9-2026-11-01-image-only",
+  "first_sha256": "a7cf2e3fb47dd8ae2aa998e17868fb7b0b70bc838f3c6002de8e13eb6d6230c4",
+  "fragment": "F-4x8s",
+  "id": "systematic-2026-12-12-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex, assisted comparison",
+  "reason": "Recheck the two faces of 152-2 against the edition and the November comparison. The December sample targeted piece 1.",
+  "schema_version": 1,
+  "sources": [
+    "P. Krueger, Corpus iuris civilis II, Codex Iustinianus (Berlin, 1892), p. 341, both columns"
+  ],
+  "text": "Selected, source-assisted excerpts for 152-2 only. The letter sequence is clearest on 2v. Line numbers refer to the piece, not to a transcription of the whole photographic canvas.\nCanvas 0, 4230,3600,5330,4290, 152-2r\n2 …t exige(re) u(e)l ta…\n4 Quod ita …\n5 …neis q(ui)b(us)da(m) ide(m)(?) …\n6 de suis …\n7 acquisi…\n8 in ip(s)is debito…\nCanvas 1, 4000,3570,5080,4190, 152-2v\n1 … id non exp(ri)mit(ur)(?) …\n2 … rescrip…(?)\n3 … dato(rum)(?) p(re)dio(rum) …\n4 … non sit(?) exp(re)ssum … pignori\n5 … tacita p(ac)tione e(ss)e pre\n6 dia tamen que emunt(ur) ex fructuu(m)\n7 p(re)cio(?) ad eande(m)(?) causam uenire nulli\n8 … placuit(?) … Imp. …\n9 …atis notu(m)(?) …\nThe words after expressum and the start of line 8 are too faded to settle.\n",
+  "text_sha256": "d94ea6f54b9348a251267b7235328c357ff3000e3501f39dc0a71cc545419821"
+}
