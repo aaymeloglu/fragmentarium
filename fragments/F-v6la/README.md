@@ -18,7 +18,7 @@ The Paris references mark sample passages, not sermon boundaries. Boxes give lef
 
 [Paris 60ra](https://gallica.bnf.fr/ark:/12148/btv1b105485233/f135.item), box 340,1930,1350,3030, alongside [Innsbruck 134ra](https://ulb-digital.uibk.ac.at/ulbtirolhds/content/pageview/9257887). The sermon begins at 133va in Innsbruck.
 
-*ad cavendu(m) insidias … p(en)na structionis … herodii et accipitris*
+*ad cavendu(m) insidias … p(en)na structionis(?) … herodii et accipitris*
 
 Both distinguish the uses of wings in flight, first to avoid snares, then to reach heights. Proverbs on the net, the psalm on ascending and taking wings, and Job on the ostrich, heron and hawk follow in order. The discussion of Job belongs to the distinction between wings to discard and wings to take on. Paris lacks the beginning. The title comes from the second of two sermons on this verse in Innsbruck, beginning at 133va.
 
