@@ -91,7 +91,7 @@ def page(title, body, crumbs="", foot=""):
 <title>{html.escape(title)}</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
 <style>{STYLE}</style></head>
-<body><a class="skip" href="#main">Skip to content</a><div class="wrap">{crumbs}<main id="main">{body}</main>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap">{crumbs}<main id="main">{mark_notes(body)}</main>
 <footer>{foot}<p class="credit">Images are served by the holding libraries through IIIF and are not stored in this repository; rights remain with the institutions named on each Fragmentarium record. Source and data: <a href="{REPO}">{REPO}</a>.</p></footer>
 </div></body></html>
 """
@@ -313,6 +313,24 @@ def mark_lang(fragment, runs=True):
                 tail, quoting = mark + rest(inner), True
             parts[n] = head + prose_lang(part, runs) + tail
     return "".join(parts)
+
+
+# An editor's note inside a tagged reading ("[red initial]", "{red, unread}") is English. A bracket that touches a letter
+# is an expansion or a supplied reading ("[for]matur") and is left alone.
+NOTE = re.compile(r"(?<!\w)(?:\[[^\[\]<>]*\]|\{[^{}<>]*\}|\([^()<>]*\))(?!\w)")
+NOTE_WORD = re.compile(r"\b(?:the|with|from|this|red|blue|brown|lines?|right|left|margin|text|image|canvas|page|caret|read|unread|omitted|"
+                       r"heading|rubric|initial|gloss|words?|uncertain|unresolved|illegible|signs?|stroke|above|below|abraded|erased|"
+                       r"cancelled|cropped|trimmed|hole|blank|lost|torn|smudged|hand)\b")
+NOTE_PART = re.compile(r"((?:,|:|(?<!&amp)(?<!&quot)(?<!&lt)(?<!&gt);)\s*)")
+
+
+def mark_notes(body):
+    """Mark the English part of editors' notes inside Latin and German readings: in "[cum, above the line]" not the cum."""
+    def note(m):
+        parts = NOTE_PART.split(m.group()[1:-1])
+        return m.group()[0] + "".join(f'<span lang="en">{x}</span>' if NOTE_WORD.search(x) else x for x in parts) + m.group()[-1]
+    return re.sub(r'(<(i|span|pre|blockquote) lang="(?:la|de)">)(.*?)(</\2>)',
+                  lambda m: m.group(1) + NOTE.sub(note, m.group(3)) + m.group(4), body, flags=re.S)
 
 
 def cell_lang(cell):

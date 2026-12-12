@@ -67,3 +67,13 @@ def test_language_is_tagged_only_where_the_words_settle_it():
     assert s.mark_lang('the cue "<i>Tu autem</i> domine miserere nobis" closes') == (
         'the cue "<i lang="la">Tu autem</i> <span lang="la">domine miserere nobis</span>" closes')
     assert "lang=" not in s.mark_lang("The incipit and explicit fit, and the Genesis incipit is disputed.")
+
+
+def test_editors_notes_inside_a_reading_are_english():
+    s = site()
+    assert s.mark_notes('<span lang="la">domine [red initial] miserere</span>') == (
+        '<span lang="la">domine [<span lang="en">red initial</span>] miserere</span>')
+    assert s.mark_notes('<i lang="la">vale [cum, above the line]</i>') == (
+        '<i lang="la">vale [cum, <span lang="en">above the line</span>]</i>')
+    for latin in ('<span lang="la">[for]matur (red)emptor [in mon]/tem</span>', "<p>[red initial]</p>"):
+        assert s.mark_notes(latin) == latin
