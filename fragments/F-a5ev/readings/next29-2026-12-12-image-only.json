@@ -1,0 +1,77 @@
+{
+  "captured_at": "2026-12-12T23:48:03.723922+00:00",
+  "fragment": "F-a5ev",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "62f9630081a0d3bd97c6e7faeb873d484c730cd4fdb1fba776faa555d32df2b6",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_01_r.jpg/full/5998,/0/default.jpg (canvas 0, Innsbruck_ULBT_Frg_006_01_r): whole image 5998x2440 reduced to 1150x468 for layout; masked (modern additions) 2669,878,3148,1537, 5368,2000,5848,2147"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "6d94b722ffd0770df5bee61f799a3a2072d1c5f3b4a457ee6f90c3e262cd647f",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_01_r.jpg/full/5998,/0/default.jpg (canvas 0, Innsbruck_ULBT_Frg_006_01_r): native-pixel box 479,463,1679,2220; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 2669,878,3148,1537, 5368,2000,5848,2147"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "237a13a51cb5da91c184d4ddf096c78f5780b590c94b7bf774f9eceb0f7d4d99",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_01_r.jpg/full/5998,/0/default.jpg (canvas 0, Innsbruck_ULBT_Frg_006_01_r): native-pixel box 3118,463,4258,2220; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 2669,878,3148,1537, 5368,2000,5848,2147"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "607b916106a3647f5177ba41a4d47e1626c24491d711b2def8dee3f6ea55b8b4",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_01_v.jpg/full/5998,/0/default.jpg (canvas 1, Innsbruck_ULBT_Frg_006_01_v): whole image 5998x2440 reduced to 1150x468 for layout; masked (modern additions) 5398,1976,5878,2110"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "f5a507a59ae06896d1fd832fb5e879e326ff7de83e17f1372b8887ccaed0ab65",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_01_v.jpg/full/5998,/0/default.jpg (canvas 1, Innsbruck_ULBT_Frg_006_01_v): native-pixel box 599,463,1799,2220; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 5398,1976,5878,2110"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "3429d922c4f610b33265c3cd1014ab0e3d5570039160ec2afdf7a15f730dc407",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_01_v.jpg/full/5998,/0/default.jpg (canvas 1, Innsbruck_ULBT_Frg_006_01_v): native-pixel box 3298,463,4378,2220; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 5398,1976,5878,2110"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "162604c5d4db55319a6186f4f1a69ea5650e34bdb83ef20cc490dd51aa4763fc",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_02_r.jpg/full/5998,/0/default.jpg (canvas 2, Innsbruck_ULBT_Frg_006_02_r): whole image 5998x2440 reduced to 1150x468 for layout; masked (modern additions) 1799,1610,2669,1976, 3268,1659,3868,1854, 5128,1659,5728,1854"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "ec2d3bcaf80fd4b9a25f12a7c8623595183d94faa6b1d735a8eb1ed0fdb84291",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_02_r.jpg/full/5998,/0/default.jpg (canvas 2, Innsbruck_ULBT_Frg_006_02_r): native-pixel box 539,244,1679,1415; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 1799,1610,2669,1976, 3268,1659,3868,1854, 5128,1659,5728,1854"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "578cba85fc517e7ddc5bb775f557010a6536ce9e7ca893ad863b5fe53fe3deeb",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_02_r.jpg/full/5998,/0/default.jpg (canvas 2, Innsbruck_ULBT_Frg_006_02_r): native-pixel box 3238,219,4258,1415; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 1799,1610,2669,1976, 3268,1659,3868,1854, 5128,1659,5728,1854"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "3fde123eb99d48ebbb1df2173e699f90969675695d00d4db1adb39ccb44ed7d8",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_02_v.jpg/full/5998,/0/default.jpg (canvas 3, Innsbruck_ULBT_Frg_006_02_v): whole image 5998x2440 reduced to 1150x468 for layout; masked (modern additions) 5248,1805,5728,1976"
+      },
+      {
+        "name": "image-011.jpg",
+        "sha256": "4887dcf6874551aeedf8a57546974d60f7e8b21f5001c62b3c82726b98dcd872",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_02_v.jpg/full/5998,/0/default.jpg (canvas 3, Innsbruck_ULBT_Frg_006_02_v): native-pixel box 599,244,1739,1439; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 5248,1805,5728,1976"
+      },
+      {
+        "name": "image-012.jpg",
+        "sha256": "d88fe28c5d5615058cfec277c4b4b7d3b8c7e40232d4c897eb6e831080a3be28",
+        "source": "https://fragmentarium.ms:443/loris/F-a5ev/Innsbruck_ULBT_Frg_006_02_v.jpg/full/5998,/0/default.jpg (canvas 3, Innsbruck_ULBT_Frg_006_02_v): native-pixel box 3238,195,4318,1390; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 5248,1805,5728,1976"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-25)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nimage-001.jpg  Upright horizontal strip, four columns in two pairs separated by a broad central space. Enlarged blue P with red penwork in column 3. Several underlined passages.\nimage-004.jpg  Similar arrangement, with holes at the right and underlining in columns 1–4. Apparently the reverse of image-001.jpg.\nimage-007.jpg  Four columns, irregularly broken upper edge and substantial lower margin. Enlarged red A in column 2, followed by underlined writing.\nimage-010.jpg  Four columns, very abraded writing, especially at left. Apparently the reverse of image-007.jpg.\n\nNo clear running title or independent rubric in red is visible. Some short strokes above the writing may be corrections or abbreviation marks. No continuous marginal or interlinear gloss is discernible. The underlining and changes of initial suggest quoted passages followed by exposition, tentatively. The writing is otherwise of fairly uniform size.\n\nREADING\n\nNumbers count physical lines from the top of each detail, including discernible broken lines. A question mark qualifies the preceding reading. Parentheses indicate proposed expansions. Some abbreviation signs are approximated. Column numbers run from left to right in the corresponding overview.\n\nimage-002.jpg — image-001.jpg, column 1. Citation chain and connecting prose.\n\nimage-002.jpg 02  ꝑ debitorē. ꝛ hic d(icit) Iob .v. [illegible]\nimage-002.jpg 03  tans sp(em)? tuā nō peccabis ꝛ ysa.\nimage-002.jpg 04  lviii. carnē tuā [illegible] ne despex\nimage-002.jpg 05  eris. Ite(m) debito obedie(ncie)? ꝛ hic d(icit)\nimage-002.jpg 06  Ecc(l) .ix.? p(ro)p(ter) mādatu(m) assume pau\nimage-002.jpg 07  perem ꝛ c(etera). Ite(m) debito mis(ericordi)e? ab\nimage-002.jpg 08  [illegible] ē rape[illegible] cū pleru(m)?\nimage-002.jpg 09  largitur. Sed [illegible] doctrina [illegible]\n\nimage-003.jpg — image-001.jpg, column 3. Enlarged initial and underlined opening.\n\nimage-003.jpg 04  P(ro)basti d(omi)ne cor meū ꝛ vi.\nimage-003.jpg 05  noc. igne [illegible]e.\n\nFollowing exposition, beginning on the same line.\n\nimage-003.jpg 05  Sicut dictū?\nimage-003.jpg 06  [illegible] de hoc uiro nō [illegible]\nimage-003.jpg 07  q(ui) ad alia? legimꝰ de d(e)o lau[s]?\nimage-003.jpg 08  que in [illegible] cōp(re)hendit(ur)? in p(re)dictis [illegible]\nimage-003.jpg 09  [illegible] statum [illegible]. In quoꝝ\nimage-003.jpg 10  p(ri)mo fuit pur(us) corde. In s(ecund)o [illegible]\nimage-003.jpg 11  [illegible] nocte. In t(erci)o examinatus\nimage-003.jpg 12  igne ꝛ t(ame)n in nullo ē inuenta\nimage-003.jpg 13  i(n) eo iniquitas. [illegible] autem?\n\nimage-005.jpg — image-004.jpg, column 1. Transition into an underlined phrase.\n\nimage-005.jpg 08  [illegible] dolor(um) p(er) flagella carni\nimage-005.jpg 09  ficū sicut? [illegible] ꝛ t(erci)o nō\n\nUnderlined.\n\nimage-005.jpg 10  est inuēta in me iniquitas.\n\nFollowing exposition.\n\nimage-005.jpg 10  Et\nimage-005.jpg 11  p(ri)ma? que [illegible] inuenitur t(em)p(or)e\nimage-005.jpg 12  p(er)secuc(i)ōnis ꝛ p(ri)ma est pusillanimitas?\nimage-005.jpg 13  que fugit horā de qua Io .x.\nimage-005.jpg 14  mercenariꝰ ꝛ qui nō ē pastor\nimage-005.jpg 15  ꝛ c(etera). S(ecund)a est taciturnit(as)? que p(res)umit?\nimage-005.jpg 16  fidem s(ecundum) q(uod) dicit ap(osto)l(us) Ro .x. corde\nimage-005.jpg 17  creditur ad iusticiam ore aut(em) ꝛ c(etera).\n\nimage-006.jpg — image-004.jpg, column 3. Connecting prose and underlined transition.\n\nimage-006.jpg 06  [illegible] ep(isto)la? ei(us)? [illegible] to\nimage-006.jpg 07  talem cōp(re)hendit p(ri)m(us)? u(er)sicul(us)?\nimage-006.jpg 08  q(ui) in cōfirmac(i)ōne sue doctrine\nimage-006.jpg 09  introducit? ap(osto)l(us) sic p(er) modum? [illegible]\nimage-006.jpg 10  dam docetur? p(ri)mo ad q(ua)ntū? [illegible]\nimage-006.jpg 11  nacō[illegible] ele.\n\nUnderlined words.\n\nimage-006.jpg 11  dicto? [illegible] ap(osto)li?\nimage-006.jpg 12  debito pau.\n\nFollowing prose.\n\nimage-006.jpg 12  in quo [illegible]\nimage-006.jpg 13  uideli(cet) debitor [illegible] quo sol\nimage-006.jpg 14  uendi est ꝛ sic dicit debitor [illegible]\n\nimage-008.jpg — image-007.jpg, column 1. Underlined words at the end of a transition.\n\nimage-008.jpg 05  [illegible] tercio dicit igne? [illegible]\nimage-008.jpg 06  exam.?\n\nFollowing exposition.\n\nimage-008.jpg 06  In statu passionis ma\nimage-008.jpg 07  gna fuit p(ur)itas? maior iusticia?\nimage-008.jpg 08  s(ed) maxima [illegible]. quia aggra\nimage-008.jpg 09  uauit ea que cōcurrebant si\nimage-008.jpg 10  mul uideli(cet) lect(us) fer[illegible] adiacē\nimage-008.jpg 11  cium. dentes? [illegible] ad huc mor\nimage-008.jpg 12  [illegible] lect(us) eius ferr(eus)? ignis\nimage-008.jpg 13  succ[illegible] ad cōburendū. Ge.?\nimage-008.jpg 14  Ecce ign[illegible] est me[illegible]\n\nimage-009.jpg — image-007.jpg, column 3. Repeated underlined forms of debitor? interspersed with exposition.\n\nimage-009.jpg 02  [illegible] sic dicit debet? ei [illegible]\nimage-009.jpg 03  [illegible] ad [illegible] ut fiat [illegible]\nimage-009.jpg 04  recto. ꝛ sic dicit debitor. nō [illegible]\nimage-009.jpg 05  luc .vi. mutuu(m) date ꝛ c(etera). [illegible]\nimage-009.jpg 06  sēsu p(ri)mo ꝛ sic dicit debitor nō\nimage-009.jpg 07  raptor ut p(re)dict(um)? Sed [illegible] domi\nimage-009.jpg 08  [illegible] ꝛ c(etera). ꝛ [illegible] Zacheu(m)?\nimage-009.jpg 09  de rapina paup(er)is ꝛ c(etera). [illegible]\nimage-009.jpg 10  largus? [illegible] ꝛ sic dicit debitor\nimage-009.jpg 11  non retentor. Sed [illegible] clam\nimage-009.jpg 12  paup(er)is ne detraude[illegible]\n\nimage-011.jpg — image-010.jpg, column 1. Very faint lower passage.\n\nimage-011.jpg 08  [illegible] ut [illegible]\nimage-011.jpg 09  [illegible] p(ro) q(uo)? [illegible] ad [illegible]\nimage-011.jpg 10  [illegible] regnu(m)? [illegible] usq(ue)? huius?\nimage-011.jpg 11  [illegible] tuā misericordiam? ꝛ c(etera)\nimage-011.jpg 12  [illegible] morā? [illegible]\nimage-011.jpg 13  [illegible] om(n)i? [illegible] dilatio?\nimage-011.jpg 14  [illegible] ꝛ c(etera) [illegible]\nimage-011.jpg 15  [illegible] ecc(l)? .xx.? sup(er)? [illegible]\n\nimage-012.jpg — image-010.jpg, column 3. Broken citation chain and lower underlining.\n\nimage-012.jpg 04  [illegible] .xlvii.? [illegible]\nimage-012.jpg 05  [illegible] ecce parua? ꝛ c(etera).\nimage-012.jpg 06  p(re)par[illegible] deuoti? ꝛ c(etera). Act(us)? .i. [illegible]\nimage-012.jpg 07  [illegible] placita? ꝛ c(etera). [illegible]\nimage-012.jpg 08  [illegible]\nimage-012.jpg 09  [illegible] ꝛ [illegible]\nimage-012.jpg 10  [illegible] in [illegible]\nimage-012.jpg 11  [illegible]\nimage-012.jpg 12  [illegible]\nimage-012.jpg 13  [illegible] suo? ꝛ c(etera) [illegible]\n\nPossibly a quoted passage, partly underlined.\n\nimage-012.jpg 14  [illegible] ꝛ c(etera). [illegible] nō ē inuenta?\nimage-012.jpg 15  in me iniquitas. [illegible]\n\nLIMITATIONS\n\nAll twelve images are visible. The eight details overlap their respective overviews and are not additional witnesses. Columns 2 and 4 remain largely unread, including the red A opening in image-007.jpg, for which a closer crop would help. The remaining unselected lines are unread. Holes, staining, abrasion and cropped edges obscure several lines. Dark interruptions cannot confidently be distinguished from deliberate cancellation. No definite textual addition or deletion can be established. Column sequence across the strips is uncertain. This is an unverified image reading.",
+  "text_sha256": "af542cca40ba610f910995d4994c857eed4b5e0ca85bac9a509ba24ebaffffee"
+}
