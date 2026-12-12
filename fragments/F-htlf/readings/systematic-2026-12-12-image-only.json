@@ -1,0 +1,42 @@
+{
+  "captured_at": "2026-12-12T22:09:27.131732+00:00",
+  "fragment": "F-htlf",
+  "id": "systematic-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "9309a08448a1eeec59c6f4d912f951b1378c4e89922427aa2f03bfed45dc0c57",
+        "source": "https://fragmentarium.ms:443/loris/F-htlf/Stams_STA_Frg_163_01r02r.jpg/full/7360,/0/default.jpg (canvas 0, Stams_STA_Frg_163_01r02r): whole image 7360x4912 reduced to 1150x768 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "8ff2dac681a5243cdd07dc84f075497968fef7dadee0520773e8549c29b00ffb",
+        "source": "https://fragmentarium.ms:443/loris/F-htlf/Stams_STA_Frg_163_01r02r.jpg/full/7360,/0/default.jpg (canvas 0, Stams_STA_Frg_163_01r02r): native-pixel box 3950,1414,5440,2726; unrotated grid position column 3 of 4, row 1 of 2"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "6d9fcd497c4289fe37a4e363789abe544d4eee0de0fd14f884acea50a964cba9",
+        "source": "https://fragmentarium.ms:443/loris/F-htlf/Stams_STA_Frg_163_01r02r.jpg/full/7360,/0/default.jpg (canvas 0, Stams_STA_Frg_163_01r02r): native-pixel box 5152,1414,6498,2726; unrotated grid position column 4 of 4, row 1 of 2"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "9e03bcaa373a0bff08b37e783f0d9d87e010b92d271a35b4697a196a9e07d2fc",
+        "source": "https://fragmentarium.ms:443/loris/F-htlf/Stams_STA_Frg_163_01v02v.jpg/full/7360,/0/default.jpg (canvas 1, Stams_STA_Frg_163_01v02v): whole image 7360x4912 reduced to 1150x768 for layout"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "39a598a812520855a26c26ce8dc850657bbe121383670b47b3cb9a4b56060e4f",
+        "source": "https://fragmentarium.ms:443/loris/F-htlf/Stams_STA_Frg_163_01v02v.jpg/full/7360,/0/default.jpg (canvas 1, Stams_STA_Frg_163_01v02v): native-pixel box 5022,1444,6366,2720; unrotated grid position column 4 of 4, row 1 of 2"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Systematic pilot 2026-12-12, separate session per packet (packet-09)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nimage-001.jpg and image-004.jpg show two upright fragments, the shorter at left, the taller at right. Each has two columns of brown writing. Upper edges are irregular, and there are small losses at the sides. Pencil inscriptions appear above the writing. No clear running title, coloured rubric or substantially enlarged initial is visible. Some words and phrases are underlined. No distinct interlinear or marginal gloss is securely discernible.\n\nimage-002.jpg shows the upper left column of the taller fragment in image-001.jpg. image-003.jpg shows the upper right column, repeating the ends of lines from image-002.jpg at left. image-005.jpg shows the upper right column of the taller fragment in image-004.jpg, with part of the preceding column at left.\n\nThe underlined Latin words appear to be quotations within continuous German explanatory prose. A separate commentary column is not evident.\n\nTRANSCRIPTION\n\nLines counted separately from the top of each detail, excluding pencil inscriptions. The first distinguishable remnants of writing are counted as line 1, approximately y=270, 280 and 310 respectively. Fainter traces above make the numbering provisional. Quoted Latin is enclosed in ‹ › to distinguish it from the surrounding prose.\n\nimage-002.jpg — left column, citation and transition\n\nimage-002.jpg 04 sind die seligē vnd die gůten be\nimage-002.jpg 05 zaichnet als dauid spricht ‹Celi\nimage-002.jpg 06 enarrant› [illegible] Die himel chundent\nimage-002.jpg 07 vns die gots ere vnd sin tugēd\nimage-002.jpg 08 von d(er) werdent? wir [illegible] an den\nimage-002.jpg 09 wortē so wir sprechent da du pist\nimage-002.jpg 10 in den himeln. Dꝫ wir got sullent\nimage-002.jpg 11 pitē dꝫ er vns ze hilf chome dꝫ\nimage-002.jpg 12 wir selb die himel werdent da er\nimage-002.jpg 13 inn well wonē. Darnach sprechē\nimage-002.jpg 14 wir ‹Sanctificet(ur) nōmē tuū› geheyligt\nimage-002.jpg 15 w(er)d? din nam Gots nam wꝫ ie\n\nCeli and enarrant are underlined across the line break. The Latin on line 14 also has a horizontal stroke beneath it.\n\nimage-003.jpg — right column, transition and explanation\n\nimage-003.jpg 06 [illegible] nach? [illegible] auf den\nimage-003.jpg 07 dritten sprüssel vnd sprechent ‹fiat\nimage-003.jpg 08 voluntas tua s(icut)? in celo ⁊ in terra› Din\nimage-003.jpg 09 will werd erfüllet hie vnd in erde\nimage-003.jpg 10 pey dem himel sind vns die engel\nimage-003.jpg 11 bezaichnet die nie gesündet Diu?\nimage-003.jpg 12 erde das seine wir sünder Mit\nimage-003.jpg 13 disen wortē pittē wir got dꝫ sin\nimage-003.jpg 14 will erfüllet werde an d(er) erde dꝫ\nimage-003.jpg 15 ist an vns sünd(er)n als an dem him\nimage-003.jpg 16 el dꝫ ist an den engeln die [illegible]\n\nimage-005.jpg — right column, connecting prose and opening petition\n\nimage-005.jpg 03 die laiter? paum habent vij sprüssel\nimage-005.jpg 04 dꝫ sind die siben pet die an dem\nimage-005.jpg 05 ‹p(ate)r n(oste)r› sind Auff den erstē sprüssel\nimage-005.jpg 06 tretend wir vnd rüffend hinz?\nimage-005.jpg 07 ze got So wir sprechent ‹p(ate)r n(oste)r›\nimage-005.jpg 08 vat(er) vns(er) da du pist in dem himel\nimage-005.jpg 09 ir liebē? ir sult recht merkē wꝫ\nimage-005.jpg 10 wir sprechent so wir got vns(er)n\nimage-005.jpg 11 vater haizzent Got d(er) wil nicht\nimage-005.jpg 12 gehaissen werden vns(er) h(er)re. sund(er) er\nimage-005.jpg 13 wil gehaissen werden vns(er) vater\n\nLIMITATIONS\n\nAll five supplied images are visible. None is missing.\n\nThe shorter fragments, lower portions of the taller fragments, faint opening lines and peripheral column remnants remain unread. The overlapping text has not been counted twice. No definite scribal deletion or insertion can be distinguished from abbreviation strokes, underlining and faded ink. The sequence between fragment faces is unverified. Adjacent lower crops and a detail of the left column in image-004.jpg would help establish continuity.\n\nUnverified image reading.",
+  "text_sha256": "a3ec1afba7f34410dd5b57668b22b1028e4ed8e24abbc712afadb85143c72f3a"
+}

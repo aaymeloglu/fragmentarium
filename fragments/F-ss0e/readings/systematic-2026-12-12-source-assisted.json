@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-12-12T22:20:01.321223+00:00",
+  "first_reading": "systematic-2026-12-12-image-only",
+  "first_sha256": "e5853c686e6d4433a9376f537aa1f370878d3a52de526e390eacf1e1691dbf95",
+  "fragment": "F-ss0e",
+  "id": "systematic-2026-12-12-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex, assisted comparison",
+  "reason": "The print supplies a continuous argument against which to read the discontinuous ends of lines on each face.",
+  "schema_version": 1,
+  "sources": [
+    "Sermones quadragesimales, printed under the name of Cherubino da Spoleto (1502), sermon LXVII, ff. 345va–346va."
+  ],
+  "text": "Selected source-assisted rereading. Boxes in native pixels, left, top, right, bottom. Line numbers refer to the independent packet. Ellipses include losses and skipped lines.\nCanvas 0, [1]r, box 140,485,632,2092, detail 002\n3–9 …cissimi in (Christ)o … / …tritio est tante ef… / … atq(ue) acce… / … o(mn)ia pecca… / illud sacrificiu(m)(?) … / neq(ue) despicit(?) … / opinari hoc …\n13–16 …plicatu(m) non cura… / … de p(ro)p(r)ia(?) su… / … cupientes … salua… / … fructu(m) cape…\nCanvas 1, [1]v, box 143,240,621,1215, detail 004\n1–13 …ies septies ubi / …iens pecca… / … Criso… / … infinitu(m) / … Ex hoc arguo / … doctor … / …ndu(m) docet al(ios)(?) / … culpa redarguit / …mi benedi… / … optim(us) … / … ad alios facere / … nos remit… / …sorib(us) om(n)es offe…\n17–18 2° p(ro)batur … / … p(ro)phetica na…\nCanvas 1, [1]v, box 143,1006,621,1982, detail 005\n4–18 …rtimini ad me / …uertar ad uos … / … uia(m) sua(m) / …gitationes suas / ad d(omi)n(u)m q(ui) miser… / … / Item alius p(ro)ph(eta) … / …lgo d(icitu)r si dimiser… / … recedens ab eo / … nunquid reuer… / … nu(n)q(ui)d no(n) pollu… / … mulier illa tu … / …es cu(m) amatorib(us) / …rte ad me dicit / …cipia(m) te …\n",
+  "text_sha256": "2460b5816eb6f0ce57564caf9b61a0825326b2d8a65b6090a48dbc851ab39e14"
+}

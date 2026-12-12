@@ -1,0 +1,47 @@
+{
+  "captured_at": "2026-12-12T22:13:45.233646+00:00",
+  "fragment": "F-10zj",
+  "id": "systematic-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "6e417d809b8b1ac906d4a0585248aff17edccb32a29fe5aa1e27cb282e107270",
+        "source": "https://fragmentarium.ms:443/loris/F-10zj/Wilhelmsstift_V_1709_Fragment_B_recto_rechts.jp2/full/2700,/0/default.jpg (canvas 1, Fragment_B_recto_rechts): whole image 2700x4102 reduced to 757x1150 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "020079e979ed716b6de0c23f947f970b75f248835a14146a9acbddda5d3afefd",
+        "source": "https://fragmentarium.ms:443/loris/F-10zj/Wilhelmsstift_V_1709_Fragment_B_recto_rechts.jp2/full/2700,/0/default.jpg (canvas 1, Fragment_B_recto_rechts): native-pixel box 0,0,2700,1952; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "6e8f226e2244f1ce0638036659b29968d703b5f94d180b389d692f53212679b8",
+        "source": "https://fragmentarium.ms:443/loris/F-10zj/Wilhelmsstift_V_1709_Fragment_B_recto_rechts.jp2/full/2700,/0/default.jpg (canvas 1, Fragment_B_recto_rechts): native-pixel box 0,1533,2700,3486; unrotated grid position column 1 of 1, row 2 of 2"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "b3aba59e3b13d7552c9c1d9a9f3fda8ed1ec41c6e0c503145aadb4fa99457041",
+        "source": "https://fragmentarium.ms:443/loris/F-10zj/Wilhelmsstift_V_1709_Fragment_B_verso.jp2/full/2699,/0/default.jpg (canvas 2, Fragment_B_verso): whole image 2699x4101 reduced to 757x1150 for layout"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "78c1cc6ff159715b17c73a7521254ec237a44ee7feadb527a68da238cd11512e",
+        "source": "https://fragmentarium.ms:443/loris/F-10zj/Wilhelmsstift_V_1709_Fragment_B_verso.jp2/full/2699,/0/default.jpg (canvas 2, Fragment_B_verso): native-pixel box 0,0,2699,1951; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "a5edc42e38b1a03941cfc649fa9f79d5bd75a87a6c2d61614759d4134c496357",
+        "source": "https://fragmentarium.ms:443/loris/F-10zj/Wilhelmsstift_V_1709_Fragment_B_verso.jp2/full/2699,/0/default.jpg (canvas 2, Fragment_B_verso): native-pixel box 0,1533,2699,3485; unrotated grid position column 1 of 1, row 2 of 2"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Systematic pilot 2026-12-12, separate session per packet (packet-16)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nimage-001.jpg — Upright fragment with a narrow vertical strip of writing on the left and a largely blank pale surface on the right. Fourteen lines are at least partially visible. Enlarged red T and I. Considerable abrasion across the middle. Faint marks on the right are insufficiently distinct to read as marginal writing.\n\nimage-002.jpg and image-003.jpg — Enlarged upper and lower details respectively of image-001.jpg. Their texts overlap by two lines.\n\nimage-004.jpg — Upright fragment with writing on the right and an exposed brown surface on the left. Fourteen lines are partially visible. Fine horizontal ruling, a red heading following black text, and enlarged red initials H, I(?) and P.\n\nimage-005.jpg and image-006.jpg — Enlarged upper and lower details respectively of image-004.jpg, overlapping by two lines.\n\nEach fragment shows one surviving strip of a text block. The original number and order of columns cannot be established. No secure running title, separately written gloss, or deliberately underlined passage is visible. Some horizontal red strokes appear to belong to enlarged initials. There is no clear visual division between quoted lemmata and commentary.\n\nSELECTED READING\n\nI selected the passages around the enlarged initials in the first fragment and the red heading and subsequent divisions in the second. Line numbers include the partially visible top line of each detail. Ellipses indicate boundaries of surviving or exposed text. Parentheses indicate proposed expansions.\n\nimage-002.jpg — Upper text strip\n\nimage-002.jpg 01  … [illegible] orbi? [illegible]\nimage-002.jpg 02  …onuit ministrum fix…\nimage-002.jpg 03  …sequeris me cito pen…\nimage-002.jpg 04  …is ad astra. Tortor a…\nimage-002.jpg 05  …oridus? ignoti manus…\nimage-002.jpg 06  …sana cupiens? uoca…\nimage-002.jpg 07  …enit hic m[illegible]ndi p̵i…\nimage-002.jpg 08  …em nudis alimenta…\nimage-002.jpg 09  …mmas? mis[illegible] cate…\n\nThe T of Tortor is enlarged and red.\n\nimage-003.jpg — Lower text strip\n\nimage-003.jpg 01  …em nudis alimenta…\nimage-003.jpg 02  …mmas? mis[illegible] cate…\nimage-003.jpg 03  Ig[illegible] torquente? stab…\nimage-003.jpg 04  …tenuis? sup̵at? mana?…\nimage-003.jpg 05  …is marmore uite sem…\nimage-003.jpg 06  …stquam latus omne t…\nimage-003.jpg 07  …quit ait iocando corpo…\n\nLines 01–02 repeat image-002.jpg 08–09. The I on line 03 is red. A horizontal area of surface loss obscures the upper parts of several letters on that line.\n\nimage-005.jpg — Upper text strip and rubric\n\nimage-005.jpg 01  …i cum? eo facto? [illegible]\nimage-005.jpg 02  …egnat simul et crea…\nimage-005.jpg 03  …Amen. In pͥmo (primo) no?…\nimage-005.jpg 04  …aurentius dignus la…\nimage-005.jpg 05  …nas qui uicit ignium…\nimage-005.jpg 06  …on̄m. Hic unus est e…\nimage-005.jpg 07  …olumnis? lucidis qu…\nimage-005.jpg 08  …imulqꝫ(ue) fecit opifex. I?…\nimage-005.jpg 09  …ens felicis dogma ma…\n\nThe rubric begins after Amen on line 03. Black writing resumes on line 04. The H on line 06 and the apparent I at the right edge of line 08 are enlarged and red.\n\nimage-006.jpg — Lower text strip\n\nimage-006.jpg 01  …imulqꝫ(ue) fecit opifex. I?…\nimage-006.jpg 02  …ens felicis dogma ma…\nimage-006.jpg 03  …ebet intima? iactate?…\nimage-006.jpg 04  …to furis hostis impie…\nimage-006.jpg 05  …ncere qui dans? merce…\nimage-006.jpg 06  …nat martyrē(m). Precl…\nimage-006.jpg 07  …o regi nr̄o(nostro) p̵[illegible]etio qu…\n\nLines 01–02 repeat image-005.jpg 08–09. The P on line 06 is enlarged and red.\n\nLIMITATIONS\n\nAll six supplied images are visible. No image is missing. The overview images were used for layout and alignment rather than transcribed a second time.\n\nBoth strips have incomplete line beginnings and endings. The top lines are vertically truncated. Abrasion, small holes and discoloration interfere particularly with image-003.jpg 02–04 and image-006.jpg 03. No secure intentional deletion or textual addition can be distinguished from the damage and faint transferred marks.\n\nThe obscured portions, indistinct uppermost lines and faint marks outside the text strips remain unread. A view exposing the concealed lateral portions of both fragments would be especially useful for establishing continuous syntax and the complete rubric.\n\nUnverified image-only reading.",
+  "text_sha256": "72a010086b788b326436323b5800256064e6b6ced6042313e59ae12181e59b5e"
+}

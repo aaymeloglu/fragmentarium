@@ -1,0 +1,17 @@
+{
+  "captured_at": "2026-12-12T22:20:01.312872+00:00",
+  "first_reading": "systematic-2026-12-12-image-only",
+  "first_sha256": "cb6c604cf00a35cc2d0bdae9aca0415c9978fbcda53fc1e709c3095b1f9791eb",
+  "fragment": "F-s7q4",
+  "id": "systematic-2026-12-12-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex, assisted comparison",
+  "reason": "The Munich witness helps distinguish the two enumerations on 1r and trace the exhortation across the detached strip and onto 1v, where a second sermon starts.",
+  "schema_version": 1,
+  "sources": [
+    "München, Bayerische Staatsbibliothek, Cgm 531, ff. 55va-57ra (digital scan bsb00082385, images 115-118).",
+    "Hans-Jochen Schiewer, Uslesen. Das Weiterwirken mystischen Gedankenguts im Kontext dominikanischer Frauengemeinschaften (2000), pp. 587-588."
+  ],
+  "text": "Source-assisted with Munich, BSB, Cgm 531, ff. 55vb-57ra. A research reader reread the excerpts below on Stams 1r lines 5-29, strip r lines 3-5 and 1v lines 3-5. The coordinator checked 1r lines 10-19 against f. 56ra. Numbers count physical lines from the top on each piece. Boxes are left, top, right, bottom. Parentheses expand abbreviations, (?) marks doubt, square brackets supply lost letters, […] marks a gap in the reading and … skips words.\n\nCanvas 0, Stams_STA_Frg_118_01r03r, 118-1r, 4750,500,6820,2570\n5 … ettlich engel vnd … gefragt Quis e(st) iste q[ui venit](?)\n6 wer ist d(er) … do auff get vo(n) edom vnd ist an geleit mit sein(er) stol …\n9 … wundreten(?) sich auch vier dinck Das erst […]\n10 … d(er) chain schuld nie begie das er so […]\n11 grosse mart(er) geliten hät … das er als gewaltichleich(?) auff ge[t]\n12 vo(n) sein(er) aign chrafft an alle hilfe … drit das ain[…] leib\n13 als clar vnd durch leuchtig … das er an de(m) selben leib\n14 tödlichew zaich(en) auff fürt … ist ain frag durch wes will(en) fürt\n15 vns(er) her seinw zaich(en) auff Das tet er durch vier sach(en) …\n16 … die heylig(en) zwelf pot(en) gesterckt wurd(en) an dem glaub(en)\n17 do sy sachent das er die selbe(n) zaich(en) mit im auff füret die er\n18 enphang(en) hett an dem heylig(en) crutz(?) dew ander sach das er\n19 vns(er)(?) nim(m)er v(er)gezz als er seinw zaich(en) an sähe(?) …\n21 dritt sach was das er seine(m) vat(er) seinew zaich(en) zaigt wann er\n22 geg(en) vns wurdi(?) zornig das er dann(?) durch sein(er) mart(er) die\n23 er durch vns(er)n will(en) erlit(en) hett seines zornes v(er)gäzz Dew viert\n24 sach ist das er an de(m) iungsten gericht v(er)dampt(?) alle die die an\n25 sein heylig mart(er) nicht gelaubt … als ist\n26 er auff gevaren zu d(er) rechten hand seins vat(er)s Seit das mals(?) das\n27 er nun so gewaltichleich(?) vnd mit aign(er) chraft auff gevaren\n28 ist vnd vns die himel […] entsloss(en) hät mit sein(er) auffart vnd\n29 mit d(er) gross(en) lieb(en) die er vns erzaigt hät …\n\nCanvas 0, Stams_STA_Frg_118_01r03r, strip 118-1r, 4080,2740,6820,3340\n3 … die gothait veraint hät mit menschlich(er) nat(ur)\n4 vnd da vo(n) solten wir trachten wie wir aine(n) weg funden\n5 … wir chöme(n) möchtind für sein minnekliches antlutz\n\nCanvas 1, Stams_STA_Frg_118_01v03v, 118-1v, 4100,450,6200,1180\n3 noch chain or nie gehört noch menschen hertz nie beg[raif](?)\n4 grossew frewd die got berait hät den dy in lie[b] hab(en)\n5 Asc(en)dit deus(?) in iubilo et … [new initial]\n",
+  "text_sha256": "b2565b218269aedeeb142061bc72716aa632842fca1abdaf08e8d4dba0c18ead"
+}
