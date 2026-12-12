@@ -1,0 +1,42 @@
+{
+  "captured_at": "2026-12-12T22:08:13.579746+00:00",
+  "fragment": "F-ss0e",
+  "id": "systematic-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "f430ef5d6b256406f7c4337438a7f9b738e1c3e104455f497fa9cc1739e9170f",
+        "source": "https://fragmentarium.ms:443/loris/F-ss0e/EHC_20231002_0028_Fragm_237.jp2/full/2342,/0/default.jpg (canvas 0, fol. [1]r): whole image 2342x3033 reduced to 849x1100 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "b0ae357c809f93ed38b5cb0a3e16eb587cb1c0f62ff37c36af13d2e36b6fc6a7",
+        "source": "https://fragmentarium.ms:443/loris/F-ss0e/EHC_20231002_0028_Fragm_237.jp2/full/2342,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 140,485,632,2092; unrotated grid position column 1 of 1, row 1 of 1"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "d35e6f03b5498b565ad02d9ae51b9c3950f9771c5ddcb9746a59c04f8bc749bf",
+        "source": "https://fragmentarium.ms:443/loris/F-ss0e/EHC_20231002_0029_Fragm_237.jp2/full/2389,/0/default.jpg (canvas 1, fol. [1]v): whole image 2389x3004 reduced to 875x1100 for layout"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "89a2d1405f40359b499dc2f012474963e19e9a95b27f5b922707fcaff563e940",
+        "source": "https://fragmentarium.ms:443/loris/F-ss0e/EHC_20231002_0029_Fragm_237.jp2/full/2389,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 143,240,621,1215; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "536ecb5042ce9b1ab0194220d8a2bc8810ba840b5c1a6d531130820593624ba9",
+        "source": "https://fragmentarium.ms:443/loris/F-ss0e/EHC_20231002_0029_Fragm_237.jp2/full/2389,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 143,1006,621,1982; unrotated grid position column 1 of 1, row 2 of 2"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Systematic pilot 2026-12-12, separate session per packet (packet-20)",
+  "text": "UNVERIFIED IMAGE-ONLY READING\n\nLayout survey\n\nimage-001.jpg. Upright, very narrow strip, with writing across part of its width, considerable blank space above and below, a longitudinal fold and a paler rectangular area obscuring much of the left side of the writing. The right ends of lines are cut away.\n\nimage-002.jpg. Detail of the same face. Approximately 30 lines, very faint in places. Several holes and a vertical split interrupt the middle lines.\n\nimage-003.jpg. Apparently the opposite face of the strip, upright, with the projecting ochre material now on the right. A somewhat clearer succession of lines, cut away on the left. A short indented line occurs near the middle.\n\nimage-004.jpg. Upper detail of image-003.jpg.\n\nimage-005.jpg. Lower detail of image-003.jpg. Its first five lines overlap image-004.jpg, lines 16–20.\n\nOnly portions of a single succession of lines are discernible on each face. Original column arrangement and reading order between faces are uncertain. No definite running title, coloured rubric, enlarged decorative initial, underlining, marginal gloss or interlinear commentary is visible. There are raised abbreviation signs. The indentation and apparent ordinal in image-004.jpg suggest a division of the argument. A distinction between continuous exposition and citations seems possible, but there is no clear separate commentary layout.\n\nAll five images are visible. None missing.\n\nTRANSCRIPTION\n\nNumbers count visible physical lines from the top of each detail, including partial lines. … indicates a cut edge. Expansions are tentative.\n\nimage-002.jpg — upper connecting prose\n\nimage-002.jpg 03  cissimu? [illegible] q…\nimage-002.jpg 04  tritio? et ante? [illegible]…\nimage-002.jpg 05  [illegible] atqꝫ (atque) acce…\nimage-002.jpg 06  [illegible] oīa (omnia) pecca…\nimage-002.jpg 07  illud? satisfatiō?…\nimage-002.jpg 08  ne desperet . s…\nimage-002.jpg 09  opinari hoc e? u…\nimage-002.jpg 10  [illegible] de [illegible]…\n\nFurther faint passage\n\nimage-002.jpg 12  se facere? beatū? in…\nimage-002.jpg 13  plicem? non cura…\nimage-002.jpg 14  de [illegible] de [illegible] su…\nimage-002.jpg 15  cupientes [illegible] alua?…\nimage-002.jpg 16  ne [illegible] fructū? cape…\n\nimage-004.jpg — connecting argument\n\nimage-004.jpg 04  …at ꝑ? q̄ īfinitū\nimage-004.jpg 05  …t Ex hoc arguo\nimage-004.jpg 06  …datur oꝛ? q̄ fa\nimage-004.jpg 07  …ndū docet alīs?\nimage-004.jpg 08  …culpa redarguit\nimage-004.jpg 09  …mi benedi[illegible]\nimage-004.jpg 10  … optim? [illegible]\nimage-004.jpg 11  …d̄ alios facere?\nimage-004.jpg 12  …rius nos tenuit\nimage-004.jpg 13  …soribꝫ (soribus) omnes offe\nimage-004.jpg 14  …[illegible] nobis\nimage-004.jpg 15  …nus p̄d[illegible]or q̄\n\nApparent transition and introduction of a citation\n\nimage-004.jpg 16  …e ipsoꝝ? his [illegible]\nimage-004.jpg 17     2º ꝓbatur (probatur) ex?\nimage-004.jpg 18  …i . ꝓphetica? . Na\n\nimage-005.jpg — apparent citation sequence\n\nLines 01–03 repeat the transition above. Lines 04–05 are also visible at the foot of image-004.jpg.\n\nimage-005.jpg 04  …rtimini ad me\nimage-005.jpg 05  …ūtar ad uos et?\nimage-005.jpg 06  …at iniustus? uiā? suā?\nimage-005.jpg 07  …gitationes? suas?\nimage-005.jpg 08  …ad dñm (dominum) q̄ miser\nimage-005.jpg 09  …[illegible] qm̄? mltꝫ? e\n\nApparent citation introduction\n\nimage-005.jpg 10  …Iter? alius ꝓpha?\n\nFollowing passage\n\nimage-005.jpg 11  …lgo dīr? si dimiser\nimage-005.jpg 12  …q̄ recedēs? ab eo\nimage-005.jpg 13  …r nunquid reuer\nimage-005.jpg 14  …lt nunqd? nō pollu\nimage-005.jpg 15  …ūt? mulier illa tu\nimage-005.jpg 16  …a es cū amatoribꝫ (amatoribus)\nimage-005.jpg 17  …rte ad me dicit\nimage-005.jpg 18  …cipiā? te Ex de?\nimage-005.jpg 19  …tent[illegible] gens?\n\nLIMITATIONS\n\nNo certain textual deletion or insertion is distinguishable. The dark punctures and split cross letters on both faces and appear to be physical damage. The paler covering on image-002.jpg further reduces legibility. Its first two lines, line 11 and most of lines 17–30 remain unread, as do the opening three lines of image-004.jpg. The overview images have not been transcribed independently. An adjacent surviving strip or wider view of the original leaf would be needed to recover the missing line portions and establish the column arrangement.",
+  "text_sha256": "e9a114e0f364071d8764683048efe7997cf4e0232fc12a151066ed4fd00a24ef"
+}
