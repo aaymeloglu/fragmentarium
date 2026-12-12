@@ -380,9 +380,9 @@
   "status": "unidentified",
   "confidence": "none",
   "identification": "Unidentified Latin didactic poem on sacramental themes, with an apparent dieta transition",
-  "note": "Selected sacramental and dieta passages are readable, but no sustained source match is established. Adam of Aldersbach’s Summula remains an untested candidate.",
+  "note": "Compared Latin 9377, ff. 92r–v with the Eucharistic excerpts of Adam of Aldersbach’s Summula in Izbicki (2017), pp. 536–538. After the vomiting patient Paris gives penances of 40, 70 and 90 days and directions for bringing communion. Gordan 95 discusses handling vomit and the surviving species. The passages on unworthy ministers also differ. No consecutive verse match in this sample. The rest of the work and possible dependence remain untested.",
   "verify": "https://fragmentarium.ms/overview/F-8bin",
-  "examined": "2026-09-22",
+  "examined": "2026-12-12",
   "identified_on": null
  },
  {
@@ -15700,9 +15700,9 @@
   "status": "partial",
   "confidence": "medium",
   "identification": "Literal commentary on Aristotle, Peri hermeneias, of the ars vetus set ascribed to Siger of Courtrai (Erfurt CA 2 135 gives it to Thomas Aquinas)",
-  "note": "The strips carry a literal commentary on Peri hermeneias whose opening (logic as an instrument, after Simplicius), accessus and three notabilia agree near-verbatim and in sequence with Erfurt, UB, CA 2 135, ff. 125ra and 131ra-rb, read on page images. Venice, Marc. lat. VI 21 ascribes this set to Siger of Courtrai (ed. Verhaak 1964). The fragment has a lemma-by-lemma exposition and a fuller accessus that Erfurt lacks, which may be the longer Venice redaction; neither Venice nor Verhaak's edition was reached, so the redaction and the attribution are left open. Three compressed lines read with Erfurt in hand were withdrawn after a blind check.",
-  "verify": "https://fragmentarium.ms/overview/F-xd3f",
-  "examined": "2026-11-25",
+  "note": "The opening, accessus and three notabilia agree closely with Erfurt, UB, CA 2° 135, ff. 125ra and 131ra–b. The chapter 9 gloss reorders words and the fragment includes a fuller literal exposition. Verhaak reports that both Erfurt and Venice cite Thomas by name, weakening the Erfurt attribution. Venice, Marc. lat. VI 21 ascribes the set to Siger of Courtrai. Neither Venice nor the 1964 edition was available to establish the recension or authorship. The three withdrawn compressed lines remain excluded.",
+  "verify": "https://dhb.thulb.uni-jena.de/receive/ufb_cbu_00024224",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
    "tags": [
@@ -15717,7 +15717,8 @@
     }
    ],
    "bibliography": [
-    "G. Verhaak, Zeger van Kortrijk, Commentator van Perihermeneias (Brussels, 1964)"
+    "C. Verhaak, Het Perihermeneias-commentaar van Zeger van Kortrijk, Bijdragen 22 (1961), pp. 161–186, esp. 167–168 (OCR).",
+    "C. Verhaak, Zeger van Kortrijk. Commentator van Perihermeneias (Brussels, 1964), bibliographical reference only."
    ]
   }
  },
@@ -16229,13 +16230,65 @@
   "shelfmark": "NAL 2318",
   "catalogue_title": "Sermones",
   "catalogue_date": "1301 – 1350 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Marian sermon collection (themes Ps 131:8, Cant 8:5, Ps 44:10, Ps 92:4)",
-  "note": "Four consecutive leaves (ff. 60-63) of Marian sermons with marginal division schemes, on Ps 131:8 'Surge domine', Cant 8:5 'Que est ista', Ps 44:10 'Astitit regina' and Ps 92:4 'Mirabiles elationes maris'. The catalogue had the genre and two incipits. Those incipits occur in Google Books only as page hits in the Zwettl (Cod. 349-352) and Basel (B V 28 or 31) catalogues, which could not be read; Schneyer vols. 2-3 were not searchable. The inverted lines on f. 62 are an unrelated canon-law note on irregularity (C. 11 q. 3).",
-  "verify": "https://fragmentarium.ms/overview/F-v6la",
-  "examined": "2026-11-25",
-  "identified_on": null
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Six sermons for the Assumption of Mary, also in Innsbruck, ULBT, Cod. 708, ff. 133va–137rb and 125rb–129va (selected passages)",
+  "note": "Six Assumption sermon texts match Innsbruck, ULBT, Cod. 708 in two groups of three with the groups reversed. The Innsbruck catalogue assigns the two Astitit regina sermons to Petrus de Limoges and Petrus Berengarii respectively. The other authors, the boundary on f. 62v and the relationship between witnesses remain open.",
+  "verify": "https://ulb-digital.uibk.ac.at/urn/urn:nbn:at:at-ubi:5-4050",
+  "examined": "2026-12-12",
+  "identified_on": "2026-12-12",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Sermones in assumptione Beatae Mariae Virginis",
+   "content": [
+    {
+     "locus": "fol. 60ra (sample)",
+     "text_language": "Latin",
+     "title": "Quis dabit mihi pennas",
+     "description": "Uses of wings in flight, then wings to discard or take on. The beginning is missing in Paris.",
+     "remarks": "Innsbruck, ULBT, Cod. 708, beginning at 133va, parallel at 134ra. The second sermon on this verse in Innsbruck."
+    },
+    {
+     "locus": "fol. 61ra (sample)",
+     "text_language": "Latin",
+     "title": "Surge Domine in requiem tuam",
+     "description": "Material, decoration and contents of the ark, then a gloss on wisdom, justice, sanctification and redemption.",
+     "remarks": "Innsbruck, ULBT, Cod. 708, beginning at 135ra, parallel at 136rb."
+    },
+    {
+     "locus": "fol. 61rb (sample)",
+     "text_language": "Latin",
+     "title": "Quae est ista quae ascendit de deserto",
+     "description": "Four aspects of the angels’ astonishment followed by the novelty of the person ascending.",
+     "remarks": "Innsbruck, ULBT, Cod. 708, beginning at 136va, parallel at 136vb."
+    },
+    {
+     "locus": "fol. 62va (sample)",
+     "text_language": "Latin",
+     "title": "Astitit regina · first treatment",
+     "description": "Mary as gold throughout, the mixed materials of the Babylonian statue, then the sun and the moon.",
+     "remarks": "Innsbruck, ULBT, Cod. 708, beginning at 125rb, parallel at 127ra. The Innsbruck catalogue attributes this sermon to Petrus de Limoges (Schneyer IV, p. 698, no. 111)."
+    },
+    {
+     "locus": "fol. 63ra (sample)",
+     "text_language": "Latin",
+     "title": "Astitit regina · second treatment",
+     "description": "The queen as advocate, the mercy seat over the ark, then the rainbow as an image of intercession.",
+     "remarks": "Innsbruck, ULBT, Cod. 708, beginning at 127rb, parallel at 127vb. The Innsbruck catalogue attributes this sermon to Petrus Berengarii (Schneyer IV, p. 616, no. 227). The precise transition in Paris is uncertain."
+    },
+    {
+     "locus": "fol. 63vb (sample)",
+     "text_language": "Latin",
+     "title": "Mirabiles elationes maris",
+     "description": "Bitterness, Naomi and the waters, then the humility of Mary in her marriage and her dialogue with the angel. Paris breaks off.",
+     "remarks": "Innsbruck, ULBT, Cod. 708, beginning at 129rb, parallel at 129va."
+    }
+   ],
+   "bibliography": [
+    "Innsbruck, Universitäts- und Landesbibliothek Tirol, Cod. 708, ff. 125rb–129va and 133va–137rb (selected passages).",
+    "Manuscripta.at, Innsbruck Cod. 708, Sermones in assumptione Mariae (https://manuscripta.at/hs_detail.php?ID=29380)."
+   ]
+  }
  },
  {
   "id": "F-0qke",
@@ -16777,9 +16830,9 @@
   "status": "unidentified",
   "confidence": "none",
   "identification": "Question-commentary on Donatus, Ars minor, from the end of the participle through conjunction and preposition to the opening of the interjection; commentary unidentified",
-  "note": "The catalogue already gives the base text; the four half-leaves make two consecutive leaves, on text running on across the cuts, checked in the first reading's text. For a repertory search the section openings are 'Coniunctio quid est. Superius tractavit ne(?) de par[...](?)' (as two blind readers read it), 'Prepositio quid est etc. Determinatum est superius de coniunctione hic prosequitur de prepositione' and 'Sequitur de interiectione ... Determinavit actor(?) superius de omnibus partibus significantibus mentis conceptum hic de interiectione que significat mentis affectum'; the participle section cites an alchemy maxim as 'Gaudeant auctores alchimie ...', and the conjunction section distinguishes kinds of dependentia, among them 'dependentia terminationis' (both blind readings). The searches as run in CoMMA, Google Books, Internet Archive and Corpus Corporum, on the earlier readings, yielded no identification; the corrected readings ('Gaudeant auctores alchimie', 'dependentia terminationis', 'tractavit ne(?) de par[...]') are terms for a future search. Bursill-Hall's Census and incipit lists of 13th-century Ars minor commentaries, not available here, are the next step.",
+  "note": "The catalogue already gives the base text; the four half-leaves make two consecutive leaves, on text running on across the cuts, checked in the first reading's text. For a repertory search the section openings are 'Coniunctio quid est. Superius tractavit ne(?) de par[...](?)' (as two blind readers read it), 'Prepositio quid est etc. Determinatum est superius de coniunctione hic prosequitur de prepositione' and 'Sequitur de interiectione ... Determinavit actor(?) superius de omnibus partibus significantibus mentis conceptum hic de interiectione que significat mentis affectum'; the participle section cites an alchemy maxim as 'Gaudeant auctores alchimie ...', and the conjunction section distinguishes kinds of dependentia, among them 'dependentia terminationis' (both blind readings). Searches using the corrected readings in Google Books, Internet Archive and Corpus Corporum found a parallel in Jordanus, Notulae super Priscianum minorem, ed. Sirridge, pp. 47 and 52. Jordanus has two objections in order but omits the alchemists and uses the maxim about conjunction and preposition to explain a different question. CoMMA retry inconclusive. Bursill-Hall’s Census remains unchecked.",
   "verify": "https://fragmentarium.ms/overview/F-g7bj",
-  "examined": "2026-11-27",
+  "examined": "2026-12-12",
   "identified_on": null
  },
  {
@@ -17413,13 +17466,13 @@
   "catalogue_date": "1170 – 1230 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Two consecutive Lenten sermons of an anonymous collection listed by Schneyer, Repertorium 8, p. 613 (Munich, BSB, Clm 6005 and Clm 17743): the opening of Dominica IV, 'Abiit Iesus trans mare Galilee ... Notandum autem est quod per mare mundus intelligitur', matches the incipit of no. 39; the end of the preceding sermon for Dominica III (Luc 11:14) is probably no. 38, by subject and position only; matched to repertory incipits only, no witness collated",
-  "note": "The two strips are the upper and lower halves of the inner bifolium of a quire, four continuous pages: the end of a sermon on the three miracles (the blind, the mute and the possessed man), its Amen, and the opening of the sermon 'Abiit Iesus trans mare Galilee etc. Notandum autem est quod per mare mundus intelligitur multis(?) rationibus'. That opening agrees through its second sentence with Schneyer, Repertorium 8, p. 613 no. 39 and p. 719 no. 28, and the preceding sermon fits no. 38 by theme and position; Schneyer was seen in Google Books snippets and archive.org search highlights, not on a page. No manuscript of the collection could be read online, so the bodies are not compared: a Laetare sermon sampled on one page of the scan of Clm 23386 is probably another text (its opening was not seen), and Innsbruck Cod. 312 and 374 have other sermons by their catalogue descriptions. The author names in the catalogue are not supported: the repertory search found the incipit only in the two anonymous lists, and Guido Ebroicensis, Peraldus and Hugh of St Cher could not be searched. Two blind readers agreed on a stained line as 'Item paulus Resistite dya[bolo] et fu[giet] a vob[is]' and confirmed the marginal note only as 'principalibus(?) .vj. rationibus'; both read 'multas' where the incipit is given, with the catalogue, as 'multis'. A scan of Clm 17743, ff. 19va-21rb, would settle whether this is the same text throughout.",
-  "verify": "https://fragmentarium.ms/overview/F-xbp1",
-  "examined": "2026-11-28",
+  "identification": "End of a sermon for Lent III and beginning of one for Lent IV with incipit parallels in Salzburg, Archiv der Erzdiözese, Cod 8, ff. 61v and 63v (Schneyer VIII, nos. 26 and 28 of the Clm 17743 series)",
+  "note": "The two strips form four continuous pages. The end of the first opening and the beginning of Abiit Iesus trans mare Galilee agree with the Salzburg catalogue transcriptions. Salzburg inserts another sermon between them. The six directions of blindness, obstacles to confession and series of sea comparisons still need checking against manuscript bodies. No attribution established.",
+  "verify": "https://manuscripta.at/?ID=39758",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
-   "title": "Sermones de tempore (anonymous collection, Schneyer 8, pp. 611-614 and 717-723)",
+   "title": "Sermones de tempore (anonymous, openings parallel to the Clm 17743 series)",
    "subtitle": "End of the sermon for the third Sunday of Lent and beginning of the sermon for the fourth Sunday of Lent",
    "tags": [
     "Topic: sermons"
@@ -17431,18 +17484,19 @@
      "text_language": "Latin",
      "title": "Sermo in dominica III Quadragesimae (Luc 11:14, Erat Iesus eiciens daemonium)",
      "description": "... mutus loquitur, obsessus a demonio liberatur ... Expl. ut demonio per contricionem penitentiam confessionem eiecto laudemus nomen eius quod benedictum in secula. Amen.",
-     "remarks": "Probably Schneyer, Repertorium 8, p. 613 no. 38 (Notandum quod tria miracula facta sunt in homine; f. 19va, apparently of Munich, BSB, Clm 17743); matched by subject and position only. Three continuous pages: the blind, the mute (with four hindrances to confession; 'Item paulus Resistite dya[bolo] et fu[giet] a vob[is]') and the possessed man. The strips are the inner bifolium of a quire."
+     "remarks": "The surviving end of the opening about the mute and possessed man matches Salzburg, Archiv der Erzdiözese, Cod 8, f. 61v, assigned by Lorenz to Schneyer VIII, p. 718 no. 26. The sermon continues with spiritual blindness and obstacles to confession. Compare also Clm 6005, no. 38. The body remains uncollated."
     },
     {
      "locus": "Frg. 5_2r right page, continued on Frg. 5_1v and 5_2v left page",
      "text_language": "Latin",
      "title": "Sermo in dominica IV Quadragesimae (Io 6:1)",
      "description": "Inc. Abiit Iesus trans mare Galilee etc. Notandum autem est quod per mare mundus intelligitur multis(?) rationibus. Mare est periculosum, similiter et mundus iste ...",
-     "remarks": "Schneyer, Repertorium 8, p. 613 no. 39 and p. 719 no. 28 (Munich, BSB, Clm 6005 and Clm 17743; f. 21rb, apparently of the latter). Incipit compared with the repertory only (snippets); no manuscript collated. In 'multis rationibus' the first word is the catalogue's and the researcher's reading; two blind readers read 'multas'. A note under the last line reads 'principalibus(?) .vj. rationibus'."
+     "remarks": "Salzburg Cod 8, f. 63v (Schneyer VIII, p. 719 no. 28) has multis, then ita for similiter and repeats periculosus. Two image readers gave multas here. Compare also Clm 6005, no. 39. Another sermon intervenes at Salzburg f. 62v. The catalogue gives openings only."
     }
    ],
    "bibliography": [
-    "J. B. Schneyer, Repertorium der lateinischen Sermones des Mittelalters für die Zeit von 1150-1350, vol. 8 (Münster 1978), pp. 611-614 (Clm 6005) and 717-723 (Clm 17743) (snippets)."
+    "J. B. Schneyer, Repertorium der lateinischen Sermones des Mittelalters für die Zeit von 1150-1350, vol. 8 (Münster 1978), pp. 611-614 (Clm 6005) and 717-723 (Clm 17743) (snippets).",
+    "Rüdiger Lorenz, Katalog der mittelalterlichen Handschriften in Salzburg, no. 79, p. 257, and register, pp. 8 and 35 (Salzburg, Archiv der Erzdiözese, Cod 8, ff. 61v–63v)."
    ]
   }
  },
@@ -19324,16 +19378,16 @@
   "shelfmark": "HS.3020/009",
   "catalogue_title": "Noted missal",
   "catalogue_date": "1451 – 1500 CE",
-  "status": "partial",
-  "confidence": "medium",
-  "identification": "Noted Office book (not a missal): Office of a feast of the Cross, probably the Invention (3 May) with commemoration of Alexander, Eventius and Theodulus; sanctorale rubric for Nicomedes, Marcellinus and Peter, and Medard (June)",
-  "note": "Both visible pages carry Office items only (a notated antiphon, collects, commemorations, rubrics on vespers, compline and lessons) and no Mass item, so the catalogue title Noted missal is corrected to a noted Office book. The readers named here are model sessions, not people. A research reader read both pages: fol. [1]r has the end of a responsory verse (per lignum sancte crucis), an antiphon that is likely O crux viride lignum (Cantus 004020), the collect of the Invention of the Cross read in part (the word inventione is in a flaked line and is not read) and a collect naming Alexander, Eventius and Theodulus; fol. [2]v is a red rubric on keeping the feasts of early June. The first image-only reader transcribed the red commemoration rubric on fol. [1]r, 'com~ de martirib(us): alexandro. / euentio. et theodolo.' The coordinator read the antiphon incipit in outline (canvas 0, box 5400,3150,7000,3750) and, separately, the three names in the collect (canvas 0, box 7200,4180,8850,4500). Two fresh readers transcribed 11 neutral crops and one control without transcription or source: they gave lignum sancte crucis, atque in the martyrs' collect, and on fol. [2]v Nichomedis, Marcellini et Petri, rogationum and beati Medardi; in their crops they did not recover the three martyrs' names, and they gave thin support to the antiphon incipit. No hymn cue or versicle is stated, sustinere is not offered as a variant, and the responsory O crux viride lignum (Cantus 007267) is a much weaker placement than the antiphon. The Invention with the 3 May commemoration is probable, not established: the rubric and the collect name the martyrs of 3 May, but the word inventione is lost. Fol. [1]v and [2]r are hidden under pastedowns, and A. Derolez, Medieval Manuscripts: Ghent University Library (2017), p. 280, cited by the Ghent record, could not be consulted. A second blind reading of the red rubric naming the martyrs could strengthen the feast reading; sight of Derolez p. 280 could establish whether the contents were already described, and what that page says is not known.",
-  "verify": "https://fragmentarium.ms/overview/F-ache",
-  "examined": "2026-12-04",
-  "identified_on": null,
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Noted Office book, Finding of the Cross (3 May) with commemoration of Alexander, Eventius and Theodulus, and rubrics for early June",
+  "note": "On [1]r the Cross collect, the martyrs named in red and their collect agree with the observances of 3 May. The end of inventione is damaged. The June directions on [2]v and the Office sequence on [1]r support correcting the missal title. The specific use, hour, responsory and date remain open. Derolez (2017), p. 280 was unavailable.",
+  "verify": "https://usuarium.elte.hu/book/6612/conspectuses",
+  "examined": "2026-12-12",
+  "identified_on": "2026-12-12",
   "fragmentarium": {
    "title": "Noted Office book",
-   "subtitle": "Office of a feast of the Cross, probably the Invention (3 May); rubric for feasts of early June",
+   "subtitle": "Finding of the Cross (3 May) with commemoration of Alexander, Eventius and Theodulus. Directions for early June.",
    "tags": [
     "Topic: Liturgy"
    ],
@@ -19341,10 +19395,10 @@
     {
      "locus": "fol. [1]r",
      "text_language": "Latin",
-     "title": "Office of a feast of the Cross, probably the Invention of the Cross (3 May)",
+     "title": "Office of the Finding of the Cross (3 May)",
      "persons": "Alexander, Eventius and Theodulus, martyrs",
-     "description": "End of a responsory verse (... quam [...] per lignum sancte crucis) with repetenda Que and Gloria patri; notated antiphon, likely O crux viride lignum (Cantus 004020), ending per quem salus [mundi?] facta est alleluya (mundi supplied, with a query); collect [Deus] qui in preclara salut[ifere] cru[cis ...] concede ut vitalis ligni ..., read in part, the bracketed words supplied; commemoration of the martyrs Alexander, Eventius and Theodulus with the collect Presta quesumus omnipotens deus ut qui sanctorum tuorum Alexandri Eventii atque Theodoli natalicia colimus; rubrics on a commemoration of the season and an antiphon before the cross.",
-     "remarks": "Black ink flaked. The antiphon is likely Cantus 004020, its incipit read in outline. The responsory is not identified: O crux viride lignum (Cantus 007267) is a much weaker placement, and its opening was on the preceding page. The rubric before the antiphon and the black cues in the rubrics are not securely read. The first collect is that of the Invention, but the word inventione is in a flaked line and is not read. The first image-only reader transcribed the red commemoration rubric 'com~ de martirib(us): alexandro. / euentio. et theodolo.'; the coordinator separately read the three names in the collect; two crop readers did not recover the names in their crops. The martyrs' collect has atque where the Gregorian text compared (Liber sacramentorum, via Corpus Corporum) has et; nothing further is drawn from this. The feast is taken as the Invention from the first collect and from the martyrs of 3 May; this is probable, not established."
+     "description": "End of a responsory verse with repetenda and Gloria patri, notated antiphon, collect Deus qui in preclara salutifere crucis inventione, rubric for Alexander, Eventius and Theodulus, and their collect Presta quesumus omnipotens Deus ut qui sanctorum tuorum. Prayer incipits supplied from parallels.",
+     "remarks": "The red rubric names all three martyrs. The first prayer preserves inuen[…] and the sequence from tue miracula to uitalis ligni and eterne uite. The second has probable atque before the third name. The antiphon is likely O crux viride lignum (Cantus 004020). The responsory, hour and use are uncertain."
     },
     {
      "locus": "fol. [2]v",
@@ -19352,14 +19406,18 @@
      "title": "Rubric of the sanctorale for feasts of early June (Nicomedes, Marcellinus and Peter, Boniface, Medard)",
      "persons": "",
      "description": "Inc. predictorum: nichomedis marcellini et petri et aliorum qui [...] infra [...] rogationum. Directions for keeping these feasts, at greatest length Medard (Si festum beati medardi ...), when they fall in Rogationtide, between Ascension and Pentecost, at Pentecost, Trinity or within the octave of Corpus Christi (sacramenti), with black cues of differing security: Confitemini and Ascendens Christus are read; Non turbetur is queried (first reading 'turbet(ur)?'); Exivi a patre is weak (first reading 'E[..]ui? a p?[..]'). The name Bonefacij is from the first image-only reading.",
-     "remarks": "Wholly in red with black cues; no chant or prayer written out. Leaf order: if fol. [1]r is the May feast proposed and the book followed the calendar, it stood before fol. [2]v (June), an inference on those two conditions; the two pages are not consecutive, and fol. [1]v and [2]r are covered by pastedowns. The catalogue title Noted missal does not fit: both pages carry Office items only, which shows a noted Office book and no more exact kind."
+     "remarks": "Red directions with black cues. The two exposed pages are separated by a gap. Calendar order would place the May page first. Fol. [1]v and [2]r are covered by pastedowns."
     }
    ],
    "bibliography": [
     "Cantus Index, ID 004020 (https://cantusindex.org/id/004020)",
-    "Gregorius I, Liber sacramentorum, collects of 3 May (text via Corpus Corporum)"
-   ]
-  }
+    "Gregorius I, Liber sacramentorum, collects of 3 May (text via Corpus Corporum)",
+    "Breviarium ad usum Sacri ac Canonici Ordinis Praemonstratensis, Festa Maii, p. 473 (https://www.e-rara.ch/download/pdf/17053232.pdf#page=9).",
+    "USUARIUM, book 6612, 3 May, pp. 259–260 (https://usuarium.elte.hu/book/6612/conspectuses)."
+   ],
+   "liturgica": "In inventione sanctae Crucis (3 May)"
+  },
+  "kind": "liturgy"
  },
  {
   "id": "F-3p1e",
