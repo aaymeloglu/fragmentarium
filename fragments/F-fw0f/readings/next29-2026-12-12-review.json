@@ -1,0 +1,20 @@
+{
+  "captured_at": "2026-12-13T00:22:44.631488+00:00",
+  "first_reading": "next29-2026-12-12-image-only",
+  "first_sha256": "9f84ffe3d6a72a82bead3041e1486813a1175cd7d9d571c038128b7601a347a8",
+  "fragment": "F-fw0f",
+  "id": "next29-2026-12-12-review",
+  "kind": "source-assisted",
+  "reader": "Codex, coordinator after independent image review",
+  "reason": "Recheck disputed words and distinguish secure text from editorial expansions.",
+  "schema_version": 1,
+  "sources": [
+    "next29-2026-12-12-source-assisted and Claude review of PR 113",
+    "Firenze, Biblioteca Medicea Laurenziana, Plut. 10 sin. 4, ff. 1ra, 45rb–46ra",
+    "Troyes, Médiathèque, Ms. 1966, ff. 108rb–109vb",
+    "William of Auxerre, Summa aurea (Paris 1500), ff. 136rb–139ra",
+    "Riccardo Saccenti, Alberto Magno in Toscana, pp. 220–221"
+  ],
+  "text": "Source-assisted corrections to next29-2026-12-12-source-assisted. These selections supersede the earlier reading only where indicated. Reread by the coordinator from the manuscript and comparison images after Claude review. Parentheses supply expansions, brackets mark damage or conjecture, question marks indicate doubt.\n\nCanvas 1, vB (1370,700–2100,950), lines 4–5. ... sic intelligendum ... fine glo(se) ... . The last line is too rubbed to locate hoc dictum securely relative to quosdam. The earlier order should not be relied on to group Antwerp with Troyes.\nCanvas 0, rA (770,775–1500,1010), line 2. ... fugit. ill[a?] nulla. timor ... . The ending of the pronoun is uncertain. Florence has illa. The joint answer to three objections remains the stronger comparison.\n",
+  "text_sha256": "5e8ef48f30ce79b9aec1ecc80315412bf197ebaaf0bba3f635dac43c1fed14ab"
+}

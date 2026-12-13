@@ -587,7 +587,7 @@
   "status": "partial",
   "confidence": "medium",
   "identification": "Medical compilation on sleep, with Hippocratic and other source layers; compiler unidentified",
-  "note": "The 1vb crop joins Aristotle, De somno 457a10 and 457a21–22, then shifts from Johannitius to Avicenna. The 1491 Aphorisms II.2 lemma has desipientia(m), while alienationem belongs to the commentary. Draelants locates the Practica in Copenhagen GKS 1655 4°, I.9 for sleep, and Oxford Lat. misc. e. 34 contains De floribus. The Copenhagen chapter shares authorities, but its excerpt order remains unverified.",
+  "note": "The 1vb crop joins Aristotle, De somno 457a8–11 and 457a21–23, then shifts from Johannitius to Avicenna. The 1491 Aphorisms II.2 lemma has desipientia(m), while alienationem belongs to the commentary. Draelants locates the Practica in Copenhagen GKS 1655 4°, I.9 for sleep, and Oxford Lat. misc. e. 34 contains De floribus. The Copenhagen chapter shares authorities, but its excerpt order remains unverified.",
   "verify": "https://fragmentarium.ms/overview/F-szxp",
   "examined": "2026-12-12",
   "identified_on": null,
@@ -1588,7 +1588,7 @@
   "catalogue_title": "Logical text (unidentified)",
   "catalogue_date": "1150 – 1200 CE",
   "status": "partial",
-  "confidence": "medium",
+  "confidence": "low",
   "identification": "Anonymous Latin treatise on consequences and hypothetical propositions with sophisms and solutions, including uses of Porphyry’s Isagoge and Aristotle’s Categories 2",
   "note": "Binini (CIMAGL 93, pp. 341, 346 n. 4) already cites Leipzig, Fragm. lat. 32, ff. 1–3 on impossible antecedents. Paris lat. 3713, f. 89r likewise puts Brunellus before the Socrates-as-ass conditional, but Paris concludes that Socrates is a man where Leipzig 1ra turns to a chimera. The October text of 1vb uses Porphyry on genus and Aristotle on being in a subject, compared with Pal. lat. 988, ff. 1v and 8v. No fresh Leipzig image or match for the containing work.",
   "verify": "https://fragmentarium.ms/overview/F-ndvo",
@@ -2771,7 +2771,7 @@
   "status": "identified",
   "confidence": "high",
   "identification": "William of Alton, Postilla super Ieremiam, Jeremiah 32:35-41 and 36:4-8 (possibly also 36:3)",
-  "note": "A research reader matched the strips to William of Alton’s Postilla super Ieremiam in images of Paris, BnF, Latin 573, ff. 128rb and 130vb-131ra, and checked the attribution on 145ra. The clause on the vision before agri, the return to plantabo and sic construe, and the short Solomon-to-Paul sequence occur together there. Hugh lacks the division, while Troyes 635 and Paris Latin 14265 join et possidebuntur agri and pass directly from dictation to command. Strip 2 may read Dei for Domini, and the catalogue endpoint of 36:16 remains unverified.",
+  "note": "A research reader matched the strips to William of Alton’s Postilla super Ieremiam in images of Paris, BnF, Latin 573, ff. 128rb and 130vb-131ra, and checked the attribution on 145ra. The clause on the vision before agri, the return to plantabo and sic construe, and the short Solomon-to-Paul sequence occur together there. Hugh lacks the division, while Troyes 635 and Paris Latin 14265 join et possidebuntur agri and pass directly from dictation to command. The contraction after verbum on strip 2 is unclear. The catalogue endpoint of 36:16 remains unverified.",
   "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100328310/f135/6670,680,1750,2350/1400,/0/default.jpg",
   "examined": "2026-12-12",
   "identified_on": "2026-12-12",
@@ -2790,7 +2790,7 @@
      "title": "Guilelmus de Altona, Postilla super Ieremiam, on Jeremiah 32 and 36",
      "persons": "Guilelmus de Altona",
      "description": "Strips 4 and 3 preserve the exposition of Jeremiah 32:35-41 and strips 2 and 1 include 36:4-8, possibly also the end of 36:3.",
-     "remarks": "Paris, BnF, Latin 573, ff. 128rb and 130vb-131ra shares the division at Et nunc, the discussion of good will and the sequence of authorities on Baruch’s reading. The closing attribution on f. 145ra names William of Alton. Strip 2 may read Dei for Domini. The sequence supports the proposed pairs of strips. The interval between the leaves and the extent of the text beyond 36:8 remain open."
+     "remarks": "Paris, BnF, Latin 573, ff. 128rb and 130vb-131ra shares the division at Et nunc, the discussion of good will and the sequence of authorities on Baruch’s reading. The closing attribution on f. 145ra names William of Alton. The expansion after verbum on strip 2 remains uncertain. The sequence supports the proposed pairs of strips. The interval between the leaves and the extent of the text beyond 36:8 remain open."
     }
    ],
    "bibliography": [
@@ -3403,7 +3403,7 @@
     "Augustinus, In Iohannis evangelium tractatus 94.4.",
     "Hugo de Sancto Caro, Postilla in Ioannem 16:7–8, 6.380c–d.",
     "Vatican City, BAV, Pal. lat. 125, fol. 102r (Ps.-Nicolaus de Gorra).",
-    "Zürich, Zentralbibliothek, Ra 67, GW 12048 (1499), Sermones dominicales ex evangeliis, no. 85.",
+    "Zürich, Zentralbibliothek, Ra 67, GW 12048 (printed under Wilhelmus Parisiensis, catalogued under Guillelmus Peraldus) (1499), Sermones dominicales ex evangeliis, no. 85.",
     "Jacobus de Voragine, Sermones aurei I (1760), Dominica IV post Pascha, II–III, pp. 131–133."
    ]
   }
@@ -5188,7 +5188,7 @@
   "id": "F-j0wm",
   "record": "https://fragmentarium.ms/overview/F-j0wm",
   "manifest": "https://fragmentarium.ms/metadata/iiif/F-j0wm/manifest.json",
-  "thumbnail": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_034_010_002r.jp2/full/240,/0/default.jpg",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-j0wm/fbc_Inc20_e006.jp2/100,10600,3200,750/480,/180/default.jpg",
   "dimensions": "20 x 200 mm",
   "order": 154,
   "institution": "Faido, Biblioteca del Convento dei Frati Cappuccini",
@@ -5203,7 +5203,7 @@
   "examined": "2026-12-12",
   "identified_on": "2026-12-12",
   "fragmentarium": {
-   "title": "Sunday sermons and a Matins responsory",
+   "title": "Matins responsory on the back-board strip and possible Sunday sermons on the guard of quire 35",
    "tags": [
     "Topic: sermons",
     "Topic: Liturgy"
@@ -5212,8 +5212,8 @@
     {
      "locus": "Brachetta fascicolo 35a_F5 and Brachetta fascicolo 35b_F5",
      "text_language": "Latin",
-     "title": "Sunday sermons, Septuagesima and Sexagesima",
-     "description": "On 35b, the cue ‘Ideo officium incipit. Circumde[…]’ precedes a large initial and ‘Exiit qui seminat etc. Super’.",
+     "title": "Possible Sunday sermons, perhaps for Septuagesima and Sexagesima",
+     "description": "On 35b, what appears to be ‘Ideo officium incipit. Circumde[…]’ precedes a large initial and ‘[E]xiit qui seminat etc. Super’. The other side, 35a, appears to gloss the tares as heresies and errors.",
      "remarks": "Compare Schneyer VIII, pp. 412–413, nos. 12–13, from Kremsmünster CC 273. The sermon bodies remain unverified. Bremen msb 0101, f. 10v, has an intervening passage on Genesis. Confitemini alterutrum peccata on 35b is James 5:16. The sower theme is Luke 8:5."
     },
     {
@@ -6732,7 +6732,7 @@
   "status": "partial",
   "confidence": "medium",
   "identification": "Probably the anonymous Obmissis abridgement of William Peraldus, Summa de virtutibus, on the gift of fear (De speciebus timoris, LXXXIII)",
-  "note": "The preserved October readings match Vat. lat. 9993, ff. 167r–169v, in the direct opening with six fears, Gregory before the son’s fear of offending his father, and the three fears after the gloss on perfect love. Verweij assigns the Vatican copy to the Obmissis abridgement. The coordinator checked f. 169r against the October reading of 1vb. The Leipzig images were unavailable to verify this match directly. The Vatican witness lacks the number LXXXIII.",
+  "note": "The preserved October readings match Vat. lat. 9993, ff. 167r–169v, in the apparent opening with six fears, Gregory before the son’s fear of offending his father, and the three fears after the gloss on perfect love. Verweij assigns the Vatican copy to the Obmissis abridgement. The coordinator checked f. 169r against the October reading of 1vb. Vatican 169r appears to have bonus filius offensam patris where the October reader has filius offendere patrem. The Leipzig images were unavailable to verify this match directly. The Vatican witness lacks the number LXXXIII.",
   "verify": "https://digi.vatlib.it/view/MSS_Vat.lat.9993/0341",
   "examined": "2026-12-12",
   "identified_on": null,
@@ -6747,8 +6747,8 @@
      "locus": "1r–v",
      "text_language": "Latin",
      "title": "On the gift of fear, probably from the Obmissis abridgement",
-     "description": "1r includes the discussion of fear and obedience (Gen. 22) and ends with the rubric De speciebus timoris. 1v treats the six fears, the three attributed to Bernard and the division of evils, continuing to Cupiditatem nocendi per te habes.",
-     "remarks": "The order and transitions agree with Vat. lat. 9993, ff. 167r–169v. The Vatican witness has no corresponding LXXXIII at the transition. William Peraldus wrote the underlying Summa. The abridger is unidentified. Comparison based on the October readings. The Leipzig images need to be checked again."
+     "description": "1r includes the discussion of fear and obedience (Gen. 22) and ends with the rubric De speciebus timoris. 1v apparently opens with six fears, followed by three fears and the division of evils, continuing to Cupiditatem nocendi per te habes.",
+     "remarks": "The order and transitions agree with Vat. lat. 9993, ff. 167r–169v. The Vatican witness has no corresponding LXXXIII at the transition. William Peraldus wrote the underlying Summa. The abridger is unidentified. Comparison based on the October readings. The Leipzig images need to be checked again. The opening words on 1va and a possible attribution to Bernard on 1vb are uncertain."
     }
    ],
    "bibliography": [
@@ -6852,8 +6852,8 @@
   "catalogue_title": "Antiphonarium (?)",
   "catalogue_date": "1326 – 1450 CE",
   "status": "partial",
-  "confidence": "medium",
-  "identification": "Rhymed Agnes poem Mundi orbis gratuletur, with a probable model in the Elisabeth sequence Gaude Sion quod egressus (AH 55, no. 120, units 13–14). Authorship and melody unresolved.",
+  "confidence": "low",
+  "identification": "Rhymed Agnes poem Mundi orbis gratuletur, with a possible model in the Elisabeth sequence Gaude Sion quod egressus (AH 55, no. 120, units 13–14). Authorship and melody unresolved.",
   "note": "On 1v the October image-only reading has Quod negatum est natur(e)(?) and then Vita at the same positions as units 13–14 of Gaude Sion quod egressus (AH 55, no. 120), checked in Pal. lat. 857, 70v and Clm 23286, 297v–298r. The possible closing cue strengthens the parallel. The Leipzig wording, tune and role of Martinus remain open.",
   "verify": "https://digi.vatlib.it/view/MSS_Pal.lat.857/0144",
   "examined": "2026-12-12",
@@ -16583,7 +16583,7 @@
    ],
    "bibliography": [
     "Guillelmus Peraldus, Summae virtutum ac vitiorum, I (Paris, 1648), p. 39, De spe, pp. 122–124, De patientia, pp. 293–295, and De oratione, scan 385.",
-    "Guillelmus Peraldus, Sermones de tempore et de sanctis (Tübingen, Johann Otmar, 1499), GW 12048, epistle sermons 37, 60 and 61, Zürich, Zentralbibliothek, Ra 67, images 97 and 145.",
+    "Guillelmus Peraldus, Sermones de tempore et de sanctis (Tübingen, Johann Otmar, 1499), GW 12048 (printed under Wilhelmus Parisiensis, catalogued under Guillelmus Peraldus), epistle sermons 37, 60 and 61, Zürich, Zentralbibliothek, Ra 67, images 97 and 145.",
     "Paris, Bibliothèque nationale de France, lat. 12422, views 357 and 382.",
     "Troyes, Médiathèque de Troyes Champagne Métropole, MS 1703, ff. 1r and 172r–173r, Distinctiones fratris Mauritii.",
     "Flos theologiae sive Summa de abstinentia, attributed to Nicolaus de Byard (Basel, Johannes Amerbach, by 28 September 1481), GW M48236, Basel, Universitätsbibliothek, UBH Aleph C III 5, ff. 262v–263r.",
@@ -16630,7 +16630,7 @@
      "persons": "Richardus de Sancto Victore",
      "title": "In Apocalypsim Joannis, V, excerpts",
      "description": "Ten lines under the rule. From the gathering of the wicked and the heads of Christ and Antichrist to the seventh angel, the beast, the waters and the end of the world.",
-     "remarks": "Lines 1–3 follow PL 196, 829D–830A. Line 3 moves directly to 838A–B. Additional material on the horns and the hour recalls col. 835. The last two glosses appear in reverse order."
+     "remarks": "Lines 1–3 follow PL 196, 829D–830A. Line 3 moves directly to 838A–B. The added material on the ages, Antichrist, Daniel and the hour recalls col. 835. The last two glosses appear in reverse order."
     }
    ],
    "bibliography": [
@@ -16947,7 +16947,7 @@
      "title": "In festo sancti Laurentii, Probasti (second treatment, Ps 16:3)",
      "persons": "Thomas Agni de Lentino OP (attributed)",
      "description": "“Probasti domine cor meum ... Si vis aliter procedere de hoc verbo” introduces three states of Lawrence, office, persecution and martyrdom.",
-     "remarks": "Madrid BH MSS 71, ff. 154r-v. Innsbruck has mirabilia leguntur for commendabilia legimus. The sequence of faults under persecution and responses on the gridiron agrees. The text supports pairing 01_r above 02_v and 01_v above 02_r."
+     "remarks": "Madrid BH MSS 71, ff. 154r-v. The abbreviated phrase before de beato Laurentio probably agrees with Madrid. The sequence of faults under persecution and responses on the gridiron agrees. The text supports pairing 01_r above 02_v and 01_v above 02_r."
     },
     {
      "locus": "02_r B, from red Q to bottom",
@@ -16963,12 +16963,13 @@
      "title": "In festo sancti Laurentii, Dispersit dedit pauperibus (Ps 111:9, 2 Cor 9:9)",
      "persons": "Thomas Agni de Lentino OP (attributed)",
      "description": "From the explanation of the epistle through the manner and recipients of giving, debts and reward.",
-     "remarks": "Madrid BH MSS 71, ff. 155v-156r, separate red D in Madrid. The opening initial is lost in Innsbruck. The fragment includes non vendidit with Luke 6 and largo et hilari where Madrid has largo et liberali. The join fa-/cienda links 02_r C and 01_v D. The end is faint."
+     "remarks": "Madrid BH MSS 71, ff. 155v-156r, separate red D in Madrid. The opening initial is lost in Innsbruck. The fragment includes non vendidit with Luke 6 and largo et hilari where Madrid has largo et liberali. The join faci-/enda links 02_r C and 01_v D. The end is faint."
     }
    ],
    "bibliography": [
     "Madrid, Universidad Complutense, Biblioteca Histórica Marqués de Valdecilla, BH MSS 71, index under Laurentii martiris, ff. 153v-156r and 233v (closing note).",
-    "Louis-Jacques Bataillon, “Approaches to the Study of Medieval Sermons”, Leeds Studies in English, n.s. 11 (1980), pp. 26-27 and 34 nn. 46, 52."
+    "Louis-Jacques Bataillon, “Approaches to the Study of Medieval Sermons”, Leeds Studies in English, n.s. 11 (1980), pp. 26-27 and 34 nn. 46, 52.",
+    "J. B. Schneyer, Repertorium der lateinischen Sermones des Mittelalters V, under Thomas de Lisle. See Bataillon on the attribution of pp. 642–662."
    ]
   },
   "kind": "theology"

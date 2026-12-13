@@ -1,0 +1,22 @@
+{
+  "captured_at": "2026-12-13T00:22:44.514518+00:00",
+  "first_reading": "next29-2026-12-12-image-only",
+  "first_sha256": "c779dd664bfd4d3bf33d3b63fe981cd1ed40d84e49ee3d5b50dfe3175ef69369",
+  "fragment": "F-a5ev",
+  "id": "next29-2026-12-12-review",
+  "kind": "source-assisted",
+  "reader": "Codex, coordinator after independent image review",
+  "reason": "Recheck disputed words and distinguish secure text from editorial expansions.",
+  "schema_version": 1,
+  "sources": [
+    "next29-2026-12-12-source-assisted and Claude review of PR 113",
+    "Madrid, Universidad Complutense, Biblioteca Histórica Marqués de Valdecilla, BH MSS 71, index under Laurentii martiris, ff. 153v-156r and 233v (closing note).",
+    "Louis-Jacques Bataillon, “Approaches to the Study of Medieval Sermons”, Leeds Studies in English, n.s. 11 (1980), pp. 26-27 and 34 nn. 46, 52.",
+    "Universidad Complutense, Patrimonio Digital, BH MSS 71, item 404794, title and transcription of f. 233v.",
+    "Innsbruck, ULBT, Frg. 6, inventory sheet by S. Sepp, p. 2, and Fragmentarium description 1212 (2020).",
+    "Innsbruck ULBT, Cod. 371, catalogue pp. 300-301, item 3, ff. 29ra-40vb.",
+    "Toronto, Thomas Fisher Rare Book Library, MSS 01076, ff. 230v-231r and 256v-258v (comparison of the Common)."
+  ],
+  "text": "Source-assisted corrections to next29-2026-12-12-source-assisted. These selections supersede the earlier reading only where indicated. Reread by the coordinator from the manuscript and comparison images after Claude review. Parentheses supply expansions, brackets mark damage or conjecture, question marks indicate doubt.\n\nCanvas 0, 0C (3110,450–4260,2220), second Probasti, line 7. (com)mendabilia(?) legim(us)(?) de b(eat)o Laur(entio). The first mark looks like the con/com sign, followed by a contracted syllable and a possible d. Compare the abbreviation near the foot of the column. The earlier mirabilia leguntur is unsafe.\nCanvas 1, 1A (570,1240–1720,2200). I retain the nominatives in the list after prima est, secunda est and tercia est. The final forms in Madrid read -tas. The words after iustitiam in Madrid are too abbreviated to support a distinct longer quotation in Innsbruck.\nCanvas 1, 1C (3230,450–4390,2190). ... ep(isto)la cui(us) (con)tinencia(m)(?) to-/talem ... . Compare continentiam totalem in Madrid.\nCanvas 2, 2C (3210,140–4290,1440), last line, to canvas 1, 1D (4320,450–5460,1140), first line. ... loc(us) in quo faci-/enda est (et) sic dicit pauperib(us). The end of 2C is rubbed. The next column starts enda.\n",
+  "text_sha256": "aa710ae0bc7562791ddef56fe57b5c36cb83a03f85fb3e91c34db1f3cc721749"
+}

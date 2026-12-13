@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-12-13T00:22:44.592554+00:00",
+  "first_reading": "next29-2026-12-12-image-only",
+  "first_sha256": "5af76c0c3fbbb4565b9f0f648965c75d9b5d02f22180e99686ce2f8ba16401d5",
+  "fragment": "F-0y54",
+  "id": "next29-2026-12-12-review",
+  "kind": "source-assisted",
+  "reader": "Codex, coordinator after independent image review",
+  "reason": "Recheck disputed words and distinguish secure text from editorial expansions.",
+  "schema_version": 1,
+  "sources": [
+    "next29-2026-12-12-source-assisted and Claude review of PR 113",
+    "Paris, Bibliothèque nationale de France, Latin 573, ff. 87-145, especially 128rb, 130vb-131ra and 145ra.",
+    "Friedrich Stegmüller, Repertorium biblicum medii aevi, II, p. 396, no. 2790.",
+    "Paris, Bibliothèque nationale de France, Latin 14265, Gallica views 844-845 and 858.",
+    "Troyes, Médiathèque Jacques-Chirac, 635, ff. 94vb-95rb and 100va-b.",
+    "Hugh of Saint-Cher, Postilla super Ieremiam, chapters 32 and 36, ff. 252rb-va and 256ra-b, electronic transcription in Gloss-e, ed. Martin Morard."
+  ],
+  "text": "Source-assisted corrections to next29-2026-12-12-source-assisted. These selections supersede the earlier reading only where indicated. Reread by the coordinator from the manuscript and comparison images after Claude review. Parentheses supply expansions, brackets mark damage or conjecture, question marks indicate doubt.\n\nCanvas 2, strip 4, lines 9–10, 750,807–3670,1560. ... plantabo e[t?] / nu(n)c ... . The break and the Paris comparison favour Et nunc. There is no sound basis for supplying eos here.\nCanvas 1, strip 2, lines 2–7. ... [uer]bu(m) d[…]i no(n) e(st) alli[...] ... . The contraction is too unclear to distinguish Dei and Domini, especially in view of the similar form in the recessed view.\nParis Latin 573, 130vb. In the comparison manuscript I read ... p(ec)c(at)um eor(um) quo malum co(m)mittitur ... and ... furor p(ro)p(ter) malum commissum ... . These are readings of Paris only. The corresponding fragmentary phrases on strips 2 and 1 remain uncertain.\n",
+  "text_sha256": "1711eeac004532923363ad5fcbd6928a90380675e54be7c8693a5de2964744bb"
+}

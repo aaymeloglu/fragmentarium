@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-12-13T00:22:44.554255+00:00",
+  "first_reading": "next29-2026-12-12-image-only",
+  "first_sha256": "8a9caf4c8ba2f45cb4b8260ca807cc5684751b604e02ebaef076720fe4be41a9",
+  "fragment": "F-32dj",
+  "id": "next29-2026-12-12-review",
+  "kind": "source-assisted",
+  "reader": "Codex, coordinator after independent image review",
+  "reason": "Recheck disputed words and distinguish secure text from editorial expansions.",
+  "schema_version": 1,
+  "sources": [
+    "next29-2026-12-12-source-assisted and Claude review of PR 113",
+    "Richard of St Victor, In Apocalypsim Joannis V, PL 196, cols. 829–830, 835 and 838 (page images)",
+    "November 2026 comparison and generic2-2026-11-27-image-only"
+  ],
+  "text": "Source-assisted corrections to next29-2026-12-12-source-assisted. These selections supersede the earlier reading only where indicated. Reread by the coordinator from the manuscript and comparison images after Claude review. Parentheses supply expansions, brackets mark damage or conjecture, question marks indicate doubt.\n\nCanvas 0 below the rule, boxes 690,4560–3400,5820 and 3100,4560–5670,5820. Physical lines 2–10 correspond to the first reading’s 03–11 on details 006 and 007. Subtract one, not two, from those numbers.\n6 ... ciuitas magna malor(um) (con)gregacio(?) ... . The first sign can supply con. There is no secure variant against PL 838.\n7–9 ... septem status ... / ... septim(us) est ipse(?) antixp(istu)s(?) decem cornua decem reges ... / ... daniel(is) t(em)p(or)e antixp(ist)i futuri. Una hora modicu(m) tempus ... . The letter descending and crossed by a stroke from the line below in ipse is ambiguous. The ages, Antichrist, Daniel and the hour have parallels in PL 835. I cannot establish all the numerals.\n10 after the reversed pair of glosses, colour detail 3200,5320–5610,5785. ... finit(ur)(?) lib(er) [sextus?] quintus(?) ... . A horizontal mark may cancel the first ordinal. The detached formula is suggestive. The location in book V rests on the printed comparison.\n",
+  "text_sha256": "d6d1c72667721d4a980009aa7f027c093d2a100f50dbb981e94cd264fb3faf4e"
+}
