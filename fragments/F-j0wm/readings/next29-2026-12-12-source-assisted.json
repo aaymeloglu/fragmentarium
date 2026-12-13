@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-12-13T00:06:02.168926+00:00",
+  "first_reading": "next29-2026-12-12-image-only",
+  "first_sha256": "ac3b9e14923c857629d0c882462d81fcd5387ce39864b005cf4d3763e7d1b661",
+  "fragment": "F-j0wm",
+  "id": "next29-2026-12-12-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex, source-assisted research and coordinator review",
+  "reason": "Check the red sign and the junction of the response and verse across two overlapping details. Distinguish the supplied words in the gap from visible text.",
+  "schema_version": 1,
+  "sources": [
+    "Bernasconi Reusser and Luraschi, Fragmentarium F-j0wm, description 61878",
+    "Metz, BM 83, f. 68v",
+    "Toledo, Catedral 44.1, DIAMM 029v (Cantus 30v)",
+    "Cantus 006300 and 006300za"
+  ],
+  "text": "Source-assisted selection. Canvas 4, Controguardia posteriore F4-F5, native box 100,10600 to 3300,11350, rotated 180 degrees. Two surviving lines on the small back-board strip, read across the overlap of details 013 and 012. The catalogue gives the Psalm 76 reading and interprets the red sign. The first reader saw a possible deus and the sign, but read parts of the verse as enim filii(?). Reread with the catalogue and chant comparisons available. Parentheses expand abbreviations. Brackets indicate obscured or supplied letters and gaps.\n\n1 (et) meditat(us) su(m) nocte cu(m) cord[e …]\n2 [mise]rere d(eu)s [red verse sign] Memor fui dei (et) de[lec]tat(us) […]\n\nThe top is clipped. The verse sign is separate from M. I see no clear t after fui. A fold interferes with the end of the second line. I cannot verify meo et dixi at the break or sum at the end.\n",
+  "text_sha256": "b4e08fd141ad62f7b527c501d672b4dc76b59631aa5580f51f00dd77a34c8ec1"
+}

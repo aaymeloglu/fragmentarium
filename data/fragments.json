@@ -587,17 +587,26 @@
   "status": "partial",
   "confidence": "medium",
   "identification": "Medical compilation on sleep, with Hippocratic and other source layers; compiler unidentified",
-  "note": "Albert the Great’s sleep narrative and Hippocratic aphorisms supply parallels, with different Latin wording. The proposed Arnoldus Saxo witness remains uncollated.",
+  "note": "The 1vb crop joins Aristotle, De somno 457a10 and 457a21–22, then shifts from Johannitius to Avicenna. The 1491 Aphorisms II.2 lemma has desipientia(m), while alienationem belongs to the commentary. Draelants locates the Practica in Copenhagen GKS 1655 4°, I.9 for sleep, and Oxford Lat. misc. e. 34 contains De floribus. The Copenhagen chapter shares authorities, but its excerpt order remains unverified.",
   "verify": "https://fragmentarium.ms/overview/F-szxp",
-  "examined": "2026-09-22",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Latin medical compilation on sleep and somnolence",
    "content": [
     {
+     "locus": "1va–2r",
      "text_language": "Latin",
-     "title": "Medical compilation on sleep",
-     "remarks": "Excerpts under named sources, among them Hippocrates, Aphorisms II.1-3, and Avicenna. The passage on sleep and hidden veins has a parallel in Albertus Magnus, De somno et vigilia I.2.8, in different wording. The compiler is not identified."
+     "title": "Excerpts on sleep and somnolence",
+     "description": "On 1vb an excerpt combining two passages of Aristotle, De somno et vigilia 3 (457a8–11 and 21–23), is followed by Johannitius, Isagoge, De somno, and Avicenna, Canon I, fen 3, doctrina 2, ch. 9. The sequence on 2ra includes Hippocrates, Aphorisms II.1–3.",
+     "remarks": "The passage on the onset of epilepsy passes directly to lovers of sleep with hidden veins. Both Latin versions of Aristotle have intervening material. The citation of Johannitius stops before the effects of waking. Arnoldus Saxo’s Practica I.9 shares several authorities, but no matching order has been established. The compiler remains unidentified."
     }
+   ],
+   "bibliography": [
+    "H. J. Drossaart Lulofs, ed., Aristotelis De somno et vigilia liber (Leiden, 1943), pp. 8 and 8*. Vatican City, BAV, Vat. lat. 2071, f. 290r–v and Vat. lat. 2083, f. 198r–v.",
+    "Articella (Venice, Filippo Pinzi, 1491), sig. a3r and Aphorismi II.1–3, NLM 101321207, scans n4, n27–28.",
+    "Avicenna, Canon (Venice, Giunta, 1595), p. 181b.",
+    "Isabelle Draelants, Un encyclopédiste méconnu du XIIIe siècle, Arnold de Saxe (Louvain, 2000), pp. 18, 66–67, 149 n. 80, 403 n. 727, 407 and 847."
    ]
   }
  },
@@ -651,19 +660,26 @@
   "status": "partial",
   "confidence": "medium",
   "identification": "Anonymous Metaphysics questions with sustained Aquinas, Sententia libri Metaphysicae VII lect.4 nn.3–4 parallels",
-  "note": "Man/whiteness and proportional-participation passages parallel Aquinas’s digital Latin text; the question apparatus is distinct. A digitized Versor witness remains uncollated.",
+  "note": "Grenoble BM 80, f. 239r, confirms that li color and magis potest dici also occur in a continuous Aquinas witness. The Toulouse and Cologne Versor texts differ in their questions and neither has Brugge’s third conclusion distinguishing lowest from intermediate species at the corresponding locus. The compiler remains unidentified.",
   "verify": "https://www.corpusthomisticum.org/cmp07.html",
-  "examined": "2026-09-22",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Anonymous question on definition and essence in Aristotle’s Metaphysics VII",
    "content": [
     {
      "locus": "fol. [1]r; fol. [1]v",
      "text_language": "Latin",
-     "title": "Questions on Aristotle, Metaphysics",
-     "description": "Questions on definition and quod quid erat esse.",
-     "remarks": "Passages at the foot of fol. [1]r col. b and the head of fol. [1]v col. a (man and whiteness, proportional participation) run parallel to Thomas Aquinas, Sententia libri Metaphysicae VII, lect. 4, nn. 3-4. The question commentary and its author are not identified."
+     "title": "Quaestio on definition and quod quid erat esse",
+     "description": "Inc. Utrum omnis oratio diffinitio dici mereatur. The question treats definition in substance and accidents. The third conclusion distinguishes the lowest species from intermediate species.",
+     "remarks": "Fol. [1]rb–va follows Thomas Aquinas, Sententia libri Metaphysicae VII, lect. 4, nn. 3–4. Grenoble, Bibliothèque municipale, MS 80, f. 239r, also has li color and magis potest dici. The form of the question and its conclusions differ from the two printed texts attributed to Johannes Versor compared here. The compiler is unidentified."
     }
+   ],
+   "bibliography": [
+    "Thomas Aquinas, Opera omnia, XX, Parma, 1866, In Metaphysicam VII, lect. 3–4, pp. 459–465.",
+    "Grenoble, Bibliothèque municipale, MS 80, ff. 239r, 240v, 458v.",
+    "Johannes Versor, Quaestiones in Aristotelis Metaphysicorum libros, Toulouse, Johannes Parix, c. 1482, VII q. 3, sig. f ii r–v (Sevilla, Biblioteca de la Universidad, A 336/023).",
+    "Johannes Versor, Quaestiones super Metaphysicam Aristotelis, Cologne, Heinrich Quentell, c. 1493, GW M50255, VII qq. 3–4, ff. LXv–LXIIr (Darmstadt, ULB, Inc. IV 235-i)."
    ]
   }
  },
@@ -711,19 +727,28 @@
   "catalogue_title": "Legendary: unidentified life of St Gregory the Illuminator, ch. 3-7",
   "catalogue_date": "14th century",
   "status": "partial",
-  "confidence": "low",
-  "identification": "Latin life of Gregory the Illuminator in the Agathangelos tradition; exact Latin recension unresolved",
-  "note": "Mule/altar and baptism sequences compared with the longer Acta Sanctorum life; Latin wording differs. Anonymous BHL3664 checked and differently abbreviated, not an exact match.",
-  "verify": "https://www.heiligenlexikon.de/ActaSanctorum/30.September.html",
-  "examined": "2026-09-22",
+  "confidence": "medium",
+  "identification": "Latin life of Gregory the Illuminator with close parallels to the long Agathangelos narrative, exact redaction unresolved",
+  "note": "The sick woman’s prayer and the king’s itinerary on 0074b, then Leontius’s address across 0073b–0075a, correspond to Florence, Plut. 7.25, ff. 65v–66r and 113v. The prayer reverses the names and the address is shortened. The Vatican BHL 3664 images omit these details at the corresponding transitions. The two middle IIIF labels appear exchanged.",
+  "verify": "https://archive.org/details/agathangelusundd00agat/page/n46/mode/2up",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "subtitle": "Life of St Gregory the Illuminator in the Agathangelos tradition, chapters IV–VII and III–VI",
    "content": [
     {
+     "locus": "Fol. [1]r–v (0072, 0074) and [2]r–v (0073, 0075), proposed order",
      "text_language": "Latin",
      "title": "Life of St Gregory the Illuminator",
-     "remarks": "Agathangelos tradition. The narrative (the mules and the altars, the baptism) corresponds to the longer life printed in the Acta Sanctorum, Sept. VIII, §§142-143, 149-150, in different Latin wording, and differs from the Vita altera (BHL 3664). The Latin recension is not identified."
+     "description": "The struggle of Ripsime, the sick martyr at the winepress and the king’s lament. After a gap come the halted mules, destruction of altars, Leontius’s letter and the baptism.",
+     "remarks": "The address on 0073b continues on 0075a. The two middle canvas labels appear transposed. Close narrative parallel to the long Greek life, with a shorter prayer and recast salutation. The corresponding passages of BHL 3664 are substantially shorter. The Latin version is unresolved."
     }
+   ],
+   "bibliography": [
+    "Florence, Biblioteca Medicea Laurenziana, Plut. 7.25, ff. 62v–63r, 65v–66r, 111v, 113v, 117r–v",
+    "P. de Lagarde, Agathangelus und die Akten Gregors von Armenien, pp. 41, 43–44, 71–73, 75–76, 104–105, 114–115",
+    "Vatican City, Biblioteca Apostolica Vaticana, Barb. lat. 583, ff. 29v, 36v–37v (BHL 3664)",
+    "Acta Sanctorum, Septembris VIII, long life §§80, 84–85, 142–145, 149–150 and Vita altera §§24, 38–40"
    ]
   }
  },
@@ -740,23 +765,28 @@
   "catalogue_date": "14th century",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Ending of a Latin life of Gregory the Illuminator; exact Latin recension unresolved",
-  "note": "Princely retinue, Rome and Nicaea narrative compared with longer Acta Sanctorum life; source-family connection supported but wording differs. BHL3664 ending also checked.",
-  "verify": "https://www.heiligenlexikon.de/ActaSanctorum/30.September.html",
-  "examined": "2026-09-22",
+  "identification": "End of a Latin life of Gregory the Illuminator, with a distinct funeral and royal conclusion, exact redaction unresolved",
+  "note": "At 0077b Albinus follows Gregory’s son, and Silvester meets the party. Galano I, pp. 27–29 has Alpianus and Silvester but rearranges the retinue and lacks the numbered army of Florence Plut. 7.25, f. 129v. At 0078a an Amen after the tomb miracles precedes the succession and royal coda. Neither Galano’s solitary death nor the Vatican BHL 3664 ending matches that close.",
+  "verify": "https://archive.org/details/agathangelusundd00agat/page/n86/mode/2up",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
-   "subtitle": "End of a life of St Gregory the Illuminator",
+   "subtitle": "End of a life of St Gregory the Illuminator, in five chapters",
    "content": [
     {
+     "locus": "Fol. [1]r–[2]r, 0077, 0079, 0078",
      "text_language": "Latin",
      "title": "Life of St Gregory the Illuminator, end",
-     "description": "The princely retinue, the journey to Rome and the return of Gregory's son from Nicaea, followed by the funeral and a closing passage on the king.",
-     "remarks": "The narrative follows the longer Life in Acta Sanctorum, Sept. VIII, cap. XV, §§163-171, in different wording; the ending differs from that text and from BHL 3664. The Latin recension is not identified."
+     "description": "The journey to Rome and meeting with Constantine and Silvester, the Nicene council and return of Gregory’s son, Gregory’s testament, burial and miracles. A doxology precedes the succession of Erostacis and the concluding account of King Teridatius.",
+     "remarks": "The Greek Agathangelos life has a comparable retinue and Nicene narrative. The account printed by Galano also has a bishop after the son and names Silvester, but differs on the retinue and burial. The ending differs from BHL 3664. The Latin version remains unidentified."
     }
    ],
    "bibliography": [
-    "Acta Sanctorum, Septembris VIII, cap. XV, §§163-171"
+    "Florence, Biblioteca Medicea Laurenziana, Plut. 7.25, ff. 129r–v, 131v–132r",
+    "P. de Lagarde, Agathangelus und die Akten Gregors von Armenien, pp. 83–87, 117–118",
+    "C. Galano, Conciliationis Ecclesiae Armenae cum Romana, I (Rome, 1650), cap. II, pp. 27–29 and 36–37",
+    "Vatican City, Biblioteca Apostolica Vaticana, Barb. lat. 583, ff. 38r–v (BHL 3664)",
+    "Acta Sanctorum, Septembris VIII, cap. XV, §§163–173 and Vita altera §§42–43"
    ]
   }
  },
@@ -791,23 +821,41 @@
   "catalogue_title": "Unidentified theological text",
   "catalogue_date": "1401 – 1500 CE",
   "status": "partial",
-  "confidence": "low",
-  "identification": "Sermon for the seventh Sunday after Trinity (Mark 8, feeding of the four thousand); collection unidentified",
-  "note": "A numbered literal exposition of the gospel (points six to twelve survive) followed by a distinction on mercy to three kinds of people, borrowing Compendium theologicae veritatis I.34. Thesaurus novus de tempore has the same scheme in other words and was seen in snippets only; Herolt differs. Right-column passage read by the coordinator, the rest by a second reader.",
-  "verify": "https://fragmentarium.ms/overview/F-664n",
-  "examined": "2026-10-11",
+  "confidence": "medium",
+  "identification": "Gospel expositions on the feeding of the four thousand (Mark 8:1–9 with Matthew 15:38) and the healing of the paralytic (Matthew 9:2–8). Parallels to Herolt, Sermones Discipuli de tempore 97, and Compendium theologicae veritatis I.34. Collection unidentified.",
+  "note": "The flap, fol. [2]r, glosses Matthew 9:2–8, including the command to carry the bed and the crowd’s reaction. On [1]rb two 1492 prints of Herolt, Sermones Discipuli de tempore 97, share the order David, Mary Magdalene, Peter, Paul, then the bread maxim and magnas opes. Herolt’s 1483 print reverses the apostles. The Compendium I.34 wording on either side and the different transitions leave the collection open.",
+  "verify": "https://www.digitale-sammlungen.de/en/view/bsb00074104?page=322",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Gospel expositions on the feeding of the four thousand and the healing of the paralytic",
    "tags": [
-    "Topic: sermons"
+    "Topic: sermons",
+    "Topic: Bible"
    ],
    "content": [
     {
+     "locus": "fol. [1]r",
      "text_language": "Latin",
-     "title": "Sermon for the seventh Sunday after Trinity (Mk 8:1-9)",
-     "description": "Literal exposition of the gospel in numbered points (six to twelve survive), followed by a distinction on mercy to three kinds of people.",
-     "remarks": "Borrows from the Compendium theologicae veritatis I.34. The Thesaurus novus, Sermones de tempore, has the same scheme in other words. The collection is not identified."
+     "title": "The feeding of the four thousand and divine mercy",
+     "description": "Numbered exposition of Mc. 8, 1–9 with the qualification on the count in Mt. 15, 38, followed by a distinction on mercy to sinners, penitents and those doing good.",
+     "remarks": "The pericope is assigned to the seventh Sunday after Trinity in the sermons compared. The discussion of sinners has parallels in Johannes Herolt, Sermones Discipuli de tempore 97, and Thesaurus novus de tempore 121. Phrases from Compendium theologicae veritatis I.34 occur before and after the examples. The collection remains unidentified."
+    },
+    {
+     "locus": "fol. [2]r",
+     "text_language": "Latin",
+     "title": "The healing of the paralytic",
+     "description": "Exposition of Mt. 9, 2–8, with the command to take up the bed, the words Confide fili remittuntur tibi peccata and the reaction of the crowd.",
+     "remarks": "The passage occurs on the nineteenth Sunday after Trinity in the Thesaurus novus. The glosses differ from the Ulm Postilla. A common cycle with fol. [1]r is possible."
     }
+   ],
+   "bibliography": [
+    "Johannes Herolt, Sermones Discipuli de tempore, 97, Nürnberg 1483 (GW 12354), ff. 132r–133r, Nürnberg 1492 (GW 12373), f. 122r–v, and Strasbourg 1492 (GW 12374), f. 159v. Also Nürnberg 1483, 122–123, ff. 163r–164r for the openings.",
+    "Sermones thesauri novi de tempore, Strasbourg 1489, Karlsruhe, Badische Landesbibliothek, Dō 130, sermones 120–121 and 160–161, scans 458–462 and 584–588.",
+    "Compendium theologicae veritatis I.34, Strasbourg, Schott (GW 602), f. xvii verso. Charleville-Mézières, Médiathèque Voyelles, 16, f. 16va. Metz, Bibliothèque-médiathèque, 365, f. 18ra.",
+    "Postilla super epistolas et evangelia, Ulm, Johann Zainer (GW 11940), Munich copy, scans 263–265 and 297.",
+    "Ludolphus de Saxonia, Vita Jesu Christi, ed. L. M. Rigollot, II, Paris and Brussels 1878, I.48 and I.91, pp. 23, 331–332.",
+    "Beda, In Marci evangelium expositio, on Mc. 8, 1–2."
    ]
   }
  },
@@ -1540,23 +1588,32 @@
   "catalogue_title": "Logical text (unidentified)",
   "catalogue_date": "1150 – 1200 CE",
   "status": "partial",
-  "confidence": "low",
-  "identification": "Twelfth-century treatise on consequences and hypothetical propositions with sophisms and their solutions; not identified",
-  "note": "The author's own plan survives on fol. 2v (\"Tocius ordinis expeditio ... Adiunximus vero oppositiones tam solubiles quam insolubiles ... Insolubilium autem solutiones nullas assignabimus\"). About thirty phrases matched nothing in Google Books or archive.org, nor inside De Rijk, Logica Modernorum II.2 and three other volumes (snippets); individual sophisms recur in edited texts in other words. Probably unedited. Canvases after the first four were downloaded but not read.",
+  "confidence": "medium",
+  "identification": "Anonymous Latin treatise on consequences and hypothetical propositions with sophisms and solutions, including uses of Porphyry’s Isagoge and Aristotle’s Categories 2",
+  "note": "Binini (CIMAGL 93, pp. 341, 346 n. 4) already cites Leipzig, Fragm. lat. 32, ff. 1–3 on impossible antecedents. Paris lat. 3713, f. 89r likewise puts Brunellus before the Socrates-as-ass conditional, but Paris concludes that Socrates is a man where Leipzig 1ra turns to a chimera. The October text of 1vb uses Porphyry on genus and Aristotle on being in a subject, compared with Pal. lat. 988, ff. 1v and 8v. No fresh Leipzig image or match for the containing work.",
   "verify": "https://fragmentarium.ms/overview/F-ndvo",
-  "examined": "2026-10-12",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Consequences, hypothetical propositions and sophisms with solutions",
    "tags": [
     "Topic: Philosophy"
    ],
    "content": [
     {
+     "locus": "1r–v, 2v",
      "text_language": "Latin",
-     "title": "Treatise on consequences and hypothetical propositions, with sophisms and their solutions",
-     "description": "Includes the author's plan of the work (fol. 2v): Tocius ordinis expeditio ... Adiunximus vero oppositiones tam solubiles quam insolubiles ... Insolubilium autem solutiones nullas assignabimus.",
-     "remarks": "Not identified; probably unedited."
+     "title": "Anonymous logical treatise with school sophisms",
+     "description": "Proofs of conditionals on 1ra give way to sophisms on 1rb. The problems on 1vb test the definition of genus and the definition of being in a subject. The account of the work on 2v distinguishes soluble and insoluble objections.",
+     "remarks": "The readings of 1r–v and the reported plan on 2v await renewed image verification. The Brunellus and Socrates examples on 1ra have a parallel in Paris, BnF, lat. 3713, f. 89r, with different arguments. The minor-premise sophism also occurs in the Tractatus Anagnini V. The containing work remains unidentified."
     }
+   ],
+   "bibliography": [
+    "Irene Binini, Enuntiabilia, Consequences, and Impossible Antecedents. Some New Evidence from ms. Paris BNF, lat. 3713, fols 86r–89v, CIMAGL 93 (2024), pp. 332–365, esp. 341 and 346 n. 4 (Leipzig, ff. 1–3), 357–358 (Paris).",
+    "Irene Binini, Reasoning from the impossible: early medieval views on conditionals and counterpossibles, Inquiry 69, no. 9, pp. 3280–3303, n. 12.",
+    "Paris, Bibliothèque nationale de France, lat. 3713, ff. 86r–v, 89r, Tractatus Parisiensis de enuntiabilibus I and II.",
+    "München, Bayerische Staatsbibliothek, Clm 4652, ff. 81v, 88r. Tractatus Anagnini V, ed. L. M. de Rijk, Logica modernorum II.2 (1967), p. 319, l. 37.",
+    "Città del Vaticano, Biblioteca Apostolica Vaticana, Pal. lat. 988, ff. 1v (Porphyry, Isagoge, De genere), 8v (Aristotle, Categoriae 2, 1a24–25)."
    ]
   }
  },
@@ -1610,23 +1667,30 @@
   "catalogue_date": "1301 – 1400 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Anonymous prose tract \"De regiminibus tractantes\", after about 1245; a source or sibling of Gutolf of Heiligenkreuz, Summa grammatica ch. XVI; not identified",
-  "note": "The front pastedown is an opened bifolium whose right page begins the work: \"De regiminibus tractantes. Notandum quod differt regere et exigere ... Regimen est determinati casus collatio\", reworking Jordanus, Notulae super Priscianum minorem (ed. Sirridge, snippets). The accusative section runs rule by rule parallel to Gutolf ch. XVI as read in Munich Clm 18796 ff. 81v-82r (page images): same conditions, one shared sentence, the mnemonic \"Flagito posco peto\", with Sor where Gutolf has Petrus; wording otherwise differs, so not Gutolf's text. Back pastedown: supines, then \"Ultimo videamus de constructione inpersonalium\". Negative: Kneepkens I-IV, Petrus Helias, Gosvin, Sponcius, Thurot, Bursill-Hall (snippets or OCR); and Johannes Balbus, Catholicon pars IV, compared by a research reader (Claude) on page images of Autun, BM, S 47 (41) (Catholicon per ARCA): its regimen chapter (f. 47v b, 'De regimine amodo videamus. Dicas quod regere est conferre dictioni ut ponatur in tali vel in certo casu') and accusative section (f. 49v b) share the doctrine (passive verbs keeping an accusative, 'doceor grammaticam'; 'ardet' with accusative) and the verse 'Flagito posco peto doceo rogo calceo celo', but continue 'Induo succingo moneo simul exuo cingo(?)' where the fragment (front pastedown, left column, checked on the image) has 'moneo doceo rogo celo ... interrogo calceo cingo, accusativos geminos hec verba requirunt'; no 'regiminibus', 'regere et exigere', Coridon/Alexis or 'tu fis a me miles' in the Catholicon text (CoMMA machine text searched, the two chapters read on the images). The incipit was not found in manuscripta.at, Handschriftenportal or Bursill-Hall, and no Gutolf manuscript is described as carrying the tract; In Principio not searched. Readings are a research subagent's; coordinator did not recheck.",
+  "identification": "Anonymous tract on construction, De regiminibus tractantes. Parallels in the Notulae attributed to Jordanus, Gutolf's Summa grammatica and the Doctrinale.",
+  "note": "The double-accusative mnemonic on canvas 0 starts like Gutolf, Clm 18796 f. 82r, but ends with Alexander's Doctrinale 1266–67, including the whole of 1267. Canvas 3 promises two opinions but gives three, reversing the pair on impersonals in Gutolf f. 40r and inserting includunt in se rectam personam. The supine parallels in Gutolf f. 84v and Gosvin, Paris lat. 15135 f. 84ra, lead elsewhere. Sirridge p. 67 confirms the definition in a different sequence.",
   "verify": "https://fragmentarium.ms/overview/F-8srm",
-  "examined": "2026-10-20",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "De regiminibus tractantes. Anonymous Latin grammar",
    "tags": [
     "Topic: grammar"
    ],
    "content": [
     {
-     "locus": "Cod3614_VDS; Cod3614_HDS",
+     "locus": "Cod3614_VDS, Cod3614_Ansetzfalz_12_13r–v, Cod3614_HDS",
      "text_language": "Latin",
-     "title": "Anonymous treatise on construction, De regiminibus tractantes",
-     "description": "Front pastedown, right page, Inc.: De regiminibus tractantes. Notandum quod differt regere et exigere ... Regimen est determinati casus collatio. Back pastedown: supines, then the construction of impersonal verbs (Ultimo videamus de constructione inpersonalium).",
-     "remarks": "Written after about 1245; reworks Jordanus, Notulae super Priscianum minorem. The section on the accusative runs rule by rule parallel to Gutolf of Heiligenkreuz, Summa grammatica, cap. XVI (Munich, Clm 18796, ff. 81v-82r), in different wording, so it is a source or sibling of Gutolf's text, not that text. Not the Catholicon of Johannes Balbus. Not identified."
+     "title": "De regiminibus tractantes",
+     "description": "Inc. De regiminibus tractantes. The right page of the front pastedown distinguishes regere from exigere. The left page treats synecdoche and government of the accusative, with a mnemonic for two accusatives. The flange preserves part of the discussion of synecdoche. The back treats supines, gerundives and the construction of impersonal verbs.",
+     "remarks": "The definition of regimen parallels Jordanus. The mnemonic shares its opening with Gutolf and its close with Alexander of Villedieu. After the supines Vienna introduces impersonal verbs with duplex est opinio, then gives three explanations, reversing the pair in Clm 18796 f. 40r and inserting another between them. Neither the author nor the direction of borrowing is established."
     }
+   ],
+   "bibliography": [
+    "M. Sirridge (ed.), Notulae super Priscianum minorem Magistri Jordani, CIMAGL 36 (1980), 67–70.",
+    "Munich, Bayerische Staatsbibliothek, Clm 18796, ff. 40r–v, 75v–76r, 81v–82r, 84v–85r, 102v (Gutolf, Summa grammatica).",
+    "D. Reichling (ed.), Das Doctrinale des Alexander de Villa-Dei (1893), p. 82, vv. 1265–70.",
+    "Paris, Bibliothèque nationale de France, lat. 15135, ff. 72ra, 84ra–va (Gosvin)."
    ]
   }
  },
@@ -2376,10 +2440,10 @@
   "catalogue_date": "1351 – 1400 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Abbreviated sermon book drawing on Berthold of Regensburg (Rusticanus de Dominicis, 14th Sunday after Pentecost; Rusticanus de Sanctis 3), Philip the Chancellor's Summa (Sermones) super Psalterium on Ps 19:4, and Conrad of Saxony; the compilation is not identified",
-  "note": "Leaves 88r-86v carry Berthold's sermon on threefold fidelity and the opening of his sermon on the three crosses, both abridged and reworded; a research reader matched the first on page images of Freiburg UB Hs. 152 f. 111v (full text) and Munich Clm 8739 ff. 205v-206r (another abridgement), and the second on a page image of Leipzig UB Ms 498 f. 5v plus snippets of Hoetzl's 1882 edition. In place of Berthold's ending of the first sermon (88v 14 to 86v 12) the fragment has an instruction for laypeople who do not say the hours to meditate on the Passion hour by hour. Its source is Philip the Chancellor's Summa super Psalterium, in the treatment of Ps 19:4 'Memor sit omnis sacrificii tui', just before Ps 20:4. Found by a CoMMA HTR search. A research reader (Claude) then compared the fragment images of 88v 14-25, 86r 1-7 and 86v 1-9 with page images of Paris BnF lat. 14594 f. 29r col. a (catalogued as Philip's Sermones super Psalterium) and Soissons BM 65 f. 41r col. b (ARCA: 'Psalterium magistri Philippi, cancellarii Parisiensis'). The same frame and order recur in both: 'valde necessarium ... maxime laicis qui horas non cantant ... diligenter attendant', the hour-by-hour list from capture at Matins to burial at Compline, 'Qui hoc cogitat', and the close 'Attende ... vide ne polluas ... Eccli. conserva tempus et declina a malo. Alioquin fiet tibi ... Thren. vocavit adversum me tempus'. Most wording agrees (ad columpnam ligatus, virgis cesus, colaphizatus, crucem ferre coactus, clavis confixus, felle et aceto potatus, cum clamore expiravit, sindone involutus, a iudeis custoditus). The fragment's 'virgis cesus' agrees with BnF lat. 14594 and Auxerre against Soissons 'flagellis cesus'. Auxerre BM 4 f. 38v, seen on its page image and catalogued as Odo of Chateauroux's Distinctiones super Psalterium, has a shorter form of the passage without the 'Attende ... Thren.' close. The fragment shares that close with the Philip witnesses. Valenciennes BM 18 (catalogued as Philip) was read only in HTR. The fragment rewrites the passage freely and adds to it: Christ's bloody sweat and betrayal, the apostles' flight, the resurrection and the appearance to Mary Magdalene at Prime, the Spirit given at Terce, the Ascension meal at Sext, the Seven Words, and a note on blood shed between flesh and skin. So Philip is a source here, as Berthold is, and not the work these leaves come from. Attribution: BnF catalogue and ARCA records; RBMA IV (1989) p. 430 lists BnF lat. 14594, Soissons 65 and Valenciennes 18 under Philippus Cancellarius on the Psalms; Lacombe (1927) p. 121 cites the 14594 explicit 'Expliciunt sermones cancellarii Parisiensis super psalterium' (not seen on the image). Leaves 87r-89v carry an All Souls sermon built on the ps.-Bonaventure / Conrad of Saxony De mortuis III (1596 print, OCR) with large additions; its containing work is not identified. The abridged collection is not located, and it is not the one in Clm 8739. Recorded as partial because the sermons are reworked and the book they come from is unknown. The coordinator compared 88r lines 1-7 with the Freiburg page image. The printed Philip editions (Paris 1523, Brescia 1600) were not consulted. Catalogue date and origin not reassessed.",
-  "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038186q/f30/3050,1500,1250,2600/max/0/default.jpg",
-  "examined": "2026-10-20",
+  "identification": "Anonymous abbreviated sermons drawing on Berthold of Regensburg (Rusticanus de dominicis, 14th Sunday after Pentecost, and de sanctis 3), Philip the Chancellor (Summa super Psalterium on Ps 19:4), ps.-Bonaventure / Conrad of Saxony (De mortuis III) and Hugo Ripelin (Compendium theologicae veritatis VII.3 and VII.5), with exempla parallel to the Legenda aurea CLXIII. The collection remains unidentified.",
+  "note": "The All Souls sermon incorporates Hugo Ripelin's Compendium theologicae veritatis VII.3 and VII.5, checked on Munich, Clm 14063, ff. 109rb and 110ra–va. Paris moves the poor people's prayers to the fourth remedy on 89r and resumes Hugo after the captive and sailor on 89v. The exempla on 87r and 89v also follow clusters in the Legenda aurea, De commemoratione animarum. Two manuscript copies of De mortuis III pass directly from the first remedy to debts, leaving the expanded compilation unidentified.",
+  "verify": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00145557_00221/full/1300,/0/default.jpg",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
    "tags": [
@@ -2400,19 +2464,21 @@
      "title": "Sermon on the three crosses, after Berthold of Regensburg, Rusticanus de Sanctis 3",
      "persons": "Berthold of Regensburg",
      "description": "Opening, abridged. Inc.: Michi absit gloriari etc. Ad Gal. Triplex est crux.",
-     "remarks": "As in Leipzig, UB, Ms 498, f. 5v."
+     "remarks": "Compare Leipzig, UB, Ms 498, f. 5v, and Munich, BSB, Clm 2950, f. 5ra–b. The application to Francis is omitted."
     },
     {
      "locus": "87r; 87v; 89r; 89v",
      "text_language": "Latin",
      "title": "Sermon for All Souls",
-     "persons": "Conrad of Saxony",
-     "description": "Built on ps.-Bonaventure (Conrad of Saxony), De mortuis III, with large additions.",
-     "remarks": "The abridged collection these sermons come from is not identified; it is not the one in Munich, Clm 8739."
+     "persons": "Conrad of Saxony; Hugo Ripelin of Strasbourg; Jacobus de Voragine",
+     "description": "The seven splendours and remedies follow the sermon transmitted as ps.-Bonaventure (Conrad of Saxony), De mortuis III. The account of purgatorial pain and passages on suffrages draw on Hugo Ripelin, Compendium theologicae veritatis VII.3 and VII.5. Groups of exempla parallel Jacobus de Voragine, Legenda aurea, De commemoratione animarum.",
+     "remarks": "Compare Nuremberg, Stadtbibliothek, Cent. VII, 37, ff. 164v–167r, and Lüneburg, Ratsbücherei, Ms. Theol. 2º 70, ff. 159va–160ra, for the base sermon. For the additions compare Munich, BSB, Clm 14063, ff. 109rb and 110ra–va. Direct dependence on a particular copy is uncertain. The compiler and collection remain unidentified."
     }
    ],
    "bibliography": [
-    "F. Stegmüller, Repertorium biblicum medii aevi, IV (1989), p. 430"
+    "F. Stegmüller, Repertorium biblicum medii aevi, IV (1989), p. 430",
+    "Hugo Ripelin, Compendium theologicae veritatis, VII.3 and VII.5, in Albertus Magnus, Opera omnia, ed. A. Borgnet, XXXIV (Paris, 1895), pp. 238–240",
+    "Jacobus de Voragine, Legenda aurea, ed. Th. Grässe, 3rd ed. (Breslau, 1890), cap. CLXIII, pp. 730–733"
    ]
   }
  },
@@ -2702,24 +2768,40 @@
   "shelfmark": "MdS 38 Ga 9",
   "catalogue_title": "Unidentified commentary on Ieremias | XXXII, 35-41; XXXVI, 3-16.",
   "catalogue_date": "1375 – 1500 CE",
-  "status": "partial",
-  "confidence": "medium",
-  "identification": "Literal commentary on Jeremiah 32:35-41 and 36:2-9 built on Hugh of St Cher's Postilla; the work is not identified",
-  "note": "The glosses and their order follow Hugh of St Cher (Gloss-e text): 'ut initiarent id est dedicarent', 'idolum Ammonitarum', 'sic construe ... propter ista scilicet mala', and at chapter 36 'Composuit Salomon ... veritate plenos' followed by 'verbum Dei non est alligatum'. It is not Hugh's own literal layer: it adds a division of the text at 32:36 that Hugh lacks and omits his 'Triplici ratione' at 36:4. Thomas Aquinas, Nicholas of Lyra and the Glossa ordinaria were compared and excluded. The later postills built on Hugh (William of Luxi, William of Alton, Nicholas Gorran) are unedited or not online and were not tested; Luxi is the first to check. Script is tiny and many readings are uncertain.",
-  "verify": "https://fragmentarium.ms/overview/F-0y54",
-  "examined": "2026-10-12",
-  "identified_on": null,
+  "status": "identified",
+  "confidence": "high",
+  "identification": "William of Alton, Postilla super Ieremiam, Jeremiah 32:35-41 and 36:4-8 (possibly also 36:3)",
+  "note": "A research reader matched the strips to William of Alton’s Postilla super Ieremiam in images of Paris, BnF, Latin 573, ff. 128rb and 130vb-131ra, and checked the attribution on 145ra. The clause on the vision before agri, the return to plantabo and sic construe, and the short Solomon-to-Paul sequence occur together there. Hugh lacks the division, while Troyes 635 and Paris Latin 14265 join et possidebuntur agri and pass directly from dictation to command. Strip 2 may read Dei for Domini, and the catalogue endpoint of 36:16 remains unverified.",
+  "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100328310/f135/6670,680,1750,2350/1400,/0/default.jpg",
+  "examined": "2026-12-12",
+  "identified_on": "2026-12-12",
   "fragmentarium": {
-   "content": [
+   "title": "Guilelmus de Altona, Postilla super Ieremiam",
+   "persons": [
     {
-     "text_language": "Latin",
-     "title": "Literal commentary on Jeremiah, based on Hugh of St Cher, Postilla",
-     "description": "Jer 32:35-41 and 36:2-9.",
-     "remarks": "The glosses follow Hugh of St Cher's Postilla in wording and order, but the text adds a division at 32:36 and omits Hugh's 'Triplici ratione' at 36:4. Not Thomas Aquinas, Nicholas of Lyra or the Glossa ordinaria. The work is not identified."
+     "role": "Author",
+     "name": "Guilelmus de Altona"
     }
    ],
-   "subtitle": "XXXII, 35-41; XXXVI, 2-9"
-  }
+   "content": [
+    {
+     "locus": "Frammenti 4 + 3 (mds_38Ga09_rinforzo4_cont, mds_38Ga09_rinforzo3_cont), 2 + 1 (mds_38Ga09_rinforzo2_cont, mds_38Ga09_rinforzo1_cont)",
+     "text_language": "Latin",
+     "title": "Guilelmus de Altona, Postilla super Ieremiam, on Jeremiah 32 and 36",
+     "persons": "Guilelmus de Altona",
+     "description": "Strips 4 and 3 preserve the exposition of Jeremiah 32:35-41 and strips 2 and 1 include 36:4-8, possibly also the end of 36:3.",
+     "remarks": "Paris, BnF, Latin 573, ff. 128rb and 130vb-131ra shares the division at Et nunc, the discussion of good will and the sequence of authorities on Baruch’s reading. The closing attribution on f. 145ra names William of Alton. Strip 2 may read Dei for Domini. The sequence supports the proposed pairs of strips. The interval between the leaves and the extent of the text beyond 36:8 remain open."
+    }
+   ],
+   "bibliography": [
+    "Paris, Bibliothèque nationale de France, Latin 573, ff. 87-145, especially 128rb, 130vb-131ra and 145ra.",
+    "Friedrich Stegmüller, Repertorium biblicum medii aevi, II, p. 396, no. 2790.",
+    "Paris, Bibliothèque nationale de France, Latin 14265, Gallica views 844-845 and 858.",
+    "Troyes, Médiathèque Jacques-Chirac, 635, ff. 94vb-95rb and 100va-b.",
+    "Hugh of Saint-Cher, Postilla super Ieremiam, chapters 32 and 36, ff. 252rb-va and 256ra-b, electronic transcription in Gloss-e, ed. Martin Morard."
+   ]
+  },
+  "kind": "theology"
  },
  {
   "id": "F-wbbg",
@@ -3258,27 +3340,30 @@
   "catalogue_date": "1351 – 1400 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Prose gloss on Alexander de Villa Dei, Doctrinale, part III, vv. 2090-2096 (recto); commentary unidentified",
-  "note": "The recto follows vv. 2090-2096 in order with two red lemmata (cedrinus, crastinus, acinum \"lapillus in\", perendino \"a perendie\", jacinctus, \"Ante na\"), compared by a research reader against machine-read text of Reichling's edition, not page images. The verso probably continues at vv. 2129-2134 but rests on doubtful lemmata. No named gloss (Admirantes, Glosa notabilis, printed commenta) was collated: untested, not excluded. The images are 1377 pixels wide, which limits the reading.",
-  "verify": "https://archive.org/details/dasdoctrinaledes00alexuoft",
-  "examined": "2026-10-12",
+  "identification": "Anonymous Latin gloss on Alexander de Villa Dei, Doctrinale III, vv. 2090–96, probably reaching v. 2101 on [1]r and v. 2111 on [1]v",
+  "note": "Paris, BnF Latin 18523, f. 102v (Admirantes in Reichling’s inventory), has the same supina–cedrinus order and a cedro arbore, but no sustained match to the prose. Four early prints reverse that order. Read the marked groups on [1]r as Vult fe(m)i(n)a(?) and I sup(er) p, and on [1]v as Ante t, favoring vv. 2101 and 2111 over a jump to 2132–34. The commentator remains unknown.",
+  "verify": "https://archive.org/details/dasdoctrinaledes00alex/page/140/mode/2up",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Gloss on Alexander de Villa Dei, Doctrinale, part III",
    "tags": [
     "Topic: grammar"
    ],
    "content": [
     {
-     "locus": "fol. [1]r; fol. [1]v",
+     "locus": "fol. [1]r–v",
      "text_language": "Latin",
-     "title": "Gloss on Alexander de Villa Dei, Doctrinale, pars III",
-     "persons": "Alexander de Villa Dei",
-     "description": "fol. [1]r: lemmata from vv. 2090-2096 (cedrinus, crastinus, acinum, perendino, jacinctus). fol. [1]v: probably vv. 2129-2134.",
-     "remarks": "The gloss is not identified."
+     "title": "Anonymous gloss on the quantity of medial syllables",
+     "persons": "Alexander de Villa Dei (base text)",
+     "description": "Recto glosses vv. 2090–2096, probably continuing to v. 2101 (I super p). Ante t on the verso probably refers to v. 2111.",
+     "remarks": "The verse order and cedar gloss agree with Paris, BnF, Latin 18523. No sustained agreement of the commentary has been established."
     }
    ],
    "bibliography": [
-    "D. Reichling, Das Doctrinale des Alexander de Villa-Dei (Berlin 1893), vv. 2090-2096"
+    "D. Reichling, Das Doctrinale des Alexander de Villa-Dei (Berlin, 1893), pp. LXIV, CXXV, 139–143.",
+    "Paris, BnF, Latin 18523, ff. 102v–103v.",
+    "Den Haag, KB, 171 G 4, digital images n47–48."
    ]
   }
  },
@@ -3295,19 +3380,31 @@
   "catalogue_date": "1251 – 1350 CE",
   "status": "partial",
   "confidence": "low",
-  "identification": "Exposition or sermon on John 16:5-8 (fourth Sunday after Easter); work unidentified",
-  "note": "Half-lines only: the Spirit as consolation, then a red \"tertia pars\" before \"arguet mundum\", explained as orderly reproof; the recto has a passage on a debtor and paradise and may belong to the previous Sunday. No connected phrase longer than three words survives, and Corpus Corporum, Google Books, Internet Archive, the Munich full text and Schneyer gave no candidate. Genre only.",
+  "identification": "Sunday Gospel exposition, probably John 16:7–8 (fourth Sunday after Easter). Work unidentified.",
+  "note": "The damaged … capere spiritum parallels Augustine on John 16:7. Zürich Ra 67, Gospel sermon 85, places a third division at Et cum venerit but explains it differently. Voragine III on orderly reproof and Pal. lat. 125, 102r also diverge. Ghent's former QL8 is dated to the 15th century locally, against Fragmentarium's 1251–1350.",
   "verify": "https://fragmentarium.ms/overview/F-1jo7",
-  "examined": "2026-10-12",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Latin Gospel exposition on the Paraclete and correction",
+   "tags": [
+    "Topic: sermons"
+   ],
    "content": [
     {
+     "locus": "fol. [1]r–v",
      "text_language": "Latin",
-     "title": "Exposition or sermon on John 16:5-8 (fourth Sunday after Easter)",
-     "description": "On the Spirit as consolation, with a 'tertia pars' on 'arguet mundum'. The recto has a passage on a debtor and paradise, perhaps for the preceding Sunday.",
-     "remarks": "The work is not identified."
+     "title": "Exposition, probably on John 16:7–8 (Dominica IV post Pascha)",
+     "description": "On debt and paradise on the recto, then on receiving the Spirit and a rubricated third part on correction on the verso.",
+     "remarks": "The phrase capere spiritum has a parallel in Augustine. The division resembles Gospel sermon 85 in Zürich Ra 67, but its following exposition differs. The work and the relation of the recto to this pericope remain uncertain. The Ghent record for former QL8 dates the piece to the 15th century."
     }
+   ],
+   "bibliography": [
+    "Augustinus, In Iohannis evangelium tractatus 94.4.",
+    "Hugo de Sancto Caro, Postilla in Ioannem 16:7–8, 6.380c–d.",
+    "Vatican City, BAV, Pal. lat. 125, fol. 102r (Ps.-Nicolaus de Gorra).",
+    "Zürich, Zentralbibliothek, Ra 67, GW 12048 (1499), Sermones dominicales ex evangeliis, no. 85.",
+    "Jacobus de Voragine, Sermones aurei I (1760), Dominica IV post Pascha, II–III, pp. 131–133."
    ]
   }
  },
@@ -3652,10 +3749,10 @@
   "catalogue_date": "1551 – 1600 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Cyprian, De mortalitate 8 and 11-12 in French; leaves B3 and B6 of one small-format edition in eights; translator and edition not identified",
-  "note": "Both pieces come from one sheet of one book: envelope 7 is the top of leaf B6 and envelope 8 the foot of B3 and B6 of a small-format edition in eights, 22 lines to the page, carrying Cyprian, De mortalitate 8 and 11-12 in French. The translation is not the Frellon (1542), Tigeou (1574) or Goulart (1585) version; Belleforest's (1565) and the 1584 separate edition could not be seen. Edition and translator remain unidentified, so the result is partial. USTC was unreachable on the day.",
+  "identification": "Cyprian, De mortalitate §§8, 11–12 in French, B3 and its probable conjugate B6. Edition and translator unidentified.",
+  "note": "The B3 conjugate appears to have 21 body lines, counting the broken Psalm line once. USTC 88902 gives the 1584 pamphlet a six-leaf B gathering, whose central opening is incompatible with the intervening §§9–10 under ordinary nesting. La Faye 1564 begins Cyprian on p. 79, and scans of Lyon 1547 and the 1581 and 1585 Excellens traitez differ at the shipwreck and Psalm. Belleforest and the 1584 wording remain unverified.",
   "verify": "https://fragmentarium.ms/overview/F-1sxr",
-  "examined": "2026-10-12",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
    "content": [
@@ -3664,9 +3761,15 @@
      "text_language": "French",
      "title": "Cyprian, De mortalitate, in French",
      "persons": "Cyprianus, Thascius Caecilius",
-     "description": "De mortalitate 8 and 11-12. Envelope 7: top of leaf B6. Envelope 8: foot of leaves B3 and B6. One sheet of a small-format edition in eights, 22 lines to the page.",
-     "remarks": "The translation is not the Frellon (1542), Tigeou (1574) or Goulart (1585) version. Edition and translator not identified."
+     "description": "De mortalitate §§8 and 11–12 in French. Envelope 8 preserves the feet of B3 and its conjugate, probably B6. Envelope 7 appears to preserve the top of the latter leaf. One column per page, probably 21 body lines. Catchwords mor- and nous on B3, ame. and strent on the other leaf.",
+     "remarks": "The shipwreck and transition to the Psalm differ from the Lyon 1547 and Excellens traitez 1581 and 1585 texts. Tigeou (1574) also differs in the Abraham passage. The six-leaf B gathering reported for the 1584 separate printing would normally pair B3 with the immediately following B4. The surviving text requires intervening matter. Translation and edition unresolved."
     }
+   ],
+   "bibliography": [
+    "Les images de la mort, Lyon, Jehan Frellon, 1547, L4v, L6r–v (Pitts Theology Library, 1547 IMAG).",
+    "Excellens traitez et discours de la vie et de la mort, Jean Durant, 1581, pp. 145, 152, 155–156, and the 1585 edition, pp. 146, 149–150.",
+    "Émile Travers, Les premiers imprimeurs de Saint-Lô, 1895, pp. 5–6, describing La Faye, 1564.",
+    "USTC 88902, Sermon touchant la mortalité lors visitez de peste, 1584, Paris, Bibliothèque nationale de France, C-4734 (catalogue collation)."
    ]
   }
  },
@@ -4508,31 +4611,51 @@
   "shelfmark": "Fragm. 364",
   "catalogue_title": "Unidentified theological treatise",
   "catalogue_date": "1251 – 1300 CE",
-  "status": "partial",
-  "confidence": "medium",
-  "identification": "Abridgement of William of Auxerre, Summa aurea III (faith, hope, charity); shares three compressions word for word with the abbreviation in Troyes, Médiathèque, Ms. 1966, which catalogues give to Herbert of Auxerre, but has passages that copy lacks",
-  "note": "The strip is from an abbreviation of William of Auxerre's Summa aurea, book III (faith, hope, charity; Paris 1500 print fols. 136r-139r). It shares three compressed passages word for word with Troyes, Ms. 1966, ff. 108r-109r, catalogued as Herbert of Auxerre's Abbreviatio, and these are not William's wording as read on page images of the print. Two passages give abridged replies of William that the Troyes copy lacks, and no second Herbert manuscript could be read (Erfurt CA 8° 29 is behind an access challenge), so the result stays at medium confidence. The catalogue's verso precedes its recto.",
-  "verify": "https://fragmentarium.ms/overview/F-fw0f",
-  "examined": "2026-10-12",
-  "identified_on": null,
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Attributed to Herbert of Auxerre, Abbreviatio Summae aureae III, knowledge of God and hope ([1]vA–B, rA). Charity (rB) located in William's source only",
+  "note": "A research reader compared Florence, BML, Plut. 10 sin. 4, ff. 45rb–45vb on images. This copy gives the replies absent at Troyes 109rb, including timor autem tenet medium and the joint answer to three objections before Ad quartum, with noxia against apparent pericula. Saccenti identifies the Florence text under Albert's name as Master Herbert's abbreviation. Neither copy supplies the same charity replies at this point, so [1]rB is matched only to William 139ra.",
+  "verify": "https://cdm21059.contentdm.oclc.org/iiif/2/plutei:243615/full/2200,/0/default.jpg",
+  "examined": "2026-12-12",
+  "identified_on": "2026-12-12",
   "fragmentarium": {
+   "title": "Abbreviatio Summae aureae Guillelmi Autissiodorensis (attributed to Herbertus Autissiodorensis)",
+   "subtitle": "Book III, knowledge of God, hope and a related passage on charity",
    "tags": [
     "Topic: theology"
    ],
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Herbertus Autissiodorensis (attributed)"
+    }
+   ],
    "content": [
     {
-     "locus": "fol. [1]r; fol. [1]v",
+     "locus": "fol. [1]vA–B, fol. [1]rA",
      "text_language": "Latin",
-     "title": "Abridgement of William of Auxerre, Summa aurea, book III",
-     "persons": "William of Auxerre",
-     "description": "On faith, hope and charity.",
-     "remarks": "Three compressed passages agree word for word with the abbreviation in Troyes, Médiathèque, Ms. 1966, ff. 108r-109r, catalogued as Herbert of Auxerre's Abbreviatio; two passages give abridged replies of William that the Troyes copy lacks. Fol. [1]v precedes fol. [1]r in the text."
+     "title": "Abbreviatio Summae aureae, III",
+     "persons": "Herbertus Autissiodorensis (attributed)",
+     "description": "Knowledge of God, Thomas on the way and the end, and the difference between hope and fear.",
+     "remarks": "Fol. [1]v precedes [1]r. Florence 45va–b retains replies missing in Troyes 109rb and reads noxia for apparent pericula."
+    },
+    {
+     "locus": "fol. [1]rB",
+     "text_language": "Latin",
+     "title": "Abridged replies on charity from Summa aurea III",
+     "persons": "Guillelmus Autissiodorensis (source)",
+     "description": "Charity as the end of the commandment and the definition of charity.",
+     "remarks": "Cf. Paris 1500, 139ra. The particular short form is unverified in the two copies of Herbert."
     }
    ],
    "bibliography": [
-    "William of Auxerre, Summa aurea (Paris 1500), fols. 136r-139r"
+    "Firenze, Biblioteca Medicea Laurenziana, Plut. 10 sin. 4, ff. 45rb–46ra",
+    "Troyes, Médiathèque, Ms. 1966, ff. 108rb–109vb",
+    "Guillelmus Autissiodorensis, Summa aurea (Paris 1500), ff. 136rb–139ra",
+    "Riccardo Saccenti, Alberto Magno in Toscana, pp. 220–221"
    ]
-  }
+  },
+  "kind": "theology"
  },
  {
   "id": "F-t6bi",
@@ -4585,19 +4708,28 @@
   "catalogue_date": "1451 – 1500 CE",
   "status": "partial",
   "confidence": "low",
-  "identification": "Middle Dutch saints' lives (Petronilla, probably Nicholas) divided by rubrics Prima, Secunda, Tercia [lectio?]; neither the Northern nor the Southern Dutch Legenda aurea; work unidentified",
-  "note": "Six strips from a Middle Dutch book of saints' legends in numbered sections (red rubrics Prima / Secunda / [Ter]cia ...ctio, probably lectio; a red number lxxxx). One strip has the Petronilla legend and another probably the Nicholas story of the poor nobleman's daughters. Both passages were compared on page images with the Southern (Delft 1482 Passionael) and Northern (Gent UB HS.0123) translations of the Legenda aurea and match neither, so the text is another version, likely office lessons; the containing work was not found.",
-  "verify": "https://fragmentarium.ms/overview/F-3h60",
-  "examined": "2026-10-12",
+  "identification": "Middle Dutch religious narratives in numbered divisions, possibly Petronilla and Nicholas",
+  "note": "The 1497 Tournai breviary, Nicholas IV–V, places poverty, daughters, disgrace and noble birth in the order suggested by [6]v, but lacks a clear equivalent for bidden and divides the narrative with a responsory. Ghent 123 and Gouda 1478 depart earlier in the story. On [2]v only …heit Vlac[…] is reasonably visible at the proposed Petronilla transition. The saints and lesson format remain conjectural.",
+  "verify": "https://archive.org/details/OEXV828_3/page/n393/mode/1up",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Middle Dutch religious narratives, possibly saints’ lives",
+   "tags": [
+    "Miscellaneous: Middle Dutch"
+   ],
    "content": [
     {
+     "locus": "fols. [1]r–[6]v",
      "text_language": "Middle Dutch",
-     "title": "Legends of saints (Petronilla, probably Nicholas), in numbered lessons (?)",
-     "description": "The legend of Petronilla and probably the story of Nicholas and the poor nobleman's daughters, divided by red rubrics Prima, Secunda, [Ter]cia ...ctio (probably lectio).",
-     "remarks": "Neither the Southern (Passionael, Delft 1482) nor the Northern (Gent, UB, HS.0123) Middle Dutch translation of the Legenda aurea. The work is not identified."
+     "title": "Unidentified religious narratives with numbered divisions",
+     "description": "The sequence …heit Vlac… on [2]v may concern Petronilla. Poverty, daughters and noble birth on [6]v suggest the charity of Nicholas. Neither name is complete.",
+     "remarks": "Ordinal rubrics on [3]r, [4]r and [6]r may mark lessons. The correspondence with Latin office readings is thematic. Neither a particular legendary nor a breviary is established."
     }
+   ],
+   "bibliography": [
+    "Breviarium Tornacense (Paris, 1497), Paris, Bibliothèque Sainte-Geneviève, OEXV 828 (3), Nicholas, lessons IV–V.",
+    "Gent, Universiteitsbibliotheek, HS.0123, pp. 29–30, 463."
    ]
   }
  },
@@ -5063,30 +5195,45 @@
   "shelfmark": "Faido Rari 20/F3-5",
   "catalogue_title": "Unidentified liturgical text",
   "catalogue_date": "1401 – 1500 CE",
-  "status": "partial",
-  "confidence": "medium",
-  "identification": "Latin Sunday sermon cycle, not a liturgical book: end of a Septuagesima sermon ('Ideo officium incipit: Circumde[derunt]') and start of a Sexagesima sermon ('Exiit qui seminat etc. Super'), matching nos. 12-13 of an anonymous cycle in Schneyer, Repertorium 8, pp. 412-413 (Kremsmünster, Stiftsbibliothek, CC 273); no manuscript of the cycle compared",
-  "note": "Not a liturgical book: the strips come from a Latin Sunday sermon cycle. One column shows \"...vio. Ideo officium incipit: Circumde[derunt]\" followed by a red initial and \"Exiit qui seminat etc. Super\", which matches the end of the Septuagesima sermon and the start of the Sexagesima sermon in an anonymous cycle in Schneyer 8, pp. 412-413 (Kremsmünster 273, 14th c.). Schneyer was seen only in snippets, and the one witness for this part of the cycle is not online (vHMML microfilm, on-site or by order), so no manuscript was compared and the result stays partial. The catalogue's Ps 76 and James 5:16 are quotations inside the sermons; its \"Luke 5:16\" is a slip for James.",
-  "verify": "https://manuscripta.at/?ID=8564",
-  "examined": "2026-10-13",
-  "identified_on": null,
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Small strip at the back board only. Responsory Cogitavi dies antiquos with the verse Memor fui Dei (Cantus 006300 and 006300za). The quire guards remain unassigned.",
+  "note": "The back-board scrap shows the response Cogitavi dies antiquos and the verse Memor fui Dei (006300/006300za), confirmed in Metz 83, f. 68v, and Toledo 44.1, which reads fuit. This corrects the earlier attribution of the psalm lines to the sermons. Bremen msb 0101, f. 10v, inserts a Genesis unit between Circumdederunt and Exiit and has a different opening. Kremsmünster CC 273 remains uncollated and the sermon cycle unresolved.",
+  "verify": "https://iiif.diamm.net/images/F-ME_83/F-ME-83-0137_068v.tif/full/2400,/0/default.jpg",
+  "examined": "2026-12-12",
+  "identified_on": "2026-12-12",
   "fragmentarium": {
-   "title": "Sunday sermons",
+   "title": "Sunday sermons and a Matins responsory",
    "tags": [
-    "Topic: sermons"
+    "Topic: sermons",
+    "Topic: Liturgy"
    ],
    "content": [
     {
+     "locus": "Brachetta fascicolo 35a_F5 and Brachetta fascicolo 35b_F5",
      "text_language": "Latin",
-     "title": "Sermons for Septuagesima and Sexagesima",
-     "description": "End of the Septuagesima sermon ('Ideo officium incipit: Circumde[derunt]') and opening of the Sexagesima sermon ('Exiit qui seminat etc. Super').",
-     "remarks": "Explicit and incipit correspond to nos. 12-13 of an anonymous Sunday cycle listed by Schneyer from Kremsmünster, Stiftsbibliothek, CC 273. Ps 76 and Jas 5:16 (not Luke 5:16) are quotations within the sermons."
+     "title": "Sunday sermons, Septuagesima and Sexagesima",
+     "description": "On 35b, the cue ‘Ideo officium incipit. Circumde[…]’ precedes a large initial and ‘Exiit qui seminat etc. Super’.",
+     "remarks": "Compare Schneyer VIII, pp. 412–413, nos. 12–13, from Kremsmünster CC 273. The sermon bodies remain unverified. Bremen msb 0101, f. 10v, has an intervening passage on Genesis. Confitemini alterutrum peccata on 35b is James 5:16. The sower theme is Luke 8:5."
+    },
+    {
+     "locus": "Controguardia posteriore_F4-F5, horizontal strip at the lower edge",
+     "text_language": "Latin",
+     "title": "Cogitavi dies antiquos, with verse Memor fui Dei",
+     "description": "End of a Matins responsory and opening of its verse, ‘et meditatus sum nocte cum cord[e …] / [mise]rere Deus. V. Memor fui Dei …’ (Cantus 006300, 006300za).",
+     "remarks": "Metz 83, f. 68v, has fui and Toledo 44.1, Cantus f. 30v, has fuit. St Gall 390, p. 88, has Illuxerunt instead. Weekday, use and relationship to the other pieces undetermined."
     }
    ],
    "bibliography": [
-    "J. B. Schneyer, Repertorium der lateinischen Sermones des Mittelalters, VIII, pp. 412-413"
+    "J. B. Schneyer, Repertorium der lateinischen Sermones des Mittelalters, VIII, pp. 412–413, nos. 12–13.",
+    "H. Fill, Katalog der Handschriften des Benediktinerstiftes Kremsmünster, I (1984), p. 288, no. 10.",
+    "Bremen, Staats- und Universitätsbibliothek, msb 0101, ff. 9r–11v.",
+    "R. Le Roux, Les répons de psalmis pour les matines de l’Épiphanie à la Septuagésime, Études grégoriennes 6 (1963), pp. 83–84.",
+    "Metz, Bibliothèque municipale, 83, f. 68v. Toledo, Catedral, 44.1, Cantus f. 30v (DIAMM photograph 0057, labelled 029v).",
+    "St. Gallen, Stiftsbibliothek, 390, p. 88. Einsiedeln, Stiftsbibliothek, 611, ff. 45r–v. Karlsruhe, Badische Landesbibliothek, Aug. perg. 60, f. 37v."
    ]
-  }
+  },
+  "kind": "liturgy"
  },
  {
   "id": "F-0df1",
@@ -6026,13 +6173,33 @@
   "shelfmark": "HS.2582/349",
   "catalogue_title": "Unidentified theological text",
   "catalogue_date": "1301 – 1400 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Moral treatise on avarice quoting Seneca, Jerome Ep. 71 and Ambrose; containing work unidentified",
-  "note": "The strip is a discursive Latin treatment of avarice that paraphrases and glosses its authorities: Jerome Ep. 71, Seneca NQ V.15, Epp. 94, 119 and 90, and Ambrose In Ps. 118 and De off. III.7. The catalogue's \"Ep. 109\" is Ep. 119.12. Manipulus florum and Trevet on Boethius II m.5 were checked and excluded. On OCR, Peraldus De avaritia shares the opening \"ad pedes apostolorum\" topos but with different authorities, Bromyard has Ep. 119 and the Ambrose line only in other articles and contexts, and the Communiloquium (poor OCR) has none of the quotations. The containing work is unidentified.",
-  "verify": "https://fragmentarium.ms/overview/F-63r4",
-  "examined": "2026-10-14",
-  "identified_on": null
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Latin exposition of avarice incorporating Ambrose, De officiis II.16.78 and III.7.45, Jerome and Seneca. Compiler unidentified.",
+  "note": "On vA a research reader matched in pauperis cibo quam in divitis sacculo and the purse warning to Ambrose, De officiis II.16.78 (Krabinger p. 149), correcting the psalm attribution. The strip reverses pauperum and inopum before idem li. iii introduces III.7.45 (p. 191). Page checks of John of Wales, Dionysius IX.4, Speculum morale, Holcot and pseudo-Thomas yielded other sequences at the loci tested. The compiler remains unknown.",
+  "verify": "https://archive.org/details/deofficiisminis00krabgoog/page/149/mode/1up",
+  "examined": "2026-12-12",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Latin moral text on avarice with excerpts from Ambrose, Jerome and Seneca",
+   "content": [
+    {
+     "locus": "fol. [1]rA–B, fol. [1]vA–B",
+     "text_language": "Latin",
+     "title": "On avarice",
+     "persons": "Ambrosius Mediolanensis, Hieronymus, Lucius Annaeus Seneca (sources)",
+     "description": "The compiler links almsgiving and mining (rA), Alexander’s ambition (rB), hoarding and exclusion (vA), and the fever of wealth and origin of poverty (vB).",
+     "remarks": "Cf. Jerome, Ep. 71.4 and Seneca, Naturales quaestiones V.15.3 (rA), Ep. 94.61–62 (rB). Ambrose, De officiis II.16.78, with pauperum before inopum, leads into III.7.45, excludunt for expellunt (vA). The fever passage is Seneca, Ep. 119.12, correcting 109, followed by a gloss and Ep. 90.38 (vB). The compiler is unidentified. The attribution to Galenus lacks support in the surviving text."
+    }
+   ],
+   "bibliography": [
+    "Ambrosius, De officiis ministrorum, ed. J. G. Krabinger (Tübingen, 1857), pp. 149, 191",
+    "Hieronymus, Epistula 71 ad Lucinium, §4",
+    "Seneca, Naturales quaestiones V.15.3",
+    "Seneca, Ad Lucilium epistulae morales, ed. R. M. Gummere, II, p. 424 and III, pp. 50, 52, 376",
+    "Thomas of Ireland, Manipulus florum, electronic edition, Elemosina o, source apparatus"
+   ]
+  }
  },
  {
   "id": "F-v7xz",
@@ -6398,23 +6565,32 @@
   "catalogue_title": "Commentary on Revelations",
   "catalogue_date": "1276 – 1300 CE",
   "status": "partial",
-  "confidence": "low",
-  "identification": "Commentary on the Apocalypse, Apoc 5:1-8 and 6:10-15, reading the seals as seven status of the Church; not Hugh of St Cher, Vitalis, Berengaudus, Olivi or Joachim; work unidentified",
-  "note": "F-1tv3 is a continuous lemma commentary on Apoc 5:1-8 and 6:10-15 that reads the seals as seven status ecclesie, the sixth running from the coming of Antichrist to his death. The \"top\" and \"bottom\" strips are the middle and foot of the same two leaves, against the catalogue's suggestion of two bifolia. Hugh of St Cher, Vitalis/ps.-Albert, both Corpus Thomisticum commentaries, Joachim, Berengaudus (1554 print, page read), Olivi (OCR snippets of Lewis's transcription) and the PL Apocalypse commentaries (Richard, Haymo, Anselm of Laon, Alexander Minorita and others) were compared at Apoc 6:11-13 and do not match. Lyra and Gorran could not be checked. The work remains unidentified, probably an unedited school commentary.",
+  "confidence": "medium",
+  "identification": "Anonymous Latin commentary on Apocalypse 5:1–8 and 6:10–15, with parallels to Bede’s Explanatio Apocalypsis at 5:2 and 6:13. The containing work remains unidentified.",
+  "note": "Two passages parallel Bede’s Explanatio Apocalypsis in Paris, BnF lat. 2368, ff. 13r and 16v, linking Isaiah to Ezekiel and comparing the fallen to useless, perishable figs. Chicago places the present in the fifth age and adds a grammatical distinction between tree and fruit. Images of Gorran and Lyra differ at the relevant lemmata. The containing commentary and directness of borrowing remain open, and the textual order does not prove a common bifolium.",
   "verify": "https://fragmentarium.ms/overview/F-1tv3",
-  "examined": "2026-10-14",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Latin commentary on Apocalypse 5:1–8 and 6:10–15",
    "tags": [
     "Topic: Bible"
    ],
    "content": [
     {
+     "locus": "Top leaf 1 recto and verso, Bottom leaf 1 recto and verso (Apoc 5:1–8). Top leaf 2 recto and verso, Bottom leaf 2 recto and verso (Apoc 6:10–15).",
      "text_language": "Latin",
-     "title": "Commentary on the Apocalypse, Apoc 5:1-8 and 6:10-15",
-     "description": "Lemma commentary reading the seals as seven status of the Church, the sixth from the coming of Antichrist to his death.",
-     "remarks": "The top and bottom strips are the middle and foot of the same two leaves. Not Hugh of St Cher, Vitalis (ps.-Albert), Berengaudus, Olivi or Joachim; the work is not identified."
+     "title": "Commentary on the Apocalypse",
+     "description": "A running commentary interprets the seven seals as ages of the Church, placing the present in the fifth and the sixth between the coming and death of Antichrist.",
+     "remarks": "The sequence of Isaiah and Ezekiel at 5:2 and the explanation of falling figs at 6:13 parallel Bede, possibly through an intermediary. The questions on martyrdom and resurrection and the distinction between the declensions of ficus are absent from the corresponding passages in Bede. The author remains unidentified. The sequence of lemmata supports the pairing of upper and lower passages, but a single bifolium is uncertain."
     }
+   ],
+   "bibliography": [
+    "Bede, Explanatio Apocalypsis I, chapters 5–6. Paris, Bibliothèque nationale de France, lat. 2368, ff. 13r, 16r–v.",
+    "Nicholas of Gorran, commentary on the Apocalypse. Cambridge, Corpus Christi College, MS 73, ff. 338v, 341v–342r.",
+    "Nicholas of Lyra, Postilla litteralis. Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 115, f. 13r–v.",
+    "Paris, Bibliothèque nationale de France, lat. 393, f. 259r, lat. 682, ff. 59v, 62r–v, and lat. 713, ff. 79r, 82r.",
+    "Vatican City, Biblioteca Apostolica Vaticana, Ross. 470, ff. 27v–28r. Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 394 Helmst., f. 185r–v."
    ]
   }
  },
@@ -6555,27 +6731,32 @@
   "catalogue_date": "1276 – 1325 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Reworking of William Peraldus, Summa de virtutibus, De dono timoris (rubric 'De speciebus timoris. LXXXIII'); order differs from the print and from Clm 2654; containing work unidentified",
-  "note": "The leaf carries Peraldus, Summa de virtutibus, De dono timoris: the end of the introduction on 1r, then the chapter De speciebus timoris (rubric \"LXXXIII\") through Cupiditatem nocendi per te habes on 1v. It agrees in sustained wording and sequence with the 1614 edition, pp. 330-331, and was checked on page images. The chapter is arranged differently from the printed text: there is no Bede/Bernard opening, Bernard's triplex timor comes after filial fear, and the chapter number does not fit Peraldus's divisions. A dated Peraldus manuscript of 1297 (Clm 2654) has the printed order, not the fragment's. So the leaf is recorded as partial: an abridgement or reworking of Peraldus whose own title is not yet identified. The catalogue's comparison with Ripelin's CTV V.39 is a parallel only.",
-  "verify": "https://www.digitale-sammlungen.de/en/view/bsb10526812?page=377",
-  "examined": "2026-10-14",
+  "identification": "Probably the anonymous Obmissis abridgement of William Peraldus, Summa de virtutibus, on the gift of fear (De speciebus timoris, LXXXIII)",
+  "note": "The preserved October readings match Vat. lat. 9993, ff. 167r–169v, in the direct opening with six fears, Gregory before the son’s fear of offending his father, and the three fears after the gloss on perfect love. Verweij assigns the Vatican copy to the Obmissis abridgement. The coordinator checked f. 169r against the October reading of 1vb. The Leipzig images were unavailable to verify this match directly. The Vatican witness lacks the number LXXXIII.",
+  "verify": "https://digi.vatlib.it/view/MSS_Vat.lat.9993/0341",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Probable Obmissis abridgement of William Peraldus, Summa de virtutibus",
+   "subtitle": "De dono timoris. De speciebus timoris (LXXXIII)",
    "tags": [
     "Topic: theology"
    ],
    "content": [
     {
-     "locus": "1r; 1v",
+     "locus": "1r–v",
      "text_language": "Latin",
-     "title": "William Peraldus, Summa de virtutibus, De dono timoris (reworked)",
-     "persons": "William Peraldus",
-     "description": "1r: end of the introduction to De dono timoris. 1v: chapter De speciebus timoris (rubric LXXXIII), to 'Cupiditatem nocendi per te habes'.",
-     "remarks": "Wording as in the 1614 edition, pp. 330-331, but the chapter is arranged differently from the print and from München, BSB, Clm 2654 (1297). The work containing this reworking is not identified."
+     "title": "On the gift of fear, probably from the Obmissis abridgement",
+     "description": "1r includes the discussion of fear and obedience (Gen. 22) and ends with the rubric De speciebus timoris. 1v treats the six fears, the three attributed to Bernard and the division of evils, continuing to Cupiditatem nocendi per te habes.",
+     "remarks": "The order and transitions agree with Vat. lat. 9993, ff. 167r–169v. The Vatican witness has no corresponding LXXXIII at the transition. William Peraldus wrote the underlying Summa. The abridger is unidentified. Comparison based on the October readings. The Leipzig images need to be checked again."
     }
    ],
    "bibliography": [
-    "Guilielmus Peraldus, Summa virtutum ac vitiorum (1614), pp. 330-331"
+    "Biblioteca Apostolica Vaticana, Vat. lat. 9993, ff. 2v, 4r, 167r–169v.",
+    "Michiel Verweij, Vierhonderd handschriften in tweeënhalve eeuw. Het geval van Peraldus, De Gulden Passer 85 (2007), p. 31 n. 16.",
+    "Guilelmus Peraldus, Summae virtutum ac vitiorum I (1614), pp. 329–331.",
+    "München, Bayerische Staatsbibliothek, Clm 18305, ff. 262v–263v, and Clm 14204, ff. 253r–v.",
+    "Kiel, Universitätsbibliothek, Cod. ms. Bord. 18, ff. 2v, 230r–v."
    ]
   }
  },
@@ -6624,23 +6805,38 @@
   "catalogue_title": "Unidentified theological text",
   "catalogue_date": "1201 – 1250 CE",
   "status": "partial",
-  "confidence": "low",
-  "identification": "Sunday-gospel homily or exposition on Mt 8:23-27 (4th Sunday after Epiphany), then Mt 13:24; cites Bede; collection unidentified",
-  "note": "Sunday-gospel homily or exposition: the end of the fourth Sunday after Epiphany (Matthew 8:23-27, boat of the cross, ships of the devil, Apocalypse 8:9) and the opening of the fifth (Matthew 13:24) under a red initial. The catalogue's \"Beda\" is a cited source. The leaf paraphrases Bede, In Lucam/In Marcum on the disciples waking Christ, and shares imagery with Remigius, hom. 9. The containing collection is unidentified, and Voragine's sermons for the day do not match. Both faces were read by the research reader at native size.",
+  "confidence": "medium",
+  "identification": "Sunday Gospel homilies on Matthew 8:23–27 and 13:24. Parallels to the Allegoriae, Navis and Navicula (PL 112, 1004D–1005B). Collection unidentified.",
+  "note": "Adjacent Navis and Navicula entries in the Allegoriae (PL 112, 1004D–1005B) parallel the boat of the cross, the ships of Tharsis and earthly joy, and especially the lost third as those following neither the active nor the contemplative life. The homily reverses the order and adds an explanation about premature rest. The new opening reads seminavit … gro suo (Mt 13:24), correcting MMFC 17737's Mt 20:1. Direct dependence and collection remain open.",
   "verify": "https://fragmentarium.ms/overview/F-2gqg",
-  "examined": "2026-10-14",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Sunday Gospel homilies on the storm at sea and the weeds in the field",
    "tags": [
     "Topic: sermons"
    ],
    "content": [
     {
+     "locus": "fol. [1]r–v, through Amen on [1]v",
      "text_language": "Latin",
-     "title": "Homily on the Sunday gospels: Mt 8:23-27 (Dominica IV post Epiphaniam) and Mt 13:24 (Dominica V)",
-     "description": "End of the exposition for the fourth Sunday after Epiphany and opening of the fifth.",
-     "remarks": "Bede is cited; the passage on the disciples waking Christ paraphrases Bede, In Lucam and In Marcum. The collection is not identified."
+     "title": "Homily on Matthew 8:23–27 (Dominica IV post Epiphaniam)",
+     "description": "The boat of the cross, with Matthew 9:1 and a citation of Bede. The ships of the devil are explained through Ezekiel 27:5, Psalm 47:8 and Apocalypse 8:9, including a distinction between the active and contemplative lives.",
+     "remarks": "The Allegoriae under Navis and Navicula give closely related interpretations in another order. Direct use is uncertain. Bede is cited within the exposition. The collection is unidentified."
+    },
+    {
+     "locus": "fol. [1]v, final four surviving lines",
+     "text_language": "Latin",
+     "title": "Homily on Matthew 13:24 (Dominica V post Epiphaniam)",
+     "description": "Inc. Simile est regnu[…] patrifamilias qui seminavit […]gro suo. Regn[…] celorum ut […].",
+     "remarks": "The sowing and field distinguish this expanded lemma from the opening of Matthew 20:1. Only the beginning of the exposition survives."
     }
+   ],
+   "bibliography": [
+    "Allegoriae in universam sacram scripturam (attribution disputed), PL 112, cols. 1004D–1005B, Navis and Navicula.",
+    "Beda Venerabilis, In Marci evangelium II, PL 92, col. 174, and In Lucae evangelium III, col. 435.",
+    "Homilia IX printed under Remigius of Auxerre, Novae eruditorum deliciae III (1793), pp. 233–235.",
+    "Manuscripta, mmfc-17737, text unit mmfc-54529."
    ]
   }
  },
@@ -6656,24 +6852,29 @@
   "catalogue_title": "Antiphonarium (?)",
   "catalogue_date": "1326 – 1450 CE",
   "status": "partial",
-  "confidence": "low",
-  "identification": "Rhythmic poem on St Agnes, 'Mundi orbis gratuletur', followed by colophon verses naming Martinus de Grudencz; not in Analecta Hymnica, Chevalier or Cantus",
-  "note": "The Agnes poem on 1v (\"Mundi orbis gratuletur deum trinum veneretur Agnetis\") was not found in AH 1-55 (full-text grep), Chevalier RH, Mone or Cantus; Walther's Initia could not be searched. Its signature verses (\"Nomen autoris si tu scrutamine queris / Mar tibi sit primum ...\") are a known colophon printed by Feller (1686, p. 448) from a Leipzig Paulina manuscript and discussed in Centralblatt für Bibliothekswesen 11 (1894), no. 36. Martinus de Grudencz is therefore attested as the name in a scribe's colophon, and his authorship of the poem is not established. Partial, low: the genre and subject are clear, but the text is unprinted as far as checked.",
-  "verify": "https://fragmentarium.ms/overview/F-bgku",
-  "examined": "2026-10-14",
+  "confidence": "medium",
+  "identification": "Rhymed Agnes poem Mundi orbis gratuletur, with a probable model in the Elisabeth sequence Gaude Sion quod egressus (AH 55, no. 120, units 13–14). Authorship and melody unresolved.",
+  "note": "On 1v the October image-only reading has Quod negatum est natur(e)(?) and then Vita at the same positions as units 13–14 of Gaude Sion quod egressus (AH 55, no. 120), checked in Pal. lat. 857, 70v and Clm 23286, 297v–298r. The possible closing cue strengthens the parallel. The Leipzig wording, tune and role of Martinus remain open.",
+  "verify": "https://digi.vatlib.it/view/MSS_Pal.lat.857/0144",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
    "content": [
     {
      "locus": "1v",
      "text_language": "Latin",
-     "title": "Rhymed poem on St Agnes, Mundi orbis gratuletur, with colophon verses",
-     "remarks": "Not in Analecta Hymnica, Chevalier or Cantus. The verses naming Martinus de Grudencz (Nomen autoris si tu scrutamine queris) are a known colophon, printed by Feller from a manuscript of the Leipzig Paulina; his authorship of the poem is not established."
+     "title": "Mundi orbis gratuletur, rhymed poem on St Agnes",
+     "description": "The words Quod negatum est nature and the following Vita in the provisional reading parallel the openings of units 13 and 14 of the Elisabeth sequence Gaude Sion quod egressus.",
+     "remarks": "The possible reference near the end remains uncertain. The model and tune need confirmation. The verses naming Martinus de Grudencz have a parallel in a colophon transmitted by Feller. His role in composing the poem remains open."
     }
    ],
    "bibliography": [
-    "J. Feller, Catalogus codicum manuscriptorum Bibliothecae Paulinae in Academia Lipsiensi (Leipzig 1686), p. 448",
-    "Centralblatt für Bibliothekswesen 11 (1894), no. 36"
+    "Analecta Hymnica 55, no. 120, p. 140, especially units 13–14.",
+    "Biblioteca Apostolica Vaticana, Pal. lat. 857, ff. 70r–v.",
+    "München, Bayerische Staatsbibliothek, Clm 23286, ff. 297r–298r.",
+    "St. Gallen, Stiftsbibliothek, Cod. Sang. 343, pp. 197–198.",
+    "Analecta Hymnica 3, no. 38, p. 193, and München, Bayerische Staatsbibliothek, Clm 19824, f. 278v.",
+    "Max Perlbach, Zur Geschichte des Bücherwesens im Ordenslande Preussen, Centralblatt für Bibliothekswesen 11 (1894), p. 158, nos. 35–36."
    ]
   }
  },
@@ -15405,13 +15606,13 @@
   "catalogue_date": "not given",
   "status": "partial",
   "confidence": "low",
-  "identification": "Index or list of questions with red question numbers (·99·, ·109·, ·111·), possibly to Johannes of Freiburg, Summa confessorum, book III: the ·109· strip fits title 34, qq. 108-109 (satisfaction) and the ·99· strip possibly title 33, qq. 99-101 (absolution from excommunication); not the printed alphabetical tabula in wording; index not identified",
-  "note": "Four small strips keep 3-5 lines each of short Latin entries, each closed by a red number with the rest of the line blank. Beside ·99· strip 246-3r reads 'qui e.. tu- / posset [..]oluere' and then starts a new entry 'Qual.. debeat [..] ab[so]l..', read with the source in view (a blind reader had 'poſſet(?) ... [.]ebea[.](?) ... abſ[.]l[..](?)', low confidence); beside ·109· strip 246-4r has 'satisfac-' twice and '[..]facere', and a blind reader tentatively read '[.]atiſfa(ci)o(n)es(?)' there among alternatives. These fit book III of the Summa confessorum, where q. 109 of title 34 concerns satisfaction and title 33 has the questions on absolution from excommunication. The wording is not that of the printed tabula (1476 Augsburg edition, entries Absolutio, Satisfactio, Flagellum, Confessio), which Munich, Clm 2684 has in the same words for qq. 110-112; no line collates, the phrase searched was not found in Google Books, MDZ full text or Corpus Corporum, and no other work (Raymund, the Astesana, abridgements) was tested on the page. The strips are not from the same manuscript as F-d7a7, the printed Tabula of the same work.",
-  "verify": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=702",
-  "examined": "2026-11-09",
+  "identification": "Latin register on absolution and probably satisfaction, possibly related to Johannes of Freiburg, Summa confessorum III.33–34. Register unidentified.",
+  "note": "In Clm 14268 and Clm 4520 the question about the issuer's power to absolve is numbered 100 and an item on thefts and lost goods intervenes before the form of absolution. The Augsburg main text puts the two topics together at 100–101, against apparent 99 on 246-3r. Samples of Raymond with William of Rennes, the Astesana and the Pisanella give no matching sequence.",
+  "verify": "https://www.digitale-sammlungen.de/en/view/bsb00139909?page=635",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
-   "title": "Index of questions on absolution and satisfaction, with red question numbers",
+   "title": "Latin index of questions on absolution and satisfaction",
    "tags": [
     "Topic: Canon Law"
    ],
@@ -15419,13 +15620,14 @@
     {
      "locus": "Stams_STA_Frg_246_01r04r; Stams_STA_Frg_246_01v04v",
      "text_language": "Latin",
-     "title": "Index entries with question numbers 99, 109, 111, possibly to Johannes of Freiburg, Summa confessorum, book III",
-     "description": "Four strips (246-1 to 246-4) with 3-5 lines each along one edge; short entries each closed by a red number. 246-3r: [..] qui e.. tu- / posset [..]oluere ex[..] ·99· / [Q]ual.. debeat [..] ab[so]l[..]. 246-4r: [s]atisfac.. ei [..] ·109· / satisfaciend[um] [..]. 246-3v: [..] ·111·. 246-1r is an old paper label (F 228) without manuscript text.",
-     "remarks": "The ·109· entry fits Summa confessorum III.34, qq. 108-109 (satisfaction), and the ·99· entry possibly III.33, qq. 99-101 (absolution). The wording differs from the printed tabula (Augsburg 1476); the index is not identified."
+     "title": "Register with red numbers 99, 109 and 111",
+     "description": "Short entries on pieces 246-2 to 246-4 include ‘posset […]oluere(?)’ before 99 on 3r, 111 on 3v and traces of ‘satisfac-’ around 109 on 4r.",
+     "remarks": "246-1 bears an old label. The order on 3r may reflect Johannes of Freiburg, Summa confessorum III.33, qq. 100–101, but the number differs. Two manuscript tables insert a question between these topics. The register remains unidentified."
     }
    ],
    "bibliography": [
-    "Johannes of Freiburg, Summa confessorum (Augsburg: Günther Zainer, 1476), tabula, entries Absolutio and Satisfactio; book III, titles 33 and 34"
+    "Johannes of Freiburg, Summa confessorum (Augsburg, Günther Zainer, 1476), III.33–34 and tabula, Absolutio and Satisfactio",
+    "Munich, Bayerische Staatsbibliothek, Clm 14268, digital images 860–861 and 941, and Clm 4520, digital images 635 and 694"
    ]
   }
  },
@@ -15662,13 +15864,14 @@
   "catalogue_date": "1201 – 1300 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Lecture commentary on the glossed Ezekiel (Ez 38:4-39:29), close to Stephen Langton's Ezekiel commentary",
-  "note": "A lecture commentary on Ezekiel 38-39 that takes the Glossa ordinaria as its lemmata. Wording absent from the Gloss agrees closely with Stephen Langton's Ezekiel commentary in Brugge, Openbare Bibliotheek, MS 38, ff. 115v-117r (read on images), but order and wording differ elsewhere and the leaf has passages Brugge 38 lacks, so it may be another reportatio of Langton, a text dependent on him or an earlier source such as Peter the Chanter. Langton's moral commentary and Hugh of Saint-Cher's postill were read and rejected. The catalogue's faces are in reverse order.",
-  "verify": "https://fragmentarium.ms/overview/F-xmi2",
-  "examined": "2026-11-25",
+  "identification": "Lecture commentary on glossed Ezekiel 38–39, with parallels in manuscripts attributed to Peter the Chanter and Stephen Langton. Author and redaction unresolved.",
+  "note": "Paris, BnF lat. 16793, f. 57va and lat. 17988, f. 80vb, catalogued under Peter the Chanter, share Exeter’s passage about the rarity of heretics and the bishops, absent here in Brugge 38. They place it before the Easter exposition and appear to read eliminant where Exeter has examinant. At Ez 38:21 Exeter shares the Arius and Sabellius example with Brugge instead. Neither comparison establishes the lecturer.",
+  "verify": "https://gallica.bnf.fr/ark:/12148/btv1b9067746j/f61.item",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
-   "subtitle": "Ez 38:4-39:29",
+   "title": "Lecture commentary on the glossed Book of Ezekiel",
+   "subtitle": "Ezekiel 38–39 and the transition to the temple vision",
    "tags": [
     "Topic: Bible"
    ],
@@ -15676,10 +15879,16 @@
     {
      "locus": "F34_v; F34_r",
      "text_language": "Latin",
-     "title": "Lecture commentary on the glossed Ezekiel, Ez 38:4-39:29",
-     "description": "Takes the words of the Glossa ordinaria as lemmata ('glo.', 'interl.') and turns to chapter 40.",
-     "remarks": "Close to Stephen Langton's Ezekiel commentary in Brugge, Openbare Bibliotheek, MS 38, ff. 115v-117r, in matter absent from the Gloss, but differing in order and wording and with passages Brugge 38 lacks. F34_v precedes F34_r."
+     "title": "Exposition of Ezekiel 38–39 and the Glossa ordinaria",
+     "description": "Includes discussion of the interlinear gloss on deserti iugiter (38:8), the burial of Gog (39:12–15) and a notice on Gregory and Jerome after portabunt confusionem suam (39:26).",
+     "remarks": "F34_v precedes F34_r. The discussion of bishops and heretics parallels two Paris copies catalogued under Peter the Chanter, in a different order. The example of Arius and Sabellius at 38:21 agrees with Brugge 38, attributed to Stephen Langton. The author remains uncertain."
     }
+   ],
+   "bibliography": [
+    "Paris, Bibliothèque nationale de France, lat. 16793, ff. 56r–58r and lat. 17988, ff. 79r–81v (Repertorium Biblicum 6488)",
+    "Brugge, Openbare Bibliotheek, MS 38, ff. 115v–117r and Paris, Bibliothèque nationale de France, lat. 393, f. 165va (Repertorium Biblicum 7834)",
+    "Glossa ordinaria, Ez 38:8, 20 and 39:12–15, 23, ed. Gloss-e",
+    "Tours, Bibliothèque municipale, ms. 338, f. 181v and Toulouse, Bibliothèque municipale, ms. 23, f. 257v"
    ]
   }
  },
@@ -16353,26 +16562,32 @@
   "catalogue_date": "1451 – 1500 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Preachers' key-word compilation abridging Guillelmus Peraldus, Summa de virtutibus",
-  "note": "Not sermons but a key-word compilation for preachers, each entry opening with a red initial (Fides, Pax, Perseverantia, Sacerdos, Spes, Spiritus sanctus and others) with its own cross-references ('quere 18 G iij'). Three passages on two pieces abridge Peraldus's Summa de virtutibus (De fide, De spe, De oratione), read on page images of the Paris 1648 edition; one was confirmed by two blind readers. The compiling work, which reorders Peraldus and adds matter not in the Summa, was not found; Bromyard and Bersuire were rejected. About twenty faces are unread.",
-  "verify": "https://archive.org/details/summaevirtutumac00guil",
-  "examined": "2026-11-25",
+  "identification": "Preachers' key-word compilation with excerpts parallel to Peraldus's Summa de virtutibus and epistle sermons, the Distinctiones of frater Mauritius and the Flos theologiae attributed to Nicolaus de Byard",
+  "note": "Peraldus's six effects of perseverance run across [2]v and [12]r, supporting a pairing of those pieces. The shield and Acts gloss match Flos theologiae, the river and dove match Peraldus's epistle sermons 37 and 61, and the bride ends nine elevations as in Troyes 1703, f. 172v. Read Spes iuvatur for Pax on [13]v. The compilation remains unnamed.",
+  "verify": "https://archive.org/details/summaevirtutumac00guil/page/n354/mode/1up",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
-   "title": "Preachers' key-word compilation",
+   "title": "Preachers' compilation arranged under key words",
    "tags": [
     "Topic: sermons"
    ],
    "content": [
     {
+     "locus": "fols. [1]r–[17]v (parts)",
      "text_language": "Latin",
-     "title": "Key-word compilation for preachers, abridging Guillelmus Peraldus, Summa de virtutibus",
-     "description": "Entries headed by red initials (Fides, Pax, Perseverantia, Sacerdos, Spes, Spiritus sanctus and others), with internal cross-references ('quere 18 G iij').",
-     "remarks": "Passages on faith, hope and prayer abridge Peraldus, Summa de virtutibus; other matter is not in the Summa. The compiling work is not identified."
+     "title": "Preaching material on the virtues, spiritual ascent and other subjects",
+     "description": "Red initials introduce entries including Fides, Perseverancia, Odium, Sacerdos, Spes and Spiritus sanctus. Internal references use quere with numbers and letters. Fol. [13]v reads Spes iuvatur. The sequence of elevations on [3]r–v and [10]v–r ends with the bride's embrace at the ninth elevation.",
+     "remarks": "Passages on faith, prayer, hope and perseverance abridge Guillelmus Peraldus, Summa de virtutibus. The six effects of perseverance suggest [2]v above [12]r. On [12]v and [2]r the farmer, shield and gloss on Acts 20 parallel Flos theologiae, attributed to Nicolaus de Byard. The river on [11]v and the dove on [16]r, [15]v and [16]v parallel Peraldus's Sunday epistle sermons. The elevations parallel the Distinctiones of frater Mauritius in Troyes 1703. The neighbouring entries differ. The compilation, its compiler and the physical joins remain uncertain."
     }
    ],
    "bibliography": [
-    "Guillelmus Peraldus, Summae virtutum ac vitiorum (Paris, 1648)"
+    "Guillelmus Peraldus, Summae virtutum ac vitiorum, I (Paris, 1648), p. 39, De spe, pp. 122–124, De patientia, pp. 293–295, and De oratione, scan 385.",
+    "Guillelmus Peraldus, Sermones de tempore et de sanctis (Tübingen, Johann Otmar, 1499), GW 12048, epistle sermons 37, 60 and 61, Zürich, Zentralbibliothek, Ra 67, images 97 and 145.",
+    "Paris, Bibliothèque nationale de France, lat. 12422, views 357 and 382.",
+    "Troyes, Médiathèque de Troyes Champagne Métropole, MS 1703, ff. 1r and 172r–173r, Distinctiones fratris Mauritii.",
+    "Flos theologiae sive Summa de abstinentia, attributed to Nicolaus de Byard (Basel, Johannes Amerbach, by 28 September 1481), GW M48236, Basel, Universitätsbibliothek, UBH Aleph C III 5, ff. 262v–263r.",
+    "Dictionarius pauperum (Strasbourg, Knoblouch, 1516), ch. 80, De odio, ff. 118v–119v, AKB Mb 1550 (a)."
    ]
   }
  },
@@ -16387,41 +16602,46 @@
   "shelfmark": "HS.2749/12",
   "catalogue_title": "Philosophical treatise",
   "catalogue_date": "1351 – 1400 CE",
-  "status": "partial",
-  "confidence": "medium",
-  "identification": "Unidentified scholastic commentary on Alexander de Villa Dei, Doctrinale, at the opening of Part II (display lemma probably v. 1074, '[H]ic iubet ordo libri(?)'); in the lower margin an extract from Richard of St Victor, In Apocalypsim (summary of Apoc. 16-17)",
-  "note": "The columns carry a commentary at the turn to Part II of the Doctrinale ('Ista secunda pars doctrinalis', dyasinthetica, questions on regimen); the display lemma is probably '[H]ic iubet ordo libri(?)' (v. 1074), with 'ordo libri' not confirmed by two blind readers and accepted by the coordinator as probable only, and the underlined quotation of Prohemium v. 19, '[hic pro posse meo vocum regimen reserabo](?)', is uncertain except for 'meo'. The commentary's own prose, including a comparison of the sentence with the body built from bones and nerves that seems to cite Constantine's Pantegni (title words uncertain to the blind readers), was not found in Magister Symon's Questiones (ed. Bos 2019), the 1492 printed gloss or Thurot's extracts; the unprinted commentaries listed by Thurot and Bursill-Hall are next. The ten lines added below the recto columns follow Richard of St Victor, In Apocalypsim (PL 196), across three consecutive sentences, compared with the Corpus Corporum transcription, not a page.",
-  "verify": "https://fragmentarium.ms/overview/F-32dj",
-  "examined": "2026-11-27",
-  "identified_on": null,
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Richard of St Victor, In Apocalypsim Joannis V, extracts in the lower margin of [1]r. The commentary on the Doctrinale in the columns remains unidentified.",
+  "note": "A separate hand excerpts Richard in the ten lines below the recto columns. The opening follows PL 196, 829D–830A with omissions. After vita eterna the writer jumps to 838A–B, adds material resembling col. 835 and reverses the last pair of glosses. The main hand explains the opening of Doctrinale II and argues against definitions of regimen. Its author remains unknown.",
+  "verify": "https://archive.org/details/patrologiaecur196mign/page/n438/mode/1up",
+  "examined": "2026-12-12",
+  "identified_on": "2026-11-27",
   "fragmentarium": {
-   "title": "Commentary on Alexander de Villa Dei, Doctrinale",
-   "subtitle": "Opening of Part II (probably v. 1074, [H]ic iubet ordo libri(?)); with an added extract from Richard of St Victor, In Apocalypsim",
+   "title": "Commentary on Alexander de Villa Dei, Doctrinale, with excerpts from Richard of St Victor, In Apocalypsim Joannis",
+   "subtitle": "Part II of the grammar and, in a separate hand below the recto columns, excerpts from book V on Revelation 16–17",
    "tags": [
-    "Topic: grammar"
+    "Topic: grammar",
+    "Topic: theology"
    ],
    "content": [
     {
-     "locus": "fol. [1]r-[1]v, columns",
+     "locus": "fol. [1]ra–vb, columns",
      "text_language": "Latin",
-     "title": "Commentary on the Doctrinale, Part II (unidentified)",
-     "description": "End of an introduction on dyasinthetica, comparing the sentence with the body built from bones and nerves and apparently citing Constantine's Pantegni (title words uncertain); display lemma '[H]ic iubet ordo libri(?)', probably Doctrinale v. 1074; divisio 'Ista secunda pars doctrinalis ...'; notabilia on the ordo procedendi, quoting Prohemium v. 19 ('[hic pro posse meo vocum regimen reserabo](?)'), and questions on regimen.",
-     "remarks": "The locus rests on the display lemma, read as probable, and on the surrounding prose. The commentary's prose was not found in print or in the edition of Magister Symon's Questiones (Bos 2019). Verso col. b not read."
+     "title": "Unidentified commentary on the Doctrinale, Part II, chapter VIII",
+     "description": "An introduction comparing the body and the sentence, possibly citing the Pantegni, precedes the lemma '[H]ic iubet ordo libri(?)' (v. 1074). The division into government and construction is followed by a discussion of order quoting 'hic pro posse meo vocum …' (Prohemium 19). A question on definitions of regimen leads to objections, including 'numquam casus in oratione ponitur absolute'.",
+     "remarks": "The display line is faint. Darmstadt Hs 2642 also quotes the prologue at this point. Its exposition and the openings in Paris latin 8422 and 17882 differ from the argument here. The commentator remains unknown."
     },
     {
      "locus": "fol. [1]r, lower margin (second hand)",
      "text_language": "Latin",
-     "title": "In Apocalypsim Joannis (extract)",
      "persons": "Richardus de Sancto Victore",
-     "description": "From the summary of Apoc. 16-17: ... Caput Christi deus, caput anti[christi diabolus] ... Septimus angelus ordo predicatorum ult[imus] ... civitas magna malorum congregacio ... Septem capita ...",
-     "remarks": "Compared with the Patrologia text (PL 196) through Corpus Corporum, by sentence; not collated in full. The right-hand third of each line was not reread."
+     "title": "In Apocalypsim Joannis, V, excerpts",
+     "description": "Ten lines under the rule. From the gathering of the wicked and the heads of Christ and Antichrist to the seventh angel, the beast, the waters and the end of the world.",
+     "remarks": "Lines 1–3 follow PL 196, 829D–830A. Line 3 moves directly to 838A–B. Additional material on the horns and the hour recalls col. 835. The last two glosses appear in reverse order."
     }
    ],
    "bibliography": [
-    "D. Reichling, Das Doctrinale des Alexander de Villa-Dei, Berlin 1893 (vv. 19 and 1074).",
-    "Richardus de Sancto Victore, In Apocalypsim Joannis, PL 196."
+    "D. Reichling, Das Doctrinale des Alexander de Villa-Dei, Berlin, 1893, pp. 8 and 70 (vv. 19 and 1074).",
+    "C. Thurot, Notices et extraits de divers manuscrits latins pour servir à l’histoire des doctrines grammaticales au moyen âge, Paris, 1869, pp. 33, 55 and 318.",
+    "Paris, BnF, latin 8422, ff. 26vb–28ra, and latin 17882, ff. 1ra–b, 155r.",
+    "Darmstadt, Universitäts- und Landesbibliothek, Hs 2642, images 198 and 265.",
+    "Richardus de Sancto Victore, In Apocalypsim Joannis, V.8–9, PL 196, cols. 829D–830A, 835 and 838A–B."
    ]
-  }
+  },
+  "kind": "theology"
  },
  {
   "id": "F-xra7",
@@ -16692,43 +16912,66 @@
   "shelfmark": "Frg. 6",
   "catalogue_title": "Sermones",
   "catalogue_date": "1201 – 1299 CE",
-  "status": "partial",
-  "confidence": "low",
-  "identification": "Two Latin sermons for St Lawrence, on Probasti Domine cor meum (Ps. 16:3) and on the epistle Qui parce seminat (2 Cor. 9:6); searches for these phrases returned p. 157 of Ziegler's description of Zwettl Cod. 348 (no text seen); if the sermons belong to its Sermones de sanctis, that collection is attributed to Thomas de Lisle or to Thomas Brito",
-  "note": "The first sermon opens 'Probasti domine cor meum ... Si vis aliter procedere de hoc verbo nota quod multa mirabilia leguntur de beato Laurentio' and quotes the Lawrence legend ('in craticula positus te Deum non negavi'); the second opens 'Qui parce seminat ... ad laudem beati Laurentii diversa concurrunt(?) que hodierno officio(?)', words two blind readers could not confirm, and expounds the epistle phrase by phrase. Google Books searches for these phrases inside Ziegler's Zwettl catalogue (1997) returned p. 157 of his description of Zwettl, Stiftsbibliothek, Cod. 348 (no text seen), among them 'aliter procedere de hoc verbo', which no other book returned. If the sermons belong to that collection, Schneyer gives it to Thomas de Lisle, Kaeppeli (cited second-hand) to Ps.-Thomas de Insula (Thomas Brito). Neither the catalogue text nor any witness of the Lawrence sermons was read, so no text was compared; images of Zwettl 348 (HMML microfilm or the abbey) would test the lead. The upper and lower strips probably make up the two faces of one bifolium, with text running on across the cuts.",
-  "verify": "https://fragmentarium.ms/overview/F-a5ev",
-  "examined": "2026-11-27",
-  "identified_on": null,
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Thomas Agni of Lentini (attributed), Sermones sanctorales speciales, St Lawrence, two Probasti, Qui parce seminat and Dispersit (Madrid BH MSS 71, ff. 154r-156r)",
+  "note": "A research reader matched the closing lines of one Probasti, the second Probasti, Qui parce and a separate Dispersit to Madrid BH MSS 71, ff. 154r-156r, on manuscript images. The three faults under persecution and the dedit non rapuit and non retinuit sequence identify the prose across both strips. Innsbruck also has non vendidit with Luke 6 and reads hilari for liberali. The Madrid colophon and Bataillon support Thomas Agni of Lentini, with authorship and the fragment’s date still open to review.",
+  "verify": "https://patrimoniodigital.ucm.es/iiif/2/405319/full/full/0/default.jpg",
+  "examined": "2026-12-12",
+  "identified_on": "2026-12-12",
   "fragmentarium": {
-   "title": "Two sermons for St Lawrence",
-   "subtitle": "On Probasti Domine cor meum (Ps. 16:3) and on the epistle Qui parce seminat (2 Cor. 9:6-10); searches for these phrases returned p. 157 of Ziegler's description of Zwettl Cod. 348 (no text seen); if the sermons belong to its Sermones de sanctis, Thomas de Lisle or Thomas Brito",
+   "title": "Thomas Agni of Lentini (attributed), Sermones sanctorales speciales",
+   "subtitle": "St Lawrence, two treatments of Probasti, Qui parce seminat and Dispersit dedit pauperibus",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Thomas Agni de Lentino OP (attributed)"
+    }
+   ],
    "tags": [
     "Topic: sermons"
    ],
    "liturgica": "Feast of St Lawrence (10 August)",
    "content": [
     {
-     "locus": "01_r (right half) + 02_v (right half), 01_v (left half) + 02_r (left half)",
+     "locus": "01_r C, lines 1-3",
      "text_language": "Latin",
-     "title": "Sermon for St Lawrence on Probasti Domine cor meum et visitasti nocte (Ps. 16:3)",
-     "description": "Inc. (blue P) Probasti domine cor meum et visitasti nocte igne me &c. Si vis aliter procedere de hoc verbo nota quod multa mirabilia leguntur de beato Laurentio ... triplicem statum eius. In quorum primo fuit probatus corde, secundo visitatus nocte, tercio examinatus igne. It goes on through prelacio, persecution of the church and his own passion (gridiron, 'in craticula positus te Deum non negavi') and ends on 01_v/02_r col. B.",
-     "remarks": "Searches for 'Probasti domine cor meum' and 'Si vis aliter procedere de hoc verbo nota quod' returned p. 157 of Ziegler's description of Zwettl Cod. 348 (vol. IV, 1997; Google Books, no text seen; no witness of the sermon read). Strips 01_r/02_v and 01_v/02_r are probably each one face, the upper and lower halves of the same columns; on that reconstruction the right half of 01_r/02_v is the first leaf (P on 1ra, Q on 1vb, as in the ULBT Repertoriumsblatt). Candidate authors, if the sermons belong to the Zwettl collection: Thomas Brito (Ps.-Thomas de Insula) or Thomas de Lisle."
+     "title": "In festo sancti Laurentii, Probasti (first treatment)",
+     "persons": "Thomas Agni de Lentino OP (attributed)",
+     "description": "End only, “hostium. Alius odor leticie in leticia ad exultacionem angelorum. Et sic patet totum.”",
+     "remarks": "Madrid BH MSS 71, f. 154r, immediately above the next Probasti. Letters A-D count columns from the left on each image."
     },
     {
-     "locus": "01_v + 02_r (from col. B line 5 of 02_r), then 01_r + 02_v (left half)",
+     "locus": "01_r C-D from P, 02_v C-D, 01_v A-B, 02_r A-B before Q",
      "text_language": "Latin",
-     "title": "Sermon for St Lawrence on the epistle Qui parce seminat (2 Cor. 9:6-10)",
-     "description": "Inc. (red Q) Qui parce seminat parce et metet et qui seminat &c. Ad laudem beati Laurentii diversa concurrunt(?) que hodierno officio(?) ... Si quidem evangelium introducitur ad laudem sue passionis (Io. 12:24) ... introitus(?) (Confessio(?) et pulchritudo) ... epistola. It then expounds 'dispersit', 'dedit', 'pauperibus(?)' and 'iustitia eius manet in saeculum saeculi' (alms as a debt).",
-     "remarks": "Searches for 'Qui parce seminat', 'beati Laurentii diversa concurrunt', 'hodierno officio' and 'Dispersit dedit pauperibus' returned p. 157 of Ziegler's description of Zwettl Cod. 348 (no text seen); on the leaf 'diversa concurrunt' and 'hodierno officio' are uncertain. Paris, BnF lat. 15934, the other accessible witness of the collection, runs (as sampled) from Andrew to Peter and Paul and could not be compared. If the sermons belong to that collection: Schneyer (Rep. 5, pp. 631-670) gives it to Thomas de Lisle OP, bishop of Ely; Kaeppeli (SOPMA IV no. 3812) to Ps.-Thomas de Insula (Thomas Brito, c. 1260s), reported second-hand."
+     "title": "In festo sancti Laurentii, Probasti (second treatment, Ps 16:3)",
+     "persons": "Thomas Agni de Lentino OP (attributed)",
+     "description": "“Probasti domine cor meum ... Si vis aliter procedere de hoc verbo” introduces three states of Lawrence, office, persecution and martyrdom.",
+     "remarks": "Madrid BH MSS 71, ff. 154r-v. Innsbruck has mirabilia leguntur for commendabilia legimus. The sequence of faults under persecution and responses on the gridiron agrees. The text supports pairing 01_r above 02_v and 01_v above 02_r."
+    },
+    {
+     "locus": "02_r B, from red Q to bottom",
+     "text_language": "Latin",
+     "title": "In festo sancti Laurentii, Qui parce seminat (2 Cor 9:6)",
+     "persons": "Thomas Agni de Lentino OP (attributed)",
+     "description": "“Qui parce seminat parce et metet ... ad laudem beati Laurentii diversa concurrunt” introduces the Gospel, entrance chant and epistle.",
+     "remarks": "Madrid BH MSS 71, f. 154v, ad laudandum beatum Laur. The Madrid sermon continues on f. 155r. No continuous join to 01_v C."
+    },
+    {
+     "locus": "01_v C-D, 02_r C-D, 01_r A-B, 02_v A-B",
+     "text_language": "Latin",
+     "title": "In festo sancti Laurentii, Dispersit dedit pauperibus (Ps 111:9, 2 Cor 9:9)",
+     "persons": "Thomas Agni de Lentino OP (attributed)",
+     "description": "From the explanation of the epistle through the manner and recipients of giving, debts and reward.",
+     "remarks": "Madrid BH MSS 71, ff. 155v-156r, separate red D in Madrid. The opening initial is lost in Innsbruck. The fragment includes non vendidit with Luke 6 and largo et hilari where Madrid has largo et liberali. The join fa-/cienda links 02_r C and 01_v D. The end is faint."
     }
    ],
    "bibliography": [
-    "C. Ziegler, Zisterzienserstift Zwettl. Katalog der Handschriften des Mittelalters IV: Codex 301-424, Zwettl 1997, pp. 149-161 (Cod. 348), esp. p. 157 (Google Books xmIsAAAAYAAJ, search only; not seen)",
-    "J. B. Schneyer, Repertorium der lateinischen Sermones des Mittelalters V (Autoren R-W), pp. 631-670 (Thomas de Lisle), witnesses p. 662 (archive.org full-text snippets only)",
-    "Paris, BnF, lat. 15934 (Gallica btv1b9067273q), ff. 1-140: the same collection, Andrew to Peter and Paul plus Commune as sampled; no Lawrence sermons seen",
-    "T. Kaeppeli, Scriptores Ordinis Praedicatorum Medii Aevi IV, Rome 1993, pp. 369-370, no. 3812 (cited after Les Enluminures, TM 65; not seen)"
+    "Madrid, Universidad Complutense, Biblioteca Histórica Marqués de Valdecilla, BH MSS 71, index under Laurentii martiris, ff. 153v-156r and 233v (closing note).",
+    "Louis-Jacques Bataillon, “Approaches to the Study of Medieval Sermons”, Leeds Studies in English, n.s. 11 (1980), pp. 26-27 and 34 nn. 46, 52."
    ]
-  }
+  },
+  "kind": "theology"
  },
  {
   "id": "F-3atu",
@@ -16842,27 +17085,31 @@
   "catalogue_date": "1401 – 1500 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Accessus to Ovid's Metamorphoses with a prose summary of Book I; the title explanation follows Huguccio, Derivationes, s.v. Metha; opening close to Incipitarium Ovidianum no. 439",
-  "note": "Not a treatise on creation: the leaf names its subject ('Incipit liber methamorphoseos', 'Et in hoc terminatur primus liber') and runs from a list of Ovid's works through Book I to Phaethon, with blank paper after it. Its explanation of the title reproduces Huguccio, Derivationes, s.v. Metha, nearly word for word ('greci enim carentes ablatiuo genitiuum ponunt pro eo constructum cum prepositione ad modum ablatiui'), compared with the text as quoted in secondary works (snippets), not the edition. After a first word that neither two blind readers nor the coordinator could settle ('[S?]ciendum(?)'), the opening 'quod publius ouidius naso poeta famosus qui fuit tempore octa[uiani]' agrees with Coulson and Roy, Incipitarium Ovidianum no. 439 (London, BL, Harley 2489, f. 1), compared from the repertory entry only. Harley 2489 is not digitised, so the body was not collated; images of its f. 1 would show whether it is the same text.",
+  "identification": "Anonymous Latin accessus and prose exposition of Ovid, Metamorphoses I. The title gloss belongs to the tradition of Huguccio and Balbus.",
+  "note": "Balbus, Catholicon, Autun S 47 (41) f. 256va, shares Gent's compact derivation and de mutacione where Paris lat. 15462 f. 88rb has de mutationis. Gent names the Catholicon for chaos. The Narrationes skip Io's writing and end I earlier. Harley 2489 no. 480 concerns the Fasti, leaving no. 439 to check against the reproduction listed at Ohio State.",
   "verify": "https://fragmentarium.ms/overview/F-exbj",
-  "examined": "2026-11-27",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
-   "title": "Accessus to Ovid's Metamorphoses with a prose summary of Book I",
-   "subtitle": "Inc. [S?]ciendum(?) quod Publius Ovidius Naso poeta famosus qui fuit tempore Octa[viani Augu]sti",
+   "title": "Accessus to Ovid's Metamorphoses and prose exposition of Book I",
+   "tags": [
+    "Topic: Classical literature",
+    "Topic: Commentary"
+   ],
    "content": [
     {
-     "locus": "fol. [1]r-v (with fragm B and C)",
+     "locus": "fol. [1]r–v (fragm. A, B and C)",
      "text_language": "Latin",
-     "title": "Accessus and prose summary of Ovid, Metamorphoses, Book I",
-     "description": "Inc. [S?]ciendum(?) quod Publius Ovidius Naso poeta famosus qui fuit tempore Octa[viani Augu]sti scripsit multos libros. Expl. filium suum ad domum patris sui scilicet Phebi. Et in hoc terminatur primus liber. A list of Ovid's works, an explanation of the title, then the content of Book I from the creation to Phaethon and Epaphus, with quotations from Genesis, Virgil's Georgics and Juvenal.",
-     "remarks": "The first word of the incipit is uncertain. The words after it agree with Coulson and Roy, Incipitarium Ovidianum, no. 439 (London, BL, Harley 2489, f. 1, s. XV), compared from the repertory entry only; Harley 2489 is not digitised and the body was not collated. The explanation of the title follows Huguccio, Derivationes, s.v. Metha. Anonymous."
+     "title": "Accessus and prose exposition of Ovid, Metamorphoses I",
+     "description": "Inc. [Sciendum?] quod Publius Ovidius Naso poeta famosus qui fuit tempore Octa[viani Augu]sti scripsit multos libros. Expl. filium suum ad domum patris sui scilicet Phebi. Et in hoc terminatur primus liber. A list of works, explanation of the title and division of the proem precede the account of creation and the stories of Book I, ending with Epaphus and Phaethon.",
+     "remarks": "The opening resembles Coulson and Roy no. 439, Harley 2489, f. 1, known here from the repertory. The explanation of the title has parallels in both Huguccio and Balbus. The author explicitly refers readers to the Catholicon and Papias for chaos. The immediate source of the gloss and the identity of the commentary remain open."
     }
    ],
    "bibliography": [
-    "F. T. Coulson and B. Roy, Incipitarium Ovidianum (Turnhout 2000), p. 131, no. 439",
-    "London, British Library, Harley MS 2489, f. 1 (not seen)",
-    "Huguccio, Derivationes, s.v. Metha (as quoted in Il greco di Dante, 1980, p. 105)"
+    "F. T. Coulson and B. Roy, Incipitarium Ovidianum (Turnhout, 2000), p. 131, no. 439.",
+    "London, British Library, Harley MS 2489, f. 1r (repertory and inventory only).",
+    "Giovanni Balbi, Catholicon, s.v. Metamorphosis, Autun, S 47 (41), f. 256va.",
+    "Huguccio, Derivationes, s.v. Metha, Paris, Bibliothèque nationale de France, lat. 15462, f. 88ra–b."
    ]
   }
  },
@@ -17038,30 +17285,32 @@
   "catalogue_date": "1400 – 1499 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "German exposition of Isaiah 53:8-12 closely paralleling Thomas Aquinas, Expositio super Isaiam ad litteram, cap. 53 (immediate source unresolved); containing German work unidentified",
-  "note": "The Bavarian-Austrian prose runs from Is 53:8-10 (face labelled v) to 53:12 (face labelled r) in Thomas's order and his fourfold division of Christ's exaltation, with several of his glosses rendered closely: semen longaevum as 'lanperigen samen' (word confirmed by two blind readers) 'vntzt an das endt der welt', with spiritual sons born 'durich die kraft seines tods', Iudaeos in manus Romanorum, and the efficient and sufficient distinction. A research reader collated five passages from all four columns against a page image of the 1858 print (p. 123) and the Corpus Thomisticum transcription of the Leonine text; the German expands freely, adds a gloss on 'divitem' (the Jews, rich in law and prophets) found in Hildebert and the older tradition, not in Thomas, and leaves out or compresses Thomas's glosses on 53:11. The text closes 'Aus dem allen ist offenwar die verainigung(?) des heyligen e[...]', whose last word is not legible and gives no clue to the containing work. The German closely parallels Aquinas, Super Isaiam 53, but its immediate source is unresolved: whether it drew on Thomas directly or on a later text reusing him (Lyra) was not checked, nor were possible earlier parallels such as the postil of Hugh of Saint-Cher.",
-  "verify": "https://archive.org/details/bub_gb_Rq2gLy67MDoC/page/n134",
-  "examined": "2026-11-27",
+  "identification": "German exposition of Isaiah 53:8-10 and 12, with parallels to Thomas Aquinas, Super Isaiam 53, and the Glossa ordinaria. Containing work unidentified.",
+  "note": "The Rusch Glossa ordinaria on Isaiah 53:9-12 adds parallels for riches in law and prophets, fulfilment by virtue across the page turn and washing in blood. “Alles das er wil durich sein tugent” completes 53:10 before the exposition of 53:12. Hugh and Lyra diverge on the seed or the spoils, and Göttweig 319v follows the thieves with a different narrative. Aquinas remains closest on structure and spiritual sons, with the German work and direct source unresolved.",
+  "verify": "https://www.digitale-sammlungen.de/en/view/bsb00096037?page=228",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
-   "title": "German exposition of Isaiah 53:8-12 closely paralleling Thomas Aquinas, Super Isaiam",
-   "subtitle": "Closely parallels Thomas Aquinas, Expositio super Isaiam ad litteram, cap. 53; immediate source unresolved; containing work unidentified",
+   "title": "German exposition of Isaiah 53:8-10 and 12",
+   "subtitle": "Parallels to Thomas Aquinas, Super Isaiam 53, and the Glossa ordinaria. German work unidentified.",
    "tags": [
     "Topic: Bible",
     "Topic: theology"
    ],
    "content": [
     {
-     "locus": "Innsbruck_ULBT_Frg_093_v; Innsbruck_ULBT_Frg_093_r",
+     "locus": "Innsbruck_ULBT_Frg_093_v, then Innsbruck_ULBT_Frg_093_r",
      "text_language": "German",
-     "title": "Exposition of Isaiah 53:8-12 (closely paralleling Thomas Aquinas, Super Isaiam, cap. 53)",
-     "description": "Continuous text, verso before recto in the text's order. Inc. (v, col. a, after a damaged opening) '[...] der menschait durich die [...] ist von seiner mueter der iunk(frawen)'; v covers Is 53:8-10 ('ist abgesniten von dem erdreich der lemptigen' ... 'wiert gelaitt das ist gantz volbracht'); r covers Is 53:12 ('alles das er wil durich sein tugent· Darnach sagt er von der erhöhung xpi' ... 'vnd er hat gebeten fuer die vbertreter'). Expl. (r, col. b) 'Aus dem allen ist offenwar die verainigung(?) des heyligen e[...]'.",
-     "remarks": "Closely parallels Thomas Aquinas, Expositio super Isaiam ad litteram, cap. 53 (immediate source unresolved), in order and in its fourfold division of Christ's exaltation, with several glosses rendered closely (semen longaevum: usque ad finem mundi filios sibi regenerari ex virtute mortis eius; Iudaeos in manus Romanorum; efficienter, quamvis omnium sufficienter). Freely expanded; adds a gloss on 'divitem' (the Jews, rich in law and prophets) not in Thomas; passes from Is 53:10 to 53:12, leaving out Thomas's glosses on 53:11 or compressing them into one phrase ('alles das er wil durich sein tugent'). Compared with an 1858 print (p. 123) and the Corpus Thomisticum text of the Leonine edition. The last word of the explicit is illegible. The German work containing the exposition is unidentified."
+     "title": "Exposition of Isaiah 53:8-10 and 12",
+     "description": "The face labelled v precedes r. On v a, after damage, “ist abgesniten von dem erdreich der lemptigen” (53:8). On v b the Romans, riches in law and prophets, and the seed as spiritual sons born through Christ’s death (53:9-10). “Wiert gelaitt das ist gantz volbracht” continues on r a “alles das er wil durich sein tugent”. The text then takes up 53:12, the submission of opponents, spoils, thieves, sins and prayer. Expl. r b “Aus dem allen ist offenwar die verainigung(?) des heyligen e[...]”.",
+     "remarks": "Aquinas, Super Isaiam 53, parallels the divisions of Christ’s exaltation and the explanation of semen longaevum. The Glossa ordinaria supplies parallels for wealth in law and prophets, fulfilment by virtue and washing in blood. The turn finishes 53:10. No distinct exposition of 53:11 is apparent. The prayer includes all sinners in German. Hugh of Saint-Cher, Nicholas of Lyra and the Passion narrative in Göttweig 319v differ at diagnostic points. The immediate source and the work containing this exposition remain open."
     }
    ],
    "bibliography": [
-    "Thomas Aquinas, Expositio super Isaiam ad litteram, cap. 53, in: Angelici doctoris divi Thomae Aquinatis Expositio in Isaiam, Ieremiam et Threnos (1858), p. 123 (archive.org bub_gb_Rq2gLy67MDoC)",
-    "Thomas Aquinas, Opera omnia, ed. Leonina, vol. 28 (Rome 1974), cap. 53, text as transcribed in Corpus Thomisticum (cis50)"
+    "Thomas Aquinas, Expositio super Isaiam ad litteram, ch. 53, Expositio in Isaiam, Ieremiam et Threnos (1858), p. 123, and Corpus Thomisticum, cis50, ch. 53.",
+    "Biblia cum glossa ordinaria, Strasbourg, Adolf Rusch, GW 4282, Munich BSB bsb00096037, images 227-228, Is 53:9-12, also Gloss-e, Is 53.",
+    "Hugh of Saint-Cher, Postilla, IV, esp. 126rb, and Nicholas of Lyra, Postilla litteralis, IV, 446-448, Is 53, Gloss-e transcriptions.",
+    "Österreichischer Bibelübersetzer, Evangelienwerk, Gö, ch. 192 §§6.5-7.2, Göttweig, Stiftsbibliothek, Cod. 222 (rot) / 198 (schwarz), f. 319va-b."
    ]
   }
  },
@@ -17463,10 +17712,10 @@
   "catalogue_date": "1001 – 1200 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Anonymous parsing grammar on the noun terra (inc., from the catalogue, 'Terra quae pars est? Nomen. Quare?'), its answers abridged from Priscian, Institutiones I, II and V, and Donatus, Ars maior; no edition of the Bern text located; identity with the 'Terra quae pars' of Cambridge, Peterhouse 215, not shown",
-  "note": "Ff. 7v-8v carry a question-and-answer school text that takes one noun through species, gender, number, figure, case, letters, syllables and accent; the leaf itself fixes the word as terra (five letters, two syllables, feminine). Only ff. 7v-8v were read: the image of 7r is a server error, so the incipit rests on the catalogue and on Hagen 1870, p. LIV. The answers are abridged from Priscian (Keil, GL II, in the Internet Archive OCR) and Donatus (Corpus Corporum transcription), with no page images; the frame's own sentences were found nowhere in print, and a Clermont-Ferrand grammar with the same headword is a different text. Lapidge 1985, p. 52 (from V. Law), already cites this leaf as a copy of such a work, and Law 1997, p. 278, lists a 'Terra quae pars' in Cambridge, Peterhouse 215, ff. 85ra-86va, as unprinted, which is said of that witness; both were seen in Google Books snippets only. No second witness was collated (the Cambridge site refused the request), so whether Bern and Peterhouse hold the same text is open; reading Peterhouse 215 against 7v-8v would settle it.",
+  "identification": "Anonymous parsing grammar on terra, Bern, Cod. A 92.34, ff. 7r–8v. Answers adapt Priscian, Institutiones I, II and V, including V.56 on figura, and Donatus, Ars maior I.5. Identity with the Terra quae pars listed by Law for Peterhouse 215 remains open.",
+  "note": "Page images now trace the compound answer on 8r to Priscian V.56 and show both nix and Roma added above the line in Berlin, Diez B Sant. 66, p. 64. The rubbed examples on 8v probably pair Fortunatus with Virgil as in Bede, De arte metrica. Couderc places Clermont 241’s divergent Terra question after a declension exercise. James gives another opening for the larger Peterhouse unit, and the identity of Law’s text at 85ra–86va remains untested on the manuscript.",
   "verify": "https://fragmentarium.ms/overview/F-zgqx",
-  "examined": "2026-11-28",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
    "tags": [
@@ -17477,14 +17726,23 @@
      "locus": "7r-8v",
      "text_language": "Latin",
      "title": "Terra quae pars (parsing grammar on the noun terra)",
-     "description": "Anonymous question-and-answer parsing grammar. Inc. (7r, from the catalogue; image not available) Terra quae pars est? Nomen. Quare? Quia significat substantiam cum qualitate. 7v-8r: species of the noun as questions (Quid est ad aliquid dictum? ...), then gender, number, figure and case of terra; 8r-8v: its letters, syllables and accent. Expl. (8v, incomplete) Si ultima breuis fuerit, penultima ...",
-     "remarks": "Not an excerpt from Priscian or Donatus: the definitions are abridged from Priscian, Institutiones I 9-10, II 28-31 and V 72-73, and the accent rules from Donatus, Ars maior (de tonis), inside a parsing frame (compared in OCR and transcription, not on page images). Cited as a copy of the parsing grammar 'Terra quae pars' by Lapidge 1985, p. 52 (from V. Law); Law 1997, p. 278, lists a 'Terra quae pars' in Cambridge, Peterhouse 215, ff. 85ra-86va, as unprinted; that witness was not compared, and no edition of the Bern text was located. A manuscript at Clermont-Ferrand beginning 'Terra que pars? Nomen est. Unde hoc scis?' is a different text. Hagen 1870, p. LIV, prints only the incipit and two definitions from this leaf. 7r was not read."
+     "description": "Anonymous Latin school exercise. Inc. on 7r according to Hagen, Terra quae pars est? Nomen. Quare? Quia significat substantiam cum qualitate. The questions cover species of nouns, gender, number, figure and case, then the letters, syllables and accent of terra. Expl. on 8v, incomplete, Si ultima breuis fuerit, penultima …",
+     "remarks": "The answers adapt Priscian, Institutiones I.9–10, II.28–35, V.56 and V.72–73, and Donatus, Ars maior I.5. The rubbed examples on 8v probably combine Fortunatus and Virgil, also paired in Bede. The accent examples nix and Roma occur as interlinear additions in Berlin, Diez B Sant. 66, p. 64. Hagen prints the opening and two definitions from this fragment. Lapidge, following Law, already cites Bern by shelfmark. Law’s notice of Terra quae pars in Peterhouse 215, ff. 85ra–86va, gives no extended text. Those columns and Bern 7r could not be checked on images. The Clermont-Ferrand 241 catalogue extract differs in the first exchange. No second copy of the same exercise has been established."
     }
    ],
    "bibliography": [
-    "H. Hagen, Anecdota Helvetica (Grammatici Latini, Supplementum), Leipzig 1870, p. LIV.",
-    "M. Lapidge, 'Surviving booklists from Anglo-Saxon England', in Learning and Literature in Anglo-Saxon England, Cambridge 1985, p. 52 (snippet).",
-    "V. Law, Grammar and Grammarians in the Early Middle Ages, London 1997, pp. 202, 278 (snippets)."
+    "H. Hagen, Anecdota Helvetica, Leipzig 1870, p. LIV.",
+    "M. Lapidge, ‘Surviving booklists from Anglo-Saxon England’, in Learning and Literature in Anglo-Saxon England, Cambridge 1985, p. 52 (snippet).",
+    "V. Law, ‘Anglo-Saxon England. Aelfric’s « Excerptiones de arte grammatica anglice »’, Histoire Épistémologie Langage 9.1 (1987), pp. 47–71, esp. p. 50.",
+    "V. Law, Grammar and Grammarians in the Early Middle Ages, London 1997, pp. 202, 278 (snippets).",
+    "M. R. James, A Descriptive Catalogue of the Manuscripts in the Library of Peterhouse, Cambridge 1899, p. 261, no. 215.13.",
+    "C. Couderc, Catalogue des manuscrits de la bibliothèque de la ville de Clermont-Ferrand, Paris 1890, p. 77, no. 241 (190), ff. 1–2r.",
+    "Priscian, Institutiones, ed. M. Hertz, Grammatici Latini II, pp. 9, 32, 61, 63–64, 177, 185–186.",
+    "Donatus, Ars maior I.5, ed. H. Keil, Grammatici Latini IV, pp. XXXII, 371.",
+    "Venantius Fortunatus, Miscellanea, PL 88, col. 273. Virgil, Aeneid XI.309.",
+    "Bede, De arte metrica, ed. J. A. Giles, Opera VI, London 1843, p. 45.",
+    "Berlin, Staatsbibliothek, Diez B Sant. 66, p. 64.",
+    "Paris, BnF, lat. 17162, f. 253rb, NAL 586, ff. 2r and 6r, and lat. 11284, Gallica views 2–3."
    ]
   }
  },
@@ -17799,14 +18057,14 @@
   "catalogue_date": "1251 – 1300 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Continuous Latin commentary on the Psalms (Ps 48:14-18, prologue to Ps 49, Ps 50:4-9) whose prologue to Ps 49 agrees with Saint-Omer 263 and the Margarita Davitica and whose division of Ps 50 is that of Saint-Omer 263; work unidentified",
-  "note": "Two strips from two leaves of one manuscript: strip a has the first lines of two columns on Ps 48:14 and 48:18 and, on the back, the prologue to Ps 49; strip b has five lines of each column on Ps 50:4-9. The Ps 49 prologue ('... ad synagogam pertinere noscuntur ... quedam pars incredula') agrees closely with Saint-Omer, Bibliothèque d'agglomération, Ms. 263, f. 20r, read on the page image; the same prologue is in the Zainer Margarita Davitica (snippets) and in four more manuscripts (machine-read text only). The division of Ps 50 is the same, but the verse-by-verse exposition is fuller and was not found in the Patrologia Latina, Google Books or the machine-read manuscripts; it is not the commentary of Gilbert of Poitiers as compared on page images of Cambridge, Corpus Christi College, MS 67, ff. 44v-45r, the one copy and passage compared. The manifest's label '[1]v' for canvas 0 is wrong: that face, with the red initial H, is the recto. Several words of strip a were not confirmed by two blind readers and are not quoted here. Stegmüller under 'Prophetia est inspiratio divina', a full-length commentary of that family on Ps 50, and an image of strip a with its folds opened are the next steps.",
+  "identification": "Anonymous continuous Latin commentary on Ps 48:14–18, the introduction to Ps 49 and Ps 50:4–9. The Ps 49 introduction parallels Saint-Omer 263 and the Margarita Davitica. The work remains unidentified.",
+  "note": "Page images confirm the Psalm 49 parallel in all four previously machine-read witnesses. Antwerp shares noscuntur with the manuscripts where Zainer reads intelliguntur, then has Huius … synagoge where all five manuscripts and the print have Hec synagoga duplex. Saint-Omer 263, ff. 21r–v, places the appeal to the judge’s justice at Tibi soli, while Antwerp introduces Ut iustificeris with it. The earlier claim of identical division is unproved, and the separate glosses on promise, blood and humility in BnF Latin 8846, ff. 89r–v, leave the continuous commentary unidentified.",
   "verify": "https://api.irht.cnrs.fr/ark:/63955/ferm3nw2bxoo/manifest.json",
-  "examined": "2026-11-28",
+  "examined": "2026-12-12",
   "identified_on": null,
   "fragmentarium": {
    "title": "Commentary on the Psalms (anonymous, unidentified)",
-   "subtitle": "Ps 48:14-18 and prologue to Ps 49 (fol. [1]); Ps 50:4-9 (fol. [2])",
+   "subtitle": "Fol. [1], Ps 48:14–18 and introduction to Ps 49. Fol. [2], Ps 50:4–9.",
    "tags": [
     "Topic: Bible"
    ],
@@ -17815,21 +18073,24 @@
      "locus": "fol. [1]r-v",
      "text_language": "Latin",
      "title": "Commentary on the Psalms",
-     "description": "Recto: first lines of two columns, on Ps 48:14 (Hec via illorum) and 48:18 (Neque descendet cum eo gloria eius). Verso: prologue to Ps 49 (... ad synagogam pertinere noscuntur. Huius autem synagoge quedam pars incredula ...).",
-     "remarks": "The manifest labels both canvas 0 and canvas 1 'fol. [1]v'; canvas 0, with the red initial H, is the recto. The Ps 49 prologue agrees closely with Saint-Omer, Bibliothèque d'agglomération, Ms. 263, f. 20r (page image), and with the Margarita Davitica ([Augsburg: G. Zainer, not after 1476]; snippets)."
+     "description": "The recto preserves the tops of two columns on Ps 48:14 and 18. The verso introduces Ps 49 through the interpretation of Asaph (… ad synagogam pertinere noscuntur. Huius […] synagoge quedam pars incredu[…]).",
+     "remarks": "The manifest labels both faces [1]v. Canvas 0, with the red H, is the recto. Saint-Omer 263, f. 20r, and BnF Latin 2899, f. 167r, have noscuntur followed by Hec synagoga duplex fuit. The Margarita Davitica has intelliguntur in place of noscuntur."
     },
     {
      "locus": "fol. [2]r-v",
      "text_language": "Latin",
      "title": "Commentary on the Psalms",
-     "description": "Five lines from the middle of each column, on Ps 50:4 (Et a peccato meo munda me), 50:6 (Ut iustificeris in sermonibus tuis), 50:7 and 50:9 (Asperges me hyssopo).",
-     "remarks": "A different leaf of the same manuscript. The exposition follows the division of the psalm found in Saint-Omer 263 (and, in other words, in Gilbert of Poitiers) but is fuller; not the commentary of Gilbert of Poitiers as it stands in Cambridge, Corpus Christi College, MS 67, ff. 44v-45r, the one copy and passage compared; work unidentified."
+     "description": "About five lines in each column of a second leaf. The recto comments on Ps 50:4 (Et a peccato meo munda me) and 50:6 (Ut iustificeris in sermonibus tuis). The verso discusses conception and birth, probably at 50:7, then the hyssop and the blood of the Son at 50:9.",
+     "remarks": "The appeal to the judge’s justice introduces Ut iustificeris. The shorter exposition in Saint-Omer 263, f. 21r, places it at Tibi soli. No second section heading survives here to establish the same division. BnF Latin 8846, ff. 89r–v, has related glosses on the promise, Christ’s blood and humility. The continuous commentary remains unidentified."
     }
    ],
    "bibliography": [
-    "Saint-Omer, Bibliothèque d'agglomération, Ms. 263, f. 19v-20v (Expositio in Psalmos, s. XIII).",
-    "Margarita Davitica seu Expositio psalmorum, [Augsburg: Günther Zainer, not after 1476] (ISTC im00262000).",
-    "Cambridge, Corpus Christi College, MS 67, ff. 44v-45r (Gilbert of Poitiers on the Psalms; compared at Ps 50, not the same text)."
+    "Saint-Omer, Bibliothèque d’agglomération, Ms. 263, ff. 19v–21v, Expositio in Psalmos (Stegmüller, RB 11004).",
+    "Amiens, Bibliothèques d’Amiens Métropole, Ms. 48, opening with f. 14r (ARCA canvas 1542037).",
+    "Paris, Bibliothèque nationale de France, Latin 2899, ff. 167r–168r, and Latin 13191, ff. 13r–14r (RB 10369 and 10474).",
+    "Paris, Bibliothèque nationale de France, Latin 8846, ff. 86r, 88v–89v.",
+    "Margarita Davitica seu Expositio psalmorum, Augsburg, Günther Zainer, by 1476, ff. 32r–34v (GW M20961, ISTC im00262000).",
+    "Cambridge, Corpus Christi College, MS 67, ff. 44v–45r (Gilbert of Poitiers, comparison at Ps 50)."
    ]
   }
  },
