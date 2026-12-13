@@ -13,7 +13,7 @@
   "status": "identified",
   "confidence": "high",
   "identification": "Latin sermon De certitudine salutis, as printed in the Sermones quadragesimales under the name of Cherubino da Spoleto (1502), LXVII, ff. 345va–346va. Date and authorship unresolved.",
-  "note": "The opening objection and response on the recto and the sequence from forgiveness through the maxim about a teacher to the second proof on the verso agree with the print. The strip adds Isaiah 55:7 before Jeremiah 3:1. Fragmentarium, MMFC and the library date it to the eleventh century, centuries before the named preacher. The match identifies the text, leaving the date, authorship and parent collection open.",
+  "note": "The opening objection and response on the recto and the sequence from forgiveness through the maxim about a teacher to the second proof on the verso agree with the print. The strip adds Isaiah 55:7 before Jeremiah 3:1. Both witnesses continue with Jeremiah 18:8. Fragmentarium, MMFC and the library date it to the eleventh century, centuries before the named preacher. The numbered proof and structure of the argument favour a catalogue dating error. The match identifies the text, leaving the date, authorship and parent collection open.",
   "verify": "https://archive.org/details/bub_gb_G8p1HizSrY0C/page/n693/mode/1up",
   "examined": "2026-12-12",
   "identified_on": "2026-12-12",
@@ -29,8 +29,8 @@
      "locus": "[1]r–v",
      "text_language": "Latin",
      "title": "De certitudine salutis quam unusquisque peccator penitens habere potest",
-     "description": "The recto preserves the opening argument about contrition and despair. On the verso Christ teaches forgiveness by example, followed by the second proof from prophetic authority, including Isaiah 55:7 and Jeremiah 3:1.",
-     "remarks": "The 1502 print, ff. 345va–346va, omits the Isaiah passage. The catalogue date predates the fifteenth-century preacher by centuries and warrants review. The comparison leaves the original author, date and collection open."
+     "description": "The recto preserves the opening argument about contrition and despair. On the verso Christ teaches forgiveness by example, followed by the second proof from prophetic authority, including Isaiah 55:7, Jeremiah 3:1 and the opening of Jeremiah 18:8.",
+     "remarks": "The 1502 print, ff. 345va–346va, labels the call to return Isa. xlv but omits Isaiah 55:7. The catalogue date predates the fifteenth-century preacher by centuries and warrants review. The comparison leaves the original author, date and collection open."
     }
    ],
    "bibliography": [
@@ -7112,7 +7112,7 @@
   "status": "partial",
   "confidence": "medium",
   "identification": "Noted breviary, two consecutive Sundays after Pentecost (Iv-IIr strip): antiphon Erat quidam regulus (CAO 2661), collect Familiam tuam, chapters from Eph 6:10-16; then homily lessons from Jerome, In Matthaeum III on Mt 18:23-35, chapter Phil 1:6 and antiphon Dixit autem dominus servo (CAO 2274). IIv homily on Mt 22:15-22 (unscanned) and the unnotated Jn 17 strip remain unidentified",
-  "note": "Lead from a CoMMA manuscript-text search (tools/comma.py), checked on page images. A research reader (Claude) read the lower strip of both images at native resolution; the two images show one continuous band of the opened bifolium, the right text block split across them. The IIr lines (cuius uxorem et filios uenundatos perseuerante illo in malitia ... nec ecclesiastice interpretationis est nec a prudentibus uiris rec[ipiend..]) were collated on the page image of BnF lat. 17991 (breviary, 12th c.), f. 147v col. b, and with Jerome's text in PL 26 via Corpus Corporum. They agree with both, sharing with lat. 17991 the readings uenundatos and sic et uxorem against PL uenundandos; lat. 17991 puts a lesson break after intelligi uolunt and runs the lesson to non dimittentur, while here the lesson ends at recipiend[..] and the chapter follows on the next line. Chants were checked in Cantus Index; the regulus and Dixit autem antiphons belong to consecutive Sundays, and lat. 17991 f. 148r has Dixit autem as the gospel antiphon after the same homily. The collect and the Eph 6 chapters sit with the regulus antiphon, not with Mt 18 as in the Roman Missal; this hints at the use but was not tested against other books. The Lille 814 and Cambrai 528 HTR hits were not checked on images. The status stays partial: the IIv homily is known only from the catalogue transcription (it follows Jerome and argues like the Heiric-attributed PL 95 homily, Hom. CXCIV, but not in its wording), and the unnotated strip at the top seam (Jn 17:7-8, red rubric [..]e ascensione domini) still points only to a Mass book of the Ascension season. An independent reading confirms John 17 on the separate strip, ascensione domini across the thread and the red P. The preceding rubric letters are uncertain. No continuation is visible.",
+  "note": "Lead from a CoMMA manuscript-text search (tools/comma.py), checked on page images. A research reader (Claude) read the lower strip of both images at native resolution; the two images show one continuous band of the opened bifolium, the right text block split across them. The IIr lines (cuius uxorem et filios uenundatos perseuerante illo in malitia ... nec ecclesiastice interpretationis est nec a prudentibus uiris rec[ipiend..]) were collated on the page image of BnF lat. 17991 (breviary, 12th c.), f. 147v col. b, and with Jerome's text in PL 26 via Corpus Corporum. They agree with both, sharing with lat. 17991 the readings uenundatos and sic et uxorem against PL uenundandos; lat. 17991 puts a lesson break after intelligi uolunt and runs the lesson to non dimittentur, while here the lesson ends at recipiend[..] and the chapter follows on the next line. Chants were checked in Cantus Index; the regulus and Dixit autem antiphons belong to consecutive Sundays, and lat. 17991 f. 148r has Dixit autem as the gospel antiphon after the same homily. The collect and the Eph 6 chapters sit with the regulus antiphon, not with Mt 18 as in the Roman Missal; this hints at the use but was not tested against other books. The Lille 814 and Cambrai 528 HTR hits were not checked on images. Michael Braunger’s catalogue description (no. 4792) already places the Office material and Jerome lessons on Iv–IIr. The status stays partial. The IIv homily is known only from the catalogue transcription (it follows Jerome and argues like the Heiric-attributed PL 95 homily, Hom. CXCIV, but not in its wording), and the unnotated strip at the top seam (Jn 17:7-8, red rubric [..]e ascensione domini) still points only to a Mass book of the Ascension season. An independent reading confirms John 17 on the separate strip, ascensione domini across the thread and the red P. The preceding rubric letters are uncertain. No continuation is visible.",
   "verify": "https://gallica.bnf.fr/ark:/12148/btv1b8432475m/f296.item",
   "examined": "2026-12-12",
   "identified_on": null,
@@ -9520,7 +9520,7 @@
   "status": "partial",
   "confidence": "medium",
   "identification": "Abridged German (Bavarian-Austrian) excerpts from the sermons printed as Berthold von Regensburg's in Pfeiffer-Strobl vol. 2 (1880): strip 2 has LX (229,20-231,31, running 2v then 2r); leaf 1 has LIX (shame in confession, 223,35-224,6) followed after a red rule by LXI 'Von den siben planeten' (234,26 to the close, 237,16), running 1v then 1r. The abridgement and the book it comes from are not identified.",
-  "note": "Both pieces were read at native size and compared with Strobl's text (archive.org OCR): line ends and beginnings of the strip follow LX through the three torments and the six murderers, and leaf 1 follows LIX and LXI in sustained wording, with heavy cuts. The fragment has four passages or readings that Strobl records only from Karlsruhe, Cod. Donaueschingen 292 (two confirmed on that manuscript's page images, fol. 14r and 17r; one of them, on Mary forgiving, stands in Latin on the fragment), but in the Saturn section it twice has the edition's wording where that manuscript differs. LX does not stand between LIX and LXI as it does in the full collection, and the strip's LX piece is followed by a piece beginning 'Es sind etliche', not placed. Innsbruck ULB Frg. 32 and Cod. 380 fol. 138r contain other sermons. Admont Cod. 784 fols. 28rb–va interprets the seven stars as the Wagon and its four wheels. Stams names the seven planets. Klosterneuburg CCl 886 fol. 3r continues the confession sermon where Stams 1v turns to the planets, fol. 7va continues after Samson where Stams 2r breaks off, and fols. 9rb–vb give a long passage on avarice between Jupiter and Venus that Stams 1r omits. No second copy of the abridgement found. Richter (1969) remains unchecked.",
+  "note": "Both pieces were read at native size and compared with Strobl's text (archive.org OCR): line ends and beginnings of the strip follow LX through the three torments and the six murderers, and leaf 1 follows LIX and LXI in sustained wording, with heavy cuts. The fragment has four passages or readings that Strobl records only from Karlsruhe, Cod. Donaueschingen 292 (two confirmed on that manuscript's page images, fol. 14r and 17r; one of them, on Mary forgiving, stands in Latin on the fragment), but in the Saturn section it twice has the edition's wording where that manuscript differs. LX does not stand between LIX and LXI as it does in the full collection, and the strip's LX piece is followed by a piece beginning 'Es sind etliche', not placed. Innsbruck ULB Frg. 32 and Cod. 380 fol. 138r contain other sermons. Admont Cod. 784 fols. 28rb–va interprets the seven stars as the Wagon and its four wheels. Stams names the seven planets. Klosterneuburg CCl 886 fol. 3r continues the confession sermon where Stams 1v turns to the planets, fol. 7va continues after Samson where Stams 2r breaks off, and fols. 9rb–vb give a long passage on avarice between Jupiter and Venus that Stams 1r omits. The passages identify several sources. No comparison copy shares the combination of excerpts and transitions that would identify this compilation. Richter (1969) remains unchecked.",
   "verify": "https://archive.org/details/predigtenmitanme02bertuoft",
   "examined": "2026-12-12",
   "identified_on": null,
@@ -14330,10 +14330,10 @@
   "status": "identified",
   "confidence": "high",
   "identification": "104_2 and 104_3 only. Conrad of Saxony (Holtnicker), attributed, Sermones de tempore. Pentecost Monday II-III, Mitte Lazarum and Homo quidam fecit cenam magnam. Pieces 104_4 to 104_6 remain unidentified.",
-  "note": "A research reader compared selected passages on both faces of 104_2 and the opening on 104_3 with Vatican, Borgh. 180, ff. 102v-103r and 107v-108r. The coordinator also checked 104_2 against f. 107vb, where the poisoned tongue, sword and two occurrences of Sagitta place the column in Mitte Lazarum. The Vatican witness turns to Acts. Only a tentative Act(?) can be read at the corresponding point in Stams. Stams and Borgh. 180 include apostoli where Peltier has only doctores. The attribution follows the headings reported for Klosterneuburg CCl 451 and Hanska's treatment of Borgh. 180. No secure text is identified on 104_1 or 104_4 to 104_6.",
+  "note": "A research reader compared selected passages on both faces of 104_2 and the opening on 104_3 with Vatican, Borgh. 180, ff. 102v-103r and 107v-108r. The coordinator also checked 104_2 against f. 107vb, where the poisoned tongue, sword and two occurrences of Sagitta place the column in Mitte Lazarum. The source-assisted readings lingua and patientie are probable. Both copies cite Acts 2. The abbreviated traces that follow in Stams fit the tongues of fire and preaching in the Vatican text. The collection was identified on 1 November and Mitte Lazarum on 12 December 2026. Stams and Borgh. 180 include apostoli where Peltier has only doctores. The attribution follows the headings reported for Klosterneuburg CCl 451 and Hanska's treatment of Borgh. 180. No secure text is identified on 104_1 or 104_4 to 104_6.",
   "verify": "https://digi.vatlib.it/view/MSS_Borgh.180/0218",
   "examined": "2026-12-12",
-  "identified_on": "2026-12-12",
+  "identified_on": "2026-11-01",
   "fragmentarium": {
    "title": "Conrad of Saxony (attributed), Sermones de tempore, and unidentified fragments",
    "subtitle": "104_2 and 104_3, Pentecost and the Sundays following",
@@ -14978,7 +14978,7 @@
      "text_language": "Latin",
      "title": "Codex Iustinianus 8.13.27 pr.–1 and 8.14.2–3",
      "description": "One piece, about 79 x 45 mm, nine lines a face, full column width. First face: line beginnings of C. 8.13.27 pr.-1. Second face: end of C. 8.14.2, C. 8.14.3, and probably the opening words of 8.14.4.",
-     "remarks": "Placed by comparison with Krueger, p. 341. One word in C. 8.14.3 ('ex ipis' or 'et ipsi') is left open. No gloss is visible, but the surviving margin is too narrow to exclude one."
+     "remarks": "Placed by comparison with Krueger, p. 341. The traces before pignori in C. 8.14.3 favour et ip(s)i… but the ending is unclear. No gloss is visible, but the surviving margin is too narrow to exclude one."
     },
     {
      "locus": "Frg. 152-3, 152-4, 152-5",
@@ -16124,7 +16124,7 @@
   "status": "identified",
   "confidence": "high",
   "identification": "118-1, first text only. German Ascension sermon Ascendens Christus in altum as in München, BSB, Cgm 531, ff. 55va-57ra, in a shorter form.",
-  "note": "A research reader compared 118-1r, its detached foot strip and the top of 1v with the digitized film of Munich, Cgm 531, ff. 55vb-57ra. The coordinator checked 1r lines 10-19 against f. 56ra, where the four wonders lead into the four reasons Christ bore the marks of the cross to heaven. Stams passes from the Last Judgment to Christ at his Father's right hand and the exhortation, where Munich also includes the angels' preaching and the reasons for the Ascension itself. The wording converges again through the close on 1 Cor 2:9. The opening words come from Munich, and the author, the second Ascension sermon beginning on 1v line 5 and the Christmas material on 118-2 remain unidentified.",
+  "note": "A research reader compared 118-1r, its detached foot strip and the top of 1v with the digitized film of Munich, Cgm 531, ff. 55vb-57ra. The coordinator checked 1r lines 10-20 against f. 56ra, where the four wonders lead into the four reasons Christ bore the marks of the cross to heaven. Stams passes from the Last Judgment to Christ at his Father's right hand and the exhortation, where Munich also includes the angels' preaching and the reasons for the Ascension itself. The wording converges again through the close on 1 Cor 2:9. The opening words come from Munich, and the author, the second Ascension sermon beginning on 1v line 5 and the Christmas material on 118-2 remain unidentified.",
   "verify": "https://www.digitale-sammlungen.de/de/view/bsb00082385?page=116",
   "examined": "2026-12-12",
   "identified_on": "2026-11-28",
@@ -19519,8 +19519,8 @@
   "catalogue_date": "1301 – 1400 CE",
   "status": "identified",
   "confidence": "high",
-  "identification": "Noted breviary. St Lambert antiphons around Magnum triumphum (Cantus 202991) on the Back. Cosmas and Damian Vespers rubric on the Front.",
-  "note": "The end of a chant with exultat and Christo leads into triu(m) / phu(m) … in secula. The next column has egri veniunt. The coordinator compared this sequence with Utrecht UB 406, f. 171r, Cantus inventory 10–12. The new independent reading recovers the first transition with doubts. The reading elegit and the end of the third chant are less secure. No complete saint's name, exact melody, use or origin is claimed. The Cosmas and Damian Magnificat antiphon remains unidentified beyond its opening.",
+  "identification": "Noted breviary. St Lambert antiphons around Magnum triumphum (Cantus 202991) on the Back, with a probable continuation in Magna vox on the Front. Cosmas and Damian Vespers rubric on the Front.",
+  "note": "The end of a chant with exultat and Christo leads into triu(m) / phu(m) … in secula. The next column has egri veniunt. The coordinator compared this sequence with Utrecht UB 406, f. 171r, Cantus inventory 10–12. On the Front, Ora pro no…, Magna and traces of gaudet aucta ta… support the continuation in nos. 15–16. The new independent reading recovers the first transition with doubts. The reading elegit and the end of the third chant are less secure. No complete saint's name, exact melody, use or origin is claimed. The Cosmas and Damian Magnificat antiphon remains unidentified beyond its opening.",
   "verify": "https://objects.library.uu.nl/reader/1874-327915?page=345",
   "examined": "2026-12-12",
   "identified_on": "2026-12-12",
@@ -19536,7 +19536,7 @@
      "title": "SS. Cosmas and Damian (27 September): Vespers rubric and opening of an unidentified Magnificat antiphon; lessons in the next column",
      "persons": "Cosmas and Damian, martyrs",
      "description": "End of a notated antiphon with Euouae; cues in small script; red rubric Cosme et damiani, Ad mag(nificat) a(ntiphona), and a notated antiphon opening [C]osmas et; in the next column, apart from the Vespers heading, unnotated lessons with the rubric lectio ii.",
-     "remarks": "Alkmaar 137 E 4, box item 3. The rubric gives a Vespers Magnificat-antiphon position for the saints; the antiphon is not identified beyond its opening, and its second line is read gaudentibus angelis by the crop readers and the coordinator, not Damianus Anthimus. The end of Ecce factus est sacer ille (Cantus 002514, St Maurice) for the antiphon at the head of the column is a proposed placement by one reader, partly with the source open, unconfirmed. In the lessons the first image-only reader gives the brothers' names and an interrogation, with queries, which is evidence for their subject; the particular Passion text or recension is unresolved."
+     "remarks": "Alkmaar 137 E 4, box item 3. The rubric gives a Vespers Magnificat-antiphon position for the saints; the continuation after Cosmas et is disputed (gaudentibus angelis or Damianus Anthimus et Le…). The end of Ecce factus est sacer ille (Cantus 002514, St Maurice) for the antiphon at the head of the column is a proposed placement by one reader, partly with the source open, unconfirmed. In the lessons the first image-only reader gives the brothers' names and an interrogation, with queries, which is evidence for their subject; the particular Passion text or recension is unresolved."
     },
     {
      "locus": "Back, right half",
@@ -19549,10 +19549,10 @@
     {
      "locus": "Front, left half",
      "text_language": "Latin",
-     "title": "Versicle and Magnificat antiphon",
-     "persons": "",
-     "description": "[...] spiritui sancto; V. Ora pro no[bis]; rubric [Ad] mag(nificat); a notated antiphon with a red initial, perhaps M.",
-     "remarks": "The first column is abraded and unread. Magna vox laude sonora (Cantus 003666) is a proposed placement made with the source open, unconfirmed. This is the other side of the leaf on the right half of the Back."
+     "title": "Versicle and probable Magnificat antiphon Magna vox laude sonora",
+     "persons": "Lambert, bishop and martyr",
+     "description": "V. Ora pro no[bis], a Magnificat rubric, a red M followed by agna and traces of gaudet aucta ta…(?) at the lower edge.",
+     "remarks": "Compare Utrecht UB 406, f. 171r, nos. 15–16 (Cantus 008164 and 003666). The source-assisted reading supports the Lambert sequence on the other side of this leaf. The first column is abraded."
     },
     {
      "locus": "Back, left half",
@@ -19565,7 +19565,8 @@
    ],
    "bibliography": [
     "Utrecht, Universiteitsbibliotheek, Ms. 406 (3 J 7), f. 171r, image 345.",
-    "Cantus Database, NL-Uu 406, f. 171r, nos. 10–12, chant records 496469–496471 (Cantus IDs 202845, 202991, 003591)."
+    "Cantus Database, NL-Uu 406, f. 171r, nos. 10–12, chant records 496469–496471 (Cantus IDs 202845, 202991, 003591).",
+    "Cantus Database, NL-Uu 406, f. 171r, nos. 15–16, chant records 496474–496475 (Cantus IDs 008164, 003666)."
    ]
   },
   "kind": "liturgy"
