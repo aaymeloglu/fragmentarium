@@ -1,0 +1,82 @@
+{
+  "captured_at": "2026-12-12T23:50:14.087978+00:00",
+  "fragment": "F-0y54",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "480eb23ab86b32edb2e5f49d233a26704e8fa0331bf2302e9ff82144d1822d87",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09.jp2/full/5068,/0/default.jpg (canvas 0, mds_38Ga09): whole image 5068x6306 reduced to 924x1150 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "8b0f0bf073a1b8ca2e545fe49d1d7679d9641a88132838e06c8b8e84fad165d8",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09.jp2/full/5068,/0/default.jpg (canvas 0, mds_38Ga09): native-pixel box 253,630,4561,2631; unrotated grid position column 1 of 1, row 1 of 3"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "6a441dfb5b123a9f011a3941b632217d4749fb91ebda39b857644495feea69de",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09.jp2/full/5068,/0/default.jpg (canvas 0, mds_38Ga09): native-pixel box 253,2202,4561,4417; unrotated grid position column 1 of 1, row 2 of 3"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "d2974e5d65ac173e114770f2677e6f62d1ac390ea025a4403d6d094d2b0c38b0",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09.jp2/full/5068,/0/default.jpg (canvas 0, mds_38Ga09): native-pixel box 253,3988,4561,5990; unrotated grid position column 1 of 1, row 3 of 3"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "0cacc442a1830f8cc6e180f9a44b4ba9ccba0b1a62728772a41f5823a16be070",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09_colorchecker.jp2/full/4903,/0/default.jpg (canvas 1, mds_38Ga09_colorchecker): whole image 4903x7358 reduced to 766x1150 for layout"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "dc9cf741b50721f80ea9e34dbf72ffc55bb06cac480f9011a4ad70cffe923b8b",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09_colorchecker.jp2/full/4903,/0/default.jpg (canvas 1, mds_38Ga09_colorchecker): native-pixel box 2696,1839,4020,3899; unrotated grid position column 1 of 1, row 1 of 3"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "55eaf662208bbd5f617c977930d805442d766031b4c0618736598312ac7505a1",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09_colorchecker.jp2/full/4903,/0/default.jpg (canvas 1, mds_38Ga09_colorchecker): native-pixel box 2696,3457,4020,5739; unrotated grid position column 1 of 1, row 2 of 3"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "cc91b2ba3823ce3a03ac7e206a156b99f6b1b1cd801227671a15d7e18395edf8",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09_colorchecker.jp2/full/4903,/0/default.jpg (canvas 1, mds_38Ga09_colorchecker): native-pixel box 2696,5297,4020,7358; unrotated grid position column 1 of 1, row 3 of 3"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "b29db689b2b3abc64e46c6188c6fc0541811461ecadb8a269c1b7985e9c6fefc",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09_rinforzo4_cont.jp2/full/3876,/0/default.jpg (canvas 2, mds_38Ga09_rinforzo4_cont): whole image 3876x2110 reduced to 1150x626 for layout"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "f28a1495b1f3ab35f69ca330d63422f7a93719f7966f7f098f8448c6eae2f158",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09_rinforzo4_cont.jp2/full/3876,/0/default.jpg (canvas 2, mds_38Ga09_rinforzo4_cont): native-pixel box 0,0,2170,2110; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-011.jpg",
+        "sha256": "3fc9591b12df13c0ab94fafeb893d2de72fce629810d447b327e9e08e5dd15a7",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09_rinforzo4_cont.jp2/full/3876,/0/default.jpg (canvas 2, mds_38Ga09_rinforzo4_cont): native-pixel box 1705,0,3876,2110; unrotated grid position column 2 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-012.jpg",
+        "sha256": "4041f80d09498bc2d5134568f5e1b3a50e78ad7efc3003ace00068ce2a2ff105",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09_rinforzo1_cont.jp2/full/720,/0/default.jpg (canvas 3, mds_38Ga09_rinforzo1_cont): whole image 720x1280 reduced to 647x1150 for layout"
+      },
+      {
+        "name": "image-013.jpg",
+        "sha256": "d9ffc405b678f2b4673c4cb16730f45b2030cf9b4c35dfc133359e484d3609d4",
+        "source": "https://fragmentarium.ms:443/loris/F-0y54/mds_38Ga09_rinforzo1_cont.jp2/full/720,/0/default.jpg (canvas 3, mds_38Ga09_rinforzo1_cont): native-pixel box 0,0,720,1280; unrotated grid position column 1 of 1, row 1 of 1"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-09)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nSmall, closely spaced writing in brown ink on strips incorporated into a binding. The writing on the upper and middle strips is upright in image-001.jpg and image-005.jpg. The lowest strip is upside down relative to these. Its writing is upright in image-009.jpg. Sewing, folds and adhering material obscure considerable portions.\n\nThere is a substantial blank left margin on the middle strip. A narrower margin survives beside the writing in image-010.jpg. No complete column, intervening column space, running title, distinct coloured rubric or conspicuously enlarged initial is securely visible. Numerous words and longer sequences have horizontal strokes beneath them. There are frequent superscript letters and abbreviation strokes. I cannot distinguish a separate marginal or interlinear gloss hand. Underlined extracts alternating with explanatory prose are a possible interpretation of the arrangement.\n\nIMAGES AND SELECTION\n\nimage-001.jpg — general oblique view.\nimage-002.jpg — upper strip and beginning of middle strip, overlapping image-006.jpg and image-007.jpg.\nimage-003.jpg — middle strip extending across the spine, overlapping image-007.jpg.\nimage-004.jpg — inverted lower strip, overlapping image-008.jpg and image-009.jpg.\nimage-005.jpg — general view with scale, establishing the relative positions.\nimage-006.jpg — upper strip, selected for consecutive short readings.\nimage-007.jpg — middle strip, selected for underlined passages and intervening prose.\nimage-008.jpg — lower strip, inverted, checked against image-011.jpg.\nimage-009.jpg — upright overview of lower strip.\nimage-010.jpg — left portion of that strip.\nimage-011.jpg — right portion of that strip.\nimage-012.jpg — view inside the binding.\nimage-013.jpg — substantially the same view as image-012.jpg, at a larger scale.\n\nImages not visible — none.\n\nTRANSCRIPTION\n\nNumbers count physical lines from the supplied image top, including discernible partial lines. Where sewing hides the beginning of a line, numbering is approximate. U{ } encloses visibly underlined writing. Other writing is left outside the braces. These are visual distinctions, not a definitive assignment of textual roles. ⁊ represents the abbreviated conjunction. A macron represents a visible contraction stroke. [illegible] includes obscured portions within the surviving surface. The cut edges themselves are not reconstructed.\n\nUPPER STRIP\n\nimage-006.jpg 01  [illegible]\nimage-006.jpg 02  U{[illegible] ce[illegible]} qᵃ ma\nimage-006.jpg 03  U{[illegible] uir? [illegible]}\nimage-006.jpg 04  [illegible]t . ypolus? sal\nimage-006.jpg 05  uitate plen[illegible]\nimage-006.jpg 06  bū d̄o? nō ē all\nimage-006.jpg 07  U{xone? mā} iu[illegible]\nimage-006.jpg 08  U{iudicēte? p̄} . io[illegible]\nimage-006.jpg 09  lla die soleb[illegible]\nimage-006.jpg 10  U{iuda} ⁊ c̄ . h? īsim[illegible]\nimage-006.jpg 11  ꝙ loco? [illegible] U{domo d}\nimage-006.jpg 12  qm̄ li[illegible]\nimage-006.jpg 13  [illegible]\n\nThe lower part of line 11 and much of lines 12–13 are covered by a triangular piece of material. The oblique continuation in image-002.jpg is largely out of focus.\n\nMIDDLE STRIP\n\nThe small trace at the top of image-007.jpg belongs to the preceding strip. I count the isolated ink trace immediately above the first underlined word as a partial line.\n\nimage-007.jpg 01  [illegible]\nimage-007.jpg 02  [illegible]\nimage-007.jpg 03  U{īdiḡta?}\nimage-007.jpg 04  paulū .\nimage-007.jpg 05  culū? in\nimage-007.jpg 06  dū? tui\nimage-007.jpg 07  U{⁊ bō? sit}\nimage-007.jpg 08  ꝑ sᵘ? pᵃ? e\nimage-007.jpg 09  U{⁊ tamē?}\nimage-007.jpg 10  U{eg?} ⁊ c̄ . i\nimage-007.jpg 11  U{gla?} . cassi?\nimage-007.jpg 12  dn̄o īspi[illegible]\nimage-007.jpg 13  U{apto?} ore\nimage-007.jpg 14  de l? poᵃᵐ?\nimage-007.jpg 15  U{⁊ plateas?}\n\nimage-003.jpg 01–13 overlap approximately image-007.jpg 03–15. The following are separately readable portions farther to the right across the fold. The correspondence of lines across the curved surface is uncertain.\n\nimage-003.jpg 06  [illegible] . ex? [illegible]\nimage-003.jpg 07  [illegible] et [illegible]\nimage-003.jpg 08  [illegible] . ꝑ . [illegible]\nimage-003.jpg 09  [illegible] mea? [illegible]\nimage-003.jpg 10  [illegible] pō? [illegible]\nimage-003.jpg 11  [illegible] mala? [illegible]\nimage-003.jpg 12  [illegible] ⁊ [illegible]\nimage-003.jpg 13  [illegible] me? in [illegible]\n\nLOWER STRIP\n\nLeft portion, with sewing over the upper lines. Right portions on corresponding lines follow separately.\n\nimage-010.jpg 01  [illegible]\nimage-010.jpg 02  [illegible]\nimage-010.jpg 03  p[illegible]mal?\nimage-010.jpg 04  talis? ydo[illegible]\nimage-010.jpg 05  rus . ut? [illegible]\nimage-010.jpg 06  ui . ut? [illegible]\nimage-010.jpg 07  glor? [illegible]\nimage-010.jpg 08  U{fide[illegible]} [illegible] ad? [illegible] sue\nimage-010.jpg 09  ab has? [illegible] de sectat?\nimage-010.jpg 10  U{nō ꝑi?} quibꝫ ista mala [illegible]\nimage-010.jpg 11  U{de d[illegible]} [illegible]\nimage-010.jpg 12  eniu? [illegible] U{ecce? [illegible]}\nimage-010.jpg 13  ⁊ ad? [illegible] mai[illegible]\n\nRight portion. The second filename and number give the overlapping inverted image, counting downwards in its supplied orientation. Readings are given upright only once.\n\nimage-011.jpg 01 / image-008.jpg 14  [illegible]\nimage-011.jpg 02 / image-008.jpg 13  U{ut in[illegible]} . i . [illegible]\nimage-011.jpg 03 / image-008.jpg 12  ꝑ erat? ydo[illegible] amator?\nimage-011.jpg 04 / image-008.jpg 11  filio malach? morte?\nimage-011.jpg 05 / image-008.jpg 10  U{ter meu?} . i . nō appell?\nimage-011.jpg 06 / image-008.jpg 09  honorabile . U{Et nē} . h? pont\nimage-011.jpg 07 / image-008.jpg 08  lo amisso? ⁊ restauratiō . U{et}\nimage-011.jpg 08 / image-008.jpg 07  [illegible] U{agri?} . Infra pᵃ? et irrisio?\nimage-011.jpg 09 / image-008.jpg 06  [illegible] ⁊ diuitis? . U{stabulo?}\nimage-011.jpg 10 / image-008.jpg 05  U{[illegible]} . e? . us? [illegible] U{⁊ ne}\nimage-011.jpg 11 / image-008.jpg 04  U{ꝙ facit? magis? ⁊ c̄} . U{ꝑ ista} . s . mal\nimage-011.jpg 12 / image-008.jpg 03  U{[illegible] cap[illegible] et us? ad q̄s? [illegible]}\nimage-011.jpg 13 / image-008.jpg 02  [illegible]\n\nINSIDE BINDING\n\nimage-012.jpg and image-013.jpg duplicate the following lines.\n\nimage-013.jpg 01  ascēde? ꝑ [illegible]\nimage-013.jpg 02  ecc? . xi? [illegible]\nimage-013.jpg 03  U{surge?} ꝑ malū?\nimage-013.jpg 04  U{Et fle? uir? [illegible]}\nimage-013.jpg 05  h? p̄mo (primo?) . im[illegible]\nimage-013.jpg 06  [illegible]ali? . U{cū? [illegible]}\nimage-013.jpg 07  [illegible] q[illegible]\nimage-013.jpg 08  [illegible] muta? [illegible]\n\nLIMITATIONS\n\nNo secure deletion or separately inserted passage is apparent. Superscripts may be contractions. Several dark strokes coincide with damaged or abraded writing, so cancellation cannot be established. Most of the text beneath the threads, the recessed continuation of the upper and middle strips, and the lower receding lines inside the binding remain unread. Neither original column order nor continuity between strips is established. A perpendicular, sharply focused adjacent view across the spine and a wider view of the concealed writing would be particularly useful.\n\nUnverified image reading.",
+  "text_sha256": "9c25edaf57f98cdb55e9e7506caa41ac72c9f5d70b278e1ff202c4a25bd03713"
+}

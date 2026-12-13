@@ -1,0 +1,67 @@
+{
+  "captured_at": "2026-12-12T23:46:10.155765+00:00",
+  "fragment": "F-xmi2",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "4eff9f05e62fde1b246e1eb6b3d063350ea65b551d9a4263efa3d1aa2f024b86",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_r.jp2/full/8708,/0/default.jpg (canvas 0, F34_r): whole image 8708x11608 reduced to 863x1150 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "731fc4169d05a5ff5de7ee3282dec161922685e4824cdd6b6b158247a4cbf067",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_r.jp2/full/8708,/0/default.jpg (canvas 0, F34_r): native-pixel box 696,1567,4092,6311; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "1f21e7eb94bbf2543c8692e33716b9d058960ba38472f748af11935c257685d6",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_r.jp2/full/8708,/0/default.jpg (canvas 0, F34_r): native-pixel box 696,5295,4092,10040; unrotated grid position column 1 of 1, row 2 of 2"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "9806ab2e378c0ec14392d8b7d4a743c16dc6b94a5ef62e7125994e2eeafa1b10",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_r.jp2/full/8708,/0/default.jpg (canvas 0, F34_r): native-pixel box 4136,1567,7314,6311; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "1f011e13916ab8ad0b55573a5ed39afed1ee3a66a660c9837f51161f7fe054bf",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_r.jp2/full/8708,/0/default.jpg (canvas 0, F34_r): native-pixel box 4136,5295,7314,10040; unrotated grid position column 1 of 1, row 2 of 2"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "5e14dd956cfa98abf207ef04ed996b7f4e05c153e4ce33f4145e6849f13937de",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_v.jp2/full/8708,/0/default.jpg (canvas 1, F34_v): whole image 8708x11608 reduced to 863x1150 for layout"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "b86d6b79ff93bb502434ee00e2c568c95e79bed85a4de8085ef25bab2e48e65b",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_v.jp2/full/8708,/0/default.jpg (canvas 1, F34_v): native-pixel box 1654,1451,4832,6228; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "789a5d7fb2fe3b54c29624a878974313e8d4c3c570b9227850cae1c550814829",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_v.jp2/full/8708,/0/default.jpg (canvas 1, F34_v): native-pixel box 1654,5204,4832,9982; unrotated grid position column 1 of 1, row 2 of 2"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "521b0fb4c8a9b46688cae425e47d063ed9a6bde5d7e0a64fe4786b9a01a33ef8",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_v.jp2/full/8708,/0/default.jpg (canvas 1, F34_v): native-pixel box 4876,1392,8141,6202; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "947a918316575d9e57f56f796b9c18bd6a809e2a6dda0280dd188617a9910949",
+        "source": "https://fragmentarium.ms:443/loris/F-xmi2/F34_v.jp2/full/8708,/0/default.jpg (canvas 1, F34_v): native-pixel box 4876,5171,8141,9982; unrotated grid position column 1 of 1, row 2 of 2"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-22)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nimage-001.jpg and image-006.jpg show upright writing in two columns, with substantial lower margins. The upper edges cut through writing. The left edge of image-001.jpg and right edge of image-006.jpg truncate text. A long irregular split crosses the right column of the former and the left column of the latter. The damage suggests opposite faces of one leaf.\n\nDark brown writing, frequent contractions, straight and undulating underlines, occasional fine oblique strokes beyond line ends. No securely visible running title, coloured rubric or conspicuously enlarged initial. Small superscript letters and abbreviation signs are numerous. No distinct block of marginal or interlinear commentary is apparent. There is a faint numeral-like mark at lower right in image-001.jpg.\n\nThe alternation of underlined phrases with short explanations, including glo and .i., suggests lemmata with commentary written continuously in the same columns. This interpretation is tentative.\n\nREADING CONVENTIONS\n\n‹ › encloses underlined writing, provisionally distinguished as lemmata. The remaining writing includes apparent explanations and connecting prose. ⁊ represents the et sign. Parentheses give proposed expansions. A question mark follows a doubtful reading. … marks clipping. Line numbers count from the first substantial visible line of each detail, excluding isolated strokes of preceding lines.\n\nIMAGE-001.JPG — LEFT COLUMN\n\nimage-002.jpg, lines 8–15. Connecting explanation and successive underlined phrases.\n\nimage-002.jpg 08 …s fruges anno illo de t(er)ra s(i)n(e) labore em(er)\nimage-002.jpg 09 gentes ‹pau. adorant?› quo .i. in septimo\nimage-002.jpg 10 …anor(um) nūo? .i. p(er)fectione p(er) septiformē g(ratiam)?\nimage-002.jpg 11 …am collata. p(er) septenariū designata ‹he\nimage-002.jpg 12 …esi. dis. ar.› ⁊ ‹n̄. portabūt ligna.› ⁊ c(etera). ad\nimage-002.jpg 13 …ctā(m) fabulant(ur) iud(e)i q(uo)d arma sufficiēt\nimage-002.jpg 14 …as p(ro) lignis p(er) septē annos ‹qm̄ arma suc\nimage-002.jpg 15 cendent› glo(sa). ‹n̄ possum(us) plenā ha(bere) pacem.›\n\nimage-003.jpg, lines 3–10. A new lemma and contrasting explanations. Lines 1–4 overlap the bottom of image-002.jpg.\n\nimage-003.jpg 03 q(uo)d seq(uitur)? ‹dabo goth› .i. heretico ‹lo. no. s. se\nimage-003.jpg 04 in isr(ae)l vallē.› glo(sa) sepulcrū tt. goth .i. he\nimage-003.jpg 05 reticor(um) ‹n̄ ī montib(us)› .i. in altitudine sane\nimage-003.jpg 06 doctrine ‹ī occidente› .i. ī falsitate doct\nimage-003.jpg 07 ne ī oriente .i. in ueritate ‹se ēē fingūt\nimage-003.jpg 08 aū? uiat? vallē.› .i. uilem ⁊ īfamē sectā\nimage-003.jpg 09 hereticor(um) que hereditatorib(us)? .i. ip(s)is he\nimage-003.jpg 10 reticis ‹mōs?› .i. alta ‹ēē u(idetu)r› ‹septē m(en)sib(us) se›\n\nIMAGE-001.JPG — RIGHT COLUMN\n\nimage-004.jpg, lines 5–13. Explanatory transition around an underlined passage.\n\nimage-004.jpg 05 dictū ē ‹o(mn)is p(o)p(ulus) terre sepeliet› eū exponit\nimage-004.jpg 06 de heretico ⁊ de h(uius)? hic modica interlineari?\nimage-004.jpg 07 ‹n̄ solū magistri› ī p(r)imitā? [illegible] eccl(esi)a cū here\nimage-004.jpg 08 tici maxime infestaret? eccl(esi)am [illegible] sepe\nimage-004.jpg 09 liebant hereticos .i. disputaba(n)t ꝯ(tra) eos. ⁊ ei(s)\nimage-004.jpg 10 imponeba(n)t silentiū nē aut(em) p(ro)p(ter) hereti\nimage-004.jpg 11 cor(um) raritatē soli ep(iscop)i ereticos exami\nimage-004.jpg 12 na(n)t ‹no(m)i(n)a. dies.› .i. sollepnis ī eccl(esi)a ‹[illegible]uiros›\nimage-004.jpg 13 .i. ep(iscop)os quor(um) officiū ab hereticis eccl(esi)am\n\nimage-005.jpg, lines 9–16. Explanation followed by a change of exposition. Lines 1–4 overlap image-004.jpg.\n\nimage-005.jpg 09 ‹turabimini› int(erpretatur)? ‹cū uir sū› equos ⁊ equites?\nimage-005.jpg 10 hereticos ⁊ demones ‹qm̄ inimici[illegible]te sua\nimage-005.jpg 11 cap. do. isr(ae)l.› .i. q(uo)d p(ro)p(ter) peccā x(an)ōr(um)? tradūnt\nimage-005.jpg 12 demonib(us) ad puniend(um) ⁊ ‹absco(n)di faciē›\nimage-005.jpg 13 opponit tt. d(omi)n(u)s nubē p(ro)p(ter) peccā nr̄a ne\nimage-005.jpg 14 usq(ue) ad faciē ei(us) transeat or(ati)o nr̄a. ⁊\nimage-005.jpg 15 ‹por? ꝯfusionē suā› ī bono hic redit ex\nimage-005.jpg 16 pō? gregoriana nā a longe sup(ra) .s. a dor\n\nIMAGE-006.JPG — LEFT COLUMN\n\nimage-007.jpg, lines 6–13. Connected figurative explanation and citation.\n\nimage-007.jpg 06 o heretice. ‹ponā frenū ī maxill(is) tuis› ideo\nimage-007.jpg 07 ‹de(us)? in camo ⁊ freno› ‹ad te› p(er) fidē. ut\nimage-007.jpg 08 equus indomit(us) .i. heretic(us) sup(er)bus p(er) p(re)ci\nimage-007.jpg 09 pitia .i. p(er) [illegible] figm(en)ta? ‹freno d(omi)ni› .i. fide\nimage-007.jpg 10 ⁊ doctrina ei(us) teneat(ur) ‹un(de)› d(icitu)r ‹ascendēs sup(er)\nimage-007.jpg 11 equos tuos› d(omi)n(u)s tt. ascendit sup(er) s(an)c(t)os re\nimage-007.jpg 12 ge[illegible]s ⁊ ‹equitatu(s)› .i. regnū ei(us)? salus ē eor(um)\nimage-007.jpg 13 ‹tal[illegible]s› ⁊ c(etera) .i. tales signata s(un)t p(er) eos quos ui\n\nimage-008.jpg, lines 3–10. Resumption instruction, successive lemmata and citation. Lines 1–4 overlap image-007.jpg.\n\nimage-008.jpg 03 ‹m(u)ltitudine› repete educā p(re)para iro\nimage-008.jpg 04 nia? ‹post multos› supple an(nos) ‹uisitabis›\nimage-008.jpg 05 flagello correctionis ‹ī nouissimo› .i. in sec\nimage-008.jpg 06 ta etate ‹ad terram› .i. eccl(esi)am ‹a gladio›\nimage-008.jpg 07 int(erpretatur)? ‹dissipa gentes› .i. hereticos ‹deser(ti)?› id.\nimage-008.jpg 08 un(de) postea d(icitu)r m(ihi)? in q(u)o uid(etu)r q(uo)d p(o)t(erit)? debe\nimage-008.jpg 09 at ēē ubi p(er) ea d(icitu)r in ysaia. s. litt. loqu(itur)\nimage-008.jpg 10 ubi postea oportebit ⁊ q(uo)d ī seq(ue)ntib(us) ī h(oc)\n\nIMAGE-006.JPG — RIGHT COLUMN\n\nimage-009.jpg, lines 6–13. Underlined phrases leading into discussion of a citation.\n\nimage-009.jpg 06 .i. p(er) quos b(e)n(e) op(er)antes ‹in igne ire mee›\nimage-009.jpg 07 bono ‹ī die illa.› post tēp(or)a m(ar)t(ir)ū? ⁊ eciā tēp(or)a\nimage-009.jpg 08 antiχ(rist)i? pisces maris glo(sa) ‹hereditatores eccle…\nimage-009.jpg 09 fluctib(us) mundi tundunt(ur) ‹quor(um) alii› q…\nimage-009.jpg 10 mor(um) diu(er)sitate diu(er)sis auib(us) ꝯparant(ur) quibus…\nimage-009.jpg 11 ꝯformant(ur) ‹un(de)› ap(osto)lus. ⁊ ‹post re› .i. post cap…\nimage-009.jpg 12 lū de resurrectione n̄ tt. intelligend(um) ē q(uo)d\nimage-009.jpg 13 dicat alia corp(or)a fut(ur)a talia alia talia…\n\nimage-010.jpg, lines 8–15. Instruction to the reader, word explanation and temporal gloss. Lines 1–3 and part of 4 overlap image-009.jpg.\n\nimage-010.jpg 08 .i. ‹torrente› eloquii? q(uo)d hebunt? eccl(esi)astica iur…\nimage-010.jpg 09 ‹tu ā fili ho(m)i(n)is› ⁊ c(etera). p(er)sequere litt(er)am ⁊ lege ma…\nimage-010.jpg 10 nā glosam que ē de fabula iud(e)or(um) que ī\nimage-010.jpg 11 h(oc) capitulo ⁊ c(etera). poliandrū? a pol q(uo)d ē pluralita…\nimage-010.jpg 12 ⁊ andros q(uo)d ē ho(mo). ‹vii. ā m(en)sib(us)› q(uia) tanto\nimage-010.jpg 13 spatio temporis facient morā in sepeliendo\nimage-010.jpg 14 ipsor(um) ⁊ socios suos ‹ut ēra? mū› a cadau(er)ib(us)\nimage-010.jpg 15 s. ⁊ ‹inclita› .i. maxime sollepnē ap(u)d\n\nLIMITATIONS\n\nAll ten images are visible. None is missing. Unselected lines, faint show-through and isolated marginal strokes remain unread. No unmistakable deletion or inserted passage was identified. The split obscures several letters, and some overlines may be abbreviation signs of uncertain value. Column sequence and the relationship between faces are unverified. Wider, untrimmed views or adjoining leaves would help establish continuity. This is an unverified image-only reading.",
+  "text_sha256": "02efd8e4b982138b2d1bf0112d9663d08ebe0a328bac90658256bc1ef4d0ffe2"
+}

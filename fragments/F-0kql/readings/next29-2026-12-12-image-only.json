@@ -1,0 +1,77 @@
+{
+  "captured_at": "2026-12-12T23:46:56.033211+00:00",
+  "fragment": "F-0kql",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "8bc3c335cb268dc86b33735cebf28527c7e0817f5f1e1b0e135ebcffdcf34578",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0072_VIII_B20_51.jp2/full/2898,/0/default.jpg (canvas 0, fol. [1]r): whole image 2898x4259 reduced to 783x1150 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "ef9d54178e0960dabfb1e3b33ccba4dd7b72c4fab150535a66d82c9ec624123c",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0072_VIII_B20_51.jp2/full/2898,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 202,383,1581,2129; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "bcb2b6b4ad6524efa4d006ea55df30105655a42aeee36b039f582bb8f24fe41c",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0072_VIII_B20_51.jp2/full/2898,/0/default.jpg (canvas 0, fol. [1]r): native-pixel box 1286,383,2666,2129; unrotated grid position column 2 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "2f8cd4ae3dffd36266d60f569af001e095fda04cf7b0e52594f0df61d06d460a",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0073_VIII_B20_51.jp2/full/2775,/0/default.jpg (canvas 1, fol. [1]v): whole image 2775x4297 reduced to 743x1150 for layout"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "8996f4c9f43472d1daab0c6016ec8f2bfd93b41e3b218c37973cf367171663f8",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0073_VIII_B20_51.jp2/full/2775,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 277,1718,1551,3437; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "24bd768e33e7e1c31a2dd0c448cf1c52d15c17b9397fb4580ffb98799697d0c2",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0073_VIII_B20_51.jp2/full/2775,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 1278,1718,2553,3437; unrotated grid position column 2 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "7163de74077cd7d396c4137f73a0d9872c84e4dee658747ffed3dd906b745f89",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0074_VIII_B20_51.jp2/full/2956,/0/default.jpg (canvas 2, fol. [2]r): whole image 2956x4369 reduced to 778x1150 for layout"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "d48261c6b059abce2140faf0c4f438e56dec65c1a065a60d2faf8d3a96b88a24",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0074_VIII_B20_51.jp2/full/2956,/0/default.jpg (canvas 2, fol. [2]r): native-pixel box 266,305,1622,2184; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "9bcd90591e5de915f114a64feacf00f7535f5682c18223d88ec68bd8f36c9ee1",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0074_VIII_B20_51.jp2/full/2956,/0/default.jpg (canvas 2, fol. [2]r): native-pixel box 1332,305,2689,2184; unrotated grid position column 2 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "a6b4353701902c74982c117a7a1ae688b45e4d497aa09a1664a69610ae0ee497",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0075_VIII_B20_51.jp2/full/2900,/0/default.jpg (canvas 3, fol. [2]v): whole image 2900x4336 reduced to 769x1150 for layout"
+      },
+      {
+        "name": "image-011.jpg",
+        "sha256": "b3ea05ae408e804a922c3583a26ed2eb20a29da4a1d81e0de9f213f5827f7945",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0075_VIII_B20_51.jp2/full/2900,/0/default.jpg (canvas 3, fol. [2]v): native-pixel box 290,1994,1637,3989; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-012.jpg",
+        "sha256": "592589117ffeb73286358a05278cffd289eea244a453e9c348cef30c2b20a792",
+        "source": "https://fragmentarium.ms:443/loris/F-0kql/ab_park_20200303c_0075_VIII_B20_51.jp2/full/2900,/0/default.jpg (canvas 3, fol. [2]v): native-pixel box 1349,1994,2697,3989; unrotated grid position column 2 of 2, row 1 of 1"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-03)",
+  "text": "Image-only layout survey\n\nAll twelve images are visible. None missing. The writing is upright. The four wider views (image-001.jpg, image-004.jpg, image-007.jpg, image-010.jpg) show two columns of relatively uniform, closely spaced Latin writing, broad lower margins, red chapter rubrics and enlarged red initials. Numerous smaller capitals have red strokes. No clear running titles or sustained underlining. No distinct apparatus of lemmata and commentary is apparent. The smaller writing above and below the columns in image-001.jpg appears to be separate additions. There is a small marginal entry at left in image-010.jpg and isolated writing below its right column. No definite interlinear gloss or deliberate textual deletion discerned. Considerable fading, staining, folds, holes and edge losses.\n\nThe details overlap their respective wider views in groups of three. I count visible text baselines from the top of each detail, including a cropped first line. Numbers restart for each image. Abbreviations are partly retained, partly expanded in parentheses. Question marks indicate doubtful readings. Column sequence is provisionally left then right. This is an unverified image reading.\n\nimage-001.jpg — wider view. The following two details cover the upper portions of its columns. The marginal additions and lower columns remain unread.\n\nimage-002.jpg — left column, extremely faint.\n\nimage-002.jpg 05 [illegible] multi mortui? Scā?\nimage-002.jpg 06 [illegible] dñi erat i(n) armenia [illegible]\nimage-002.jpg 07 [illegible] Vnde? a natura?\nimage-002.jpg 08 humana? [illegible] cōmuni? [illegible] nō\nimage-002.jpg 09 [illegible] cu(m) [illegible] matre [illegible]\nimage-002.jpg 10 [illegible] propter passionē? [illegible]\nimage-002.jpg 11 [illegible] p̄cis? [illegible] filiis? [illegible]\nimage-002.jpg 12 [illegible] nabucho? [illegible]\nimage-002.jpg 20 [illegible] Capl̄m. vᵒ.\nimage-002.jpg 21 [enlarged I?] [illegible]\n\nimage-003.jpg — right column, similarly abraded.\n\nimage-003.jpg 01 [illegible] latratū? q(ui) [illegible]\nimage-003.jpg 02 [illegible] magis? ferarū [illegible]\nimage-003.jpg 03 audiri poterat. [illegible] fortissimū? esset\nimage-003.jpg 04 [illegible] uiribus? [illegible]\nimage-003.jpg 05 [illegible] ab eo [illegible] bestie? [illegible]\nimage-003.jpg 06 [illegible] et [illegible] plures? [illegible]\nimage-003.jpg 07 [illegible] feras? ⁊ p(re)cepit? [illegible]\nimage-003.jpg 08 [illegible] i(n) collo posita [illegible]\n\nimage-004.jpg — wider view. The details cover the lower columns. Upper portions unread.\n\nimage-005.jpg — left column, transition and red rubric.\n\nimage-005.jpg 09 a uēto a loco illo longiꝰ sunt euulsi. ⁊ sa\nimage-005.jpg 10 crificantes de monijs sub ruina sunt\nimage-005.jpg 11 mortui. ita q(uod) eoꝝ ossa i(n)ueniri nō po\nimage-005.jpg 12 tuerūt. Q(ui)dam u(er)o inter [illegible] talia?\nimage-005.jpg 13 uidentes. nō ē inquit alius deus. n(isi)\nimage-005.jpg 14 q(uem) tu p(re)dicas b(ea)te p(ate)r. Capl̄m. iiijᵒ.\nimage-005.jpg 15 Fecit itaqꝫ sc̄s gregorius in eo\nimage-005.jpg 16 dem loco ꝯstrui eccl̄am. ⁊ ista ē\nimage-005.jpg 17 qua(m) prius ip̄e ꝯsecrauit. ⁊ demorans\n\nimage-006.jpg — right column, transition into a letter.\n\nimage-006.jpg 10 Q(ui)bꝫ narrauit sc̄s gregoriꝰ honorem\nimage-006.jpg 11 ⁊ dona. que excepit ip̄e cū suis a sc̄o\nimage-006.jpg 12 leontio. ⁊ aliis assignās regi ⁊ regi\nimage-006.jpg 13 ne. ⁊ cusāteducte? litt(er)as a sc̄o leōtio si\nimage-006.jpg 14 bi destinatas. q(ua)ꝝ tal(is) erat ꝯtinentia.\nimage-006.jpg 15 Teritatio? regi magne armenie. et\nimage-006.jpg 16 regine asichine? ⁊ cusāteducte? mag(n)e\nimage-006.jpg 17 puelle. ⁊ omnibꝫ armenis. Leontius\n\nimage-007.jpg — wider view. Details cover the upper columns. Lower portions largely unread except the opening after the second rubric.\n\nimage-008.jpg — left column, enlarged H and rubric.\n\nimage-008.jpg 01 nē. ut nullatenus regis uolūtate(m) fac(er)et.\nimage-008.jpg 02 Hec aut(em) cū romana? lingua Capl̄m. viᵒ.\nimage-008.jpg 03 loq(ue)retur. btā gaiane cū scā risipimi\nimage-008.jpg 04 a. q(ui)dam i(n)tellige(n)tes q(ue) dicebat. amouent?\nimage-008.jpg 05 illā a ianua pessime percucientes. ⁊ du(n)t?\nimage-008.jpg 06 eā multis laniātes. Scā u(er)o risipimia?\nimage-008.jpg 07 pugnauit cū tirāno ad decimā horā di\nimage-008.jpg 08 ei usqꝫ ad p(ri)mā noctis uigiliā. ⁊ uic\nimage-008.jpg 09 trix existēs. dirrupit uestimēta ⁊ excus\nimage-008.jpg 10 sit diadema de capite illiꝰ. ⁊ ellisit eu(m)\n\nimage-009.jpg — right column, closing speech and rubric.\n\nimage-009.jpg 14 ualentē exire de torculari. p(ro) i(n)firmitā\nimage-009.jpg 15 tis magnitudine. dimittētes corp(ora) eaꝝ\nimage-009.jpg 16 bestijs ⁊ uolucribꝫ ad deuorādu(m). S(ed)\nimage-009.jpg 17 dū infirmā trucidarēt. dicebat. Gr(ati)as\nimage-009.jpg 18 ago t(ibi) d(eu)s m(eu)s. q(ui) dignatus es me as\nimage-009.jpg 19 sociare scīs martiribus sororibꝫ meis\nimage-009.jpg 20 ⁊ btē risimie? ⁊ matri mee scē gaia\nimage-009.jpg 21 ne. Et his dcīs. emisit sp(iritu)m. Cap̄. vijᵒ.\n\nimage-007.jpg — right column continuation beyond detail.\n\nimage-007.jpg 22 Rex ergo? ꝯfusus p(re) erubescentia ⁊\nimage-007.jpg 23 dolore nimis flebat fletu langī\nimage-007.jpg 24 simo. q(ui) cū e(ss)et ho(min)ū expugnator ⁊\n\nimage-010.jpg — wider view. Details cover lower columns. Upper text and marginal writing unread.\n\nimage-011.jpg — left column, enlarged R.\n\nimage-011.jpg 04 Repletꝰqꝫ? totꝰ ppl̄s Capl̄m. v.\nimage-011.jpg 05 admodū letus fuit de ep(isto)la a scō\nimage-011.jpg 06 leontio s(ibi) trānsmissa. ⁊ p(re)cepit? [illegible]\nimage-011.jpg 07 sc̄s gregoriꝰ ꝯsecratus i(n) archiep(iscopu)m. ⁊ socij\nimage-011.jpg 08 sui itineris sani ⁊ i(n)colomes ad fines\nimage-011.jpg 09 armenie [illegible] honorifice s(unt) reu(er)si. Sc̄s\nimage-011.jpg 10 u(er)o gregorius nō cessabat eos doc(er)e. di\nimage-011.jpg 11 cens. Audite fr(atre)s ⁊ filij ap(osto)l(u)m dicēte(m)\nimage-011.jpg 12 nob(is). [illegible] sobrie ⁊ iuste ⁊ pie uiuam(us)\nimage-011.jpg 13 in h(oc) seculo expectātes beatā spe(m) ⁊ aduen\n\nimage-012.jpg — right column, red rubric near foot.\n\nimage-012.jpg 05 ciuitatis. Et bt̄s gregoriꝰ celebrans\nimage-012.jpg 06 [illegible] missaꝝ solēnia fecit rege(m) ⁊ regi\nimage-012.jpg 07 nā. ⁊ chusāteductem? ⁊ oēs alios corporis\nimage-012.jpg 08 ⁊ sānguinis d(omi)ni n(ost)ri ih̄u [illegible] participes. Et\nimage-012.jpg 09 mansit? i(n) septē diebꝫ. i(n) q(ui)bꝫ baptiza\nimage-012.jpg 10 uit pl(us) q(uam) quadrigēta miliades? .i.\nimage-012.jpg 11 pl(us) q(uam) [illegible] ducentis milibꝫ [illegible]\nimage-012.jpg 12 [illegible] Vbis? [illegible] ho(min)u(m). Capl̄m. viᵒ.\nimage-012.jpg 13 [illegible] expletis. ꝯsecrauit sc̄s gregoriꝰ\n\nThe small isolated entry below this column is damaged by a tear. Its function is uncertain. Further adjacent details below image-002.jpg, image-009.jpg and image-012.jpg would help establish the chapter openings. The heavily faded readings in the first two details are especially insecure.",
+  "text_sha256": "9f62407fd2efd2fd0657d8b73e1b5923773c1bd80d6bf88c3bd7444d36dc77e6"
+}

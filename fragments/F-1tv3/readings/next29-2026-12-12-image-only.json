@@ -1,0 +1,77 @@
+{
+  "captured_at": "2026-12-12T23:50:40.010215+00:00",
+  "fragment": "F-1tv3",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "8b104aa88fae54589573982b836034c5c4d5d0c3db80f6b65342b4d804383b7a",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000001/full/2700,/0/default.jpg (canvas 0, Top leaf 1 recto): whole image 2700x1683 reduced to 1150x717 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "5c3be0621a83f644897b854f83060c3d53fcd0659e76029e5f8c3e5646154a8c",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000001/full/2700,/0/default.jpg (canvas 0, Top leaf 1 recto): native-pixel box 54,0,1505,1380; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "73c065ee9b62d9d6566d32ee803ffb4f3fa6ded933e977fdbf47d4cf1213f031",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000001/full/2700,/0/default.jpg (canvas 0, Top leaf 1 recto): native-pixel box 1194,0,2646,1380; unrotated grid position column 2 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "acab656c0337ee6f6c2beb27775a7ebf92c60ed344c78bcd77568d23bba8c4ce",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000003/full/2623,/0/default.jpg (canvas 2, Top leaf 2 recto): whole image 2623x1697 reduced to 1150x744 for layout"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "6cf5da22c2f28f66f2be89ac97bac9fcc093c7b6ed324af4429fdace4c7f2b5d",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000003/full/2623,/0/default.jpg (canvas 2, Top leaf 2 recto): native-pixel box 52,0,1462,1391; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "5fd4ddb867f46566fd39773b3e28575770aa2c38e374f03a9196252a00ac2871",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000003/full/2623,/0/default.jpg (canvas 2, Top leaf 2 recto): native-pixel box 1159,0,2570,1391; unrotated grid position column 2 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "d3f981a8f240b1e035be16dc613a57cf1c4cafc3a830d02ad669bd38d78c6c0b",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000005/full/2586,/0/default.jpg (canvas 4, Bottom leaf 1 recto): whole image 2586x1687 reduced to 1150x750 for layout"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "c20d715f6420f87628907363267d83dac3397b19b990d48b5cca909df14681fa",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000005/full/2586,/0/default.jpg (canvas 4, Bottom leaf 1 recto): native-pixel box 51,0,1441,1383; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "56940b51f2f8847f4f1d4433b928ad64ec606f51456d026f4016fa31e6bf64bb",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000005/full/2586,/0/default.jpg (canvas 4, Bottom leaf 1 recto): native-pixel box 1143,0,2534,1383; unrotated grid position column 2 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "3daebb3449e1959edc4b1933d2fe2fbaa93ae97e8e8782e18ac089427d70596e",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000007/full/2546,/0/default.jpg (canvas 6, Bottom leaf 2 recto): whole image 2546x1641 reduced to 1150x741 for layout"
+      },
+      {
+        "name": "image-011.jpg",
+        "sha256": "13f84eb9627661ced6b4e2517161e3e3ca04a32c446db19cdd61d5333fa7fa5e",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000007/full/2546,/0/default.jpg (canvas 6, Bottom leaf 2 recto): native-pixel box 50,0,1419,1312; unrotated grid position column 1 of 2, row 1 of 1"
+      },
+      {
+        "name": "image-012.jpg",
+        "sha256": "ca08e304fb8ca51b2afc2c765166dec2b0d8d2a15a3c9a0c695bca73280b5ade",
+        "source": "https://iiif-server.lib.uchicago.edu/ark%3A61001%2Fb2hc7r21tc7k%2F00000007/full/2546,/0/default.jpg (canvas 6, Bottom leaf 2 recto): native-pixel box 1125,0,2495,1312; unrotated grid position column 2 of 2, row 1 of 1"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-17)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nAll twelve images are visible. None missing.\n\nimage-001.jpg, image-004.jpg, image-007.jpg and image-010.jpg are landscape views of horizontally cut pieces, writing upright in two ruled columns. The first two show 15 lines per column, the latter two 12, with substantial lower margins. The following pairs of details repeat these views, respectively. Narrow strips of neighbouring columns in the details are overlaps.\n\nDark ink, occasional larger opening letters, red strokes and red underlining. No secure running title or separately written red heading visible. Some underlined passages appear to be quoted lemmata followed by exposition. This distinction is tentative. Numerous supralinear abbreviation marks, but no secure independent interlinear gloss. Pencil annotations in the right margins are separate from the written columns.\n\nTRANSCRIPTION\n\nPhysical lines numbered from the top of each detail. L = apparent lemma; C = apparent exposition. Unmarked passages include embedded quotations whose boundaries are uncertain. Parentheses indicate expansions. Some abbreviation signs are approximated typographically.\n\nFirst view, left column. Connecting prose and citations.\n\nimage-002.jpg 07 liber ille qui in ysaia et scienti litt(er)as et\nimage-002.jpg 08 nescienti inreserabilis est. Cui(us) tamen\nimage-002.jpg 09 ap(er)cio? illic p(ro)phetat(ur) dum d(icitu)r. In die illa au\nimage-002.jpg 10 dient surdi u(er)ba hui(us) libri. De quo et\nimage-002.jpg 11 Ezechiel dic(it). Et uidi ⁊ ecce man(us) missa\nimage-002.jpg 12 ad me in qua erat liber inuolut(us) ⁊ ex\nimage-002.jpg 13 pandit illum coram me. qui erat sc(ri)pt(us)\nimage-002.jpg 14 int(us) ⁊ foris. Et q(uo)d in eo sc(ri)ptū e(ss)e adiūxit\nimage-002.jpg 15 dicēs. ⁊ sc(ri)pte erant in eo lamentaciōes\n\nFirst view, right column. Red marks beneath individual words. Lemma and explanation interspersed.\n\nimage-003.jpg 04 serandu(m). Ecce uicit leo .i. xp̄c leo dictus\nimage-003.jpg 05 p(ro) fortitudine de t(ri)bu iuda .i. d(e) pcc̄toribus\nimage-003.jpg 06 nat(us) [illegible] pcc̄ta sua cōfitentib(us). S(ed) tam̄ sic\nimage-003.jpg 07 d(e) t(ri)bu iuda nat(us) ut sit radix .i. p(ri)ncipiū\nimage-003.jpg 08 ⁊ c(re)ator dauid. hic talis leo uicit aperire?\nimage-003.jpg 09 librum .i. ea que de ip̄o sc(ri)pta sunt ⁊ solu(er)e\nimage-003.jpg 10 vij. signacula eius .i. septē futuros stat(us) eccl̄e\nimage-003.jpg 11 No(ta). est aut̄ cur p(re)ter missis tot patrib(us) so\nimage-003.jpg 12 lum iudam ⁊ dauid cōmemorat. quor(um)\n\nSecond view, left column. Underlining begins partway through line 12.\n\nimage-005.jpg 07 retribucio mali. hoc petunt scī cū petunt\nimage-005.jpg 08 uindictam sanguīs sui. ut d(eu)s det eis re\nimage-005.jpg 09 tribuciōem p(ro) malis que passi sunt ab illis\nimage-005.jpg 10 qui habitant in t(er)ra. Et ne interim uide\nimage-005.jpg 11 ant(ur) e(ss)e in aliqua pena. poci(us) q(uam) in requie\nimage-005.jpg 12 C adiūgit. L ⁊ date sunt eis singule stole albe\nimage-005.jpg 13 C Stola est linea uestis. unam p(ar)tem corporis\nimage-005.jpg 14 cooperiēs. Et quia nec manicas nec\nimage-005.jpg 15 cucullu(m) nec aliquā induendi difficulta\n\nSecond view, right column. Underlined clause and question opening.\n\nimage-006.jpg 07 suam est (com)bust(us)? distinguit qui sint illi fr̄es\nimage-006.jpg 08 ⁊ (con)serui quib(us) hec gl(ori)a p(ro)mittit(ur). dum subiūg(it)\nimage-006.jpg 09 C Illi sunt qui ad hanc gl(ori)am sunt p(er)uenturi\nimage-006.jpg 10 qui nō p(ro) aliqua heresi s(ed) p(ro) uera fide sūt\nimage-006.jpg 11 L int(er)ficiendi sicut ⁊ illi qui iam int(er)fecti sunt\nimage-006.jpg 12 C No(ta). est aut̄ cur in q(ui)nto sigillo .i. in eo sta\nimage-006.jpg 13 tu eccl̄e in quo n(un)c sum(us) magis q(uam) in aliis\nimage-006.jpg 14 r(esurrectio)nem mortuor(um) uiderit. Id(e)o uidelicet q(uia)\n\nThird view, left column. Explanation and transition.\n\nimage-008.jpg 01 mortem q(uam) sciant? in uita. ap(er)ire li\nimage-008.jpg 02 brum neq(ue) respic(er)e illum. hoc est sp(irit)ua\nimage-008.jpg 03 liter ⁊ plenit(er)? intelligere significaciōes\nimage-008.jpg 04 uet(er)is testamenti. Q(uo)d ⁊ significat\nimage-008.jpg 05 facies moysi q(uam) filij isr(ae)l nō pote\nimage-008.jpg 06 rant respic(er)e. Et ego uidēs origina\nimage-008.jpg 07 le pcc̄m tantum e(ss)e q(uo)d p(er) neminem\nimage-008.jpg 08 poss(it) deleri n(isi) p(er) d(eu)m flebam multū\n\nThird view, right column. Damaged opening and red strokes.\n\nimage-009.jpg 01 L animaliū ⁊ [illegible] agnū stātē\nimage-009.jpg 02 tamq(uam) occisum. C Q(uo)d dic(it). Ven̄? in mundum\nimage-009.jpg 03 ⁊ p(er) incarnaciōm suā fec(it) s(cilicet)? sc̄am ecc̄m [illegible]\nimage-009.jpg 04 Et postq(uam) cepit p(re)dicare elegit ⁊ p(re)destina\nimage-009.jpg 05 uit s(cilicet) iiij. euāgelistas qui cōcordes legi ⁊\nimage-009.jpg 06 p(ro)ph(et)is p(er)hibent ei testimoniū q(uo)d ip̄e e(ss)et\nimage-009.jpg 07 agnus .i. innocēs. ⁊ q(uo)d ip̄e e(ss)et stās et\nimage-009.jpg 08 nūq(uam) cecidiss(et) in pcc̄m. Vn(de) ⁊ ip̄e d(e) iohe d(icitu)r?\n\nFourth view, left column. Red underlining through the opening of line 6.\n\nimage-011.jpg 01 C ne interim ignorare uideant(ur) q(ua)re nō\nimage-011.jpg 02 statim fiat dies iudicij qn̄ ⁊ corp(or)a ⁊ a(n)i(m)a\nimage-011.jpg 03 er̄t in gl(ori)a adiūgit. L ⁊ dictum est illis\nimage-011.jpg 04 ut requiesca(n)t tempus adhuc modicū\nimage-011.jpg 05 donec impleat(ur) numer(us) (con)seruor(um) ⁊ fratr(um)\nimage-011.jpg 06 eor(um). C Q(uo)d dic(it) dictum est. diuinit(us) aspi\nimage-011.jpg 07 ratum ⁊ notificatum est ⁊ eas interī\nimage-011.jpg 08 debere e(ss)e in requie ⁊ modicum temp(us)\nimage-011.jpg 09 stare usq(ue) ad diem iudicij qn̄ nō solu(m)\n\nFourth view, right column. Enlarged opening and red underlining.\n\nimage-012.jpg 03 L Et? uidi cum ap(er)uiss(et) sigillum sextum\nimage-012.jpg 04 ⁊ ecce mot(us) fact(us) est magn(us). C Sextū\nimage-012.jpg 05 sigillum est p(ro)phetia de sexto statu eccl̄e\nimage-012.jpg 06 qui incipit ab aduentu antixp̄i ⁊ du\nimage-012.jpg 07 rabit usq(ue) ad interitum eius. Q(uo)d sigil\nimage-012.jpg 08 lum tūc dn̄s ap(er)uit cum ea que d(e) ip̄o\nimage-012.jpg 09 statu p(re)dicta erant implebit. S(ed) ioh̄s\nimage-012.jpg 10 p(ro)phetie? sp̄u plen(us) refert ⁊ futura tāq(uam)\nimage-012.jpg 11 p(re)terita. Q(uo)d aut̄ eo temp(or)e dic(it) t(er)remo\nimage-012.jpg 12 tum factum bn̄ dic(it) quia eo temp(or)e\n\nMARGINAL ADDITIONS\n\nimage-003.jpg right margin, beside lines 01–02, pencil\n686-51?\ntop\n\nimage-009.jpg right margin, beside lines 01–02, pencil\n686-51?\nbottom\n\nLIMITATIONS\n\nUnverified image reading. Lines outside the selected spans remain untranscribed. The overview images are not counted again. Abrasion affects image-006.jpg lines 06–08 and image-009.jpg line 01 especially. No definite textual deletion or inserted correction discernible. Red marks appear to emphasize existing writing.\n\nThe cuts interrupt sentences. Left-to-right column order is provisional, and continuity between pieces is unverified. A wider view showing the pieces together and adjacent text across the cut edges would help establish sequence.",
+  "text_sha256": "8ab2f8b52e39118c615e44d6f44c65d75aec4cea4d4e811760656b218e342fde"
+}

@@ -1,0 +1,72 @@
+{
+  "captured_at": "2026-12-12T23:48:31.005913+00:00",
+  "fragment": "F-8srm",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "905f0ed92270a7e39568700f3c5eb3f11b8ae1acf6db7b4769cf370c5d23afaf",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_VDS.JPG/full/4570,/0/default.jpg (canvas 0, Cod3614_VDS): whole image 4570x3622 reduced to 1150x911 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "3ce59ba3be6ae77c8b9698409769aef9cdb1768008eedab62985ca551da4d137",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_VDS.JPG/full/4570,/0/default.jpg (canvas 0, Cod3614_VDS): native-pixel box 365,434,2591,1421; unrotated grid position column 1 of 2, row 1 of 3"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "1ad06ba40b34e1eb0f5644e2e0a4ba4a0074a825f06a47fae38a7b474e130b75",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_VDS.JPG/full/4570,/0/default.jpg (canvas 0, Cod3614_VDS): native-pixel box 2114,434,4341,1421; unrotated grid position column 2 of 2, row 1 of 3"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "9a9f3fbf46ade330ff5ebfc32c089c425ad5c882a85d74b56b66fbff0f06edc6",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_VDS.JPG/full/4570,/0/default.jpg (canvas 0, Cod3614_VDS): native-pixel box 365,1209,2591,2302; unrotated grid position column 1 of 2, row 2 of 3"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "008763b387fb32a5cf3d21b993b330c8462a8c99c7f6e2bc57e7ee29202c8499",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_VDS.JPG/full/4570,/0/default.jpg (canvas 0, Cod3614_VDS): native-pixel box 2114,1209,4341,2302; unrotated grid position column 2 of 2, row 2 of 3"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "4a1ca011d14ec8a02c7101b2a7257d9e738b32d20870b3d50e0edde1b6225597",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_VDS.JPG/full/4570,/0/default.jpg (canvas 0, Cod3614_VDS): native-pixel box 365,2090,2591,3078; unrotated grid position column 1 of 2, row 3 of 3"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "af87632f16eb01330c0e5658db2a7b401fff49caea11c6f59cc2413219dd26ee",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_VDS.JPG/full/4570,/0/default.jpg (canvas 0, Cod3614_VDS): native-pixel box 2114,2090,4341,3078; unrotated grid position column 2 of 2, row 3 of 3"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "9dd398d722528c7728d7162b5e803bd4444465643aea3d83b537f8a0333b5197",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_Ansetzfalz_12_13r.JPG/full/4634,/0/default.jpg (canvas 1, Cod3614_Ansetzfalz_12_13r): whole image 4634x732 reduced to 1150x182 for layout"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "dffc6333884af4869d7974218705d5a1f8e0ed640f6b7dfce40af7d253cbe08a",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_Ansetzfalz_12_13r.JPG/full/4634,/0/default.jpg (canvas 1, Cod3614_Ansetzfalz_12_13r): native-pixel box 370,58,4216,224; unrotated grid position column 1 of 1, row 1 of 3"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "666649df1129bb42dbcc955acbe325573268e7da1cad7d9b951b64b76ce990b8",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_Ansetzfalz_12_13r.JPG/full/4634,/0/default.jpg (canvas 1, Cod3614_Ansetzfalz_12_13r): native-pixel box 370,189,4216,373; unrotated grid position column 1 of 1, row 2 of 3"
+      },
+      {
+        "name": "image-011.jpg",
+        "sha256": "871e7beb47cfac2ee866a82165e7de0508e21e7a935d29a2ceb3d125471232e0",
+        "source": "https://fragmentarium.ms:443/loris/F-8srm/Cod3614_Ansetzfalz_12_13r.JPG/full/4634,/0/default.jpg (canvas 1, Cod3614_Ansetzfalz_12_13r): native-pixel box 370,338,4216,505; unrotated grid position column 1 of 1, row 3 of 3"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-07)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nimage-001.jpg shows two upright blocks of very small, closely spaced writing, separated by a broad vertical space. The right block has a large red initial with a descending stroke and traces of green. Smaller letters and paragraph openings are touched in red in both blocks. There is writing above the first line at left. A sideways paper label, several small patches, folds and abrasion obscure text. No certain running title, separate red heading or systematic underlining. There are small supralinear strokes and occasional words, some possibly corrections. I cannot distinguish a continuous marginal commentary or a separate series of lemmata.\n\nimage-008.jpg shows a much narrower horizontal strip, with several separated areas of upright writing below a horizontal obstruction and faint writing above it. The original column arrangement is uncertain.\n\nAll eleven images are visible. None is missing.\n\nREADING\n\nNumbers count surviving text rows from the top of each crop, including partial rows. Marginal writing is counted separately. A question mark applies to the preceding reading. Parentheses give suggested expansions. The examples embedded in the prose are retained in their physical lines.\n\nLEFT BLOCK, UPPER PART\n\nimage-002.jpg M1 [illegible] suā [illegible] albꝫ [illegible]\nimage-002.jpg 1 [illegible] adiectiu(m)? p(er) q(uo)d excludat(ur)? subst(antiuum)? [illegible]\nimage-002.jpg 2 hīc sit albū [illegible] absolutū ut sit [illegible] albū corp(us). Si u(ero) sic p(er) [illegible]\nimage-002.jpg 3 [illegible] ut sor [illegible] corp(us). S(e)c(un)dō est q(uod) actus [illegible] requirit sign(um)?\nimage-002.jpg 4 [illegible] Nisi? hīc nō recipiat(ur) sor [illegible] hīc sor ē corp(us)\nimage-002.jpg 5 [illegible] p(re)di(catur)? corpori [illegible] p(er) accidens? [illegible]\nimage-002.jpg 6 [illegible] signatū p(er) nōm(en). Vn(de) hīc nō est sinecdo(che)? sor ē alb(us). Quartū est [illegible]\nimage-002.jpg 7 [illegible] Vn(de) nō est ead(em)? sor 7 alb(us) [illegible] acc(id)ens? [illegible]\nimage-002.jpg 8 [illegible] ut iste [illegible] figurā [illegible] est nō solū [illegible]\n\nRIGHT BLOCK, ENLARGED INITIAL AND FOLLOWING PROSE\n\nimage-003.jpg 1 De regim(in)ibꝫ tractantes. Primo? [illegible] rege? 7\nimage-003.jpg 2 ta Exige(n)s? [illegible] in p(rim)o. casus? Rege [illegible]\nimage-003.jpg 3 sui sign(e)? imp(er)atū? est ut p(er) se stet. quia sign(ificat) actū uel passion(em)\nimage-003.jpg 4 7 residē(n)ce? ipsam. Vn(de) u(er)bū p(ro)pt(er) sui imp(er)[illegible] exigit sub(i)ectū.\nimage-003.jpg 5 inclinat. p(er) qua(m) u(er)bū finitū requirit sub(stanti)am. quia solus\nimage-003.jpg 6 reponit sub(stanti)am. in casū decli(n)atū? iuxta hāc regulam finit[illegible]\nimage-003.jpg 7 [illegible]quirit sub(stanti)am. Vn(de) inclinat(io)? u(er)bi reg(it) sub(iectu)m [illegible] ¶\nimage-003.jpg 8 [illegible] decl(in)a(bi)lia 7 indecl(in)a(bi)lia. quis potes[t]? declinabiles exige[illegible]\n\nLEFT BLOCK, TRANSITION AND EXAMPLE\n\nimage-004.jpg 1–3 overlap image-002.jpg 6–8.\n\nimage-004.jpg 7 [illegible] similes. p(er) hāc figurā [illegible] ut rumpit aure(m)? Item u(er)bū q(uo)d\nimage-004.jpg 8 expetit appo(sitionem)? [illegible] Si unū regit ē u(er)bū trāsitiu(m) 7 regit ac\nimage-004.jpg 9 cusatiū. ex ui trāsitionis. ut iste legit librū. Ex hac ui [illegible] u(er)ba absoluta [illegible]\nimage-004.jpg 10 regūt acc(usa)tiū ut formosū pastor coridon ardebat alexim. Iste [illegible] acc(usatiu)us al\nimage-004.jpg 11 xim. [illegible] u(er)bo ardebat ex ui trāsitionis. sed tūc in h(oc) u(er)bo ardebat intelligit(ur) u(er)\nimage-004.jpg 12 bū trāsitiu(m) q(uo)d est amabat. [illegible] cuius trāsit(io) in acc(usa)tiū. Si duos [illegible]\nimage-004.jpg 13 [illegible] ut disiungant? p(er) r(ati)o(n)em regunt ex ead(em) ui [illegible]\nimage-004.jpg 14 [illegible] Si aut(em) nō disiungant? p(er) r(ati)o(n)em [illegible] regunt ex ead(em) ui [illegible] ex diu(er)sis\nimage-004.jpg 15 [illegible] 7 uno modo sic patebit? p(er) cōu(er)sione(m) trāsitiue actionis i(n) trāsitiua(m) passionis\n\nRIGHT BLOCK, CONTINUATION\n\nimage-005.jpg 1–3 overlap image-003.jpg 6–8.\n\nimage-005.jpg 6 [illegible] nō exigit ad p(er)fectiōem sensus u(er)bū [illegible] q(uod) nulla [illegible]\nimage-005.jpg 7 [illegible] que dicat? casū [illegible] ut pete [illegible]\nimage-005.jpg 8 [illegible] se nō regit illos casus. sed mediāte aliqu(o) [illegible]\nimage-005.jpg 9 [illegible] ip(s)o(rum) sub(stanti)am ad actū. actus regit sub(stanti)am.\nimage-005.jpg 10 [illegible] de interiectione? q(uod) nō reg(it) [illegible]\nimage-005.jpg 11 [illegible] reg(it). V(er)bi gra(tia) heu me. doleo [illegible] me. heu me dolor [illegible]\nimage-005.jpg 12 [illegible] uidendū ē de adu(er)biis [illegible]\nimage-005.jpg 13 [illegible] adu(er)biū nō regit sed [illegible] in sui sign[illegible]\nimage-005.jpg 14 [illegible] reg(it) genitiu(m)? [illegible] differat 7 cōueniat reg(er)e 7 exige[illegible]\n\nLEFT BLOCK, LOWER PART\n\nimage-006.jpg 1–4 overlap the foot of image-004.jpg.\n\nimage-006.jpg 6 cōuertendo actiuā in passiuā dicim(us) tu fis a me miles. Si aut(em) un(us) acc(usatiuus) mutet [illegible]\nimage-006.jpg 7 7 al(ius) nō. qui mutat fuit trāsit(us)? [illegible] ut doceo\nimage-006.jpg 8 te grāmatica(m) 7 u(er)tendo actiuā in pass(iuam) dicim(us) tu doceris a me grāmatica(m). Queres [illegible]\nimage-006.jpg 9 [illegible] reg(ent)ib(us) duos acc(usa)tiuos ita q(uod) uterq(ue) [illegible]\nimage-006.jpg 10 [illegible] in actiua [illegible] cū duplici acc(usa)tiuo. In passiua dicim(us) tal\nimage-006.jpg 11 [illegible] cū uno acc(usa)tiuo. Vn(de) u(er)s(us)? Flagito posco peto moneo doceo rogo celo. In\nimage-006.jpg 12 [illegible]ter interrogo [illegible] cingo. Acc(usa)tiuos geminos h(ec) u(er)ba requirunt. Si cū pas\nimage-006.jpg 13 [illegible] u(er)bo pass(iuo) ex ui trāsitionis ut magister? [illegible]\n\nRIGHT BLOCK, LOWER PART\n\nimage-007.jpg 1–4 overlap image-005.jpg. There is small writing above line 2 and a dense overwritten area at its left. Deletion uncertain.\n\nimage-007.jpg 5 [illegible] casus [illegible] in u(er)bis [illegible]\nimage-007.jpg 6 malus p(ro)b(us)? Vn(de) uis illa [illegible] p(er) quā sensus [illegible]\nimage-007.jpg 7 casū cōferre. Reg(er)e est debita casus collatio. hic nota q(uod) reg[illegible]\nimage-007.jpg 8 ut q(uo)d plene intelligas no(ta). [illegible] ē cōgrua dictiōu(m)? ordin[illegible] p(er)fectam [illegible]\nimage-007.jpg 9 [illegible] cōgrua causat [illegible] que sunt [illegible]\nimage-007.jpg 10 [illegible] Vn(de) [illegible] nō [illegible] u(er)bo [illegible]\nimage-007.jpg 11 Exp(et)it? nō casus rect(us) [illegible]\nimage-007.jpg 12 [illegible] correlatiua? [illegible]\n\nNARROW STRIP\n\nimage-009.jpg Only clipped traces at the upper edge.\nimage-010.jpg 1 [illegible]\nimage-011.jpg 1 [illegible] soluit? [illegible]\nimage-011.jpg 2 [illegible] casus? [illegible]\nimage-011.jpg 3 [illegible] absolut[illegible]\n\nThese are overlapping portions of image-008.jpg. No secure connected span. A crop extending below image-011.jpg would help.\n\nThe intervening rows, damaged feet, covered passages and most faint marginal writing remain unread. No definite cancellation or independently readable gloss established. Column sequence uncertain. Unverified image reading.",
+  "text_sha256": "88ce2f55596cad8be0a45e93250fb4fbd1e568774c8f3b731887cda08d5dc1e8"
+}

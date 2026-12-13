@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-12-13T00:06:02.163929+00:00",
+  "first_reading": "next29-2026-12-12-image-only",
+  "first_sha256": "9f84ffe3d6a72a82bead3041e1486813a1175cd7d9d571c038128b7601a347a8",
+  "fragment": "F-fw0f",
+  "id": "next29-2026-12-12-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex, source-assisted research and coordinator review",
+  "reason": "Florence supplies an otherwise missing set of replies and makes it possible to distinguish the compressed transition and variants in the damaged text.",
+  "schema_version": 1,
+  "sources": [
+    "Firenze, Biblioteca Medicea Laurenziana, Plut. 10 sin. 4, ff. 1ra, 45rb–46ra",
+    "Troyes, Médiathèque, Ms. 1966, ff. 108rb–109vb",
+    "William of Auxerre, Summa aurea (Paris 1500), ff. 136rb–139ra",
+    "Riccardo Saccenti, Alberto Magno in Toscana, pp. 220–221"
+  ],
+  "text": "Source-assisted model reading of both faces, all four bands, lines 1–5 reread against the images with the previous study, Florence Plut. 10 sin. 4, Troyes 1966 and William's Paris 1500 print available. Selective. / is the line break. … indicates loss, uncertainty or skipped text. [ ] indicates supply. No text from the clipped sixth lines is relied upon.\nCanvas 1 [1]vA 670,700,1370,950 lines 2–5\n… adhuc infirmi … /\nphilosophi … non sicut deum glorificauerunt /\n… defecerunt in tercio signo … /\n… [de patre et] filio cognouerunt sed de sp(irit)u s(an)c(t)o …\nCanvas 1 [1]vB 1370,700,2100,950 lines 1–5\n… nescimus quo uadis … uiam /\nscire … thomas non aduertebat actu(?) de quo fine … /\n… cognoscebat et uiam et finem … /\n… sic intelligendum … fine glo(se) … /\n… quosdam hoc d(ic)t(um) …\nCanvas 0 [1]rA 770,775,1500,1010 lines 1–5\n… extrema spei s(unt) p(re)sumptio et desperatio. timoris /\na(utem) temeritas et timiditas. hic(?) o(mn)ia p(er)ic(u)la fugit. ille nulla. timor /\na(utem) tenet medium … beatitudine que n(on) h(abe)t contr(arium) … timor et spes /\nn(on) s(unt) contrarior(um) … tria prima. Ad quartum … mali /\n… ead(em) e(st) uirt(us) cognoscens. S(ed) n(on) inquantum s(unt) huius(mod)i …\nCanvas 0 [1]rB 1500,775,2210,1010 lines 1–5, William parallel only\nca(ritas) d(icitu)r finis … man- /\ndata et consilia. q(uia) ad ipsam tendunt o(mn)ia … q(ue) s(unt) in p(re)cepto … /\n… ei adnexe. n(on) ut habeatur. s(ed) ut mag(is) habeatur … /\n… edunt me adhuc esurient … p(rim)a pars diffini(ci)onis … /\n… etiam fidei et spei … corde …\n",
+  "text_sha256": "6069b3f15e9acdd0c46871289068d9e4edc874df0b32c7cda559f1fa546dca54"
+}

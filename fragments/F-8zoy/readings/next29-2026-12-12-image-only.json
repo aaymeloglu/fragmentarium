@@ -1,0 +1,77 @@
+{
+  "captured_at": "2026-12-12T23:54:25.025828+00:00",
+  "fragment": "F-8zoy",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "2eaad0b8bccf68add7f0621e2f6c892d5fc2960cee7c3a73b4f3c45dde6ce99a",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f183 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 0, 86r): whole image 4966x7162 reduced to 797x1150 for layout"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "180d67c3a11ff6956329cca595bf99b394ffd30536e5715ea50f6f01dc438fa6",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f183 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 0, 86r): native-pixel box 794,4583,2731,5906; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "af956f2a5ac09ee776557ab1693a4341bda791ee60e5c0c6b4239ebaac42e4a3",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f183 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 0, 86r): native-pixel box 794,5623,2731,6947; unrotated grid position column 1 of 1, row 2 of 2"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "0ccafe9c85d7269985588327b253494068d5ead3d4c9d30fc0df762af43352e1",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f184 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 1, 86v): whole image 4966x7162 reduced to 797x1150 for layout"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "ea0a4af2b3412a688edca13aa33e39101b434e27c94e82163ae70ee361a0febb",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f184 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 1, 86v): native-pixel box 2582,4583,4966,5946; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "ff82e7b69f6c16d79c330ff510e5baed00c0489916e1de047d17fa0f15e18b3b",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f184 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 1, 86v): native-pixel box 2582,5654,4966,7018; unrotated grid position column 1 of 1, row 2 of 2"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "3d504cb71b58d1a8afb0a820ab0f9613a482b4554f863748aafd7029bfed5e02",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f185 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 2, 87r): whole image 4966x7162 reduced to 797x1150 for layout"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "74365b4da3b1ca00200d2b33918ef666c86c7dfc38ffaac9e1eb499806b46924",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f185 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 2, 87r): native-pixel box 0,4583,1738,5906; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-009.jpg",
+        "sha256": "a4bb5ae44cdba2290519666fffc379477f70ad22bfbb8492423a6759ef7256b2",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f185 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 2, 87r): native-pixel box 0,5623,1738,6947; unrotated grid position column 1 of 1, row 2 of 2"
+      },
+      {
+        "name": "image-010.jpg",
+        "sha256": "a82f98fb8e2d69972fa1fa49081268008e77a60214ea0c305ef47cf4174fee9d",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f186 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 3, 87v): whole image 4966x7162 reduced to 797x1150 for layout"
+      },
+      {
+        "name": "image-011.jpg",
+        "sha256": "9bfc242f2fc02e7b4d715f4c6de4e794b23f5994aae696a1ee5438aba6975128",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f186 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 3, 87v): native-pixel box 3674,4583,4966,5906; unrotated grid position column 1 of 1, row 1 of 2"
+      },
+      {
+        "name": "image-012.jpg",
+        "sha256": "4915937f96dfbf41be309d66962ecf040d6547b6eac82abc14f52558c6546725",
+        "source": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525133302/f186 (region requests at native width, stitched; a whole-image request returned 1500 px) (canvas 3, 87v): native-pixel box 3674,5623,4966,6947; unrotated grid position column 1 of 1, row 2 of 2"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-08)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nUpright horizontal writing, one visible text column per fragment. Image-001.jpg shows a mounted fragment numbered 86, image-004.jpg its apparent reverse, image-007.jpg a narrower fragment numbered 87, image-010.jpg its apparent reverse. Other strips are partly masked. No clear running titles. Red paragraph signs, touched capitals and an enlarged red M occur. Several words are underlined in black. Small marginal letters beside M, occasional superscript writing and faint show-through are visible. No securely distinguishable continuous marginal commentary. The divisions may mark successive expositions.\n\nAll twelve images visible. None missing.\n\nREADING\n\nPhysical lines counted from the top of each detail, including partial lines. 7 represents the et sign. Parentheses expand abbreviations. Words followed by ? are uncertain. Quoted passages tentatively distinguished by ‹ ›. Surviving edges only are transcribed.\n\n86, first face. Division at In hora tercia and following prose.\n\nimage-002.jpg 04 p(ro) sua uol. f(a)c(t)a? ¶ In hora tercia xp̄c qui uentur(us) ē iudex uiuor(um)\nimage-002.jpg 05 7 mortuor(um) a pilato (con)de(m)pnat(us) fuit 7 linguis iudeor(um) crucifix(us) qui\nimage-002.jpg 06 clamabant ‹crucifige› 7 c. It(em) eode(m)? fere [illegible] spol(i)at(us)? hac\nimage-002.jpg 07 ē hora sp̄s sc̄us ē ap(osto)lis dat(us). Quicu(m)qꝫ h(ec) cogitat 7 c. ¶ It(em)\nimage-002.jpg 08 hora sexta xp̄c in cruce fuit exte(n)sus ita ut om(n)ia m(em)bra ei(us) poterant\nimage-002.jpg 09 dinumerari. Vn(de) p(ro)ph(eta)? d(ic)it ‹Dinumerau(er)unt om(n)ia os. m.› It(em) in manibus\nimage-002.jpg 10 7 pedib(us) clauis (con)fix(us). 7 cu(m) clamaret ‹sitio› felle 7 aceto potat(us)\n\nLower passage, reported speech and numbered sayings.\n\nimage-003.jpg 08 nō possu(m) sicut hucusqꝫ fui ecce reco(m)me(n)do te dil(ec)to (con)sanguineo\nimage-003.jpg 09 m. 7 sic pot(er)at mat(er) respondere ‹O fili dulcissime q(uare)? nō dat(ur)\nimage-003.jpg 10 ut ego moriar p(ro) te. Noli me dereli(n)q(ue)re p(os)t te. Sine ut ego\nimage-003.jpg 11 moriar tecu(m). melius est eni(m) m(ihi) mori tecu(m) q(uam) sine te uiu(er)e.› T(erci)o\nimage-003.jpg 12 latroni cu(m) d(ic)it ‹Ho(die) mecu(m)› 7 c. Ecce [illegible] m(isericordi)a q(ui) ta(m) pro(m)pte ita\nimage-003.jpg 13 subito recip(it) ad gl(oria)m. Quarto cu(m) d(ic)it ‹hely›. Quinto cu(m) d(ic)it ‹si-\nimage-003.jpg 14 tio›. i. desidero salute(m) hu(m)ani gen(er)is. Sexto cu(m) d(ic)it ‹Co(n)sumatu(m)\nimage-003.jpg 15 ē›. Septi(m)o cu(m) d(ic)it ‹pat(er) in man(us) t(uas)› 7 c. 7 tu(n)c cu(m) clamore ualido\n\n86, reverse. Continuation and two red divisions.\n\nimage-005.jpg 01 expirauit 7 cu(m) lanceat(us) est. de lat(er)e ei(us) flux(it) san. 7 aq(ua)\nimage-005.jpg 02 Quicu(m)qꝫ h(ec) 7 c. ¶ In uesp(er)a a Nichodemo 7 ioseph de cruce fuit\nimage-005.jpg 03 deposit(us) 7 sindone inuolut(us) 7 eadem hora a duob(us) discipulis\nimage-005.jpg 04 cogn it(us)? Qui h(ec) cogitat 7 c. ¶ In sepulch(ro) fuit hora co(m)pletorij\nimage-005.jpg 05 posit(us). a iudeis custodit(us). Vn(de) dicebant ad pilatu(m) ‹D(omi)ne recor-\nimage-005.jpg 06 dati sum(us)› 7 c. Attende (er)g(o) fidelis ho(mo) q(uomo)do xp̄c in passione sua\nimage-005.jpg 07 om(n)es horas sa(n)ctificauit. vn(de) ne tu polluas eas. S(ed) fac s(ecundu)m\nimage-005.jpg 08 co(n)siliu(m) eccl(es)i? ‹fili [illegible] 7 declina a malo›. Alioquin fiet t(ibi)?\n\nTransition at enlarged M.\n\nimage-006.jpg 01 In pedu(m) 7 manuu(m) p(er)forac(i)one qui erat in uenis. S(ed) in lat(er)is\nimage-006.jpg 02 ap(er)tione qui erat in corde. Det n(ob)is d(eu)s. Am(en)\nimage-006.jpg 03 ‹Michi absit gl(ori)ari› 7 c. Ad gal. T(ri)plex ē crux. p(ri)ma ma-\nimage-006.jpg 04 lor(um). ij(a) penitenciu(m). [illegible] p(er)fector(um). A p(ri)ma tr(an)sit(ur) ad inf(er)nu(m). A\nimage-006.jpg 05 s(ecund)a ad [illegible] desideriu(m)? sc(or)um 7 si q(ua)n(do)qꝫ ad p(ur)gatoriu(m). A t(erci)a sup(er)\nimage-006.jpg 06 om(n)i(um) sc(or)um gl(ori)am. [illegible] p(ri)ma crux ē malor(um). peccatores n(am) suā secu(m)\nimage-006.jpg 07 [illegible] tormentu(m) h(abe)nt. Licet n(am) quida(m) hoc nō putent? sit tame(n) in mag(no)\nimage-006.jpg 08 dolore 7 anxietate? 7 ide(o)? nō est os [illegible]\n\nLeft margin, image-006.jpg 03 m\nLeft margin, image-006.jpg 04 c?\n\n87, first face. Right ends cut away throughout.\n\nimage-008.jpg 05 ē q(uod) aliquis affect(us) rei t(em)p(or)alis in uita ista\nimage-008.jpg 06 aduenit? habendi. iō carencia ei(us) ma[illegible]\nimage-008.jpg 07 de pena se(n)s(us). q(uia) cu(m) dolor nō sit e(ss)en(tia)lit(er)? qua\nimage-008.jpg 08 sens(us). tanto mag(is) dol(et) a(n)i(m)a q(uanto) mag(is) senti\nimage-008.jpg 09 id(e)o ab igne in ip(s)am age(n)te maxim(e) afflig(it)ur ¶\nimage-008.jpg 10 No(ta) q(uod) loc(us) da(m)pnatoꝝ ē inf(er)n(us). Sup(er) illu(m) ē li\nimage-008.jpg 11 hu(n)c locu(m) ē p(ur)gatoriu(m). Sup(re)m(us)? loc(us) fuit lim\nimage-008.jpg 12 q(uem) locu(m) xp̄c descendit [illegible] p(ur)gatoriu(m) sit loc(us)\n\nLower transition and citations.\n\nimage-009.jpg 09 quida(m) suu(m) soc(io)? [illegible] p(os)t mor. reuio. ut se\nimage-009.jpg 10 p(er) Au(gustinum)? sup(er) [illegible] xlo. [illegible] sic(ut) [illegible]\nimage-009.jpg 11 Dyal. De quida(m) p(res)b(it)ero de bal. sup(er) [illegible]\nimage-009.jpg 12 absq(ue) sibi [illegible] pena 7 c. ¶ De [illegible]\nimage-009.jpg 13 ‹dabit d(omi)n(u)s de(us)› 7 c. 7 t(ri)plex? splen. a. t. po\nimage-009.jpg 14 tor(um) implet de(us) a(n)i(m)as splen. e. hoc ē pe\nimage-009.jpg 15 [illegible] Lux itaqꝫ de q(ua). ys 30. Er\nimage-009.jpg 16 ‹sol. 7 lux sol(is) er(it) sept(em) sic(ut) lux .7. dier(um)›. L\n\n87, reverse. Left beginnings lost. Underlined divisions.\n\nimage-011.jpg 07 hoc [illegible] om(n)iu(m). a. p(er)f(e)c(t)a. deli. afflue(n)ciaꝝ reru(m)\nimage-011.jpg 08 [illegible] Jo. ‹Ing(redietur) 7 eg(redietur) 7 pascua inue(niet)›. G. pascua\nimage-011.jpg 09 [illegible] Qui cu(m) sin(e) defectu (con)spicit sin(e) fin(e) mens\nimage-011.jpg 10 S(ecund)us ē in splen. uisi. 7 (con)g(nicio). hua. [illegible] Jo.\nimage-011.jpg 11 7 c. No(ta) q(uod) petr(us) Ia. 7 Jo. uisa clari. hua xp̄i\nimage-011.jpg 12 [illegible] in facie 7 in ueste [illegible] bonu(m) ē 7 c. Jo.\nimage-011.jpg 13 [illegible] u(nu)m deū 7 q(ue)m mi. ih̄m xp̄m. T(er)ci(us) ē in splen\nimage-011.jpg 14 [illegible] Quart(us) ē in splen. uisi. 7 cog. ang(e)loꝝ. Quin\n\nimage-012.jpg 08 [illegible] Ad maiore(m) ip(s)oꝝ b(ea)titudine(m) redundat? G.\nimage-012.jpg 09 [illegible] uidet nullo m(odo) credendu(m) ē q(uod) foris aliq(ui)d sit\nimage-012.jpg 10 [illegible] inspicit? [illegible] 7 eoꝝ. Sept(im)o\nimage-012.jpg 11 [illegible] om(n)iu(m) da(m)pnatoꝝ 7 demo(num). G. Iusti in cor\nimage-012.jpg 12 [illegible] eoꝝ gl(ori)am [illegible] malu(m) (con)spi. q(uod) iniustor\nimage-012.jpg 13 [illegible] iuste [illegible] ¶ De 3? Je. 6. ‹Interroga\nimage-012.jpg 14 [illegible] sit uia bo(na) 7 ambulate in ea 7 inue. req(uiem) a(n)i(m)abꝫ\nimage-012.jpg 15 [illegible] p(ur)gatorij sic(ut) inuenit(ur) [illegible]\n\nLIMITATIONS\n\nUnverified reading. Detail pairs 002/003, 005/006, 008/009 and 011/012 overlap. Repeated text is omitted. Holes interrupt several lines, especially on 87. Dark strokes beneath words appear to be underlining, with no certain deletion or inserted gloss discernible. Remaining lines, peripheral strips and faint writing are unread. Wider adjacent views of both cut edges of 87 would help establish continuity and column order.",
+  "text_sha256": "e97a3ea09949dd0f036946da84fbd3a30a0ac859cb7c0b22c3968021785be0df"
+}

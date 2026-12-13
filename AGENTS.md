@@ -117,6 +117,7 @@ when reports or data change.
 
 Do not commit images, credentials, private conversation text, or absolute local
 paths. Use public source links. Public reports state current findings; history
-belongs in Git or audits. Commit, push or open a pull request only when the
-person asks. Contacting a library or Fragmentarium requires an explicit
+belongs in Git or audits. You may commit, push branches and open or update
+pull requests for the requested work without further permission. Merge only
+with the person's explicit approval. Contacting a library or Fragmentarium requires an explicit
 request; a research task by itself does not authorize sending messages.

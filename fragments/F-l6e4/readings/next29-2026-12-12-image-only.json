@@ -1,0 +1,57 @@
+{
+  "captured_at": "2026-12-12T23:49:09.727987+00:00",
+  "fragment": "F-l6e4",
+  "id": "next29-2026-12-12-image-only",
+  "isolation_attested": true,
+  "kind": "image-only",
+  "packet": {
+    "images": [
+      {
+        "name": "image-001.jpg",
+        "sha256": "49e03d302ff0ce6aa3cbf4ff098d1fc0a12dc6c1c9afda3e9b945813e4deef53",
+        "source": "https://fragmentarium.ms:443/loris/F-l6e4/fol_2v.jp2/full/2996,/0/default.jpg (canvas 0, fol. [1]v): whole image 2996x2113 reduced to 1150x811 for layout; masked (modern additions) 2321,517,2501,686"
+      },
+      {
+        "name": "image-002.jpg",
+        "sha256": "401e4394bf262ac552f20c1ed62f6858068d4ee36de38d4cec3569f2c9cd6876",
+        "source": "https://fragmentarium.ms:443/loris/F-l6e4/fol_2v.jp2/full/2996,/0/default.jpg (canvas 0, fol. [1]v): native-pixel box 359,401,2276,824; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 2321,517,2501,686"
+      },
+      {
+        "name": "image-003.jpg",
+        "sha256": "64f4a4c93ca1843fe363bfd81631fe1fc93a43f70544f1d99bb167393c00132f",
+        "source": "https://fragmentarium.ms:443/loris/F-l6e4/fol_2r.jp2/full/2839,/0/default.jpg (canvas 1, fol. [1]v): whole image 2839x1897 reduced to 1150x768 for layout; masked (modern additions) 2285,398,2455,550"
+      },
+      {
+        "name": "image-004.jpg",
+        "sha256": "208d7e2280f17379c189f5fcecb9916a91253ba720fb2975c869ee45ce7dc95d",
+        "source": "https://fragmentarium.ms:443/loris/F-l6e4/fol_2r.jp2/full/2839,/0/default.jpg (canvas 1, fol. [1]v): native-pixel box 369,398,2271,834; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 2285,398,2455,550"
+      },
+      {
+        "name": "image-005.jpg",
+        "sha256": "b9fa3fa8394da533206e2ac43e3a16dce03258659d475be25a0e8d30d3cb9932",
+        "source": "https://fragmentarium.ms:443/loris/F-l6e4/fol_1v.jp2/full/2996,/0/default.jpg (canvas 2, fol. [2]r): whole image 2996x1872 reduced to 1150x719 for layout; masked (modern additions) 2291,580,2456,730"
+      },
+      {
+        "name": "image-006.jpg",
+        "sha256": "626306f5be16a0021772f49b036988695dd3a06a6afa10d91524fd04b9aaa80c",
+        "source": "https://fragmentarium.ms:443/loris/F-l6e4/fol_1v.jp2/full/2996,/0/default.jpg (canvas 2, fol. [2]r): native-pixel box 359,205,2187,842; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 2291,580,2456,730"
+      },
+      {
+        "name": "image-007.jpg",
+        "sha256": "23c3360da4d98c5faa9af362c2df70b91f97464f24aa08f65a4aab8a27813a9b",
+        "source": "https://fragmentarium.ms:443/loris/F-l6e4/fol_1r.jp2/full/2904,/0/default.jpg (canvas 3, fol. [2]v): whole image 2904x1765 reduced to 1150x699 for layout; masked (modern additions) 2366,582,2541,723"
+      },
+      {
+        "name": "image-008.jpg",
+        "sha256": "ff0fc62d35e00c0f9e116aa9ae80e92c19160ffc9c9622e342ad37f1dbf7f50d",
+        "source": "https://fragmentarium.ms:443/loris/F-l6e4/fol_1r.jp2/full/2904,/0/default.jpg (canvas 3, fol. [2]v): native-pixel box 406,264,2250,882; unrotated grid position column 1 of 1, row 1 of 1; masked (modern additions) 2366,582,2541,723"
+      }
+    ],
+    "prompt": "Read only the supplied manuscript images. Do not search for the text, open a\ncatalogue or edition, or consult an earlier transcription. Do not identify the\nwork or author. If prior context has already revealed a proposed identification\nor reading, stop and report that exposure instead of calling this a blind reading.\n\nBegin with a brief image-only layout survey. Note orientation, columns, running\ntitles, rubrics, enlarged initials, underlined text, and interlinear or marginal\nglosses when visible. Distinguish observations from tentative interpretations\nsuch as main text with commentary. Do not infer author, work, date, or provenance.\nA tight crop may not show the layout; say so rather than guessing.\n\nUse those features to choose a few useful spans: headings or question openings,\nthen connecting prose, transitions or citation chains. Keep quoted lemmata and\ncommentary separate. Read enough surrounding prose to make a later source match\ncheckable; a full transcription is not required. State which areas you selected\nand which remain unread. Suggest a wider view or an adjacent crop if needed.\n\nTranscribe those spans, preserving physical lines. Label each line with its\nimage filename and a line number counted from the top of that image. Keep columns\nand marginal additions separate. Note overlapping crops rather than treating\nrepeated lines as additional text.\n\nRetain abbreviation marks when possible. Put proposed expansions in parentheses,\nuncertain readings before a question mark, and unreadable text in [illegible].\nDescribe visible deletions and additions explicitly. Do not supply missing words\nfrom what would make grammatical or philosophical sense. Leave uncertainty visible.\n\nReturn the reading as UTF-8 plain text. Include limitations (cropped lines, damage,\nuncertain column order) in that same response. This is an unverified image reading.\n"
+  },
+  "reader": "Codex, isolated manuscript reader",
+  "schema_version": 1,
+  "session": "Next 29 2026-12-12, separate session per packet (packet-29)",
+  "text": "IMAGE-ONLY LAYOUT SURVEY\n\nAll eight images are visible. Images not visible: none.\n\nimage-001.jpg and image-002.jpg show the same face of a narrow strip, the latter in detail. image-003.jpg and image-004.jpg show its opposite face. image-005.jpg and image-006.jpg similarly overlap, as do image-007.jpg and image-008.jpg. The writing is upright as displayed on both faces of each strip.\n\nimage-002.jpg and image-004.jpg preserve a considerable blank area above approximately two lines of writing in two apparently separate columns. A large triangular opening interrupts the writing. There is an enlarged red h in image-002.jpg and red underlining, particularly in the right column. Some writing extends onto folded portions of the lower edge.\n\nimage-006.jpg and image-008.jpg show two columns of approximately five lines apiece, with a broad blank margin on opposite sides of the two faces. There are red strokes through or beside initial letters and several red underlines in image-006.jpg. No secure running title or independently legible rubric is apparent. No unequivocal interlinear or marginal gloss is visible. The underlining may distinguish quoted text from accompanying exposition. That distinction is tentative.\n\nSELECTED READINGS\n\nI have selected the surviving lines around the enlarged initial and underlining on the first strip, and the more continuous prose in both columns of the second strip. Numbers count visible writing lines from the top, independently within each column. The overview photographs are not transcribed a second time. Parentheses indicate proposed expansions. A question mark qualifies the preceding reading.\n\nimage-002.jpg — left column\n\nimage-002.jpg L1  [illegible] in co? [illegible] et? tristicie? Ha\nimage-002.jpg L2  [illegible] p̄? [illegible] [illegible]\n\nThe H/h of Ha is enlarged and red. The following letter is dark. A red stroke runs beneath the end of this group. Much of L2 is caught in the fold.\n\nimage-002.jpg — right column\n\nimage-002.jpg R1  dominant? . Hec? [illegible] gl̄a?\nimage-002.jpg R2  [illegible] cip? [illegible] [illegible]\n\nThe portion beginning Hec? is underlined in red in several stretches. Another small red underline is visible at the beginning of R2. The narrow projecting fold below R2 carries further dark letters which I cannot reliably separate into a line.\n\nimage-004.jpg — left column\n\nimage-004.jpg L1  [illegible] ad? synagogam p(er)tinē? noscunt(ur)? . Huiꝰ?\nimage-004.jpg L2  [illegible] synagoge cui(u)sdam? parti iudei?\n\nimage-004.jpg — right column\n\nimage-004.jpg R1  credi? pop(u)lo cui? [illegible] uni? p(ro)missionis\nimage-004.jpg R2  t(ur)ba? . et sup̄? [illegible] [illegible] hec? facta?\n\nThe two portions of each right-column line are separated by the triangular opening. The writing on the pointed end slopes upwards to the right. A red line is visible beneath some of R2. There is a faint red vertical mark above R1, possibly showing through from the other face.\n\nimage-006.jpg — left column\n\nimage-006.jpg L1  [illegible] mei? [illegible] Et a pecca\nimage-006.jpg L2  [illegible] mūda me . Sic inq(ui)t?\nimage-006.jpg L3  [illegible] laua? me? a sorde peccat(i) emū?\nimage-006.jpg L4  [illegible] Idem facit? iniquitatē? et? pec\nimage-006.jpg L5  [illegible] tū nōiat? . Indicauit? q(ua)si in eq̄?\n\nPossible lemma, marked by red underlining: the end of L1 and the beginning of L2 through me. The dark writing beginning Sic appears to resume the exposition. The left ends of the lines are cut away or darkened.\n\nimage-006.jpg — right column\n\nimage-006.jpg R1  Caput? [illegible] entio? [illegible]\nimage-006.jpg R2  dicit? d(omi)n(u)m? [illegible] . Vt iustific\nimage-006.jpg R3  eris in sermonib(us) tuis . Ad hoc dicit?\nimage-006.jpg R4  miserere . ne impediat peccatum\nimage-006.jpg R5  meū q(uo)? vera sit p(ro)missio m(ihi)? facta .\n\nPossible lemma: Vt iustific / eris in sermonib(us) tuis, with red underlining. The following Ad hoc and the next two lines appear to be explanatory prose. There are traces of another line at the bottom edge.\n\nimage-008.jpg — left column\n\nimage-008.jpg L1  [illegible] [illegible] tua?\nimage-008.jpg L2  carnis delectatiōe conceptꝰ ē(st) . a sp(irit)u? a?\nimage-008.jpg L3  [illegible] ōne? . de? [illegible] g(er)it? . In uir\nimage-008.jpg L4  gine en(im) nulla libido fuit in con\nimage-008.jpg L5  ceptu . n(on)? dolor in partu . Et q(ua)si? q(ue)re?\n\nThe beginning of Et in L5 has a red stroke. The top line is largely hidden by the rolled edge. Only isolated marks of a further line survive below L5.\n\nimage-008.jpg — right column\n\nimage-008.jpg R1  aut? hysopo? habenda? nō? [illegible]\nimage-008.jpg R2  [illegible] agat? . dicit? g? . Asp(er)? [illegible]\nimage-008.jpg R3  po . id e(st) . sanguine filii tui cui?\nimage-008.jpg R4  magnā humilitatē huius? ē? [illegible]\nimage-008.jpg R5  remissionē peccator(um) . sanguine in? [illegible]\n\nA red-touched letter occurs within R2. The group before po in R3 may belong to a quotation, followed by an explanation beginning id e(st). I cannot securely delimit that quotation.\n\nLIMITATIONS\n\nThe first strip is particularly difficult to read. The folded lower edges, detached-looking points, abrasion and gaps obscure both text and line boundaries. I have left the smaller writing on the folds and projecting tongues largely unread. I see no certain cancellation, erasure or inserted passage. The red strokes alone do not establish deletion.\n\nThe second strip provides the strongest connected readings, especially image-006.jpg R3–R5 and image-008.jpg L4–L5. Column sequence beyond the surviving portions is uncertain. A wider view of the original leaves, or adjacent strips preserving the lines immediately above and below these, would help establish continuity. A closer view of the unfolded edges would particularly help with image-002.jpg and image-004.jpg.\n\nUnverified image-only reading.",
+  "text_sha256": "57af32d3c7cedc9f2f564bc22d637d3d27298d5f4d5944a85456af7e01fc102e"
+}
