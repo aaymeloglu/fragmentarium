@@ -128,3 +128,35 @@ def test_fragmentarium_block_on_identified_and_partial_rows():
         assert not block_faults(block), (r["id"], block_faults(block))
         for item in block["content"]:
             assert item.get("title"), (r["id"], "content items need a title")
+
+
+def test_mpo_pilot():
+    from html import escape
+    pilot = json.loads((ROOT / "data/mpo.json").read_text())
+    page = (ROOT / "docs/mpo.html").read_text()
+    assert 'href="mpo.html"' in (ROOT / "docs/index.html").read_text()
+    assert pilot["catalogue"] in page
+    matches = pilot["matches"]
+    numbers = {r["mpo"] for r in matches}
+    assert len(numbers) == len(matches) == 14
+    assert len(set(pilot["unresolved"])) == len(pilot["unresolved"]) == 11
+    assert numbers.isdisjoint(pilot["unresolved"])
+    anchors = re.findall(r'href="#(work-\d+)"', page)
+    assert len(set(anchors)) == 7
+    assert all(page.count(f'id="{anchor}"') == 1 for anchor in anchors)
+    assert len({r["fragmentarium"]["title"] for r in matches}) == 7
+    assert sum(r["sample"] == "Initial" for r in matches) == 9
+    for r in matches:
+        assert not block_faults(r["fragmentarium"]), r["mpo"]
+        assert r["fragmentarium"]["content"][0]["title"]
+        assert r["source_links"] and r["cue"]
+        assert r["reading"] in {"Image packet before search", "Image packet after a lead", "Source-assisted"}
+        if r["reading"] == "Source-assisted":
+            assert r["print"] and r["print_location"]
+        assert f'id="mpo-{r["mpo"]}"' in page
+        assert r["viewer"].endswith(f'/R1{r["mpo"]:06d}')
+        assert f'R1{r["mpo"]:06d}_{r["image"]:05d}/' in r["photograph"]
+        section = page.split(f'id="mpo-{r["mpo"]}"', 1)[1].split("</section>", 1)[0]
+        urls = [r["viewer"], r["photograph"], *r.get("other_photographs", {}).values()]
+        urls.extend(url for _, url in r["source_links"])
+        assert all(f'href="{escape(url)}"' in section for url in urls)

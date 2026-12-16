@@ -10,7 +10,14 @@ can check it.
 **Results:** the [published identifications](https://aaymeloglu.github.io/fragmentarium/), each
 with a report linking the manuscript passage to the matching edition, and the
 [research progress page](https://aaymeloglu.github.io/fragmentarium/burndown.html) covering every
-fragment examined so far.
+Fragmentarium record examined so far.
+
+The separate [Riksarkivet pilot](https://aaymeloglu.github.io/fragmentarium/mpo.html) compares
+Swedish parchment covers with seven works. The [pilot data](data/mpo.json) use MPO numbers
+and link directly to the photographs. The site builds offline from these records.
+The pilot uses [MPO v1.1](https://zenodo.org/records/24537476).
+Run `uv run python tools/fetch_mpo.py` to get the latest public CSV. The command
+prints its local path and reuses the cached copy when it matches Zenodo’s checksum.
 
 ## What you need
 

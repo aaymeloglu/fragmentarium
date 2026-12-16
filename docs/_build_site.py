@@ -6,7 +6,7 @@ Python 3, standard library only. From the repo root:
     python3 docs/_build_site.py
 
 Writes docs/index.html (the table) and docs/<F-id>.html (one page per published identification, rendered from
-the fragment folder's README). Images are never copied: thumbnails are hotlinked from the
+the fragment folder's README), and docs/mpo.html from data/mpo.json. Images are never copied: thumbnails are hotlinked from the
 holding library's IIIF server, as recorded in data/fragments.json.
 """
 import html
@@ -85,14 +85,16 @@ th.filtered, th.filtered .filter > button { color:var(--accent); }
 """
 
 
-def page(title, body, crumbs="", foot=""):
+def page(title, body, crumbs="", foot="", *, image_credit=None):
+    if image_credit is None:
+        image_credit = "Images are served by the holding libraries through IIIF and are not stored in this repository; rights remain with the institutions named on each Fragmentarium record."
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
 <style>{STYLE}</style></head>
 <body><a class="skip" href="#main">Skip to content</a><div class="wrap">{crumbs}<main id="main">{mark_notes(body)}</main>
-<footer>{foot}<p class="credit">Images are served by the holding libraries through IIIF and are not stored in this repository; rights remain with the institutions named on each Fragmentarium record. Source and data: <a href="{REPO}">{REPO}</a>.</p></footer>
+<footer>{foot}<p class="credit">{image_credit} Source and data: <a href="{REPO}">{REPO}</a>.</p></footer>
 </div></body></html>
 """
 
@@ -624,7 +626,7 @@ def build_burndown(done):
     return len(rows), n_done
 
 
-def record_fields(r):
+def record_fields(r, summary="Fields for the Fragmentarium record"):
     """The row's `fragmentarium` block (fields for the Fragmentarium record and description), collapsed at the foot of the page."""
     f = r.get("fragmentarium")
     if not f:
@@ -643,11 +645,77 @@ def record_fields(r):
     if bib:
         out += ('<tr class="item"><th colspan="2">Bibliography</th></tr>'
                 + "".join(f'<tr><td colspan="2">{html.escape(b)}</td></tr>' for b in bib))
-    return ('<details><summary>Fields for the Fragmentarium record</summary><article>'
+    return (f'<details><summary>{html.escape(summary)}</summary><article>'
             f'<div class="scroll" role="group" aria-label="Fields for the Fragmentarium record" tabindex="0"><table>{out}</table></div></article></details>')
 
 
+def build_mpo():
+    """MPO numbers identify archive records outside the Fragmentarium ledger."""
+    page_languages()
+    pilot = json.loads((ROOT / "data/mpo.json").read_text())
+    groups = {}
+    for row in pilot["matches"]:
+        groups.setdefault(row["fragmentarium"]["title"], []).append(row)
+    esc = html.escape
+    body = [
+        '<h1>Seven works on Swedish manuscript fragments</h1>',
+        '<article><p>Four accounts from different parts of the Swedish administration have something in common. '
+        'Their parchment covers preserve William of Auvergne’s <i lang="la">De universo</i>. '
+        'The catalogue tentatively names Pierre Bersuire. The passages below follow William from '
+        'planetary motion to a lamp made with wax and snakeskin.</p>',
+        '<p>The Swedish National Archives catalogue these fragments in '
+        '<i lang="sv">Medeltida pergamentomslag</i> (MPO). AI readers matched nine of twenty selected records '
+        'to seven texts. Five checks of related records brought the total to fourteen. The title of one commentary remains provisional. '
+        'The sample favored legible passages and biblical commentaries. '
+        'The results apply to the passages checked and make no claim of priority.</p>',
+        '<nav aria-label="Works"><ul>',
+    ]
+    for title, rows in groups.items():
+        body.append(f'<li><a href="#work-{rows[0]["mpo"]}">{prose_lang(esc(title))}</a></li>')
+    body.extend([
+        '</ul></nav><p>Each Bild link opens the photograph. The Latin phrases help locate the passage. '
+        'Abbreviations are expanded and punctuation normalized. Each label describes the phrase '
+        'beside it. Eleven phrases come from numbered image packets, some read after a lead emerged. '
+        'For the other three the edition helped decipher the photograph. '
+        f'<a href="{REPO}/tree/main/audits/mpo-pilot">Original readings and input details</a>.</p>',
+    ])
+    for title, rows in groups.items():
+        body.append(f'<h2 id="work-{rows[0]["mpo"]}">{prose_lang(esc(title))}</h2>')
+        body.append(f'<p>{esc(rows[0]["fragmentarium"]["content"][0]["remarks"])}</p>')
+        for r in rows:
+            item = r["fragmentarium"]["content"][0]
+            links = ' · '.join(f'<a href="{esc(url)}">{esc(label)}</a>' for label, url in r["source_links"])
+            for label, url in r.get("other_photographs", {}).items():
+                links += f' · <a href="{esc(url)}">{esc(label)}</a>'
+            parallel = ""
+            if "print" in r:
+                parallel = (f'<p>Print, {esc(r["print_location"])} · '
+                            f'<i lang="la">{esc(r["print"])}</i></p>')
+            host = ' · '.join(filter(None, (r["codex"], r["host"])))
+            body.append(
+                f'<section id="mpo-{r["mpo"]}"><h3><a href="{esc(r["viewer"])}">MPO {r["mpo"]}</a>'
+                f' · <a href="{esc(r["photograph"])}">Bild {r["image"]}</a> · {esc(r["sample"])}</h3>'
+                f'<p class="crumbs">{esc(host)}<br>Catalogue entry · <span lang="de">{esc(r["catalogue"])}</span></p>'
+                f'<p>{esc(r["location"])} · <i lang="la">{esc(r["cue"])}</i><br>'
+                f'<small>{esc(r["reading"])}</small></p>{parallel}'
+                f'<p>{prose_lang(esc(item["description"]))}</p>'
+                f'<p>Compare {links}</p>{record_fields(r, "Proposed catalogue fields")}</section>'
+            )
+    unresolved = ', '.join(map(str, pilot["unresolved"]))
+    body.append(
+        f'<h2>Open questions</h2><p>We found no secure new match for MPO {unresolved}. '
+        'A shared codex number alone does not establish the work on a particular leaf.</p></article>'
+    )
+    crumbs = '<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Fragmentarium results</a> · Riksarkivet pilot</nav>'
+    foot = (f'<p class="credit">National Archives of Sweden and Jan Brunius, '
+            f'<a href="{esc(pilot["catalogue"])}">Medeltida pergamentomslag v{esc(pilot["version"])}</a> (CC0). '
+            f'<a href="{REPO}/blob/main/data/mpo.json">Pilot data</a>.</p>')
+    (DOCS / "mpo.html").write_text(page("Riksarkivet manuscript fragments", "\n".join(body), crumbs, foot,
+                                       image_credit="Photographs hosted by Riksarkivet."))
+
+
 def build():
+    build_mpo()
     data = json.loads((ROOT / "data" / "fragments.json").read_text())
     published = [r for r in data if publishable(r)]
     ordered = sorted(published, key=lambda r: (r["identified_on"], -r["order"]), reverse=True)
@@ -681,6 +749,7 @@ def build():
         f'Each report explains the evidence and links the manuscript to the matching edition or record, where one exists. '
         f'Research and comparisons were performed by LLMs. '
         f'<a href="{REPO}/blob/main/METHOD.md">Method</a>.</p>'
+        '<p><a href="mpo.html">Riksarkivet pilot · Seven works on Swedish manuscript fragments</a></p>'
         '<div class="controls"><input id="q" type="search" placeholder="Search shelfmark, author, work" aria-label="Search">'
         f'<select id="holding" aria-label="Holding"><option value="">All holdings</option>{options(holdings)}</select>'
         f'<select id="kind" aria-label="Kind"><option value="">All kinds</option>{options(kinds, KINDS)}</select>'
