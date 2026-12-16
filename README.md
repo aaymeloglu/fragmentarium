@@ -15,8 +15,9 @@ Fragmentarium record examined so far.
 The separate [Riksarkivet pilot](https://aaymeloglu.github.io/fragmentarium/mpo.html) compares
 Swedish parchment covers with seven works. The [pilot data](data/mpo.json) use MPO numbers
 and link directly to the photographs. The site builds offline from these records.
-For the full catalogue, see [MPO v1.1](https://zenodo.org/records/24537476) or
-[check for newer releases](https://doi.org/10.5281/zenodo.17287664).
+The pilot uses [MPO v1.1](https://zenodo.org/records/24537476).
+Run `uv run python tools/fetch_mpo.py` to get the latest public CSV. The command
+prints its local path and reuses the cached copy when it matches Zenodo’s checksum.
 
 ## What you need
 
