@@ -1,0 +1,626 @@
+{
+  "catalogue": "https://zenodo.org/records/24537476",
+  "version": "1.1",
+  "unresolved": [
+    33,
+    2527,
+    2840,
+    2865,
+    2998,
+    3225,
+    3614,
+    4068,
+    6153,
+    6157,
+    7281
+  ],
+  "matches": [
+    {
+      "mpo": 5301,
+      "codex": "Codex 715",
+      "host": "5121.05 Smålands handlingar 1547:11:1",
+      "sample": "Initial",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1005301",
+      "source_links": [
+        [
+          "p. 796",
+          "https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/796/mode/1up"
+        ],
+        [
+          "p. 808",
+          "https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n807/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "William of Auvergne, De universo",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "William of Auvergne"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 2–3",
+            "text_language": "Latin",
+            "title": "De universo",
+            "persons": "William of Auvergne",
+            "description": "I.iii.27 and II, opening chapters, pp. 796, 807–808. Bild 2 moves from pagan gods failing to foresee the end of their cult to the Christian and Saracen kingdoms. The reading of the contraction after solo is uncertain. Bild 3 introduces magic, then the Greek and Arab followers of Aristotle on separate intelligences.",
+            "remarks": "MPO tentatively suggests Pierre Bersuire. Four records share the sequence of arguments and examples in William. MPO 9573 and 11563 remain unchecked."
+          }
+        ],
+        "bibliography": [
+          "Opera omnia, I (1674). I.iii.27 and II, opening chapters, pp. 796, 807–808"
+        ]
+      },
+      "image": 3,
+      "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
+      "location": "Left column near the top, across a line break",
+      "cue": "de operibus magorum et maleficorum de divinationibus",
+      "reading": "Independent reading after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1005301_00003/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 3372,
+      "codex": "Codex 715",
+      "host": "5121.01 Upplands handlingar 1553:10:2",
+      "sample": "Follow-up",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1003372",
+      "source_links": [
+        [
+          "p. 651",
+          "https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n652/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "William of Auvergne, De universo",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "William of Auvergne"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 1, 4",
+            "text_language": "Latin",
+            "title": "De universo",
+            "persons": "William of Auvergne",
+            "description": "I.i, p. 651. The argument against a single motion for all the planets proceeds from the fixed stars to the unequal periods of the Moon and Sun. Bild 4 contains this passage. Bild 1 also fits the discussion of the soul and bodily location on p. 647.",
+            "remarks": "MPO tentatively suggests Pierre Bersuire. Four records share the sequence of arguments and examples in William. MPO 9573 and 11563 remain unchecked."
+          }
+        ],
+        "bibliography": [
+          "Opera omnia, I (1674). I.i, p. 651"
+        ]
+      },
+      "image": 4,
+      "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
+      "location": "At the red paragraph mark",
+      "cue": "Dico quod non",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003372_00004/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 7230,
+      "codex": "Codex 715",
+      "host": "51309 Lokala tullräkenskaper 296:II 1550",
+      "sample": "Follow-up",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1007230",
+      "source_links": [
+        [
+          "p. 972",
+          "https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n970/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "William of Auvergne, De universo",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "William of Auvergne"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "De universo",
+            "persons": "William of Auvergne",
+            "description": "II.ii.122, p. 972. The third position of the Thrones leads to the madman’s sword, the Hebrew king choosing wisdom, and the blind guide. The print helps read the word for wise people in the opening.",
+            "remarks": "MPO tentatively suggests Pierre Bersuire. Four records share the sequence of arguments and examples in William. MPO 9573 and 11563 remain unchecked."
+          }
+        ],
+        "bibliography": [
+          "Opera omnia, I (1674). II.ii.122, p. 972"
+        ]
+      },
+      "image": 1,
+      "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
+      "location": "Below the large O",
+      "cue": "in manu furentis",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1007230_00001/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 8661,
+      "codex": "Codex 715",
+      "host": "51308 Skeppsgårdshandlingar 36:4 1579",
+      "sample": "Follow-up",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1008661",
+      "source_links": [
+        [
+          "p. 1059",
+          "https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n1056/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "William of Auvergne, De universo",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "William of Auvergne"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "De universo",
+            "persons": "William of Auvergne",
+            "description": "II.iii.22, p. 1059. After the three kinds of magical acts come sleight of hand, mere appearances and the lamp made with wax and snakeskin. The hand movements appear in a different order in print.",
+            "remarks": "MPO tentatively suggests Pierre Bersuire. Four records share the sequence of arguments and examples in William. MPO 9573 and 11563 remain unchecked."
+          }
+        ],
+        "bibliography": [
+          "Opera omnia, I (1674). II.iii.22, p. 1059"
+        ]
+      },
+      "image": 1,
+      "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
+      "location": "At the decorated P",
+      "cue": "Post hec",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008661_00001/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 512,
+      "codex": "Codex 392",
+      "host": "5121.04 Östergötlands handlingar 1594:1A:3",
+      "sample": "Initial",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1000512",
+      "source_links": [
+        [
+          "Gloss-e",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=64_4&id=media&numLivre=64"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Gilbert of Poitiers, Glossa media in epistolas Pauli",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Gilbert of Poitiers"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Glossa media in epistolas Pauli",
+            "persons": "Gilbert of Poitiers",
+            "description": "Ephesians 4:24–27. The image of God in the mind leads into the renewal of the person. The gloss on the devil’s entry develops the two leaves of the door, desire and fear in earthly and heavenly terms.",
+            "remarks": "MPO tentatively suggests Peter the Chanter. Each of the three passages returned Reims MS 137 as the first result in CoMMA. The text was checked against Gloss-e."
+          }
+        ],
+        "bibliography": [
+          "Gloss-e, Glossa media in Paulum. Ephesians 4:24–27"
+        ]
+      },
+      "image": 2,
+      "catalogue": "Petrus Cantor? · Bibelkommentar",
+      "location": "Right column near the middle",
+      "cue": "Hoc ostium duas habet ualuas",
+      "reading": "Independent reading before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1000512_00002/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 649,
+      "codex": "Codex 392",
+      "host": "5121.04 Östergötlands handlingar 1602:3:3",
+      "sample": "Initial",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1000649",
+      "source_links": [
+        [
+          "Gloss-e",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=61_7&id=media&numLivre=61"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Gilbert of Poitiers, Glossa media in epistolas Pauli",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Gilbert of Poitiers"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Glossa media in epistolas Pauli",
+            "persons": "Gilbert of Poitiers",
+            "description": "1 Corinthians 7:14. The explanation moves from one or both parents to continence, baptism and catechumens. The edition reads menstruo where the first reader proposed mensium.",
+            "remarks": "MPO tentatively suggests Peter the Chanter. Each of the three passages returned Reims MS 137 as the first result in CoMMA. The text was checked against Gloss-e."
+          }
+        ],
+        "bibliography": [
+          "Gloss-e, Glossa media in Paulum. 1 Corinthians 7:14"
+        ]
+      },
+      "image": 2,
+      "catalogue": "Petrus Cantor? · Bibelkommentar",
+      "location": "Right column above the middle",
+      "cue": "sanctificatio infidelium coniugum per fideles",
+      "reading": "Independent reading before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1000649_00002/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 985,
+      "codex": "Codex 392",
+      "host": "51305 Provianträkenskaper Norrköping 1590-1593. 1593 Räk.",
+      "sample": "Initial",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1000985",
+      "source_links": [
+        [
+          "Gloss-e",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=60_8&id=media&numLivre=60"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Gilbert of Poitiers, Glossa media in epistolas Pauli",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Gilbert of Poitiers"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Glossa media in epistolas Pauli",
+            "persons": "Gilbert of Poitiers",
+            "description": "Romans 8:29–32. Four stages from predestination to glorification, the future expressed in the past tense, and a second fourfold explanation of what God does for people in each state.",
+            "remarks": "MPO tentatively suggests Peter the Chanter. Each of the three passages returned Reims MS 137 as the first result in CoMMA. The text was checked against Gloss-e."
+          }
+        ],
+        "bibliography": [
+          "Gloss-e, Glossa media in Paulum. Romans 8:29–32"
+        ]
+      },
+      "image": 2,
+      "catalogue": "Petrus Cantor? · Bibelkommentar",
+      "location": "Right column near the top",
+      "cue": "predestinatio, uocatio, iustificatio, magnificatio",
+      "reading": "Independent reading before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1000985_00002/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 11144,
+      "codex": "Codex 1279",
+      "host": "56103 Skinnkammaren 18:5 1574",
+      "sample": "Initial",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011144",
+      "source_links": [
+        [
+          "Vivès 6, p. 340",
+          "https://archive.org/details/operaomni06duns/page/340/mode/1up"
+        ],
+        [
+          "Attribution",
+          "https://www.ub.edu/llulldb/docs/Pini_Scotus.pdf#page=24"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Antonius Andreae, Expositio in libros Metaphysicorum Aristotelis",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Antonius Andreae"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Expositio in libros Metaphysicorum Aristotelis",
+            "persons": "Antonius Andreae",
+            "description": "IX, summa II, ch. 3, p. 340. The exposition contrasts corruptible and incorruptible things, then reverses the order of generation and perfection. The manuscript shortens the opening. The later example of sight as a power and seeing as its end corroborates the sequence.",
+            "remarks": "Vivès prints this literal exposition under Duns Scotus. The attribution to Antonius Andreae follows Giorgio Pini, Scotus’s Legacy, note 101."
+          }
+        ],
+        "bibliography": [
+          "Vivès, Joannis Duns Scoti Opera omnia, V–VI (1892). IX, summa II, ch. 3, p. 340"
+        ]
+      },
+      "image": 2,
+      "catalogue": "Kommentar zu Aristoteles · Commentarii ad libros XII Metaphysicorum?",
+      "location": "Left column near the top",
+      "cue": "quod est posterius generatione est prius substantia et perfectione",
+      "reading": "Independent reading after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011144_00002/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 8827,
+      "codex": "Codex 1279",
+      "host": "5115 Silverskatten 2:6 Östergötland 1560",
+      "sample": "Follow-up",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1008827",
+      "source_links": [
+        [
+          "Vivès 6, p. 351",
+          "https://archive.org/details/operaomni06duns/page/351/mode/1up"
+        ],
+        [
+          "Attribution",
+          "https://www.ub.edu/llulldb/docs/Pini_Scotus.pdf#page=24"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Antonius Andreae, Expositio in libros Metaphysicorum Aristotelis",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Antonius Andreae"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 4",
+            "text_language": "Latin",
+            "title": "Expositio in libros Metaphysicorum Aristotelis",
+            "persons": "Antonius Andreae",
+            "description": "IX, summa II, ch. 5, p. 351. The commentator moves from temporal and moral priority to knowledge, divides the argument again, then explains how drawing divisions makes geometrical figures intelligible.",
+            "remarks": "Vivès prints this literal exposition under Duns Scotus. The attribution to Antonius Andreae follows Giorgio Pini, Scotus’s Legacy, note 101."
+          }
+        ],
+        "bibliography": [
+          "Vivès, Joannis Duns Scoti Opera omnia, V–VI (1892). IX, summa II, ch. 5, p. 351"
+        ]
+      },
+      "image": 4,
+      "catalogue": "Kommentar zu Aristoteles · Commentarii ad libros XII Metaphysicorum?",
+      "location": "Left column at the large I",
+      "cue": "Postquam philosophus comparavit actum ad potentiam penes prius et posterius",
+      "reading": "Independent reading after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008827_00004/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 9033,
+      "codex": "Codex 1279",
+      "host": "5101.17 Löningsregister 12:1 Östergötland 1563",
+      "sample": "Follow-up",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1009033",
+      "source_links": [
+        [
+          "Vivès 5, p. 603",
+          "https://archive.org/details/operaomni05duns/page/603/mode/1up"
+        ],
+        [
+          "Attribution",
+          "https://www.ub.edu/llulldb/docs/Pini_Scotus.pdf#page=24"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Antonius Andreae, Expositio in libros Metaphysicorum Aristotelis",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Antonius Andreae"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 3",
+            "text_language": "Latin",
+            "title": "Expositio in libros Metaphysicorum Aristotelis",
+            "persons": "Antonius Andreae",
+            "description": "III, summa II, ch. 2, p. 603. The division into the nature and properties of principles leads to universality, separability and the question whether genera or constituent parts are principles.",
+            "remarks": "Vivès prints this literal exposition under Duns Scotus. The attribution to Antonius Andreae follows Giorgio Pini, Scotus’s Legacy, note 101."
+          }
+        ],
+        "bibliography": [
+          "Vivès, Joannis Duns Scoti Opera omnia, V–VI (1892). III, summa II, ch. 2, p. 603"
+        ]
+      },
+      "image": 3,
+      "catalogue": "Kommentar zu Aristoteles · Commentarii ad libros XII Metaphysicorum?",
+      "location": "Left column below the large E",
+      "cue": "utrum principia rerum sint genera que de pluribus predicantur",
+      "reading": "Independent reading after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1009033_00003/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 1452,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1587:1A:1",
+      "sample": "Initial",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001452",
+      "source_links": [
+        [
+          "160r",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f325.item"
+        ],
+        [
+          "160v",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f326.item"
+        ],
+        [
+          "Catalogue",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "persons": "Peter of Herentals",
+            "description": "Psalm 82, Paris, BnF Latin 432, ff. 160r–v. The quotation attributed to Hugh on three persecutions precedes an extended sequence of peoples and vices. The order, explanations and cross-references continue through Moab, the Hagarenes, Gebal and Ammon.",
+            "remarks": "The text combines material from several earlier authorities. The other fifteen records of Codex 219 require separate checks."
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 432. Psalm 82, ff. 160r–v"
+        ]
+      },
+      "image": 1,
+      "catalogue": "Psalmenkommentar",
+      "location": "Right column near the large C",
+      "cue": "tabernacula ydumeorum, id est auari terrena amantes",
+      "reading": "Independent reading before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001452_00001/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 11675,
+      "codex": "",
+      "host": "999 Stavsundssamlingen, pergamentsomslag III:12 Roteroingslängder 1630",
+      "sample": "Initial",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011675",
+      "source_links": [
+        [
+          "Psalm 143",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_143&id=lyr&numLivre=26"
+        ],
+        [
+          "Psalm 144",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_144&id=lyr&numLivre=26"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Nicholas of Lyra, Postilla litteralis super Psalmos",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Nicholas of Lyra"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 1–2",
+            "text_language": "Latin",
+            "title": "Postilla litteralis super Psalmos",
+            "persons": "Nicholas of Lyra",
+            "description": "Psalms 143–144. Bild 1 discusses marriage, prosperity and a rival interpretation involving the Philistines. Bild 2 defines a hymn, contrasts lamentation, and later links Og and Sehon to manna and water from rock.",
+            "remarks": "Psalm numbers follow the Vulgate. The edition helps resolve the proper names."
+          }
+        ],
+        "bibliography": [
+          "Gloss-e, Nicolaus de Lyra, Postilla litteralis. Psalms 143–144"
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column, after turning the photograph clockwise",
+      "cue": "ympnus proprie est laus diuina cum cantico",
+      "reading": "Independent reading after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011675_00002/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 10877,
+      "codex": "",
+      "host": "2104 Danica 368 1610",
+      "sample": "Initial",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1010877",
+      "source_links": [
+        [
+          "Chapters 1–2",
+          "https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=25"
+        ],
+        [
+          "Chapter 4",
+          "https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=37"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Ludolph of Saxony, Vita Iesu Christi",
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Ludolph of Saxony"
+          }
+        ],
+        "content": [
+          {
+            "locus": "Bild 1, 3–4",
+            "text_language": "Latin",
+            "title": "Vita Iesu Christi",
+            "persons": "Ludolph of Saxony",
+            "description": "Part I, chapters 1–2 and 4. The prayer, rubric and Lucifer narrative straddle the column break. Bild 4 follows with Truth’s search and the Anselm passage. With help from the edition, Bild 1 can be placed in chapter 4 on Zacharias, from temple and incense to three ways of remembering God.",
+            "remarks": "The text is shorter than Rigollot in places. The exact recension or extent of abridgment is open."
+          }
+        ],
+        "bibliography": [
+          "L. M. Rigollot, ed., Vita Jesu Christi, I (1878), pp. 15–18, 28. Part I, chapters 1–2"
+        ]
+      },
+      "image": 3,
+      "catalogue": "Theologischer Traktat",
+      "location": "Left column at the lower red D",
+      "cue": "Domine deus pater omnipotens qui eternum coequalem et consubstantialem tibi",
+      "reading": "Independent reading after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010877_00003/full/max/0/default.jpg"
+    },
+    {
+      "mpo": 3377,
+      "codex": "",
+      "host": "5121.01 Upplands handlingar 1553:15:2",
+      "sample": "Initial",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1003377",
+      "source_links": [
+        [
+          "Alençon 130vb",
+          "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vxy556k39duv/full/2950,/0/default.jpg"
+        ],
+        [
+          "p. 491",
+          "https://books.google.com/books?id=zA74pK0WICwC&pg=PA491"
+        ],
+        [
+          "Attribution",
+          "https://data.bnf.fr/fr/ark%3A/12148/cb10669737w.pdf#page=2"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "In omnes divi Pauli epistolas elucidatio (printed under the name of Nicholas of Gorran)",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "In omnes divi Pauli epistolas elucidatio",
+            "description": "1 Thessalonians 4:15–16. The occasion for a second letter precedes the analysis of the Lord’s descent. The adverbs explaining the verse lead to the donkey, the cross, Matthew 24 and the voice of the archangel.",
+            "remarks": "Alençon 97 carries the same passage under a generic catalogue title. The attribution follows the print, checked only in search snippets. Authorship remains open."
+          }
+        ],
+        "bibliography": [
+          "Alençon, fonds principal 97, f. 130vb and printed Elucidatio, p. 491. 1 Thessalonians 4:15–16"
+        ]
+      },
+      "image": 1,
+      "catalogue": "Bibelkommentar",
+      "location": "Right column above the middle",
+      "cue": "tunc asinam non portabit crucem",
+      "reading": "Independent reading before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003377_00001/full/max/0/default.jpg"
+    }
+  ]
+}

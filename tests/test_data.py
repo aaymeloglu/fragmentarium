@@ -128,3 +128,22 @@ def test_fragmentarium_block_on_identified_and_partial_rows():
         assert not block_faults(block), (r["id"], block_faults(block))
         for item in block["content"]:
             assert item.get("title"), (r["id"], "content items need a title")
+
+
+def test_mpo_pilot():
+    pilot = json.loads((ROOT / "data/mpo.json").read_text())
+    page = (ROOT / "docs/mpo.html").read_text()
+    assert 'href="mpo.html"' in (ROOT / "docs/index.html").read_text()
+    assert pilot["catalogue"] in page
+    matches = pilot["matches"]
+    numbers = {r["mpo"] for r in matches}
+    assert len(numbers) == len(matches) == 14
+    assert len(numbers.union(pilot["unresolved"])) == 25
+    assert len({r["fragmentarium"]["title"] for r in matches}) == 7
+    assert sum(r["sample"] == "Initial" for r in matches) == 9
+    for r in matches:
+        assert not block_faults(r["fragmentarium"]), r["mpo"]
+        assert r["source_links"] and r["cue"]
+        assert f'id="mpo-{r["mpo"]}"' in page
+        assert r["viewer"].endswith(f'/R1{r["mpo"]:06d}')
+        assert f'R1{r["mpo"]:06d}_{r["image"]:05d}/' in r["photograph"]
