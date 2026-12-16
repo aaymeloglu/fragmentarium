@@ -57,8 +57,11 @@
       "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
       "location": "Left column near the top, across a line break",
       "cue": "de operibus magorum et maleficorum de divinationibus",
-      "reading": "Independent reading after a lead",
-      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1005301_00003/full/max/0/default.jpg"
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1005301_00003/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1005301_00002/full/max/0/default.jpg"
+      }
     },
     {
       "mpo": 3372,
@@ -82,11 +85,11 @@
         ],
         "content": [
           {
-            "locus": "Bild 1, 4",
+            "locus": "Bild 4",
             "text_language": "Latin",
             "title": "De universo",
             "persons": "William of Auvergne",
-            "description": "I.i, p. 651. The argument against a single motion for all the planets proceeds from the fixed stars to the unequal periods of the Moon and Sun. Bild 4 contains this passage. Bild 1 also fits the discussion of the soul and bodily location on p. 647.",
+            "description": "I.i, p. 651. The argument against a single motion for all the planets proceeds from the fixed stars to the unequal periods of the Moon and Sun.",
             "remarks": "MPO tentatively suggests Pierre Bersuire. Four records share the sequence of arguments and examples in William. MPO 9573 and 11563 remain unchecked."
           }
         ],
@@ -97,9 +100,11 @@
       "image": 4,
       "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
       "location": "At the red paragraph mark",
-      "cue": "Dico quod non",
+      "cue": "uno motu equali et similis ordinationis motui stellarum fixarum […] revolutio solis est similiter unius anni",
       "reading": "Source-assisted",
-      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003372_00004/full/max/0/default.jpg"
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003372_00004/full/max/0/default.jpg",
+      "print": "uno motu aequali, & similis ordinationis motui stellarum fixarum […] revolutio Solis similiter unius anni est",
+      "print_location": "p. 651, foot of left column to top of right"
     },
     {
       "mpo": 7230,
@@ -138,9 +143,11 @@
       "image": 1,
       "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
       "location": "Below the large O",
-      "cue": "in manu furentis",
+      "cue": "gladius in manu furentis […] rex hebreorum […] dux cecus et rector insipiens",
       "reading": "Source-assisted",
-      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1007230_00001/full/max/0/default.jpg"
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1007230_00001/full/max/0/default.jpg",
+      "print": "gladius in manu furentis […] Rex Hebræorum […] dux cæcus, & rector insipiens",
+      "print_location": "p. 972, left column, chapter 122"
     },
     {
       "mpo": 8661,
@@ -179,9 +186,11 @@
       "image": 1,
       "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
       "location": "At the decorated P",
-      "cue": "Post hec",
+      "cue": "transpositiones et repositiones […] ex cera et corio serpentis",
       "reading": "Source-assisted",
-      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008661_00001/full/max/0/default.jpg"
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008661_00001/full/max/0/default.jpg",
+      "print": "repositiones, & transpositiones […] ex cera, & corio serpentis",
+      "print_location": "p. 1059, left column, chapter 22"
     },
     {
       "mpo": 512,
@@ -221,7 +230,7 @@
       "catalogue": "Petrus Cantor? · Bibelkommentar",
       "location": "Right column near the middle",
       "cue": "Hoc ostium duas habet ualuas",
-      "reading": "Independent reading before search",
+      "reading": "Image packet before search",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1000512_00002/full/max/0/default.jpg"
     },
     {
@@ -262,7 +271,7 @@
       "catalogue": "Petrus Cantor? · Bibelkommentar",
       "location": "Right column above the middle",
       "cue": "sanctificatio infidelium coniugum per fideles",
-      "reading": "Independent reading before search",
+      "reading": "Image packet before search",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1000649_00002/full/max/0/default.jpg"
     },
     {
@@ -303,7 +312,7 @@
       "catalogue": "Petrus Cantor? · Bibelkommentar",
       "location": "Right column near the top",
       "cue": "predestinatio, uocatio, iustificatio, magnificatio",
-      "reading": "Independent reading before search",
+      "reading": "Image packet before search",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1000985_00002/full/max/0/default.jpg"
     },
     {
@@ -348,7 +357,7 @@
       "catalogue": "Kommentar zu Aristoteles · Commentarii ad libros XII Metaphysicorum?",
       "location": "Left column near the top",
       "cue": "quod est posterius generatione est prius substantia et perfectione",
-      "reading": "Independent reading after a lead",
+      "reading": "Image packet after a lead",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011144_00002/full/max/0/default.jpg"
     },
     {
@@ -393,7 +402,7 @@
       "catalogue": "Kommentar zu Aristoteles · Commentarii ad libros XII Metaphysicorum?",
       "location": "Left column at the large I",
       "cue": "Postquam philosophus comparavit actum ad potentiam penes prius et posterius",
-      "reading": "Independent reading after a lead",
+      "reading": "Image packet after a lead",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008827_00004/full/max/0/default.jpg"
     },
     {
@@ -438,7 +447,7 @@
       "catalogue": "Kommentar zu Aristoteles · Commentarii ad libros XII Metaphysicorum?",
       "location": "Left column below the large E",
       "cue": "utrum principia rerum sint genera que de pluribus predicantur",
-      "reading": "Independent reading after a lead",
+      "reading": "Image packet after a lead",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1009033_00003/full/max/0/default.jpg"
     },
     {
@@ -487,7 +496,7 @@
       "catalogue": "Psalmenkommentar",
       "location": "Right column near the large C",
       "cue": "tabernacula ydumeorum, id est auari terrena amantes",
-      "reading": "Independent reading before search",
+      "reading": "Image packet before search",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001452_00001/full/max/0/default.jpg"
     },
     {
@@ -532,8 +541,11 @@
       "catalogue": "Psalmenkommentar",
       "location": "Left column, after turning the photograph clockwise",
       "cue": "ympnus proprie est laus diuina cum cantico",
-      "reading": "Independent reading after a lead",
-      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011675_00002/full/max/0/default.jpg"
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011675_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1011675_00001/full/max/0/default.jpg"
+      }
     },
     {
       "mpo": 10877,
@@ -570,15 +582,19 @@
           }
         ],
         "bibliography": [
-          "L. M. Rigollot, ed., Vita Jesu Christi, I (1878), pp. 15–18, 28. Part I, chapters 1–2"
+          "L. M. Rigollot, ed., Vita Jesu Christi, I (1878), pp. 15–18, 28. Part I, chapters 1–2 and 4"
         ]
       },
       "image": 3,
       "catalogue": "Theologischer Traktat",
       "location": "Left column at the lower red D",
       "cue": "Domine deus pater omnipotens qui eternum coequalem et consubstantialem tibi",
-      "reading": "Independent reading after a lead",
-      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010877_00003/full/max/0/default.jpg"
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010877_00003/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1010877_00001/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1010877_00004/full/max/0/default.jpg"
+      }
     },
     {
       "mpo": 3377,
@@ -601,25 +617,26 @@
         ]
       ],
       "fragmentarium": {
-        "title": "In omnes divi Pauli epistolas elucidatio (printed under the name of Nicholas of Gorran)",
+        "title": "Pauline commentary shared with Alençon 97 (possibly the Elucidatio printed under Nicholas of Gorran)",
         "content": [
           {
             "locus": "Bild 1",
             "text_language": "Latin",
-            "title": "In omnes divi Pauli epistolas elucidatio",
+            "title": "Commentary on 1 Thessalonians",
             "description": "1 Thessalonians 4:15–16. The occasion for a second letter precedes the analysis of the Lord’s descent. The adverbs explaining the verse lead to the donkey, the cross, Matthew 24 and the voice of the archangel.",
-            "remarks": "Alençon 97 carries the same passage under a generic catalogue title. The attribution follows the print, checked only in search snippets. Authorship remains open."
+            "remarks": "The passage matches Alençon 97, f. 130vb. Snippets from p. 491 of the Elucidatio printed under Nicholas of Gorran include the donkey, cross and Matthew quotation. The connection to that edition is provisional. Authorship remains open."
           }
         ],
         "bibliography": [
-          "Alençon, fonds principal 97, f. 130vb and printed Elucidatio, p. 491. 1 Thessalonians 4:15–16"
+          "Alençon, fonds principal 97, f. 130vb.",
+          "Possible parallel in In omnes divi Pauli epistolas elucidatio, p. 491 (search snippets only)."
         ]
       },
       "image": 1,
       "catalogue": "Bibelkommentar",
       "location": "Right column above the middle",
       "cue": "tunc asinam non portabit crucem",
-      "reading": "Independent reading before search",
+      "reading": "Image packet before search",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003377_00001/full/max/0/default.jpg"
     }
   ]
