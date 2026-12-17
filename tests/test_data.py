@@ -1,4 +1,5 @@
 """Checks that keep data/fragments.json, the fragment folders and the built site consistent."""
+import hashlib
 import json
 from datetime import date
 import re
@@ -150,7 +151,6 @@ def test_mpo_reports_and_index():
     for r in matches:
         assert r["id"] == f'MPO-{r["mpo"]}'
         assert not block_faults(r["fragmentarium"]), r["mpo"]
-        assert not block_faults(r["fragmentarium"]), r["id"]
         assert r["fragmentarium"]["content"] and all(item["title"] for item in r["fragmentarium"]["content"])
         assert r["source_links"] and r["cue"]
         assert r["reading"] in {"Image packet before search", "Image packet after a lead", "Source-assisted"}
@@ -178,8 +178,11 @@ def test_mpo_second_batch_readings():
     rows = {r["mpo"]: r for r in MPO["matches"]}
     seen = set()
     for packet in (ROOT / "audits/mpo-second").glob("*.json"):
-        reading = packet.with_suffix(".md").read_text()
-        for image in json.loads(packet.read_text())["images"]:
+        inputs = json.loads(packet.read_text())
+        response = packet.with_suffix(".md").read_bytes()
+        assert hashlib.sha256(response).hexdigest() == inputs["response_sha256"]
+        reading = response.decode()
+        for image in inputs["images"]:
             n = image["mpo"]
             assert n not in seen
             seen.add(n)
@@ -190,4 +193,5 @@ def test_mpo_second_batch_readings():
             else:
                 assert n in MPO["unresolved"]
     assert len(seen) == 15
+    assert seen - rows.keys() == {2995, 5195}
     assert len(rows[2118]["fragmentarium"]["content"]) == 2

@@ -1,6 +1,6 @@
 # MPO-1548 · Peter of Herentals, Collectarium in Psalmos, Psalm 64:2–4
 
-**Identification.** Hugh explains the words of the wicked through three actions. The devil suggests, Eve persuades and Adam excuses himself.
+**Identification.** A comment by Cassiodorus leads into Hugh on the pilgrim people returning to God. The same sequence frames the opening of Psalm 64 in the Paris copy.
 
 The [Riksarkivet viewer](https://sok.riksarkivet.se/bildvisning/R1001548) shows the parchment catalogued under 5121.06 Västergötlands handlingar 1589:9:1. The [MPO catalogue, version 1.1](https://zenodo.org/records/24537476) lists it under 1548 as *Psalmenkommentar* (14th century). Codex 219.
 
@@ -20,9 +20,9 @@ cusantis p(re)[…]ueru(n)t sup(er) nos i. fecer(unt)?
 
 ## Comparison
 
-Near the large red T the comment attributed to Hugh describes a people on pilgrimage returning to God through penance. The same attribution, the opening *Te decet hymnus* and the discussion of praise in the mouth of a sinner cross from column a to b in Paris.
+In both copies Cassiodorus gives a moral interpretation of the faithful people returning to the Saviour. Hugh takes up the theme immediately before the large red T. His comment describes a people on pilgrimage returning to God through penance. The same attribution, the opening *Te decet hymnus* and the discussion of praise in the mouth of a sinner cross from column a to b in Paris.
 
-Farther down, the gloss to *Verba iniquorum* in Paris reads *demonis suggerentis et Eve persuadentis ac Ade se excusantis*. The first two names and traces of the last action survive in Stockholm. Adam’s name in the gap comes from the comparison. A second Hugh gloss begins *Usque in finem* at the upper right.
+Farther down, the gloss to *Verba iniquorum* in Paris reads *demonis suggerentis et Eve persuadentis ac Ade se excusantis*. The first two names and traces of the last action survive in Stockholm. MPO already quotes the three actions and supplies Adam’s name where the first reader left a gap. [Hugh’s own commentary](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_64&id=hug&numLivre=26) also gives all three at Psalm 64:4. This gloss by itself cannot distinguish the compilation from its source. A second Hugh gloss begins *Usque in finem* at the upper right.
 
 MPO lists authorities quoted in this commentary. Their order and the connecting prose identify the compilation. Compare another passage in Codex 219 at MPO 1452.
 

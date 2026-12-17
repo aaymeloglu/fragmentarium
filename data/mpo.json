@@ -1019,6 +1019,10 @@
         [
           "Catalogue",
           "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ],
+        [
+          "Hugh, Psalm 64",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_64&id=hug&numLivre=26"
         ]
       ],
       "fragmentarium": {
@@ -1028,8 +1032,8 @@
             "locus": "Bild 1",
             "text_language": "Latin",
             "title": "Collectarium in Psalmos",
-            "description": "Psalm 64:2–4. Hugh explains the words of the wicked through three actions. The devil suggests, Eve persuades and Adam excuses himself.",
-            "remarks": "MPO lists authorities quoted in this commentary. Their order and the connecting prose identify the compilation. Compare another passage in Codex 219 at MPO 1452.",
+            "description": "Psalm 64:2–4. A comment by Cassiodorus leads into Hugh on the pilgrim people returning to God. The same sequence frames the opening of Psalm 64 in the Paris copy.",
+            "remarks": "MPO already quotes Hugh on the devil, Eve and Adam. The sequence of speakers and connecting prose support identification of the compilation.",
             "persons": "Peter of Herentals"
           }
         ],
@@ -1058,7 +1062,7 @@
       "confidence": "high",
       "kind": "theology",
       "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 64:2–4",
-      "note": "Hugh explains the words of the wicked through three actions. The devil suggests, Eve persuades and Adam excuses himself.",
+      "note": "A comment by Cassiodorus leads into Hugh on the pilgrim people returning to God. The same sequence frames the opening of Psalm 64 in the Paris copy.",
       "catalogue_date": "14th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001548/manifest",
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001548_00001/full/240,/0/default.jpg",
@@ -1559,8 +1563,8 @@
           "https://kapucini.cz/wp-content/uploads/2022/03/1279_Exiit-qui-seminat.pdf#page=2"
         ],
         [
-          "Unam sanctam",
-          "https://la.wikisource.org/wiki/Unam_sanctam"
+          "Friedberg, cols. 1245–1246",
+          "https://www.koeblergerhard.de/Fontes/ExtravagantesCommunes1500.pdf#page=5"
         ]
       ],
       "fragmentarium": {
@@ -1580,11 +1584,11 @@
             "persons": "Boniface VIII",
             "title": "Unam sanctam",
             "description": "The closing argument from the authority given to Peter to the singular in principio of Genesis.",
-            "remarks": "Main text only. The surrounding commentary is unassigned."
+            "remarks": "The visible main text stops before Porro subesse. The surrounding commentary is unassigned."
           }
         ],
         "bibliography": [
-          "Nicholas III, Exiit qui seminat (1279), p. 35. Boniface VIII, Unam sanctam (1302), concluding passage."
+          "Nicholas III, Exiit qui seminat (1279), p. 35. Boniface VIII, Unam sanctam (1302), Extravagantes communes 1.8.1, ed. Friedberg, Corpus iuris canonici II, cols. 1245–1246."
         ],
         "persons": [
           {
@@ -1615,7 +1619,7 @@
       "confidence": "high",
       "kind": "law",
       "identification": "Nicholas III, Exiit qui seminat, and Boniface VIII, Unam sanctam",
-      "note": "One leaf concerns glosses on the Franciscan rule. The other preserves the conclusion of Unam sanctam, surrounded by commentary.",
+      "note": "One leaf concerns glosses on the Franciscan rule. The other preserves part of the closing argument of Unam sanctam, surrounded by commentary.",
       "catalogue_date": "14th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1002118/manifest",
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1002118_00002/full/240,/0/default.jpg",
