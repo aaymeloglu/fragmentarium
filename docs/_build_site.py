@@ -985,7 +985,7 @@ def record_fields(r, summary="Fields for the Fragmentarium record"):
 def mpo_rows(catalogue):
     """Keep MPO metadata in its own ledger. Both sources use the same index and report template."""
     for r in catalogue["matches"]:
-        yield dict(r, institution=catalogue["institution"], record=r["viewer"],
+        yield dict(r, institution=r.get("institution", catalogue["institution"]), record=r["viewer"],
                    shelfmark=r["host"], catalogue_title=r["catalogue"],
                    catalogue_url=catalogue["catalogue"])
 

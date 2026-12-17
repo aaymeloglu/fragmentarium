@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krigsarkivet, Militieräkenskaper 1581:35 Finland · MPO-10722</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-10722">folder on GitHub</a></nav><main id="main"><h1>Krigsarkivet, Militieräkenskaper 1581:35 Finland <span style='font-size:.6em;color:var(--muted)'>(MPO-10722)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Prolog, 14th century</p><p><b>Prolog, Slovo ob Arkhelae, Story of Archelaus, probably 9 November</b></p><p>A disfiguring mark keeps Archelaus at home until a friend tells him of a monk outside the city. The preceding notice of Nonnus and the date in Sofia 1324 suggest 9 November.</p><p><a href="https://www.prologmanuscript.org/content_kr.php?page=226b">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1010722">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1010722_00002/full/600,/0/default.jpg" alt="Fragment Krigsarkivet, Militieräkenskaper 1581:35 Finland, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-10722 · Prolog, Slovo ob Arkhelae, Story of Archelaus, probably 9 November</h2>
+<p><b>Identification.</b> A disfiguring mark keeps Archelaus at home until a friend tells him of a monk outside the city. The preceding notice of Nonnus and the date in Sofia 1324 suggest 9 November.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1010722">Riksarkivet viewer</a> shows the parchment catalogued under Krigsarkivet, Militieräkenskaper 1581:35 Finland. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 10722 as <i>Prolog</i> (14th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1010722_00002/full/max/0/default.jpg">Bild 2</a> · right column, red В below the commemoration of Nonnus, y 414–1430.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/beech.md">first reading, beech 6</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre>Въ т(ъ) д(ь)нь сл(о)во с(вѧ)т(а)го Іѡа(нна) Златоустаго
+о Архъла?
+Нѣкъ? нѣчь бѧше къ Археи ни мене
+мь Архела. Тъ бѧше самовитъ
+и страшенъ на г(оспод)а. Не ту ли де ма ли
+це его пегота? и многотворивъ не
+може оучити ни тѧ ни иного же
+ѿ него. Печальныи къ вели ми не
+тъ у него разадѣла? и ино дама ра
+на лжена явленъ мѣстѣ къ бѧше
+и не можаше искоути неа? тако
+же много жды мѣляше му въ домѹ</pre>
+<h3>Comparison</h3>
+<p>MPO calls the book a Church Slavonic Prolog and leaves the entries and their order unidentified. On Bild 2, right column, the notice of Nonnus and Pelagia gives way to a <i>slovo</i> under John Chrysostom’s name. Prokopenko’s index for 9 November puts Nonnus immediately before the story of Archelaus. The Sofia witness itself passes directly from the date to the story. The long recension’s entry for 10 November calls it a miracle and adds repentance to the title. The heading alone cannot establish authorship.</p>
+<p>Comparison with Sofia 1324, 226b–c, corrects the first reading’s <i>самовитъ</i> to <i>сановитъ</i> and its apparent description of someone fearsome to <i>старѣишина</i>, a civic elder. Where Sofia has Antioch, Stockholm seems to read <i>въ архен</i> (last letter uncertain). The mark on his face, his failed efforts to clear it and his shame at its conspicuous position explain why he stays indoors. Further down, people recoil from him. Then a <i>присныи другъ</i> speaks of a monk in a monastery near the city.</p>
+<p>Stockholm adds <i>от нея</i> after <i>от когоже</i> and has <i>ѥму</i> after the verb for tarrying. The friend’s concern is expressed by <i>печаленъ бывъ ѡ немь</i> where Sofia has <i>печаловаше видѧ</i>. The comparison covers this opening and the friend’s intervention only.</p>
+<p>The date of 9 November is inferred from the sequence after Nonnus and the dated heading in Sofia 1324. No date is visible here. The rubric names Chrysostom, whose authorship remains unproved.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 10722. <a href="https://lbiiif.riksarkivet.se/arkis!R1010722_00002/full/max/0/default.jpg">Bild 2</a></li><li>L. V. Prokopenko, ed., Slavyano-russkii Prolog po drevneishim rukopisyam, 2016–2024, short version, 9 November, Russian National Library, Sofia 1324, cols. 226b, lines 18–27, and 226c, lines 1–23. <a href="https://www.prologmanuscript.org/content_kr.php?page=226b">Sofia 226b, heading and opening</a> · <a href="https://www.prologmanuscript.org/content_kr.php?page=226c">Sofia 226c, the friend’s advice</a> · <a href="https://www.prologmanuscript.org/content_kr_sent_febr.php#ancor_nov">9 November sequence</a> · <a href="https://www.prologmanuscript.org/content_pr.php?page=t122c">10 November parallel</a> · <a href="https://www.prologmanuscript.org/sigla.php">Manuscript sigla</a> · <a href="https://gupea.ub.gu.se/server/api/core/bitstreams/841951ef-d94a-4ae3-a730-fcf5f04e4338/content#page=7">Swedish inventory, no. 26</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Prolog, Slovo ob Arkhelae</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 2</td></tr><tr><th>Text language</th><td>Church Slavonic</td></tr><tr><th>Title</th><td>Prolog, Slovo ob Arkhelae</td></tr><tr><th>Content description</th><td>Story of Archelaus, probably 9 November. A disfiguring mark keeps Archelaus at home until a friend tells him of a monk outside the city. The preceding notice of Nonnus and the date in Sofia 1324 suggest 9 November.</td></tr><tr><th>Remarks</th><td>The date of 9 November is inferred from the sequence after Nonnus and the dated heading in Sofia 1324. No date is visible here. The rubric names Chrysostom, whose authorship remains unproved.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">L. V. Prokopenko, ed., Slavyano-russkii Prolog po drevneishim rukopisyam, 2016–2024, short version, 9 November, Russian National Library, Sofia 1324, cols. 226b, lines 18–27, and 226c, lines 1–23.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

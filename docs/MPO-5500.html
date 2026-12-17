@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.05 Smålands handlingar 1559:29:1 · MPO-5500</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-5500">folder on GitHub</a></nav><main id="main"><h1>5121.05 Smålands handlingar 1559:29:1 <span style='font-size:.6em;color:var(--muted)'>(MPO-5500)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Guilelmus de Melitona? · Postilla in Ecclesiasticum?, 14th century</p><p><b><span lang="la">Postilla in Ecclesiasticum</span>, <span lang="la">Repertorium Biblicum</span> 2939, on Sirach 16:25, 16:27–28, 18:25 and 18:28</b></p><p>The gloss matches the postil catalogued under William of Melitona. It reconciles the command to tend Eden with the absence of toil before the Fall, then lists procreation, praise of God and love of neighbour among the works that would have continued there.</p><p><a href="https://gallica.bnf.fr/ark:/12148/btv1b9066776c/f111.item">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1005500">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1005500_00002/full/600,/0/default.jpg" alt="Fragment 5121.05 Smålands handlingar 1559:29:1, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-5500 · <span lang="la">Postilla in Ecclesiasticum</span>, <span lang="la">Repertorium Biblicum</span> 2939, on Sirach 16:25, 16:27–28, 18:25 and 18:28</h2>
+<p><b>Identification.</b> The gloss matches the postil catalogued under William of Melitona. It reconciles the command to tend Eden with the absence of toil before the Fall, then lists procreation, praise of God and love of neighbour among the works that would have continued there.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1005500">Riksarkivet viewer</a> shows the parchment catalogued under 5121.05 Smålands handlingar 1559:29:1. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 5500 as <i lang="la">Guilelmus de Melitona? · Postilla in Ecclesiasticum?</i> (14th century). Codex 1314.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1005500_00002/full/max/0/default.jpg">Bild 2</a> · left gloss at the blue paragraph sign beside the foot of the large biblical text, y 746–1068.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/birch.md">first reading, birch 2</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">¶ Nec labora
+bunt. i(d est) labore n(on) indigebunt q(uia)
+tellus p(er) se o(mn)ia dabit et dicit(ur) sibi
+si peccass(et). Vn(de) p(ost) peccatu(m) dictum e(st)
+ei. In sudore uultus tui uesceris
+pane tuo. nec est c(on)t(ra) q(uo)d dicit gen(esis)
+ij. posuit eu(m) homine(m) in paradiso
+uoluptatis ut operaretur et cus
+todiret illu(m). q(uia) op(er)a illa erant
+ad delectatione(m) no(n) ad necessit
+atem et sine o(mn)i labore. et n(on)
+desistent ab op(er)ib(us) suis. et tal(is)</pre>
+<h3>Comparison</h3>
+<p>MPO gives the Sirach verses and tentatively names William of Melitona and his postil. The smaller writing on both leaves matches Paris, BnF, Latin 15266. The BnF and Stegmüller (<i lang="la">Repertorium Biblicum</i> 2939) assign that text to William. Stegmüller lists Nicholas of Gorran among the alternative attributions he rejects. The Helsinki description names both for its own manuscript and cross-references Stockholm under a separate shelfmark, CCM Bi 63. The comparison identifies the commentary without settling authorship.</p>
+<p>On Bild 2 the left gloss at the blue paragraph sign matches the foot of Paris f. 54va. The normalized assisted reading in Stockholm, with a tentative expansion of the lemma, is <i lang="la">Nec laboraverunt, id est labore non indiguerunt quia tellus per se omnia dabat et daret si …</i>. The condition concerns Adam’s sin. Stockholm has <i lang="la">tellus per se omnia</i>, Paris <i lang="la">tellus omnia per se</i>. Both set Genesis 3:19 against 2:15 and explain that work in Eden was <i lang="la">ad delectationem</i>, with no necessity or toil. Paris adds a citation of Augustine before the next lemma. Stockholm goes straight to <i lang="la">Et non destiterunt ab operibus suis</i>. Both copies then list procreation, praise of God and love of neighbour. Paris goes on to mention the sun and stars (f. 54vb). Stockholm proceeds to <i lang="la">Unusquisque</i> and explains <i lang="la">non angustiabit</i> with <i>iniuriam irrogando</i>. Stockholm has <i lang="la">filiorum generatione</i> where Paris reverses the words and adds a reference to Genesis 1.</p>
+<p>On Bild 1, lower left, the gloss on <i>virtutes</i> pairs fire rising with earth falling, explained by lightness and weight, as in Paris f. 54rb. On the second leaf, Bild 3, lower left, the outline under <i lang="la">Memento paupertatis</i> links almsgiving to a digression on wisdom at <i lang="la">omnis astutus</i> (Paris f. 60ra). At that very point on Bild 4, right gloss, both copies explain <i lang="la">astutus</i> in a good sense, <i lang="la">sollicite sibi providet in posterum</i>, then quote Proverbs 14:15 and offer <i lang="la">diligens in lege Dei</i> (f. 60rb). The separate strip used in the binding remains unplaced.</p>
+<p>The commentary on both Sirach leaves agrees with the postil attributed to William of Melitona in <span lang="la">Repertorium Biblicum</span> 2939, with a shorter transition at Sirach 16:27.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 5500. <a href="https://lbiiif.riksarkivet.se/arkis!R1005500_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1005500_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1005500_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1005500_00004/full/max/0/default.jpg">Bild 4</a></li><li>Paris, Bibliothèque nationale de France, Latin 15266, thirteenth century, ff. 54rb–vb and 60ra–b, Gallica images 110–111 and 124. Friedrich Stegmüller, <span lang="la">Repertorium Biblicum Medii Aevi</span>, II, p. 421, no. 2939. <a href="https://gallica.bnf.fr/ark:/12148/btv1b9066776c/f111.item">Paris, f. 54v, work in Eden</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b9066776c/f110.item">Paris, f. 54r, natural powers</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b9066776c/f124.item">Paris, f. 60r, alms and foresight</a> · <a href="https://www.repbib.uni-trier.de/cgi-bin/rebiIndex.tcl?ac=detail&amp;idx=4765#erg"><span lang="la">Repertorium Biblicum</span> 2939</a> · <a href="https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b9066776c/manifest.json">BnF manuscript description and images</a> · <a href="https://fragmenta.kansalliskirjasto.fi/handle/10024/1124?show=full">Helsinki, F.m.V.TH.AA.18</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9066776c/f111/full/1850,/0/default.jpg">Photograph 111</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9066776c/f110/full/1850,/0/default.jpg">Photograph 110</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9066776c/f124/full/1850,/0/default.jpg">Photograph 124</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Postilla in Ecclesiasticum</span></td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 2, Bild 1, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Postilla in Ecclesiasticum</span></td></tr><tr><th>Content description</th><td><span lang="la">Repertorium Biblicum</span> 2939, on Sirach 16:25, 16:27–28, 18:25 and 18:28. The gloss matches the postil catalogued under William of Melitona. It reconciles the command to tend Eden with the absence of toil before the Fall, then lists procreation, praise of God and love of neighbour among the works that would have continued there.</td></tr><tr><th>Remarks</th><td>The commentary on both Sirach leaves agrees with the postil attributed to William of Melitona in <span lang="la">Repertorium Biblicum</span> 2939, with a shorter transition at Sirach 16:27.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Paris, Bibliothèque nationale de France, Latin 15266, thirteenth century, ff. 54rb–vb and 60ra–b, Gallica images 110–111 and 124. Friedrich Stegmüller, Repertorium Biblicum Medii Aevi, II, p. 421, no. 2939.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

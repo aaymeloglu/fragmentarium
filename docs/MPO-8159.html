@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5142 Baltiska fogderäkenskaper 63:4 F 376 Hapsal 1565-1566 · MPO-8159</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-8159">folder on GitHub</a></nav><main id="main"><h1>5142 Baltiska fogderäkenskaper 63:4 F 376 Hapsal 1565-1566 <span style='font-size:.6em;color:var(--muted)'>(MPO-8159)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Digestum Iustiniani cum glossa, 14th century</p><p><b>Accursius, <span lang="la">Glossa ordinaria in Digestum vetus</span>, <span lang="la">De officio praetorum</span>, glosses on D. 1.14.3–4</b></p><p>The gloss asks whether the acts of a runaway slave who became praetor were valid. It then explains why a praetor cannot appoint himself guardian or judge.</p><p><a href="https://www.digitale-sammlungen.de/en/view/bsb00051755?page=37">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1008159">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1008159_00002/full/600,/180/default.jpg" alt="Fragment 5142 Baltiska fogderäkenskaper 63:4 F 376 Hapsal 1565-1566, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-8159 · Accursius, <span lang="la">Glossa ordinaria in Digestum vetus</span>, <span lang="la">De officio praetorum</span>, glosses on D. 1.14.3–4</h2>
+<p><b>Identification.</b> The gloss asks whether the acts of a runaway slave who became praetor were valid. It then explains why a praetor cannot appoint himself guardian or judge.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1008159">Riksarkivet viewer</a> shows the parchment catalogued under 5142 Baltiska fogderäkenskaper 63:4 F 376 Hapsal 1565-1566. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 8159 as <i lang="la">Digestum Iustiniani cum glossa</i> (14th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1008159_00002/full/max/0/default.jpg">Bild 2</a> · Lower band at y 1140–1595 in the original, both columns, read after rotating 180°.</p>
+<p>The first reader saw <a href="https://lbiiif.riksarkivet.se/arkis!R1008159_00003/full/max/0/default.jpg">Bild 3</a>. The passage identified here is on Bild 2 and was read with the comparison text.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/ash.md">first reading, ash 8</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Pluribus [<span lang="en">illegible</span>] die(m) certioris exitus.
+[<span lang="en">illegible</span>] saluacionis [<span lang="en">illegible</span>] tue. Paul(us)?
+[<span lang="en">illegible</span>] nobilis [<span lang="en">illegible</span>] Gloriosi gente ne
+cessariu(m) sufficere cu(m) magnu(m) exercitu(m)
+ita. vi. cohortes optima(s) locos
+suos et uarias regiones urbis ro
+me [<span lang="en">illegible</span>] in agmine [<span lang="en">illegible</span>] b(us) ueniunt. eis
+prepositis tribunis et [<span lang="en">illegible</span>] specta
+bilibus uiris [<span lang="en">illegible</span>] qui p(er) singuli
+appellabantur. ¶ Cognoscens p(re)fectus
+flagitium et incendia q(ue) facta [<span lang="en">illegible</span>]
+fueru(n)t p(ro)pter receptione(m) [<span lang="en">illegible</span>] ab
+eisdem [<span lang="en">illegible</span>] famosa p(ro)</pre>
+<h3>Comparison</h3>
+<p>MPO locates the Digest on leaf II at D. 1.11–1.15.3 and notes a gloss without naming it. The image-only reading is from the fire watch passage in Bild 3, inner right column, y 1120–1415. The gloss identified here is in the inverted lower band of Bild 2 only. Leaf I remains unresolved.</p>
+<p>With the band upright, the left column follows the gloss on <i lang="la">Barbarius</i> in the Venice edition, fol. 17r, outer margin and foot. At <i lang="la">Designatus</i> the question about the <i lang="la">lex Iulia</i> on canvassing leads to the analogy of a simoniacal ordination. At <i lang="la">Functus sit</i> both discuss his status <i lang="la">medio tempore</i> and the objection from the law <i>Moveor</i>. Near the foot, <i lang="la">Que dixit</i> concerns speaking between litigants, <i lang="la">Decreuit</i> introduces <i>edicta proponendo</i>, and <i>Momenti</i> takes <i lang="la">dicemus</i>. Ordinary and extraordinary jurisdiction follow under <i>lege</i> and <i>alio iure</i>. The transition survives near the foot of the left column. A normalized source-assisted reading is <i lang="la">nunc ad secundam questionem procedit. Que dixit. Pronunciando inter litigantes. Decrevit. Edicta proponendo. Momenti. Dicemus.</i></p>
+<p>In the right column at the blue P, compare fol. 17v, lower left. The gloss moves from <i>Pretor</i> to the contrast with emancipation, then <i lang="la">tutela est honus</i> (printed <i lang="la">onus</i>), the counterargument <i lang="la">sed certe et honor</i> and appeal from delegate to delegator. The fold obscures line endings. The lemmata and the successive explanations on both laws identify the apparatus catalogued by Munich under Accursius. The comparison leaves the extent of later additions open.</p>
+<p>The identification covers the gloss in the inverted lower band of Bild 2 and leaves the text of leaf I unresolved.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 8159. <a href="https://lbiiif.riksarkivet.se/arkis!R1008159_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008159_00003/full/max/0/default.jpg">Bild 3</a></li><li><span lang="la">Corpus iuris civilis</span>, <span lang="la">Digestum vetus</span>, with the <span lang="la">Glossa ordinaria</span> of Accursius, Venice, Baptista de Tortis, 4 August 1488, GW 7667, Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 2039 a, fol. 17r–v, scans 37–38. <a href="https://www.digitale-sammlungen.de/en/view/bsb00051755?page=37">Barbarius and the validity of the praetor’s acts, fol. 17r</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb00051755?page=38">The appointment of a guardian or judge, fol. 17v</a> · <a href="https://www.digitale-sammlungen.de/de/details/bsb00051755">Munich catalogue and attribution</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Accursius, <span lang="la">Glossa ordinaria in Digestum vetus</span></td></tr><tr><th>Persons</th><td>Author: Accursius</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Glossa ordinaria in Digestum vetus</span></td></tr><tr><th>Persons</th><td>Accursius</td></tr><tr><th>Content description</th><td><span lang="la">De officio praetorum</span>, glosses on D. 1.14.3–4. The gloss asks whether the acts of a runaway slave who became praetor were valid. It then explains why a praetor cannot appoint himself guardian or judge.</td></tr><tr><th>Remarks</th><td>The identification covers the gloss in the inverted lower band of Bild 2 and leaves the text of leaf I unresolved.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Corpus iuris civilis, Digestum vetus, with the Glossa ordinaria of Accursius, Venice, Baptista de Tortis, 4 August 1488, GW 7667, Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 2039 a, fol. 17r–v, scans 37–38.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

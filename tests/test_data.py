@@ -1,4 +1,5 @@
 """Checks that keep data/fragments.json, the fragment folders and the built site consistent."""
+from collections import Counter
 import hashlib
 import json
 from datetime import date
@@ -146,7 +147,9 @@ def test_mpo_reports_and_index():
     assert len({r["fragmentarium"]["title"] for r in pilot}) == 7
     assert sum(r["sample"] == "Initial" for r in matches) == 9
     assert 'href="mpo.html"' not in index
-    assert f'{MPO["institution"]} ({len(matches)})</option>' in index
+    holdings = Counter(r.get("institution", MPO["institution"]) for r in matches)
+    for name, count in holdings.items():
+        assert f'{escape(name)} ({count})</option>' in index
     assert {p.stem for p in (ROOT / "docs").glob("MPO-*.html")} == {r["id"] for r in matches}
     table = index.split("<tbody>")[1]
     for r in matches:
@@ -162,7 +165,7 @@ def test_mpo_reports_and_index():
         assert r["kind"] in KINDS
         row, = (tr for tr in table.split("<tr") if f'href="{r["id"]}.html"' in tr)
         assert f'data-id="{r["id"]}"' in row
-        assert f'data-holding="{MPO["institution"]}"' in row
+        assert f'data-holding="{r.get("institution", MPO["institution"])}"' in row
         assert f'data-kind="{r["kind"]}"' in row
         assert f'data-sort="{r["identified_on"]}"' in row
         assert escape(r["thumbnail"]) in row
@@ -233,3 +236,31 @@ def test_mpo_batch_readings():
                 assert row["other_photographs"][f"Bild {bild}"] == source
             if row["reading"] == "Image packet before search":
                 assert (n, row["image"]) in images
+
+
+def test_mpo_random_draw():
+    draw = json.loads((ROOT / "audits/mpo-random-draw.json").read_text())
+    frame = draw["frame"]
+    assert len(frame) == len(set(frame)) == 308
+    assert set(frame).isdisjoint({16, 7601, 8786, 8787})
+
+    def rank(n):
+        return hashlib.sha256(f"{draw['seed']}:{n}".encode()).digest()
+
+    assert draw["draw"] == sorted(frame, key=rank)[:50]
+    batch = set(draw["draw"])
+    images = mpo_packet_records("mpo-random")
+    assert len(images) == 50
+    assert {n for n, _ in images} == batch
+    rows = {r["mpo"]: r for r in MPO["matches"]}
+    assert batch <= rows.keys() | set(MPO["unresolved"])
+    assert rows[28383]["institution"] == "Stockholm, Kungliga biblioteket"
+    for (n, bild), source in images.items():
+        if n in rows:
+            row = rows[n]
+            if row["image"] == bild:
+                assert row["photograph"] == source
+            else:
+                assert row["reading"] == "Source-assisted"
+                assert row["other_photographs"][f"Bild {bild}"] == source
+                assert all(f"Bild {bild}" not in item["locus"] for item in row["fragmentarium"]["content"])

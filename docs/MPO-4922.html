@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.02 Södermanlands handlingar 1593:12:2 · MPO-4922</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-4922">folder on GitHub</a></nav><main id="main"><h1>5121.02 Södermanlands handlingar 1593:12:2 <span style='font-size:.6em;color:var(--muted)'>(MPO-4922)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Jacobus de Voragine? · Sermones de tempore?, possibly 14th century</p><p><b>Jacobus de Voragine, <span lang="la">Sermones de tempore</span>, <span lang="la">Dominica I post</span> Pascha, sermo II, <span lang="la">Venit Iesus et</span> stetit in medio, end of the discussion of sight and fourth point</b></p><p>A dying father gives his sons first one rod, then two, then three. The story illustrates the third of four benefits of gathering together in the second sermon for the first Sunday after Easter.</p><p><a href="https://archive.org/details/bub_gb_OD3KDEt6WVIC/page/n166/mode/1up">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1004922">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1004922_00002/full/600,/180/default.jpg" alt="Fragment 5121.02 Södermanlands handlingar 1593:12:2, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-4922 · Jacobus de Voragine, <span lang="la">Sermones de tempore</span>, <span lang="la">Dominica I post</span> Pascha, sermo II, <span lang="la">Venit Iesus et</span> stetit in medio, end of the discussion of sight and fourth point</h2>
+<p><b>Identification.</b> A dying father gives his sons first one rod, then two, then three. The story illustrates the third of four benefits of gathering together in the second sermon for the first Sunday after Easter.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1004922">Riksarkivet viewer</a> shows the parchment catalogued under 5121.02 Södermanlands handlingar 1593:12:2. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 4922 as <i lang="la">Jacobus de Voragine? · Sermones de tempore?</i> (possibly 14th century). Codex 670.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1004922_00002/full/max/0/default.jpg">Bild 2</a> · the pair of columns on the right in the original photograph, read from <span lang="la">Quarto venit</span> to the underlined Funiculus triplex, after rotating 180°.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/cedar.md">first reading, cedar 1</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Tercia utilitas est q(uod) no(n) p(otes)t frangi
+a mundo q(ui) adhesit d(omi)no. Q(ui) a(u)t(em) vult deo
+toto se astringere et astringi mundo [<span lang="en">illegible</span>]
+frangit. leg(itur) q(uod) quidam h(ab)uit tres filios
+dum morte appropinquaret dedit eis virgam
+q(uam)dam ut frangerent et gemino? facto
+est dedit duas et aux(it) fr(i)ctas? [<span lang="en">illegible</span>]
+dedit tres et p(ro) [<span lang="en">illegible</span>] frangere [<span lang="en">illegible</span>]
+sit erit de uob(is). Si [<span lang="en">illegible</span>] diuisi [<span lang="en">illegible</span>]
+omnes sep(ar)abimini si co(n)cordes [<span lang="en">illegible</span>]
+q(uo)d dic(it) eccl(es)iastes. funiculus triplex difficile rum
+pitur. Quarta utilitas est q(uod) no(n) potest</pre>
+<h3>Comparison</h3>
+<p>MPO tentatively names Jacobus de Voragine and his <i lang="la">Sermones de tempore</i>. It records Ecclesiastes 4:12 and, on another leaf, a rubric for the Sunday after the octave of Easter. The passage on Bild 2 belongs to the preceding Sunday. The 1544 edition names Jacobus on its title page and opens the second sermon with <i lang="la">Venit Iesus et stetit in medio</i> on scan 164.</p>
+<p>On Bild 2, the leftmost column in reading order moves from the basilisk and the play on <i lang="la">fornicatio</i> and <i lang="la">fortis necatio</i> to <i lang="la">Quarto venit ad congregatos</i>, the gathered disciples. The print supplies <i>congregatos</i> at the damaged edge. The candle and coals illustrate the first benefit of gathering together. The next column compares mutual encouragement to striking sparks from stones. Thomas leaves the apostolic ranks, then Goliath challenges one man to fight. This sequence leads to the rods and the threefold cord, then to the safety of sheep in the flock. The same sequence spans both columns of scan 166. The heading <i lang="la">Sermo tertius</i> marks the start of the next sermon low in the right column, after the fifth point.</p>
+<p>In the second benefit Stockholm adds <i>de facili</i> after <i lang="la">possunt</i>. Source-assisted reading of the third benefit, normalized from the print where Stockholm is faint. <i lang="la">Tertia utilitas est quod non possunt frangi a mundo per adversa</i>. The fourth benefit answers <i>per adversa</i> with <i>per prospera</i>, contrasting adversity and prosperity. The comparison suggests <i>per adversa</i> in place of the first reading about clinging to the Lord, and <i>superabimini</i> for <i>separabimini</i>. Both witnesses read <i lang="la">una virga cito frangitur</i> before the father appears. For the first rod in the story the manuscript appears to read <i lang="la">continuo fracta est</i> where the print has <i lang="la">continuo fracta fuit</i>. The small additions and faded ends of the father's speech remain uncertain.</p>
+<p>The comparison locates the section on the gathered disciples on Bild 2 and leaves the other leaves unassigned.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 4922. <a href="https://lbiiif.riksarkivet.se/arkis!R1004922_00002/full/max/0/default.jpg">Bild 2</a></li><li>Jacobus de Voragine, Sermones aurei et pulcherrimi de <span lang="la">tempore per totum anni circulum</span>, sold by Jacobus de Giunta, 1544, <span lang="la">Dominica I post</span> Pascha, sermo II, scans 164–166, especially sig. i iii recto. <a href="https://archive.org/details/bub_gb_OD3KDEt6WVIC/page/n166/mode/1up">The gathered disciples and the rods, scan 166</a> · <a href="https://archive.org/details/bub_gb_OD3KDEt6WVIC/page/n164/mode/1up">Opening of the second sermon, scan 164</a> · <a href="https://archive.org/details/bub_gb_OD3KDEt6WVIC/page/n4/mode/1up">Title page and attribution</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Jacobus de Voragine, <span lang="la">Sermones de tempore</span></td></tr><tr><th>Persons</th><td>Author: Jacobus de Voragine</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Sermones de tempore</span></td></tr><tr><th>Persons</th><td>Jacobus de Voragine</td></tr><tr><th>Content description</th><td><span lang="la">Dominica I post</span> Pascha, sermo II, <span lang="la">Venit Iesus et</span> stetit in medio, end of the discussion of sight and fourth point. A dying father gives his sons first one rod, then two, then three. The story illustrates the third of four benefits of gathering together in the second sermon for the first Sunday after Easter.</td></tr><tr><th>Remarks</th><td>The comparison locates the section on the gathered disciples on Bild 2 and leaves the other leaves unassigned.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Jacobus de Voragine, Sermones aurei et pulcherrimi de tempore per totum anni circulum, sold by Jacobus de Giunta, 1544, Dominica I post Pascha, sermo II, scans 164–166, especially sig. i iii recto.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

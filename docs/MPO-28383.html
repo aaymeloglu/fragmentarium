@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A 103 f 27 Jöran Eriksons räk f lilla arkliet 1554 (tid anv 1554) · MPO-28383</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-28383">folder on GitHub</a></nav><main id="main"><h1>A 103 f 27 Jöran Eriksons räk f lilla arkliet 1554 (tid anv 1554) <span style='font-size:.6em;color:var(--muted)'>(MPO-28383)</span></h1><p class="lede">Stockholm, Kungliga biblioteket · catalogued as Sermones, undated</p><p><b>Augustine of Hippo, <span lang="la">In Iohannis evangelium tractatus</span> and Sermo 44, Tractate 50, §§9–10 and the opening of the sermon</b></p><p>Augustine follows Judas from his objection to Mary&#x27;s perfume to his theft from the common purse. The excerpt ends with Peter and Judas sharing one bread, just before the sermon opening noted in MPO.</p><p><a href="https://www.augustinus.it/latino/commento_vsg/omelia_050_testo.htm#GV_050_009_009">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1028383">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1028383_00001/full/600,/0/default.jpg" alt="Fragment A 103 f 27 Jöran Eriksons räk f lilla arkliet 1554 (tid anv 1554), Stockholm, Kungliga biblioteket" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-28383 · Augustine of Hippo, <span lang="la">In Iohannis evangelium tractatus</span> and Sermo 44, Tractate 50, §§9–10 and the opening of the sermon</h2>
+<p><b>Identification.</b> Augustine follows Judas from his objection to Mary's perfume to his theft from the common purse. The excerpt ends with Peter and Judas sharing one bread, just before the sermon opening noted in MPO.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1028383">Riksarkivet viewer</a> shows the parchment catalogued under A 103 f 27 Jöran Eriksons räk f lilla arkliet 1554 (tid anv 1554). The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 28383 as <i lang="la">Sermones</i> (undated).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1028383_00001/full/max/0/default.jpg">Bild 1</a> · both columns through the red rubric and the two lines below it at bottom right.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/birch.md">first reading, birch 6</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Petrus eni(m) accepit ad uita(m). iudas ad
+morte(m). Quomo(do) eni(m) ille odor bon(us). sic et
+ille cib(us) bon(us). Sic (er)g(o) odor bon(us). sic et cib(us)
+bon(us). Bon(us) bonos uiuificat. malos mor
+tificat. Qui eni(m) manducauit indigne.
+iudiciu(m) s(ibi) manducat et bibit. Iudiciu(m)
+s(ibi) n(on) t(ibi). Si iudiciu(m) sibi n(on) t(ibi). tolera malu(m)
+bon(us) ut p(er)uenias ad p(re)miu(m) bono(rum) ne i(n)
+cidis i(n) pena(m) malo(rum). S(er)mo s(an)c(t)i augusti(ni)
+De d(omi)no et saluatore n(ost)ro fr(atr)es di
+lectissimi a(n)te multa te(m)po(r)a</pre>
+<h3>Comparison</h3>
+<p>MPO gives <i lang="la">De domino et salvatore nostro</i> under Augustine. On Bild 1 (MPO lists KB, A 103 f 27), that is the opening after the red rubric and blue D at bottom right. The preceding item fills almost the whole photographed side. At top left, <i>religiosa Maria</i> and Judas's protest lead into <i lang="la">Putaremus autem et nos</i> and the argument that we might have mistaken his motive for concern for the poor (Tractate 50, §9). At the top left the leaf has <i lang="la">ad vitam</i> and <i lang="la">ad mortem</i> where the edition has <i lang="la">in vitam</i> and <i lang="la">in mortem</i>. A patch obscures part of the wordplay on carrying things out of the purse.</p>
+<p>Below it, Judas makes up the number of the twelve without sharing their blessedness. Across the column break §10 asks why Christ kept him among them. The right column distinguishes private theft from <i lang="la">peculatus</i>, applies the distinction to stealing from the Church and then brings Judas and Peter to the same bread. This sequence of commentary runs to the end of §10. The leaf reads <i lang="la">ut pervenias ad premium</i> against <i lang="la">ut venias ad praemia</i>. At the earlier comparison of thefts the leaf omits <i lang="la">qui ausus fuerit</i> after <i lang="la">fur sacrilegus</i> and appears to read <i lang="la">hoc est et</i> where the edition has <i lang="la">sed</i>.</p>
+<p>Normalized assisted reading at the end of §10</p>
+<p><i lang="la">Tolera malum bonus ut pervenias ad premium bonorum, ne mittaris in penam malorum.</i> The abbreviated beginning of <i lang="la">mittaris</i> falls at the line end, with <i lang="la">taris</i> on the next line.</p>
+<p>Where §11 continues with <i lang="la">Exemplum Domini</i>, the leaf changes to <i lang="la">Sermo sancti Augustini</i>. The second item is the opening of Sermo 44, §1. Its normalized assisted incipit is <i lang="la">De Domino et Salvatore nostro, fratres dilectissimi, ante multa tempora</i>. Only its opening is visible. The comparison identifies the individual excerpt and the transition, leaving the larger collection open.</p>
+<p>The excerpt from Tractate 50 ends at §10. A separate rubric introduces Sermo 44, §1, of which only the opening two lines are visible.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 28383. <a href="https://lbiiif.riksarkivet.se/arkis!R1028383_00001/full/max/0/default.jpg">Bild 1</a></li><li>Augustine of Hippo, <span lang="la">In Evangelium Ioannis tractatus centum</span> viginti quatuor, 50.9–11, and Sermo 44.1, Augustinus.it, Latin electronic texts, accessed 17 December 2026. <a href="https://www.augustinus.it/latino/commento_vsg/omelia_050_testo.htm#GV_050_009_009">Tractate 50, §§9–10</a> · <a href="https://www.augustinus.it/latino/discorsi/discorso_055_testo.htm#D_055_001_000">Sermo 44, §1</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Augustine of Hippo, <span lang="la">In Iohannis evangelium tractatus</span> and Sermo 44</td></tr><tr><th>Persons</th><td>Author: Augustine of Hippo</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">In Iohannis evangelium tractatus</span> and Sermo 44</td></tr><tr><th>Persons</th><td>Augustine of Hippo</td></tr><tr><th>Content description</th><td>Tractate 50, §§9–10, followed by the opening of Sermo 44, §1. Augustine follows Judas from his objection to Mary's perfume to his theft from the common purse. The excerpt ends with Peter and Judas sharing one bread, just before the sermon opening noted in MPO.</td></tr><tr><th>Remarks</th><td>The excerpt from Tractate 50 ends at §10. A separate rubric introduces Sermo 44, §1, of which only the opening two lines are visible.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Augustine of Hippo, In Evangelium Ioannis tractatus centum viginti quatuor, 50.9–11, and Sermo 44.1, Augustinus.it, Latin electronic texts, accessed 17 December 2026.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

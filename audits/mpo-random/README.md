@@ -1,0 +1,80 @@
+# A random sample of 50 Riksarkivet records, 17 December 2026
+
+We found **35 high-confidence passage matches in 50 records (70%)**. The other 15 records are documented below. This brings the [MPO ledger](../../data/mpo.json) to 138 published reports from 190 attempts. There are 258 numbers left in this screening list.
+
+## What we sampled
+
+The original screening list had 450 non-liturgical MPO numbers with photographs and a text or passage to investigate. Some entries name a work but leave an individual text, prologue or commentary in doubt. We removed the 138 numbers from this list that had already been attempted and [four additional catalogue checks](../mpo-50b/README.md). Two other earlier attempts came from outside the list.
+
+We fixed the [308 eligible numbers and draw order](../mpo-random-draw.json) before looking at the new photographs. The seed is the full Git commit ID after merging the previous batch. For each number, join that ID, a colon and the decimal MPO number without leading zeros. Sort by the SHA-256 digest of the UTF-8 string and take the first 50. We kept all 50, including damaged pieces and records with earlier identifications.
+
+This estimates the yield of searching the remaining list with this method. It cannot estimate the fraction of all MPO records that could be identified. Twenty-eight records have a codex number in the [MPO catalogue, version 1.1](https://zenodo.org/records/24537476), representing 23 groups. The other 22 lack that information. Each match needs evidence on the individual fragment.
+
+## Image readings
+
+We inspected the 206 manifest images at reduced size (199 distinct files). We chose one photograph per record and checked the resulting PNGs against the originals. Six separate AI reading sessions saw numbered images without catalogue descriptions or candidate texts. The lists record photograph URLs, rotations and SHA-256 hashes of the source files, PNGs and complete responses. The first readings retain errors and uncertain expansions. Later readings made with candidate texts are source-assisted.
+- [Birch](birch.md) and [photographs](birch.json)
+- [Maple](maple.md) and [photographs](maple.json)
+- [Beech](beech.md) and [photographs](beech.json)
+- [Larch](larch.md) and [photographs](larch.json)
+- [Ash](ash.md) and [photographs](ash.json)
+- [Cedar](cedar.md) and [photographs](cedar.json)
+
+
+## Evidence and counting
+
+We used [CoMMA](../../tools/COMMA.md) to search 32,763 digitised manuscripts. The 48 Latin-script queries could be processed. For the two Cyrillic fragments we checked Church Slavonic witnesses directly. Search hits guided the comparisons. The reports give the actual manuscript, print or edited text used to check each passage.
+
+We counted an MPO number once when we could place a passage or resolve a tentative identification at high confidence. This includes a specific sermon within a named collection, a correction to a catalogue identification, or an additional work on a leaf. Confirming a passage the catalogue already locates does not qualify. Neither does recognizing a quotation alone. In [MPO 5500](../../fragments/MPO-5500/README.md), for example, MPO already locates the biblical verses. The new evidence is a match for the commentary with Paris, BnF, Latin 15266. William of Melitona’s authorship remains uncertain. We checked for previous publication, but priority is unverified.
+
+For MPO 8103, 8159, 8465, 9781 and 10681, the decisive text was on a different photograph from the first reading. The reports distinguish the original photographs from the source-assisted comparisons. The Stockholm shelfmark A 103 f 27 (MPO 28383) is recorded under KB in the catalogue’s institution field. Riksarkivet serves the image. We retain the Krigsarkivet designation in shelfmarks for records from the military archives.
+
+### Second review
+
+Claude Fable 5.2 independently compared the proposed reports with selected Stockholm images and manuscript, print or electronic edition passages. This review led us to qualify the attribution to Pierre de Sampson, narrow the Zephaniah preface to the section visible beside the binding and exclude an unverified image from the proposed contents for MPO 10082. It did not verify every face or establish authorship independently. No human palaeographic review has been made.
+
+### Two records to compare
+
+[MPO 3474](../../fragments/MPO-3474/README.md) and [MPO 11574](../../fragments/MPO-11574/README.md) preserve passages from the first distinction of John of Ripa’s commentary. MPO gives neither a codex number. Both have two columns of cursive with alternating red and blue paragraph marks. The catalogue gives heights of 31.5 cm and writing areas of 22.5 × 17 and 22.5 × 17.5 cm, respectively. It dates one to the fourteenth century and the other to the fifteenth.
+
+The short groups of words at the bottom right of 3474 Bild 4 and 11574 Bild 2 do not establish a sequence between the records. The latter appears to repeat the opening of 11574 Bild 1. A comparison of ruling and letter forms on the originals could test a shared origin. We have treated the records separately.
+
+## Reports by subject
+
+- Law (14) · [MPO 295](../../fragments/MPO-295/README.md), [MPO 3902](../../fragments/MPO-3902/README.md), [MPO 4861](../../fragments/MPO-4861/README.md), [MPO 7660](../../fragments/MPO-7660/README.md), [MPO 8159](../../fragments/MPO-8159/README.md), [MPO 8465](../../fragments/MPO-8465/README.md), [MPO 8543](../../fragments/MPO-8543/README.md), [MPO 8641](../../fragments/MPO-8641/README.md), [MPO 8667](../../fragments/MPO-8667/README.md), [MPO 8937](../../fragments/MPO-8937/README.md), [MPO 9593](../../fragments/MPO-9593/README.md), [MPO 9594](../../fragments/MPO-9594/README.md), [MPO 9874](../../fragments/MPO-9874/README.md), [MPO 10681](../../fragments/MPO-10681/README.md)
+
+- Bible, theology and sermons (20) · [MPO 851](../../fragments/MPO-851/README.md), [MPO 3474](../../fragments/MPO-3474/README.md), [MPO 4922](../../fragments/MPO-4922/README.md), [MPO 5500](../../fragments/MPO-5500/README.md), [MPO 7744](../../fragments/MPO-7744/README.md), [MPO 7870](../../fragments/MPO-7870/README.md), [MPO 7885](../../fragments/MPO-7885/README.md), [MPO 8103](../../fragments/MPO-8103/README.md), [MPO 8997](../../fragments/MPO-8997/README.md), [MPO 9724](../../fragments/MPO-9724/README.md), [MPO 9748](../../fragments/MPO-9748/README.md), [MPO 9781](../../fragments/MPO-9781/README.md), [MPO 10082](../../fragments/MPO-10082/README.md), [MPO 10675](../../fragments/MPO-10675/README.md), [MPO 10722](../../fragments/MPO-10722/README.md), [MPO 10733](../../fragments/MPO-10733/README.md), [MPO 11564](../../fragments/MPO-11564/README.md), [MPO 11565](../../fragments/MPO-11565/README.md), [MPO 11574](../../fragments/MPO-11574/README.md), [MPO 28383](../../fragments/MPO-28383/README.md)
+
+- Arts and philosophy (1) · [MPO 7722](../../fragments/MPO-7722/README.md)
+
+## Records without a new report
+
+- **[MPO 3](https://sok.riksarkivet.se/bildvisning/R1000003)** ([ash 2](ash.md#2)). [Sanna Supponen](https://helda.helsinki.fi/server/api/core/bitstreams/43f1c614-3bd2-41cb-89d1-ce995a78ab42/content#page=227) identifies this bifolium as MS L of Mathias of Linköping’s Alphabetum distinccionum (2023, pp. 40–41, 44, 226–228). Bild 2 is her figure 1, and the sequence from super duces and in nichilum to the note on Manasseh agrees with her transcription of Princeps, -patus on f. 1v. In note 148 she assigns the cover to the first volume, 1539:3:1, correcting MPO’s 1539:3:2.
+
+- **[MPO 43](https://sok.riksarkivet.se/bildvisning/R1000043)** ([beech 8](beech.md#8)). Bild 1 links the twelve readers and the single meaning of amen and verum to fasting at Pentecost, extending the catalogue’s Amalarius parallel to De ecclesiasticis officiis II.1–3 on Bilder 1–4, with substantial cuts. The catalogue’s Pseudo-Alcuin passage fits Bilder 5–6, but Bilder 7–8 combine the empty tomb, three portions for Christ, Cleopas and Luke, and the pope biting the host in wording found separately in the Eclogae de officio missae (PL 105, 1327–1328 and 1332). To identify the compilation, look for a Mass commentary that inserts the fasting communicant between the removal of the chalice and the three portions, as on Bild 8.
+
+- **[MPO 576](https://sok.riksarkivet.se/bildvisning/R1000576)** ([maple 2](maple.md#2)). On Bild 2, column two, Agon and Agonia precede a gloss better read as explicantes, then entries on another’s labour and feeding the poor. Paris, BnF Latin 2183, f. 142r, has explicantes before Agon and splits hostia and victima between two entries, while the copies checked of Hugutio, the Brevilogus and the Lucianus also differ in order and wording. A second witness needs to link this sequence to the Agapeta and Agitator entries, ideally also matching the unusual Acupedum gloss on Bild 1.
+
+- **[MPO 1019](https://sok.riksarkivet.se/bildvisning/R1001019)** ([larch 7](larch.md#7)). On Bild 3 the upright column at right opens within 1 Corinthians 7:35 at the warning against setting a snare. On Bild 1 the inverted column at far right runs through the cloud and sea passage to the opening of 10:14, ‘Propter quod’, giving 7:35–10:14 for the visible limits in place of the catalogue’s 6:35–9:14. These lines belong to the Bible already identified, and a separate photograph exposing several lines of the other manuscript sewn to the cover would be needed to identify that strip.
+
+- **[MPO 1438](https://sok.riksarkivet.se/bildvisning/R1001438)** ([beech 7](beech.md#7)). On Bild 4, upper left, notes on Peter’s tears and private confession match individual glosses marked *h.* in [Pal. lat. 658, f. 85rb](https://digi.vatlib.it/view/MSS_Pal.lat.658/0173). Both ask *cui tunc … cum omnes a fide recessissent* and explain that shame brings the penitent to tears *tantum coram sacerdote*. The order differs, and the Vatican copy has intervening material. These parallels do not establish which collection the Stockholm leaf preserves.
+
+- **[MPO 5266](https://sok.riksarkivet.se/bildvisning/R1005266)** ([maple 4](maple.md#4)). The strip beside the sewing in Bild 1 preserves roughly fifty lines, each only a few letters wide. A search for fratrum distat and nepote from the other Codex 710 strip, MPO 5253, led to a discussion of kinship in Thomas Aquinas, Commentary on the Sentences IV, distinction 40, but the sequence on the companion strip differs and no connected phrase anchors 5266 there. A photograph showing the text beneath the binding fold could supply the missing words around the possible citation near the 18 cm mark.
+
+- **[MPO 5273](https://sok.riksarkivet.se/bildvisning/R1005273)** ([ash 3](ash.md#3)). Bild 2, left main column, gives case summaries followed by successive Nota quod clauses. At X 1.38.14 Stockholm opens with the appointment of two representatives and only then introduces the filiusfamilias, whereas Bernard of Parma’s version in Vat. lat. 2518, f. 29rb, starts with the son and the account in Pal. lat. 645, ff. 35rb–35va, proceeds by numbered questions. A witness matching both the sequence of notes on priority, revocation and appeal and the preceding case on withdrawal of authority at X 1.38.13 would identify the collection.
+
+- **[MPO 5315](https://sok.riksarkivet.se/bildvisning/R1005315)** ([birch 7](birch.md#7)). The heading above the right-hand list in Bild 3 appears to read De verbis deponentibus. In Bild 4 the pairing of altercari with litigare and the following verbs bacchari and belligerari support a grammar exercise in the later writing. Searches for this sequence did not locate its source, and multispectral imaging of the lower edge in Bild 1 could test the catalogue’s tentative link between the erased text and Gratian’s first causa.
+
+- **[MPO 9867](https://sok.riksarkivet.se/bildvisning/R1009867)** ([ash 6](ash.md#6)). The strongest strokes at the torn upper left of Bild 2 recur in reverse at the upper right of Bild 1, including a loop just below the break in the top edge. The perpendicular inscription naming Saleberget and dated 1545 belongs to the reuse, and the remaining line ends give no connected match to the samples checked in Antonio da Butrio’s commentary on X 3.39, 5.7 and 5.36. Separate reflected-light and transmitted-light images of this corner could distinguish the two faces and recover a lemma to test the proposed attribution.
+
+- **[MPO 10344](https://sok.riksarkivet.se/bildvisning/R1010344)** ([ash 5](ash.md#5)). Bild 8, right column, parallels [Hugh of Saint-Cher on Isaiah 38:8](https://archive.org/details/bub_gb_78lz_oucS0QC/page/n169/mode/1up) in all twelve steps of the sundial, from Lucifer’s fall to the destruction of Israel’s enemies and from the Incarnation to Christ’s death. His commentary on 2 Kings 20 (Vulgate 4 Kings) also has the list, but the fragment appears to share the Isaiah reading libertas veritatis where Kings has libertas securitatis. To identify the compilation, another witness must account for the transition on Bild 4 from Sagittarius and the Last Judgment to the spice chamber of Isaiah 39:2 as Christ’s tomb, a sequence we could not find in the printed Isaiah commentary.
+
+- **[MPO 10838](https://sok.riksarkivet.se/bildvisning/R1010838)** ([birch 3](birch.md#3)). The large headings Hijs octo sp[ecies] on Bild 4, right column, and Deq[ue] tribus primis on Bild 2, lower left, introduce objections on pronouns keyed to Alexander of Villedieu’s Doctrinale, verses 355 and 357. In quantum potero on Bild 3 also fits verse 499 on gender. The 1493 Strasbourg edition with Gerard of Zutphen’s commentary has the same verses but argues about idem where the fragment discusses the eight pronouns, so a second witness to the objections beginning Contra under verse 355 is needed to identify the commentary.
+
+- **[MPO 11377](https://sok.riksarkivet.se/bildvisning/R1011377)** ([larch 8](larch.md#8)). Near the top of the broad column on Bild 1, a notarial subscription ending in what appears to be formam redegi et signo meo signavi precedes the underlined Confiteor and a probable citation of Si ager vectigalis (Digest 6.3). This suggests commentary on a model instrument concerning a long lease, but the two forms in Martinus de Fano’s Formularium, chapters 73–74, do not reproduce the sequence. A sharper image of the clauses after Confiteor would allow comparison with glossed lease forms beyond the common subscription.
+
+- **[MPO 11379](https://sok.riksarkivet.se/bildvisning/R1011379)** ([ash 7](ash.md#7)). On Bild 1 the red S begins Sancimus omnes iudices at C. 3.1.15, within MPO’s range. A crosswise note echoes Isaiah 30.15, and the notes on Bild 2 beside C. 3.1.13 gave no sustained match with the gloss in Munich Clm 3501, fol. 118r. A sharper image of the note beginning Auxilium and a separate view of the strip mentioned by MPO would allow further testing.
+
+- **[MPO 11471](https://sok.riksarkivet.se/bildvisning/R1011471)** ([larch 2](larch.md#2)). The underlined words in Bild 1 place the catalogue’s Psalm 31 quotation inside a canon law commentary. After a half turn, the left column moves from Nebuchadnezzar through the baptism of penance and the dead restored to life to ossa and dum clamarem, in the order of Gratian, De penitentia D.1, dictum after c.60, §§1–3. Vatican manuscripts Vat. lat. 2280, f. 297r, Pal. lat. 624, f. 272r and Pal. lat. 658, f. 86v differ in the intervening glosses, so the next test is to compare the explanations of the fourth dead man and of ossa in other early gloss collections.
+
+- **[MPO 11637](https://sok.riksarkivet.se/bildvisning/R1011637)** ([maple 5](maple.md#5)). [Roger Andersson](https://su.diva-portal.org/smash/get/diva2%3A668618/FULLTEXT01.pdf#page=347) already lists Fr 11637 (S 308) under Birgitta’s Old Swedish Revelations VI.39 in The Birgittine Experience (2013), pp. 347–348. Across the fold in the right column of Bild 1, “som ropa til” leads into the devil’s reply and a request for proof, as in Klemming, Heliga Birgittas uppenbarelser III (1861), p. 103. A clearer image of Bild 2 would help establish how much of the chapter survives on the reverse.

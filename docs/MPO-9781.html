@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5111 Arv och eget 34:2 1572 · MPO-9781</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-9781">folder on GitHub</a></nav><main id="main"><h1>5111 Arv och eget 34:2 1572 <span style='font-size:.6em;color:var(--muted)'>(MPO-9781)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Legendarium, 15th century</p><p><b><span lang="la">Vita sancti</span> Medardi episcopi (BHL 5867), Chapters 25–27 on leaf 2</b></p><p>Passages on both faces of leaf 2, catalogued as Vincent, continue the Life of Medard. Two women regain the use of their hands. The second earns her living by spinning. The next miracle opens with a man in chains.</p><p><a href="https://archive.org/details/bub_gb_wCQP7vsBungC/page/n778/mode/1up">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1009781">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1009781_00003/full/600,/0/default.jpg" alt="Fragment 5111 Arv och eget 34:2 1572, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-9781 · <span lang="la">Vita sancti</span> Medardi episcopi (BHL 5867), Chapters 25–27 on leaf 2</h2>
+<p><b>Identification.</b> Passages on both faces of leaf 2, catalogued as Vincent, continue the Life of Medard. Two women regain the use of their hands. The second earns her living by spinning. The next miracle opens with a man in chains.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1009781">Riksarkivet viewer</a> shows the parchment catalogued under 5111 Arv och eget 34:2 1572. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 9781 as <i lang="la">Legendarium</i> (15th century). Codex 88.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1009781_00003/full/max/0/default.jpg">Bild 3</a> · Right column at the transition to the second woman, continuing at upper left on Bild 4.</p>
+<p>The first reader saw <a href="https://lbiiif.riksarkivet.se/arkis!R1009781_00002/full/max/0/default.jpg">Bild 2</a>. The passage identified here is on Bild 3 and was read with the comparison text.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/cedar.md">first reading, cedar 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">uigilio postea uixit deuocior eo. Hinc
+tamquam casu alumpnus multis se
+euidenter cepit exercere uirtutibus.
+Quanta in eo paciencia erat tam facilis ne
+ita sunt sequentia explicant miracula
+Autumpni t(em)p(or)e. Capit(ulum) viij.
+A largita? undique prouenerat
+ubertas. tantamq(ue) inclementie diuersita
+tem contiguam aeris temperiem dant
+intumescere. Intempesta ergo nocte
+uineam eius tenere latro aggressus
+est. cuius clausura irrumpens. furto</pre>
+<h3>Comparison</h3>
+<p>MPO assigns leaf 1 to Medard and leaf 2 to Vincent. Its companion record 9758 in Codex 88 locates the end of Medard (BHL 5867) and the opening of Vincent on that companion bifolium. On 9781 the first reading covers the already recognised Medard text on Bild 2. Beside the red A, comparison with p. 118 suggests <i>larga vindemie</i> and <i>maturitate dulcorati</i> in place of the first reading’s <i>largita</i> and <i>inclementie</i>. The print has <i lang="la">Autumni vero tempore</i> where the leaf has <i lang="la">Autumpni t(em)p(or)e</i>.</p>
+<p>The decisive passage is on Bild 3, leaf 2, right column. On p. 133 the movement of the first woman’s fingers (<i lang="la">Ventilatis namque digitorum articulis</i>) leads to her showing her restored hand at the altar (<i lang="la">incolumem protulit manum</i>). The manuscript goes straight on to <i lang="la">Altera item mulier</i> at a red stroke where the print inserts the heading for chapter 26.</p>
+<p>Normalized source-assisted reading, Bild 3, right column</p>
+<p>Ventilatis namque <span lang="la">digitorum articulis</span> … accedens <span lang="la">ergo ad</span> altare <span lang="la">cunctis intuentibus</span> incolumem protulit manum … Altera <span lang="la">item mulier tenuissimis suarum rerum</span> pauper … nam arefacta illius dextera … in vola <span lang="la">digitis effectum</span> pariter feminei ademerat laboris …</p>
+<p>Stockholm reads <i>celebraret</i> for printed <i>percoleret</i> just before the first extract and omits <i lang="la">facultatibus</i> between <i lang="la">rerum</i> and <i>pauper</i> in the second. The added adjective before <i lang="la">ad|emerat</i> appears to be <i>feminei</i>, qualifying <i lang="la">laboris</i>.</p>
+<p>The last line of that column runs into <i>tam longo vite sue spacio</i> at the top left of Bild 4. The second woman’s distaff, spindle and thread (<i>colo, fuso et filo</i>) give way to <i lang="la">Alius item demoniacus</i> and his fetters, the opening of chapter 27 on p. 134. This sequence identifies the extended Medard narrative. BHL 5867 cites this edition on p. 857. The running head on p. 134 names Fortunatus, but the match does not establish authorship.</p>
+<p>Replace Vincent with Medard for the matched passages on Bild 3, right column, and Bild 4, upper left. The binding strip remains unidentified.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 9781. <a href="https://lbiiif.riksarkivet.se/arkis!R1009781_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009781_00004/full/max/0/default.jpg">Bild 4</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009781_00002/full/max/0/default.jpg">Bild 2</a></li><li>Jean du Bois (Ioannes a Bosco), ed., <span lang="la">Floriacensis vetus</span> bibliotheca, II (1605), De vita S. Medardi pontificis, pp. 113–135, especially pp. 118 and 133–134. Bibliotheca hagiographica Latina, II, p. 857, no. 5867. <a href="https://archive.org/details/bub_gb_wCQP7vsBungC/page/n778/mode/1up">Two hand cures, p. 133</a> · <a href="https://archive.org/details/bub_gb_wCQP7vsBungC/page/n779/mode/1up">Spinning and the next miracle, p. 134</a> · <a href="https://archive.org/details/bub_gb_wCQP7vsBungC/page/n763/mode/1up">Vineyard, p. 118</a> · <a href="https://archive.org/details/bub_gb_wCQP7vsBungC/page/n758/mode/1up">Printed title, p. 113</a> · <a href="https://archive.org/details/BibliothecaHagiographicaV2/page/n175/mode/1up">BHL 5867, p. 857</a> · <a href="https://www.heiligenlexikon.de/ActaSanctorum/8.Juni.html#NF020200">Acta Sanctorum, 8 June, Medard, note c</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Vita sancti</span> Medardi episcopi (BHL 5867)</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Vita sancti</span> Medardi episcopi (BHL 5867)</td></tr><tr><th>Content description</th><td>Chapters 25–27 in the edition of Jean du Bois, selected passages on leaf 2. Passages on both faces of leaf 2, catalogued as Vincent, continue the Life of Medard. Two women regain the use of their hands. The second earns her living by spinning. The next miracle opens with a man in chains.</td></tr><tr><th>Remarks</th><td>Replace Vincent with Medard for the matched passages on Bild 3, right column, and Bild 4, upper left. The binding strip remains unidentified.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Jean du Bois (Ioannes a Bosco), ed., Floriacensis vetus bibliotheca, II (1605), De vita S. Medardi pontificis, pp. 113–135, especially pp. 118 and 133–134. Bibliotheca hagiographica Latina, II, p. 857, no. 5867.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

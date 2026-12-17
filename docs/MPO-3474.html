@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.01 Upplands handlingar 1566:22:3 · MPO-3474</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-3474">folder on GitHub</a></nav><main id="main"><h1>5121.01 Upplands handlingar 1566:22:3 <span style='font-size:.6em;color:var(--muted)'>(MPO-3474)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Theologischer Traktat, 14th century</p><p><b>John of Ripa, <span lang="la">Lectura super primum Sententiarum</span>, Distinction I, on capacity and the will</b></p><p>The soul’s capacity for bliss is tested against air receiving light and Benedict seeing the world in one ray. The other leaf asks how a desirable object can move the will.</p><p><a href="https://gallica.bnf.fr/ark:/12148/btv1b9067248n/f106.item">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1003474">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1003474_00004/full/600,/0/default.jpg" alt="Fragment 5121.01 Upplands handlingar 1566:22:3, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-3474 · John of Ripa, <span lang="la">Lectura super primum Sententiarum</span>, Distinction I, on capacity and the will</h2>
+<p><b>Identification.</b> The soul’s capacity for bliss is tested against air receiving light and Benedict seeing the world in one ray. The other leaf asks how a desirable object can move the will.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1003474">Riksarkivet viewer</a> shows the parchment catalogued under 5121.01 Upplands handlingar 1566:22:3. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 3474 as <i>Theologischer Traktat</i> (14th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1003474_00004/full/max/0/default.jpg">Bild 4</a> · left column from the blue paragraph sign at y 700 to y 1620, right column y 550–1540.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/maple.md">first reading, maple 8</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">tollas a(nim)e no(n) p(er) q(uo)d repelle(r)e. ¶ Dubiu(m) de p(ri)mo
+s(cilicet) q(uod) a(n)i(m)a sit capax alic(uius) co(ntra) n(atur)am [<span lang="en">illegible</span>]
+capacitas b(eati)tudinis na(tura)lis co(n)se(q)ue(n)s sit [<span lang="en">illegible</span>]
+et na(tura)lis capax b(eati)tudinis q(ua)re [<span lang="en">illegible</span>] b(on)i mai(us)?
+in aliq(u)o de fi(n)e et a(n)i(m)a. [<span lang="en">illegible</span>] q(uod) intellect(us)
+diuin(us) sit capax eius et om(n)is rei [<span lang="en">illegible</span>]
+fi(n)ite capacitatis est b(eatu)s p(er) nat(ura)m. ¶ In co(ntra)
+riu(m) q(uod) de trinit(ate) c(apitulo) [<span lang="en">illegible</span>] d(ici)t q(uod) na(tur)a a(n)i(m)e mag(na)
+e(st) ex eo q(uia) est capax et p(ar)ticeps esse
+p(ote)st. ¶ Dico sic a(n)i(m)a duplex est [<span lang="en">illegible</span>]
+est [<span lang="en">illegible</span>] capax et p(ar)ticeps q(uod) e(st) p(er) se [<span lang="en">illegible</span>]
+q(uan)do s(cilicet) a(n)i(m)a e(st) sibi na(tura)le p(ri)u(s) e(st) d(eu)m [<span lang="en">illegible</span>]</pre>
+<h3>Comparison</h3>
+<p>MPO describes a theological treatise and quotes an argument about the blessed on 2v. In John of Ripa’s <i lang="la">Lectura</i>, as catalogued by the BnF, the same argument spans Paris, Latin 15369, ff. 105vb–106ra. On Bild 4, left column, read <i lang="la">primo arguit sic, aut cuiuslibet</i> in place of the catalogue’s <i lang="la">primo articulo sic alicuiuslibet</i>. Both copies ask whether the capacity of each blessed person is filled, then compare receiving with acting and spiritual light with light in air, down to the source-assisted reading <i lang="la">duplum et triplum</i>. The light of glory leads to Gregory’s account of Benedict seeing the world <i lang="la">sub radio uno</i>.</p>
+<p>Compare Paul of Venice’s abridgement under part I, question 3. On Bild 3, lower left, the comparison with local motion leads through <i lang="la">Ad nostrum</i> to <i lang="la">error Begardorum</i> as in Paris f. 105va. On Bild 4, right column, both copies consider a vessel that expands as water is poured into it, then cite <i lang="la">De spiritu et anima</i> and <i>De Trinitate</i> (Paris ff. 106ra–b). At the blue sign the first reading’s <i lang="la">Dubium de primo</i> appears to be <i lang="la">Si vero dicatur</i>. The reply distinguishes the object of desire from the intensity of the vision, with <i>impleta obiective</i> followed by fire moving to the circumference of its sphere.</p>
+<p>The first leaf comes later in the text. Bild 1, lower left, takes up <i>de causalitate obiecti</i> and contrasts <i>delectabile</i> with <i>tristabile</i> (Paris f. 113vb). On Bild 2, right column, the <i lang="la">doctor modernus satis subtilis in dictis suis</i> explains pleasure through the fit between object and power. Both copies then turn to a <i>species gratie seu glorie</i> and object that the answer <i>falsa multa assumit</i> (Paris ff. 114rb–va). These are selected comparisons. The exact wording around the damaged fold and the original arrangement of the leaves remain open.</p>
+<p>Passages from both leaves agree with Paris, BnF, Latin 15369, where the text of the second Stockholm leaf precedes that of the first.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 3474. <a href="https://lbiiif.riksarkivet.se/arkis!R1003474_00004/full/max/0/default.jpg">Bild 4</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1003474_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1003474_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1003474_00003/full/max/0/default.jpg">Bild 3</a></li><li>Paris, Bibliothèque nationale de France, Latin 15369, ff. 105va–106rb and 113vb–114va by the BnF canvas labels. For the title see Iohannes de Ripa, <span lang="la">Lectura super primum Sententiarum</span>, <span lang="la">Distinctio prima</span>, ed. Andrea Nannini (Rome, 2023). For the division of questions see Jesús Manuel Rodríguez Morales, Antonianum 99 (2024), pp. 192–193. <a href="https://gallica.bnf.fr/ark:/12148/btv1b9067248n/f106.item">Paris, both pages on microfilm</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b52520011t/f212.item">Paris, local motion and the Beghards</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b52520011t/f213.item">Paris, objections and reply</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b52520011t/f228.item">Paris, created will and causation</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b52520011t/f229.item">Paris, the modern doctor</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b52520011t/f230.item">Paris, reply on created glory</a> · <a href="https://www.academia.edu/117339697/CHRONICA_Presentaci%C3%B3n_del_libro_Johannes_de_Ripa_Lectura_super_primum_Sententiarum_Distinctio_prima">Rodríguez Morales on the two parts</a> · <a href="https://ancientlibrary.net/paul-of-venice-abbreviatio-super-primum-sententiarum-iohannis-de-ripa/">Paul of Venice, Abbreviatio, Distinctio I, question 3</a> · <a href="https://www.quaracchi.org/en/publications/lectura-super-primum-sententiarum-distinctio-prima-critice-edita-a-andrea-nannini/">Nannini edition, publisher’s record</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9067248n/f106/full/max/0/default.jpg">Photograph 106</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f229/full/2600,/0/default.jpg">Photograph 229</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>John of Ripa, <span lang="la">Lectura super primum Sententiarum</span></td></tr><tr><th>Persons</th><td>Author: John of Ripa</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 4, Bild 1, Bild 2, Bild 3</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Lectura super primum Sententiarum</span></td></tr><tr><th>Persons</th><td>John of Ripa</td></tr><tr><th>Content description</th><td>Distinctio I, part I, question 3, article 1, and part II, question 1, on the created will. The soul’s capacity for bliss is tested against air receiving light and Benedict seeing the world in one ray. The other leaf asks how a desirable object can move the will.</td></tr><tr><th>Remarks</th><td>Passages from both leaves agree with Paris, BnF, Latin 15369, where the text of the second Stockholm leaf precedes that of the first.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Paris, Bibliothèque nationale de France, Latin 15369, ff. 105va–106rb and 113vb–114va by the BnF canvas labels. For the title see Iohannes de Ripa, Lectura super primum Sententiarum, Distinctio prima, ed. Andrea Nannini (Rome, 2023). For the division of questions see Jesús Manuel Rodríguez Morales, Antonianum 99 (2024), pp. 192–193.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

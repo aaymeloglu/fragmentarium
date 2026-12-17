@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51309 Lokala tullräkenskaper 464:XI · MPO-851</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-851">folder on GitHub</a></nav><main id="main"><h1>51309 Lokala tullräkenskaper 464:XI <span style='font-size:.6em;color:var(--muted)'>(MPO-851)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Liebertus de S. Rufo (seu de Insulis) · Flores psalmorum, first half of the 13th century</p><p><b>Lietbert of Saint-Ruf, Flores psalmorum, Psalm 14 and the title and glosses on Psalm 15</b></p><p>The catalogue stops at Psalm 14. The introduction to Psalm 15 compares the record of Caesar’s victory on a triumphal arch with the inscription on the cross. Its two paragraphs appear in reverse order in the print.</p><p><a href="https://www.documentacatholicaomnia.eu/02m/0345-0410%2C_Rufinus_Aquileiensis%2C_Commentarius_In_LXXV_Psalmos_%5BAttributus%5D%2C_MLT.pdf#page=32">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1000851">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1000851_00001/full/600,/0/default.jpg" alt="Fragment 51309 Lokala tullräkenskaper 464:XI, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-851 · Lietbert of Saint-Ruf, Flores psalmorum, Psalm 14 and the title and glosses on Psalm 15</h2>
+<p><b>Identification.</b> The catalogue stops at Psalm 14. The introduction to Psalm 15 compares the record of Caesar’s victory on a triumphal arch with the inscription on the cross. Its two paragraphs appear in reverse order in the print.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1000851">Riksarkivet viewer</a> shows the parchment catalogued under 51309 Lokala tullräkenskaper 464:XI. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 851 as <i lang="la">Liebertus de S. Rufo (seu de Insulis) · Flores psalmorum</i> (first half of the 13th century). Codex 18.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1000851_00001/full/max/0/default.jpg">Bild 1</a> · foot of right column, y 1060–1230, then Bild 2, left column, red A above decorated C, y 45–1015.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/ash.md">first reading, ash 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Ad nichilum deductus est in co(n)
+spectu eius malignus. Et si impe
+rator est. et si p(re)fectus est. et si epis
+copus est. et si p(res)biter est. in eccle
+sia enim iste sunt dignitates. qui
+cumq(ue) malus est. in conspectu s(an)c(t)i
+pro nichilo computatur. Et statim
+sequitur. Timentes autem do
+minum glorificat. Iste sanctus q(ui)
+ingreditur sine macula. qui po
+tentes despicit. quia mali sunt.
+si quem uiderit timere deum. licet
+pauper sit. tamen illum glorificat.</pre>
+<h3>Comparison</h3>
+<p>The catalogue names Lietbert’s <i lang="la">Flores psalmorum</i> and assigns both leaves to Psalm 14. The first reading on Bild 1 concerns Psalm 14:4. At the foot of the right column a red rubric closes that psalm and the text begins <i lang="la">Inscriptio tituli huius psalmi est</i>. Its continuation at the top left of Bild 2 ends with Christ’s humanity, Passion and Resurrection. These are the opening and closing phrases of the second paragraph of <i lang="la">Titulus psalmi XV</i> in Migne, col. 696.</p>
+<p>The red A on Bild 2 opens <i lang="la">Antiquitus solebat fieri</i>, the first paragraph in print. Both accounts move from a triumphal arch to a carved battle commemorating Caesar, then from <i lang="la">Similiter Deus pater per victoriam passionis</i> to the inscription on the cross. The place name appears to be <i>Aurasice</i> (printed <i lang="la">Aurasicae</i>). Stockholm appears to omit <i lang="la">sibi</i> after <i>acquisito</i>.</p>
+<p>Normalized source-assisted reading, Bild 2, left column</p>
+<p><span lang="la">Antiquitus solebat fieri quod quando aliquis</span> de hoste <span lang="la">suo triumphum habebat</span> … Unde Aurasice in arcu triumphali Massiliense <span lang="la">bellum sculptum habetur</span> ob signum victorie Cesaris. <span lang="la">Similiter Deus pater</span> per victoriam passionis … [A]it <span lang="la">ergo David noster</span>. Conserva me Domine quoniam speravi in te. <span lang="la">Non erat</span> ei <span lang="la">necessarium ut pro</span> se oraret. Nam in <span lang="la">eo quod Deus erat</span>, conservare se ipsum poterat.</p>
+<p>The word before <i lang="la">ergo</i> is damaged. The print has <i lang="la">Ait ergo</i> after <i lang="la">unde hic agitur</i>. Stockholm places the transition after the inscription on the cross and adds <i lang="la">David noster</i>. After the decorated C the gloss reads <i lang="la">ut</i> where Migne prints <i lang="la">quod</i>.</p>
+<p>Bild 3, central column, follows the comment on verse 4 from <i lang="la">humana infirmitas</i> through the saints lamenting their sins to the heavenly physician. Stockholm appears to read <i lang="la">divina nobilitas</i> for <i>divina voluntas</i>. The broad column on Bild 4 reads <i>in unitate persone</i> where the print has <i lang="la">in unitate corporis</i>, then moves from Peter’s confession through <i lang="la">Da mihi intellectum</i> to the Passion and <i lang="la">renes mei</i> at verse 7. The attribution to Lietbert follows the catalogue. The textual comparison alone does not establish authorship. The detached strip remains unidentified.</p>
+<p>Add the introduction and glosses on Psalm 15 through at least verse 7, with the two sections of the Titulus in the reverse of Migne’s order.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 851. <a href="https://lbiiif.riksarkivet.se/arkis!R1000851_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1000851_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1000851_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1000851_00004/full/max/0/default.jpg">Bild 4</a></li><li>J.-P. Migne, ed., <span lang="la">Patrologia Latina</span> 21 (Paris, 1849), In Psalmos LXXV commentarius, cols. 696–698, Titulus psalmi XV and Psalmus XV. <a href="https://www.documentacatholicaomnia.eu/02m/0345-0410%2C_Rufinus_Aquileiensis%2C_Commentarius_In_LXXV_Psalmos_%5BAttributus%5D%2C_MLT.pdf#page=32">Titulus psalmi XV, col. 696</a> · <a href="https://www.documentacatholicaomnia.eu/02m/0345-0410%2C_Rufinus_Aquileiensis%2C_Commentarius_In_LXXV_Psalmos_%5BAttributus%5D%2C_MLT.pdf#page=33">Psalm 15, cols. 697–698</a> · <a href="https://fama.irht.cnrs.fr/en/oeuvre/272818">IRHT, FAMA, Flores psalmorum</a> · <a href="https://la.wikisource.org/wiki/Commentarius_in_LXXV_psalmos/2">Electronic text, Psalms 11–20</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Lietbert of Saint-Ruf, Flores psalmorum</td></tr><tr><th>Persons</th><td>Author: Lietbert of Saint-Ruf</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Flores psalmorum</td></tr><tr><th>Persons</th><td>Lietbert of Saint-Ruf</td></tr><tr><th>Content description</th><td>Bild 1, Psalm 14 and the opening of Titulus psalmi XV. Bild 2, continuation of the Titulus and Psalm 15:1 (Vulgate). Bilder 3 and 4, commentary on Psalm 15:4 and 15:7 respectively. The catalogue stops at Psalm 14. The introduction to Psalm 15 compares the record of Caesar’s victory on a triumphal arch with the inscription on the cross. Its two paragraphs appear in reverse order in the print.</td></tr><tr><th>Remarks</th><td>Add the introduction and glosses on Psalm 15 through at least verse 7, with the two sections of the Titulus in the reverse of Migne’s order.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">J.-P. Migne, ed., Patrologia Latina 21 (Paris, 1849), In Psalmos LXXV commentarius, cols. 696–698, Titulus psalmi XV and Psalmus XV.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

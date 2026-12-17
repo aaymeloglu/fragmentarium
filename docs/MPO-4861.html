@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.02 Södermanlands handlingar 1587:6:3 · MPO-4861</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-4861">folder on GitHub</a></nav><main id="main"><h1>5121.02 Södermanlands handlingar 1587:6:3 <span style='font-size:.6em;color:var(--muted)'>(MPO-4861)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Kommentar zu den Dekretalen Gregors IX, 14th century</p><p><b><span lang="la">Casus legum super Decretalibus</span>, On X 5.12.11–13, with parallels at X 4.5.3–4 and 4.7.1–5</b></p><p>A collection of Roman law examples arranged by decretal. The homicide section moves from calves entrusted for grazing to a question about a rider’s skill and liability.</p><p><a href="https://sammlungen.ub.uni-frankfurt.de/msma/download/pdf/2083108#page=150">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1004861">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1004861_00004/full/600,/90/default.jpg" alt="Fragment 5121.02 Södermanlands handlingar 1587:6:3, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-4861 · <span lang="la">Casus legum super Decretalibus</span>, On X 5.12.11–13, with parallels at X 4.5.3–4 and 4.7.1–5</h2>
+<p><b>Identification.</b> A collection of Roman law examples arranged by decretal. The homicide section moves from calves entrusted for grazing to a question about a rider’s skill and liability.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1004861">Riksarkivet viewer</a> shows the parchment catalogued under 5121.02 Södermanlands handlingar 1587:6:3. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 4861 as <i lang="de">Kommentar zu den Dekretalen Gregors IX</i> (14th century). Codex 659.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1004861_00004/full/max/0/default.jpg">Bild 4</a> · right column around the red A of <span lang="la">Ad audientiam</span>, y 380–800, after rotating 90° clockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/beech.md">first reading, beech 3</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Ad [<span lang="en">illegible</span>] ¶ De [<span lang="en">illegible</span>] et cuius
+[<span lang="en">illegible</span>] et chr(ist)i [<span lang="en">illegible</span>] p(ri)ncipali [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] et [<span lang="en">illegible</span>] ¶ [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] in membris [<span lang="en">illegible</span>] hominis
+[<span lang="en">illegible</span>] q(uonia)m [<span lang="en">illegible</span>] secundu(m) [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] et [<span lang="en">illegible</span>] sub p(er)sona [<span lang="en">illegible</span>]
+e(nim) q(uod) dece(n)t? [<span lang="en">illegible</span>] in eo [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] et qui [<span lang="en">illegible</span>] morte
+lo ante [<span lang="en">illegible</span>] ¶ [<span lang="en">illegible</span>] in die [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] qui [<span lang="en">illegible</span>] p(er) uerum [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] sic de [<span lang="en">illegible</span>] eius [<span lang="en">illegible</span>]
+in multitudine [<span lang="en">illegible</span>] ¶ [<span lang="en">illegible</span>]</pre>
+<h3>Comparison</h3>
+<p>MPO describes a commentary on Gregory IX, excludes Innocent IV’s <i lang="la">Apparatus</i> and associates the leaves with Fr 4864. The same series occurs in Frankfurt, Ms. Barth. 100. The Frankfurt catalogue calls the work <i lang="la">Casus legum super Decretalibus</i>, records its explicit at f. 82rb and names no author.</p>
+<p>On Bild 4, right column, compare Frankfurt f. 73vb. Under <i>De cetero</i>, the example of <i>vitulos pascendos</i> and inexperience in grazing them precedes a reference to capital punishment. Then come <i lang="la">Ad audientiam</i>, the citation on the life and conduct of clerics, and <i lang="la">in dubiis</i> followed by <i lang="la">in ambiguis</i> and <i lang="la">quod minimum est</i>. The first reading’s apparent reference to human limbs here gives way to a rule for interpreting ambiguous language. A stipulation about reaching Ephesus follows. Then <i>freno</i> introduces a rider, a horse and the <i lang="la">lex Aquilia</i>. Frankfurt continues with <i>Exhibita</i> and <i lang="la">putavit arborem in loco</i>. The worn lines at the foot of the Stockholm crop suggest the same pruning case, but the next heading is uncertain. The order of the civil law cases and citations supplies the match.</p>
+<p>On Bild 1, left column, <i lang="la">De illis</i> and <i lang="la">Verum</i> lead from a penalty in marriage arrangements to <i lang="la">in traditionibus</i> and a conditional gift, as on f. 63ra. Bild 2, right column, extends beyond MPO’s endpoint of X 4.6.5. Both copies move from buying from a ward without the guardian’s authority to a series on supporting children and recovery from their father. The intervening headings on Frankfurt f. 64ra read <i lang="la">Significavit</i>, <i lang="la">Super eo</i>, <i lang="la">Ex litteris</i> and <i lang="la">Cum haberet</i>. The second corresponds to <i lang="la">Super hoc</i> at X 4.7.3. These comparisons cover selected passages only.</p>
+<p>The text reaches X 4.7 on Bild 2. The comparison does not extend to the companion fragment.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 4861. <a href="https://lbiiif.riksarkivet.se/arkis!R1004861_00004/full/max/0/default.jpg">Bild 4</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1004861_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1004861_00002/full/max/0/default.jpg">Bild 2</a></li><li>Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Barth. 100, <span lang="la">Casus legum super Decretalibus</span>, ff. 63ra, 64ra, 73vb. Frankfurt manuscript catalogue, pp. 227–228. <a href="https://sammlungen.ub.uni-frankfurt.de/msma/download/pdf/2083108#page=150">Homicide cases, f. 73v</a> · <a href="https://sammlungen.ub.uni-frankfurt.de/msma/download/pdf/2083108#page=129">Conditions, f. 63r</a> · <a href="https://sammlungen.ub.uni-frankfurt.de/msma/download/pdf/2083108#page=131">Ward and child support, f. 64r</a> · <a href="https://sammlungen.ub.uni-frankfurt.de/kataloge/content/pageview/1552995">Frankfurt catalogue, p. 228</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Casus legum super Decretalibus</span></td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 4, Bild 1, Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Casus legum super Decretalibus</span></td></tr><tr><th>Content description</th><td>On X 5.12.11–13, with parallels at X 4.5.3–4 and 4.7.1–5. A collection of Roman law examples arranged by decretal. The homicide section moves from calves entrusted for grazing to a question about a rider’s skill and liability.</td></tr><tr><th>Remarks</th><td>The text reaches X 4.7 on Bild 2. The comparison does not extend to the companion fragment.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Barth. 100, Casus legum super Decretalibus, ff. 63ra, 64ra, 73vb. Frankfurt manuscript catalogue, pp. 227–228.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

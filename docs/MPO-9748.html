@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5111 Arv och eget 18:4 1560 Dalarna · MPO-9748</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-9748">folder on GitHub</a></nav><main id="main"><h1>5111 Arv och eget 18:4 1560 Dalarna <span style='font-size:.6em;color:var(--muted)'>(MPO-9748)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Distinctiones?, second half of the 13th century</p><p><b>Summa de abstinentia (<span lang="la">Dictionarius pauperum</span>), Preparation and the will, nos. 97 and 127–128</b></p><p>The preacher likens a bad intention to a woman conceiving a toad or snake. The toad returns just before the warning against self-will. The other leaf matches the same collection on preparation.</p><p><a href="https://gallica.bnf.fr/ark:/12148/btv1b10032605s/f112.item">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1009748">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1009748_00003/full/600,/0/default.jpg" alt="Fragment 5111 Arv och eget 18:4 1560 Dalarna, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-9748 · Summa de abstinentia (<span lang="la">Dictionarius pauperum</span>), Preparation and the will, nos. 97 and 127–128</h2>
+<p><b>Identification.</b> The preacher likens a bad intention to a woman conceiving a toad or snake. The toad returns just before the warning against self-will. The other leaf matches the same collection on preparation.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1009748">Riksarkivet viewer</a> shows the parchment catalogued under 5111 Arv och eget 18:4 1560 Dalarna. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 9748 as <i lang="la">Distinctiones?</i> (second half of the 13th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1009748_00003/full/max/0/default.jpg">Bild 3</a> · left column by the red S, y 460–905, and right column by the blue C, y 590–825.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/maple.md">first reading, maple 9</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">labor recipit p(ro)p(ri)u(m) suu(m) titulu(m). De muliere sterili.
+Scit q(uo)da(m) miles inutilis q(ui) nu(m)q(uam) occurrit in pug(n)a.
+Si(mili)ter fuit mulier qui nu(n)q(uam) uoluntate bona occupa
+uit ut pl(uri)mu(m) ho(m)i(n)es h(ab)ent fru(c)t(us) malos. Distinguitur si esset
+si mulier occiperet busione? l(egitur) sp(ar)tio? q(uo)d s(em)p(er) uanu(m) d(icu)nt o(mn)es
+p(ro)ut ho(m)i(n)es. Sic de ho(m)i(n)e qui c(a)r(us) e(st) ad biduu(m) d(omi)ni si p(ro)
+beat ueneni poc(u)l(um) i(n) corde. Isti sunt inimici dei q(ui) libe(n)
+ter faciunt male si possent l(a)ude(n)t. Si faceres q(uo)d
+d(omi)n(u)s uellet te occide(re) si posset no(n) multu(m) diligeres illu(m).
+S(ic) n(o)n d(omi)n(u)s illi q(ui) e(st) i(n) uoluntate p(e)ccandi. Q(uare) q(ui) i(n) p(ec)c(at)o est si
+poss(et) x(ristu)m iteru(m) crucifigeret. Sic latro libe(n)t(er) furaret si no(n)
+timeret iudice(m). Au(tem) man(us) i(n) corde p(ri)uuli? uoluntas pec
+candi et sequitur opus si spatium? tribuatur. ¶ Et si so</pre>
+<h3>Comparison</h3>
+<p>MPO suggests <i lang="la">Distinctiones?</i> and lists six topics. The two groups correspond in order to nos. 95–97 and 127–129 in Sophie Delmas’s table of the <i lang="la">Summa de abstinentia</i> (pp. 319–320). Delmas lists Paris, BnF, NAL 1474 as a witness (p. 309). The attribution to Nicholas of Biard remains provisional.</p>
+<p>On Bild 3 the red <i>De muliere sterili</i> and marginal <i lang="la">De voluntate bona</i> mark the passage headed <i lang="la">De voluntate bona</i> in Paris, f. 111rb. The S opens <i>Sunt quedam mulieres steriles</i>, correcting the first reading’s knight. Both copies move from women who never conceive to a woman conceiving <i lang="la">bufonem vel serpentem</i> and then to poison in the heart. Paris f. 111va continues with the would-be killer, the thief restrained by fear of the judge, <i>manet in timore servili voluntas peccandi</i> under Augustine’s name, then the potentially unfaithful wife. Stockholm places <i lang="la">Christum</i> before <i lang="la">iterum</i>, Paris after it. In the example of the wife, Paris has <i lang="la">aliquis homo</i> where Stockholm has <i lang="la">aliquis</i>. Both appear to mark the quotation <i lang="la">qui videt mulierem</i> with the numeral <i>vi</i> and follow it with the gloss <i lang="la">voluntas pro facto reputabitur</i>. In the right column the woman who conceived a human gives birth to a toad, followed in both copies by <i lang="la">Cavendum est a propria voluntate</i> (Paris f. 112rb).</p>
+<p>On Bild 1, lower right, Paris f. 83vb also supplies the transition from the king who sends his wealth ahead to five occasions for preparation. Stockholm has <i lang="la">se homines</i> where Paris has <i lang="la">homines se</i>. Both develop the first duty through the besieged defending their castle and calling on friends. These comparisons cover selected passages on the two leaves.</p>
+<p>Selected passages on both leaves agree with Paris, BnF, NAL 1474, with small changes in wording and rubrics.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 9748. <a href="https://lbiiif.riksarkivet.se/arkis!R1009748_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009748_00001/full/max/0/default.jpg">Bild 1</a></li><li>Paris, Bibliothèque nationale de France, NAL 1474, ff. 83vb, 111rb–112rb. Sophie Delmas, “La Summa de abstinentia attribuée à Nicolas de Biard”, Entre stabilité et itinérance (2014), pp. 303–327, esp. 309, 319–320. <a href="https://gallica.bnf.fr/ark:/12148/btv1b10032605s/f112.item">Paris f. 111rb, the sterile women</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b10032605s/f113.item">Paris ff. 111v–112r, the thief and self-will</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b10032605s/f85.item">Paris f. 83vb, preparation</a> · <a href="https://www.academia.edu/6561902/_La_Summa_de_abstinentia_attribu%C3%A9e_%C3%A0_Nicolas_de_Biard_circulation_et_r%C3%A9ception_Entre_stabilit%C3%A9_et_itin%C3%A9rance_Livres_et_culture_des_ordres_mendiants_13e_15e_si%C3%A8cle_D_Nebbiai_Dalla_Guarda_N_B%C3%A9riou_M_Morard_eds_Brepols_2014_p_303_327_compte_rendu_du_livre">Delmas on witnesses and headings</a> · <a href="https://bibale.irht.cnrs.fr/624">Bibale, <span lang="la">Dictionarius pauperum</span></a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10032605s/f112/full/2400,/0/default.jpg">Photograph 112</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10032605s/f113/full/2400,/0/default.jpg">Photograph 113</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10032605s/f85/full/2400,/0/default.jpg">Photograph 85</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Summa de abstinentia (<span lang="la">Dictionarius pauperum</span>)</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 3, Bild 1</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Summa de abstinentia (<span lang="la">Dictionarius pauperum</span>)</td></tr><tr><th>Content description</th><td>De preparatione, De voluntate bona and De propria voluntate (Delmas, nos. 97, 127–128). The preacher likens a bad intention to a woman conceiving a toad or snake. The toad returns just before the warning against self-will. The other leaf matches the same collection on preparation.</td></tr><tr><th>Remarks</th><td>Selected passages on both leaves agree with Paris, BnF, NAL 1474, with small changes in wording and rubrics.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Paris, Bibliothèque nationale de France, NAL 1474, ff. 83vb, 111rb–112rb. Sophie Delmas, “La Summa de abstinentia attribuée à Nicolas de Biard”, Entre stabilité et itinérance (2014), pp. 303–327, esp. 309, 319–320.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
