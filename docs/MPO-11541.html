@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S 166 Västerbotten 1630 · MPO-11541</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11541">folder on GitHub</a></nav><main id="main"><h1>S 166 Västerbotten 1630 <span style='font-size:.6em;color:var(--muted)'>(MPO-11541)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Theologischer Text, 15th century</p><p><b>Ludolph of Saxony, <span lang="la">Vita Christi</span>, Part I, end of chapter 15 and chapter 16 §1</b></p><p>After a prayer to find Jesus as his parents found him in the Temple, Ludolph asks what Jesus did between twelve and thirty. A passage credited to Thomas says that Christ worked no miracles from birth to baptism.</p><p><a href="https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=146">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011541">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011541_00001/full/600,/270/default.jpg" alt="Fragment S 166 Västerbotten 1630, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11541 · Ludolph of Saxony, <span lang="la">Vita Christi</span>, Part I, end of chapter 15 and chapter 16 §1</h2>
+<p><b>Identification.</b> After a prayer to find Jesus as his parents found him in the Temple, Ludolph asks what Jesus did between twelve and thirty. A passage credited to Thomas says that Christ worked no miracles from birth to baptism.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011541">Riksarkivet viewer</a> shows the parchment catalogued under S 166 Västerbotten 1630. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11541 as <i>Theologischer Text</i> (15th century). Codex 1662.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011541_00001/full/max/0/default.jpg">Bild 1</a> · Right column, around the underlined Thomas, y 628–1102. Left column, red D and blue R, y 939–1384, after rotating 90° counterclockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/reed.md">first reading, reed 3</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Vt no(n) putaret iuuenis imitando saluatore(m) eo
+si no(n) se humiliasset sicut alii parentes erant Et ut
+demonstraret sua(m) et uirtute(m) sue q(uo)d ei id d(e)buit
+te(m)p(us) i(n) quo alii homi(n)es d(omi)n(u)m et uirtute(m) orga(n)i?
+fecisse(n)t [<span lang="en">illegible</span>] Om(n)i h(omi)ni senium aliq(uam) [<span lang="en">illegible</span>]
+diuicie et uia uite cepit a sua inuente? opera
+christ(us) fecit si no(n) mirabilia et magistro ut in
+troactis? te(m)porib(us) laudatus uidebat(ur) se i(n) con
+spectu d(omi)ni i(n)de et abiectu(m) et i(n)feriore(m) [<span lang="en">illegible</span>]
+deo ut deuote et sine om(n)i temeritate assumpta
+meditat(us) et cogitatu(m) p(er)f(e)ctu(m) cu(m) iudificatione?
+d(omi)ni et assumptio q(uam) p(er) iudicantem suam sapie(n)tia(m)</pre>
+<h3>Comparison</h3>
+<p>MPO records a prayer and the opening of chapter 16 in Codex 1662. Bild 1 shows both in the left column. The prayer builds a chain from desiring Christ to seeking, finding and loving him, <i>desiderando querere, querendo invenire, inveniendo amare</i>. Rigollot prints this chain on p. 136 just before chapter 16. The rubric appears to read <i lang="la">in sua pueritia</i>, though MPO queries the last word. The print specifies ages twelve to thirty. The leaf passes from <i>a templo</i> straight to <i lang="la">cum parentibus suis</i>, where the print adds <i lang="la">et Jerusalem</i>.</p>
+<p>In the right column a normalized assisted reading is <i lang="la">ut non putaretur misterium incarnationis fantasma esse</i>. This corrects the first reading’s <i lang="la">iuuenis imitando</i>. The passage attributed to Thomas explains why Christ delayed showing his power. The underlined <i>hec Thomas</i> closes the quotation. As on p. 137, <i lang="la">Magister hic summus</i> introduces the paradox of teaching virtue by appearing useless and foolish. The leaf appears to add <i lang="la">hominum</i> after <i>in conspectu</i> and puts <i>meditari</i> before <i>cogitari</i>, reversing the print. Both texts recall the prologue’s qualification about details without scriptural warrant. The leaf then reads <i lang="la">synagogam et ecclesiam</i> where the print explains <i>synagogam</i> with <i lang="la">id est ad ecclesiam</i>. The chapter opening and the continuation beyond Thomas identify the work named on Rigollot’s title page.</p>
+<p>The prayer, chapter break and transition out of Thomas agree with Rigollot, with a different rubric and shorter wording at the opening of chapter 16.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11541. <a href="https://lbiiif.riksarkivet.se/arkis!R1011541_00001/full/max/0/default.jpg">Bild 1</a></li><li>Ludolphus de Saxonia, Vita Jesu Christi, ed. L. M. Rigollot, Paris and Brussels, 1878, vol. 1, pp. 136–137. <a href="https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=146">Thomas and the hidden life, p. 137</a> · <a href="https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=145">Prayer and chapter 16, p. 136</a> · <a href="https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=2">Volume 1 title page</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Ludolph of Saxony, <span lang="la">Vita Christi</span></td></tr><tr><th>Persons</th><td>Author: Ludolph of Saxony</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Vita Christi</span></td></tr><tr><th>Persons</th><td>Ludolph of Saxony</td></tr><tr><th>Content description</th><td>Part I, end of chapter 15 and chapter 16 §1. After a prayer to find Jesus as his parents found him in the Temple, Ludolph asks what Jesus did between twelve and thirty. A passage credited to Thomas says that Christ worked no miracles from birth to baptism.</td></tr><tr><th>Remarks</th><td>The prayer, chapter break and transition out of Thomas agree with Rigollot, with a different rubric and shorter wording at the opening of chapter 16.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Ludolphus de Saxonia, Vita Jesu Christi, ed. L. M. Rigollot, Paris and Brussels, 1878, vol. 1, pp. 136–137.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

@@ -207,7 +207,17 @@ def test_mpo_batch_readings():
     for n in (1532, 3603):
         assert "Bild 3" in rows[n]["other_photographs"]
         assert all("Bild 3" not in item["locus"] for item in rows[n]["fragmentarium"]["content"])
-    for images in (second, third):
+    screened = mpo_packet_records("mpo-50b")
+    # Four Peter the Chanter leaves already had their identifications in MPO.
+    controls = {16, 7601, 8786, 8787}
+    assert len(screened) == 54
+    assert controls <= {n for n, _ in screened}
+    fourth = {key: source for key, source in screened.items() if key[0] not in controls}
+    batch = {n for n, _ in fourth}
+    assert len(batch) == len(fourth) == 50
+    assert batch.isdisjoint(previous | current)
+    assert batch.isdisjoint(r["mpo"] for r in MPO["matches"] if r["sample"] in {"Initial", "Follow-up"})
+    for images in (second, third, fourth):
         for (n, bild), source in images.items():
             if n not in rows:
                 assert n in MPO["unresolved"]

@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S 350 · MPO-11658</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11658">folder on GitHub</a></nav><main id="main"><h1>S 350 <span style='font-size:.6em;color:var(--muted)'>(MPO-11658)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Bibelkommentar, 13th century</p><p><b><span lang="la">Postillae super</span> Isaiam, Isaiah 6:2 and 6:6</b></p><p>Why does Isaiah see angels of the highest order? The commentator uses the seraph who purifies Isaiah’s lips to argue that even the highest angels minister to human beings.</p><p><a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100381623/f180/3248,2550,1396,1293/1350,/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011658">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011658_00001/full/600,/270/default.jpg" alt="Fragment S 350, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11658 · <span lang="la">Postillae super</span> Isaiam, Isaiah 6:2 and 6:6</h2>
+<p><b>Identification.</b> Why does Isaiah see angels of the highest order? The commentator uses the seraph who purifies Isaiah’s lips to argue that even the highest angels minister to human beings.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011658">Riksarkivet viewer</a> shows the parchment catalogued under S 350. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11658 as <i>Bibelkommentar</i> (13th century). Codex 1677.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011658_00001/full/max/0/default.jpg">Bild 1</a> · Left column below the losses, y 745–1165, beside the pencilled S 350, after rotating 90° counterclockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/fir.md">first reading, fir 10</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">[<span lang="en">illegible</span>] ordine [<span lang="en">illegible</span>] in amore dicuntur [<span lang="en">illegible</span>]
+ardentes q(uonia)m intensione amoris est nobilior actus ange
+lic(us). sicut caritas q(ue) [<span lang="en">illegible</span>] appetitu [<span lang="en">illegible</span>] est do(nu)m in nob(is)
+excellencius. s(ecundu)m q(uod) dic(it) aug(ustinus) in libro de trinitate. et ideo
+seraphim excellencior ordo est. ¶ et poss(et) queri q(uare) ma
+gis hic ponuntur angeli de superiori ordine q(uam) de aliis.
+[<span lang="en">illegible</span>] est q(uod) ut euide(n)ter et exp(re)sse dicatur no(n) om(ne)s ange
+los administrare nob(is) q(uod) falsu(m) est cu(m) dicat(ur) i. heb. omnes su(n)t
+administratorii sp(iritu)s et c(etera). [<span lang="en">illegible</span>] quia si de superiori ordine
+se administrant [<span lang="en">illegible</span>] de inferiori [<span lang="en">illegible</span>]</pre>
+<h3>Comparison</h3>
+<p>MPO places this damaged leaf at Isaiah 6:1–6. In Bild 1 and in Paris, BnF Latin 14431, f. 165ra, and Latin 15580, f. 21va, the explanation of the seraphim as burning leads to charity as the highest gift, Augustine’s <i>De trinitate</i> and the question why Isaiah singles out this order.</p>
+<p>Normalized, source-assisted readings of the worn Stockholm lines include <i lang="la">incendium amoris</i> and <i lang="la">ut elideretur error dicentium non omnes angelos administrare nobis</i>. Parts of both phrases remain visible. The Paris copies also support <i lang="la">a spiritu sancto</i> where the first reading suggested <i>appetitu</i>. After Hebrews 1:14, Stockholm appears to read <i lang="la">qui sunt de superiori ordine sunt administratorii</i> (normalized, source-assisted). All three affirm that angels of the higher order minister.</p>
+<p>All three return to the seraph who cleanses the prophet’s lips by kindling love in him, then describe the angels as standing, winged and crying out. A grammatical note follows. Stockholm appears to share the explanation that <i>seraphim</i> with final <i>m</i> is masculine. The Paris copies continue with the neuter form in <i>n</i>. The Stockholm crop ends as the second spelling begins.</p>
+<p>On Bild 2, read clockwise a quarter turn, the right column divides the purification into minister, means and effect. Stockholm’s <i lang="la">quo medio</i> agrees with Latin 15580, f. 22rb, where Latin 14431, f. 165va, has <i lang="la">quomodo</i>. The three texts then consider the opinion that only two angels belonged to the order of seraphim (<i>quidam putaverunt duos angelos</i> in Latin 15580).</p>
+<p>The sequence of explanations identifies the same commentary in all three witnesses. MPO 9293 also matches Latin 14431 on Isaiah 27 and 28. This is consistent with MPO’s grouping under Codex 1677. The textual agreement alone cannot establish that the leaves came from one volume.</p>
+<p>Losses and abrasion interrupt both faces. Alexander of Hales is a proposed attribution following Horowski. The passages compared here do not establish authorship.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11658. <a href="https://lbiiif.riksarkivet.se/arkis!R1011658_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011658_00002/full/max/0/default.jpg">Bild 2</a></li><li>Paris, Bibliothèque nationale de France, Latin 14431, ff. 165ra and 165va, and Latin 15580, ff. 21va and 22rb, 13th century. Aleksander Horowski, “<span lang="la">Postillae Magistri Alexandri super Isaiam</span>” alla ricerca del loro autore, Collectanea Franciscana 77 (2007), pp. 519–540, especially 524–528 and 539–540. <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100381623/f180/3248,2550,1396,1293/1350,/0/default.jpg">Latin 14431, f. 165ra, the seraphim</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9066645g/f23/887,2372,1379,1485/1350,/0/default.jpg">Latin 15580, f. 21va, the question</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100381623/f181/638,1397,1460,1370/1350,/0/default.jpg">Latin 14431, f. 165va, the purification</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9066645g/f23/4643,1439,1425,1503/1350,/0/default.jpg">Latin 15580, f. 22rb, the purification</a> · <a href="https://www.academia.edu/14390669/_Postillae_Magistri_Alexandri_super_Isaiam_alla_ricerca_del_loro_autore_in_Collectanea_Franciscana_77_2007_519_540">Horowski on the two versions and their attribution</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Postillae super</span> Isaiam</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Postillae super</span> Isaiam</td></tr><tr><th>Content description</th><td>Isaiah 6:2 and 6:6. Why does Isaiah see angels of the highest order? The commentator uses the seraph who purifies Isaiah’s lips to argue that even the highest angels minister to human beings.</td></tr><tr><th>Remarks</th><td>Losses and abrasion interrupt both faces. Alexander of Hales is a proposed attribution following Horowski. The passages compared here do not establish authorship.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Paris, Bibliothèque nationale de France, Latin 14431, ff. 165ra and 165va, and Latin 15580, ff. 21va and 22rb, 13th century. Aleksander Horowski, “Postillae Magistri Alexandri super Isaiam” alla ricerca del loro autore, Collectanea Franciscana 77 (2007), pp. 519–540, especially 524–528 and 539–540.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

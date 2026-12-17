@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5117 Älvsborgs lösen 1613 45B:VII Dalarna 1615 · MPO-10258</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-10258">folder on GitHub</a></nav><main id="main"><h1>5117 Älvsborgs lösen 1613 45B:VII Dalarna 1615 <span style='font-size:.6em;color:var(--muted)'>(MPO-10258)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Kommentar zu Petrus Comestor, Historia scholastica, 14th century</p><p><b>In historiam scholasticam, Numbers 16–17</b></p><p>Korah’s name, his kinship with Moses and Aaron and a passage attributed to Origen lead into the glosses on Aaron’s rod in the commentary attributed to Hugh of Saint-Cher.</p><p><a href="https://www.codicesfennici.fi/iiif-img/13006/full/full/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1010258">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1010258_00004/full/600,/0/default.jpg" alt="Fragment 5117 Älvsborgs lösen 1613 45B:VII Dalarna 1615, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-10258 · In historiam scholasticam, Numbers 16–17</h2>
+<p><b>Identification.</b> Korah’s name, his kinship with Moses and Aaron and a passage attributed to Origen lead into the glosses on Aaron’s rod in the commentary attributed to Hugh of Saint-Cher.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1010258">Riksarkivet viewer</a> shows the parchment catalogued under 5117 Älvsborgs lösen 1613 45B:VII Dalarna 1615. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 10258 as <i>Kommentar zu Petrus Comestor, Historia scholastica</i> (14th century). Codex 335.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1010258_00004/full/max/0/default.jpg">Bild 4</a> · Left column around red XVI, y 932–1370, and right column below XVII, y 510–840.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/fir.md">first reading, fir 6</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Et de alt(er)o coro? [<span lang="en">illegible</span>] xvi. c. chore. XVI
+flauit a(u)t(em) glacies. d(omi)n(u)s? [<span lang="en">illegible</span>] co(m)munius
+flauit ab austro. p(ro)pt(er) [<span lang="en">illegible</span>] murmurant fratres
+trudeles? i. ag(n)itos. ex p(ar)te patris. altera(m) s(cilicet) aa
+ron. Alteru(m) d(icit) s(cilicet) moy. murmura(n)s co(ntra) moy et
+aaron. Orig(enes). catholica doctrina aduersarios op
+p(on)it ut fides u(est)ra ocio n(on) torpescat h(inc) ex
+hui(us) elimet(ur). Vn(de) et hereses oportet esse ut q(ui) p(ro)bati su(n)t
+manifesta(n)tur. i. cor. xi. It(em) bo(nu)m ex te(n)tac(i)o(n)e
+[<span lang="en">illegible</span>] mag(is) noscat(ur). [<span lang="en">illegible</span>] bona de su</pre>
+<h3>Comparison</h3>
+<p>MPO places the second leaf in a commentary on Peter Comestor covering Numbers 10–20. Bild 4 and Uppsala C 134, f. 30vb, both explain three names before returning to Comestor’s account of the rebellion. The comparison turns the first reader’s <i lang="la">flauit</i> into <i lang="la">calvus</i> in <i lang="la">Chore calvus aut glacies</i> and joins the divided <i>fratrueles</i>. The normalized assisted reading in both copies is <i lang="la">fratrueles, id est cognatos ex parte patris</i>. Stockholm uses the same abbreviation for <i>con-</i> here as in <i lang="la">contra Moysen</i>. Each identifies Aaron and Moses in turn.</p>
+<p>Under <i lang="la">murmurans contra Moysen et Aaron</i>, both introduce Origen on opposition keeping faith from growing idle. Uppsala supports <i lang="la">fides nostra</i> and <i lang="la">exercitiis elimetur</i> in the uncertain lines. Both copies continue from 1 Corinthians 11 to the contrasts of light with darkness and sweetness with bitterness, then return to Comestor’s account of the earth opening.</p>
+<p>The right column matches f. 31ra. The unusual charge that Moses traded on the people’s poverty leads through the count of the rods to the flowering of Aaron’s rod. Both have <i>inopia</i> and <i lang="la">negotiatio</i> together, then <i>virga Aaron</i> and <i lang="la">Maria esse putatur</i> with Isaiah 11. Ville Walta assigns the commentary in C 134 to Hugh of Saint-Cher. The manuscript comparison leaves individual authorship open.</p>
+<p>The comparison covers the rebellion and Aaron’s rod on Bild 4.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 10258. <a href="https://lbiiif.riksarkivet.se/arkis!R1010258_00004/full/max/0/default.jpg">Bild 4</a></li><li>Uppsala University Library, C 134 (Paris, 1233–1248), ff. 30vb–31ra, in the commentary attributed to Hugh of Saint-Cher, In historiam scholasticam, ff. 3r–94r. Catalogue by Ville Walta, Codices Fennici, Finnish Literature Society. <a href="https://www.codicesfennici.fi/iiif-img/13006/full/full/0/default.jpg">Uppsala C 134, f. 30vb</a> · <a href="https://www.codicesfennici.fi/iiif-img/13007/full/full/0/default.jpg">Uppsala C 134, f. 31ra</a> · <a href="https://www.codicesfennici.fi/items/show/69?language=en">Ville Walta, Codices Fennici, C 134</a> · <a href="https://api.repository.cam.ac.uk/server/api/core/bitstreams/c1e3cc9a-d6ca-4e9a-b6c1-d3da2c742555/content#page=48">Glover on attribution, p. 48 n. 102</a> · <a href="https://la.wikisource.org/wiki/Historia_Scholastica/Numbers">Peter Comestor, Numbers</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>In historiam scholasticam</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>In historiam scholasticam</td></tr><tr><th>Content description</th><td>Numbers 16–17. Korah’s name, his kinship with Moses and Aaron and a passage attributed to Origen lead into the glosses on Aaron’s rod in the commentary attributed to Hugh of Saint-Cher.</td></tr><tr><th>Remarks</th><td>The comparison covers the rebellion and Aaron’s rod on Bild 4.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Uppsala University Library, C 134 (Paris, 1233–1248), ff. 30vb–31ra, in the commentary attributed to Hugh of Saint-Cher, In historiam scholasticam, ff. 3r–94r. Catalogue by Ville Walta, Codices Fennici, Finnish Literature Society.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

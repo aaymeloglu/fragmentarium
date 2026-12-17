@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.01 Upplands handlingar 1546:6:1 · MPO-3241</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-3241">folder on GitHub</a></nav><main id="main"><h1>5121.01 Upplands handlingar 1546:6:1 <span style='font-size:.6em;color:var(--muted)'>(MPO-3241)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Bibelkommentar, second half of the 13th to first half of the 14th century</p><p><b>Glossae in Proverbia, Proverbs 26:28–27:1 and 27:11–12</b></p><p>The gloss distinguishes the ruin a liar deserves from the ruin inflicted on others, then pairs three kinds of truth with the heretic, the hypocrite and the slanderer. The damaged second leaf can be followed into Proverbs 27:12.</p><p><a href="https://gallica.bnf.fr/ark:/12148/btv1b9067864t/f109.item">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1003241">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1003241_00001/full/600,/0/default.jpg" alt="Fragment 5121.01 Upplands handlingar 1546:6:1, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-3241 · Glossae in Proverbia, Proverbs 26:28–27:1 and 27:11–12</h2>
+<p><b>Identification.</b> The gloss distinguishes the ruin a liar deserves from the ruin inflicted on others, then pairs three kinds of truth with the heretic, the hypocrite and the slanderer. The damaged second leaf can be followed into Proverbs 27:12.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1003241">Riksarkivet viewer</a> shows the parchment catalogued under 5121.01 Upplands handlingar 1546:6:1. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 3241 as <i>Bibelkommentar</i> (second half of the 13th to first half of the 14th century). Codex 470.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1003241_00001/full/max/0/default.jpg">Bild 1</a> · Broader left column below the fold, y 775–1280, through the underlined Ne glorieris.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/elm.md">first reading, elm 7</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">ia .iii. lingua(m) a(utem) nullus ho(m)i(nu)m domare potuit. op(er)e? [<span lang="en">illegible</span>]
+re. ruina s(ibi) quia ruit in pecc(atu)m. et p(er) [<span lang="en">illegible</span>] in penas [<span lang="en">illegible</span>]
+inco(n)sideratus e(st) ad loq(ue)ndu(m) se(n)tiat mala. p(ro)pter q(uo)d dicit ec(cl)i .xxii.
+quis dab(it) ori m(e)o custodia(m) et labiis meis signac(u)lu(m) certu(m)
+ut n(on) cadam in ipsis et lingua m(e)a p(er)dat me? V(e)l op(us) [<span lang="en">illegible</span>]
+ruina(m) p(ro)ximor(um) quos decipit. sup(ra) .xii. p(ro)p(ter) peccata labior(um) rui
+na p(ro)ximat malo. lingua fallax n(on) a(mat)? triplex e(st) [<span lang="en">illegible</span>]
+docere [<span lang="en">illegible</span>] et uite. et sic est triplex lingua fallax. he(r)eti
+cus [<span lang="en">illegible</span>] q(ui) impugnat [<span lang="en">illegible</span>] hoc si doctri(n)e [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] uite iusticie. qui soluit [<span lang="en">illegible</span>] ut doctor [<span lang="en">illegible</span>]</pre>
+<h3>Comparison</h3>
+<p>MPO describes a continuous commentary and leaves the end of the second leaf uncertain after Proverbs 27:10. The title <i lang="la">Glossae in Proverbia</i> is the BnF label for Latin 14428. Authorship remains open. At the turn from f. 108rb to 108va the Paris text clarifies two damaged words on Bild 1. Read <i lang="la">operatur meritorie</i> for the speaker’s own downfall and <i lang="la">operatur effective</i> for the harm done to those deceived. The gloss quotes James 3, Proverbs 13, Sirach 22 and Proverbs 12 in that order. Stockholm has <i lang="la">labiis meis</i> where Paris has <i lang="la">labiis</i>.</p>
+<p>Both copies then return to <i>Lingua fallax</i>. Comparison gives <i>doctrine</i> for the uncertain first item in a list of three kinds of truth, in teaching, justice and life. Paris helps resolve the last example as <i>detractor</i>. Both copies proceed through Hosea 4 and the diminished truths of the Psalm to a citation of Augustine’s <i>Confessions</i> IX, <i lang="la">laudet te lingua mea</i>, just before <i lang="la">Ne glorieris</i>. Paris groups pride, anger and envy as sins of the heart. The same three names are visible in the damaged Stockholm list. The chapter numeral near <i lang="la">Ne glorieris</i> is unclear in Stockholm.</p>
+<p>On Bild 4 in the broad column across and below the central crease (y 690–970), Paris helps locate the transition from Proverbs 27:11 to 27:12. The warning about answering a fool leads to a gentle response, the gentle tongue, charity and patience (f. 110rb). Below the fold, the phrase about hiding in faith and humility corresponds to the exposition of 27:12 on f. 110va.</p>
+<p>The normalized assisted reading on Bild 4 omits damaged stretches. It runs <i lang="la">… respondeas stulto … responsio mollis … lingua mollis … caritatem et patientiam … in fide et humilitate</i>. The negative before <i>respondeas</i> is uncertain. These excerpts establish only part of the second leaf’s text.</p>
+<p>Both leaves match selected passages in Paris, BnF, Latin 14428. Parts of the gloss on Proverbs 27:12 survive on Bild 4. MPO groups 3241 and 3238 under Codex 470.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 3241. <a href="https://lbiiif.riksarkivet.se/arkis!R1003241_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1003241_00004/full/max/0/default.jpg">Bild 4</a></li><li>Paris, Bibliothèque nationale de France, Latin 14428, Glossae in Proverbia, thirteenth century, ff. 108rb–108va and 110rb–110va (Gallica views 108–111). <a href="https://gallica.bnf.fr/ark:/12148/btv1b9067864t/f109.item">The three truths and the opening of Proverbs 27</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9067864t/f109/1167,424,1034,1952/max/0/default.jpg">Paris gloss on deceptive speech</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b9067864t/f108.item">Start of the gloss on Proverbs 26:28</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b9067864t/f110.item">Proverbs 27:11–12</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b9067864t/f111.item">Continuation of Proverbs 27:12</a> · <a href="https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b9067864t/manifest.json">BnF manuscript description and title</a> · <a href="https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=28_26&amp;id=hug&amp;numLivre=28">Hugh of Saint-Cher on Proverbs 26</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Glossae in Proverbia</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Glossae in Proverbia</td></tr><tr><th>Content description</th><td>Proverbs 26:28–27:1 and 27:11–12. The gloss distinguishes the ruin a liar deserves from the ruin inflicted on others, then pairs three kinds of truth with the heretic, the hypocrite and the slanderer. The damaged second leaf can be followed into Proverbs 27:12.</td></tr><tr><th>Remarks</th><td>Both leaves match selected passages in Paris, BnF, Latin 14428. Parts of the gloss on Proverbs 27:12 survive on Bild 4. MPO groups 3241 and 3238 under Codex 470.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Paris, Bibliothèque nationale de France, Latin 14428, Glossae in Proverbia, thirteenth century, ff. 108rb–108va and 110rb–110va (Gallica views 108–111).</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
