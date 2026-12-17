@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "data" / "fragments.json").read_text())
+MPO = json.loads((ROOT / "data/mpo.json").read_text())
 
 STATUSES = {"identified", "partial", "unidentified"}
 CONFIDENCE = {"high", "medium", "low", "none"}
@@ -54,7 +55,8 @@ def test_ids_unique_and_ordered():
 
 
 def test_published_identifications_have_reports():
-    for r in DATA:
+    records = DATA + MPO["matches"]
+    for r in records:
         if r["status"] != "identified":
             continue
         readme = ROOT / "fragments" / r["id"] / "README.md"
@@ -63,7 +65,7 @@ def test_published_identifications_have_reports():
         assert r["id"] in text
     for folder in (ROOT / "fragments").iterdir():
         if folder.is_dir():
-            assert folder.name in {r["id"] for r in DATA}, f"{folder.name} has no data row"
+            assert folder.name in {r["id"] for r in records}, f"{folder.name} has no data row"
 
 
 def test_no_local_paths_or_secrets():
@@ -130,33 +132,40 @@ def test_fragmentarium_block_on_identified_and_partial_rows():
             assert item.get("title"), (r["id"], "content items need a title")
 
 
-def test_mpo_pilot():
+def test_mpo_reports_and_index():
     from html import escape
-    pilot = json.loads((ROOT / "data/mpo.json").read_text())
-    page = (ROOT / "docs/mpo.html").read_text()
-    assert 'href="mpo.html"' in (ROOT / "docs/index.html").read_text()
-    assert pilot["catalogue"] in page
-    matches = pilot["matches"]
+    index = (ROOT / "docs/index.html").read_text()
+    matches = MPO["matches"]
     numbers = {r["mpo"] for r in matches}
     assert len(numbers) == len(matches) == 14
-    assert len(set(pilot["unresolved"])) == len(pilot["unresolved"]) == 11
-    assert numbers.isdisjoint(pilot["unresolved"])
-    anchors = re.findall(r'href="#(work-\d+)"', page)
-    assert len(set(anchors)) == 7
-    assert all(page.count(f'id="{anchor}"') == 1 for anchor in anchors)
+    assert len(set(MPO["unresolved"])) == len(MPO["unresolved"]) == 11
+    assert numbers.isdisjoint(MPO["unresolved"])
     assert len({r["fragmentarium"]["title"] for r in matches}) == 7
     assert sum(r["sample"] == "Initial" for r in matches) == 9
+    assert 'href="mpo.html"' not in index
+    assert f'{MPO["institution"]} ({len(matches)})</option>' in index
+    assert {p.stem for p in (ROOT / "docs").glob("MPO-*.html")} == {r["id"] for r in matches}
     for r in matches:
+        assert r["id"] == f'MPO-{r["mpo"]}'
         assert not block_faults(r["fragmentarium"]), r["mpo"]
         assert r["fragmentarium"]["content"][0]["title"]
         assert r["source_links"] and r["cue"]
         assert r["reading"] in {"Image packet before search", "Image packet after a lead", "Source-assisted"}
         if r["reading"] == "Source-assisted":
             assert r["print"] and r["print_location"]
-        assert f'id="mpo-{r["mpo"]}"' in page
         assert r["viewer"].endswith(f'/R1{r["mpo"]:06d}')
         assert f'R1{r["mpo"]:06d}_{r["image"]:05d}/' in r["photograph"]
-        section = page.split(f'id="mpo-{r["mpo"]}"', 1)[1].split("</section>", 1)[0]
-        urls = [r["viewer"], r["photograph"], *r.get("other_photographs", {}).values()]
+        assert r["kind"] in KINDS
+        row, = (tr for tr in index.split("<tr") if f'href="{r["id"]}.html"' in tr)
+        assert f'data-id="{r["id"]}"' in row
+        assert f'data-holding="{MPO["institution"]}"' in row
+        assert f'data-kind="{r["kind"]}"' in row
+        assert f'data-sort="{r["identified_on"]}"' in row
+        assert escape(r["thumbnail"]) in row
+        report = (ROOT / "docs" / f'{r["id"]}.html').read_text()
+        assert escape(r["note"]) in report
+        assert "Readings and comparison details" in report
+        assert 'href="index.html"' in report and "Proposed catalogue fields" in report
+        urls = [MPO["catalogue"], r["viewer"], r["photograph"], *r.get("other_photographs", {}).values()]
         urls.extend(url for _, url in r["source_links"])
-        assert all(f'href="{escape(url)}"' in section for url in urls)
+        assert all(f'href="{escape(url)}"' in report for url in urls)

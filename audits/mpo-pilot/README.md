@@ -1,5 +1,7 @@
 # Image readings for the Swedish pilot
 
+The sample favored legible passages and biblical commentaries. Nine of twenty selected records matched seven texts. Five more matches came from targeted checks of related records. These numbers cannot estimate a success rate for the full catalogue. The [MPO ledger](../../data/mpo.json) lists the eleven unresolved records. The shared text of MPO 3377 and Alençon 97 is secure, while the connection to the edition printed under Nicholas of Gorran remains provisional.
+
 These four complete AI responses were preserved during the pilot on 15 December 2026.
 The reader packets contained numbered images without catalogue entries or proposed answers.
 Beta and gamma preceded the targeted searches. Alpha and delta were checks after leads emerged.
