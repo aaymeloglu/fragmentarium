@@ -32,9 +32,10 @@ date checked (`checked_on`) and any qualification (`note`). The check date recor
 saw the change. Editorial feedback alone does not qualify. For an MPO update, use the
 `MPO-` ID and link to the specific catalogue release. Rebuild the site after editing.
 
-To feature a report under **Recent discoveries**, add its ID, title and a short summary
-to [the editorial selections](data/discoveries.json) and rebuild the site. The three
-most recently identified selections still in the published table appear automatically.
+For **Selected discoveries**, choose findings with scholarly significance and a story
+readers can follow from the evidence. List their IDs, titles and short summaries in
+[display order](data/discoveries.json) and rebuild the site. The first three published
+selections appear regardless of identification date.
 
 The same table includes [Swedish parchment covers](https://aaymeloglu.github.io/fragmentarium/index.html?holding=Stockholm%2C+Riksarkivet).
 Choose **Stockholm, Riksarkivet** under holdings to see them. These reports use MPO numbers

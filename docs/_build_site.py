@@ -1176,14 +1176,15 @@ def mpo_rows(catalogue):
                    catalogue_url=catalogue["catalogue"])
 
 
-def discoveries(ordered):
-    """Feature the three newest editorial selections still in the published table."""
+def discoveries(published):
+    """Show up to three published reports in editorial order."""
     picks = json.loads((ROOT / "data/discoveries.json").read_text())
+    by_id = {row["id"]: row for row in published}
     links = []
-    for row in ordered:
-        if row["id"] not in picks:
+    for key, pick in picks.items():
+        if key not in by_id:
             continue
-        pick = picks[row["id"]]
+        row = by_id[key]
         city = row["institution"].split(",")[0]
         date = datetime.date.fromisoformat(row["identified_on"])
         links.append(
@@ -1197,8 +1198,8 @@ def discoveries(ordered):
             break
     if not links:
         return ""
-    return ('<section aria-labelledby="recent"><div class="section-head">'
-            '<h2 id="recent">Recent discoveries</h2><a href="#catalogue">Skip to catalogue ↓</a></div>'
+    return ('<section id="recent" aria-labelledby="selected"><div class="section-head">'
+            '<h2 id="selected">Selected discoveries</h2><a href="#catalogue">Skip to catalogue ↓</a></div>'
             '<div class="discoveries">' + "".join(links) + '</div></section>')
 
 
@@ -1299,7 +1300,7 @@ def build():
         f'<a href="https://fragmentarium.ms/">Fragmentarium</a> and the Swedish National Archives’ <a href="{mpo["catalogue"]}">MPO catalogue</a>. '
         f'Each report presents the evidence for an AI identification. '
         f'<a href="{REPO}/blob/main/METHOD.md">Method</a>.</p>'
-        f'{discoveries(ordered)}'
+        f'{discoveries(published)}'
         '<section id="catalogue" aria-labelledby="browse"><div class="section-head">'
         '<h2 id="browse">Browse</h2>'
         '<div id="views" role="group" aria-label="Browse by" hidden>'

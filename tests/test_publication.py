@@ -38,13 +38,14 @@ def test_subject_counts_cover_both_catalogues():
     assert sorted(buttons[1:]) == sorted((key, 'false', str(n)) for key, n in counts.items())
 
 
-def test_recent_discoveries_link_to_published_reports_only():
+def test_selected_discoveries_follow_editorial_order_and_link_to_published_reports():
     page = (ROOT / 'docs/index.html').read_text()
     controls, table = page.split('<tbody>')
     picks = json.loads((ROOT / 'data/discoveries.json').read_text())
     featured = re.findall(r'<a class="discovery" href="([^"]+)\.html">', controls)
     ids = re.findall(r'<tr [^>]*data-id="([^"]+)"', table)
-    assert featured == [key for key in ids if key in picks][:3]
+    assert 'Selected discoveries' in controls
+    assert featured == [key for key in picks if key in ids][:3]
     for key in featured:
         assert html.escape(picks[key]['title']) in controls
         assert html.escape(picks[key]['summary']) in controls
@@ -169,6 +170,7 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     index = (docs / 'index.html').read_text()
     assert 'Catalogue updated (2)' in index
     assert index.count('class="discovery"') == 2
+    assert re.findall(r'<a class="discovery" href="([^"]+)\.html">', index) == list(picks)
     table = index.split('<tbody>')[1]
     positions = [table.index(f'href="{r["id"]}.html"') for r in reversed(published)]
     assert positions == sorted(positions)
