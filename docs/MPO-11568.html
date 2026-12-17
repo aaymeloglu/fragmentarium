@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S 213 Stockholm 1558 · MPO-11568</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11568">folder on GitHub</a></nav><main id="main"><h1>S 213 Stockholm 1558 <span style='font-size:.6em;color:var(--muted)'>(MPO-11568)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Hugo de Sancto Caro? · Postilla in Ecclesiasticum, first half of the 14th century</p><p><b>Nicholas of Gorran, <span lang="la">Postillae super Ecclesiasticum</span>, Sirach 3:20–22 (Vulgate)</b></p><p>The writer measures humility by the degree of greatness and gives David as an example. He then turns from humility of the affections to humility of the intellect.</p><p><a href="https://gallica.bnf.fr/ark:/12148/btv1b10560026d/f26.item">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011568">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011568_00001/full/600,/270/default.jpg" alt="Fragment S 213 Stockholm 1558, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11568 · Nicholas of Gorran, <span lang="la">Postillae super Ecclesiasticum</span>, Sirach 3:20–22 (Vulgate)</h2>
+<p><b>Identification.</b> The writer measures humility by the degree of greatness and gives David as an example. He then turns from humility of the affections to humility of the intellect.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011568">Riksarkivet viewer</a> shows the parchment catalogued under S 213 Stockholm 1558. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11568 as <i lang="la">Hugo de Sancto Caro? · Postilla in Ecclesiasticum</i> (first half of the 14th century). Codex 1067.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011568_00001/full/max/0/default.jpg">Bild 1</a> · Left column from the red Q through the blue E to the red A, y 630–1235, after rotating 90° counterclockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/fir.md">first reading, fir 3</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Quanto magn(us) es. hic loq(ui)t(ur) ad humilitat(em) affect(us)
+v(er)bo p(ri)mo p(er) e(x)hortation(em). s(ecund)o e(x)hortationis r(ati)o. i. et co
+ram eo. t(erci)o r(ati)o(n)is manifestatio. i. q(uonia)m magna.
+Dicit ig(itur). quanto magn(us) es. u(e)l generis nobilitate u(e)l
+se(n)s(us) subtilitate u(e)l honoris dignitate. humilia te
+in omnib(us). q(uasi) ita dic(at). quia s(ecundu)m gradum magnitu
+dinis [<span lang="en">illegible</span>] humilitatis. ex(em)plu(m) de d(auid). ii. re. vi. e
+ro humilis i(n) oculis meis. magn(us). dicit no(n) maior.
+quia om(n)is co(m)paratio minorib(us) scrupulu(m) h(abe)t os
+tentationis et maiorib(us) suspicionis. luc. xxii. [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] co(n)tentio int(er) eos. quis eor(um) videret(ur) maior.</pre>
+<h3>Comparison</h3>
+<p>MPO notes Sirach 3:20–30 on the first leaf and tentatively names Hugh of Saint-Cher. Hugh’s text in the Gloss-e search extract also contrasts <i lang="la">magnus</i> with <i>maior</i> and cites Luke 22. The closer parallel is Toulouse f. 11va. Both manuscripts first divide the exhortation to <i lang="la">humilitatem affectus</i> into three parts. Both insert the proportion between greatness and humility and David’s <i lang="la">ero humilis in oculis meis</i> before the comparison of <i lang="la">magnus</i> and <i>maior</i>. The abbreviations after <i lang="la">magnitudinis</i> are visible in Stockholm. The normalized assisted reading is <i lang="la">secundum gradum magnitudinis debet esse gradus humilitatis</i>.</p>
+<p>The compressed endings in the discussion of comparison do not establish a variant. Both resume <i lang="la">in omnibus</i> after Luke, explain it as <i lang="la">coram omnibus, salvo iure gradus</i> and cite James 4 on grace at <i lang="la">Et coram Deo</i>. At <i>Altiora te</i> both recapitulate humility <i>in effectu</i> and <i>in affectu</i> before turning to humility in inquiry, <i lang="la">humilitatem investigationis</i>, then point ahead to <i lang="la">Cor durum</i> and the wise heart. This second division confirms the match beyond the example of David.</p>
+<p>The explicit in the left column of Toulouse f. 192r names Brother Nicholas of Gorran. The Toulouse catalogue identifies the work as Stegmüller 2939 and cites Giovanna Murano (1999, p. 327) in support of that attribution. It also records an alternative attribution to William of Melitona.</p>
+<p>MPO marks the text on both leaves as unidentified while locating Sirach 3 on leaf I. This identification covers the selected passage on leaf I. Leaf II remains unidentified here. The Toulouse explicit names Nicholas of Gorran. Its catalogue also records an attribution to William of Melitona.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11568. <a href="https://lbiiif.riksarkivet.se/arkis!R1011568_00001/full/max/0/default.jpg">Bild 1</a></li><li>Toulouse, Bibliothèque municipale, MS 38, first half of the fourteenth century, f. 11va, explicit f. 192ra. Catalogue notice revised by Émilie Nadal, December 2020. <a href="https://gallica.bnf.fr/ark:/12148/btv1b10560026d/f26.item">Toulouse f. 11v</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10560026d/f26/630,964,1141,2125/max/0/default.jpg">Detail of scan 26</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b10560026d/f387.item">Toulouse f. 192r, explicit</a> · <a href="https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm%3AEADC%3AD07A10096">Toulouse catalogue and attribution</a> · <a href="https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=32_3&amp;id=hug&amp;numLivre=32">Hugh of Saint-Cher on Sirach 3</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Nicholas of Gorran, <span lang="la">Postillae super Ecclesiasticum</span></td></tr><tr><th>Persons</th><td>Author: Nicholas of Gorran</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Postillae super Ecclesiasticum</span></td></tr><tr><th>Persons</th><td>Nicholas of Gorran</td></tr><tr><th>Content description</th><td>Sirach 3:20–22 (Vulgate). The writer measures humility by the degree of greatness and gives David as an example. He then turns from humility of the affections to humility of the intellect.</td></tr><tr><th>Remarks</th><td>MPO marks the text on both leaves as unidentified while locating Sirach 3 on leaf I. This identification covers the selected passage on leaf I. Leaf II remains unidentified here. The Toulouse explicit names Nicholas of Gorran. Its catalogue also records an attribution to William of Melitona.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Toulouse, Bibliothèque municipale, MS 38, first half of the fourteenth century, f. 11va, explicit f. 192ra. Catalogue notice revised by Émilie Nadal, December 2020.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

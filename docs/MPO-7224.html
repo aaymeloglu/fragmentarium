@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51309 Lokala tullräkenskaper 294:I 1546(avt) · MPO-7224</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-7224">folder on GitHub</a></nav><main id="main"><h1>51309 Lokala tullräkenskaper 294:I 1546(avt) <span style='font-size:.6em;color:var(--muted)'>(MPO-7224)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Sermones, 14th century</p><p><b>Stephen Langton, <span lang="la">Commentaria in libros Regum</span>, 2 Samuel 23:10–17 (II Regum)</b></p><p>David’s well at Bethlehem represents the humility of the Incarnation. The warriors introduce almsgiving, fasting and prayer. All three need the grace signified by Jonathan.</p><p><a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/i/?IIIF=/ef/8a/bc/9d/ef8abc9d-eb34-407b-a1c8-880ae35cc504/iiif/627656201_MS0026_0071.tif/full/^!5000,5000/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1007224">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1007224_00003/full/600,/0/default.jpg" alt="Fragment 51309 Lokala tullräkenskaper 294:I 1546(avt), Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-7224 · Stephen Langton, <span lang="la">Commentaria in libros Regum</span>, 2 Samuel 23:10–17 (II Regum)</h2>
+<p><b>Identification.</b> David’s well at Bethlehem represents the humility of the Incarnation. The warriors introduce almsgiving, fasting and prayer. All three need the grace signified by Jonathan.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1007224">Riksarkivet viewer</a> shows the parchment catalogued under 51309 Lokala tullräkenskaper 294:I 1546(avt). The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 7224 as <i lang="la">Sermones</i> (14th century). Codex 982.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1007224_00003/full/max/0/default.jpg">Bild 3</a> · Right column, from the underlined Philistines to David’s refusal to drink, y 395–826.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/elm.md">first reading, elm 8</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">d(icit) [<span lang="en">illegible</span>] sic p(er)stat pugnare debite [<span lang="en">illegible</span>] ad ostentatio(n)em celestis re(gis). in
+medio ag(ni) glo(sa). q(uia) e(st) suus in sacro corde statim infirmos uelut [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] tuetur ut eos uelud in caritatis munimentib(us) et suauis
+gladio eius iusticia(m) defendit. sic p(re)lator debet facere subditis in
+sing(u)ltu? [<span lang="en">illegible</span>] in caritate ergo murus et uulneru(m) cura(m) [<span lang="en">illegible</span>] est in
+lactis? [<span lang="en">illegible</span>] subditis qui debet dolere de bonis? a p(re)lato. Et q(uia) uia(m)
+aperit p(ro) [<span lang="en">illegible</span>] de celi(s). celestis h(um)ilitas h(ec) e(st) h(um)ilitas incarnatio(n)is u(e)l
+natiuitatis. a q(ua) est regressu(m) [<span lang="en">illegible</span>] incarnatio(n)is que e(st) uia [<span lang="en">illegible</span>]. I enim
+[<span lang="en">illegible</span>] d(omi)n(u)s [<span lang="en">illegible</span>] portam porta e(st) ingress(us) domus et incarnatio su(a)
+natiuitatis [<span lang="en">illegible</span>] est ingress(us) p(ar)adisi. [<span lang="en">illegible</span>] q(ui) se(n)tit sapore(m) h(uius) a q(ua) .iiii.
+aperiat in bonu(m). eas? phi(lippenses) .iiii. h(oc) aliq(ui)s p(er)uenire ad hanc [<span lang="en">illegible</span>] op(or)tet .ii.</pre>
+<h3>Comparison</h3>
+<p>MPO lists sermons, placing the first of four leaves at 2 Samuel 22:49–23:21. The Saint-Omer catalogue assigns the commentary on the four books of Kings on ff. 29–104v to Stephen Langton. On f. 65va the words <i>in medio agri</i> introduce Christ protecting the weak like barley. Read <i>agri</i> for the first reader’s <i>agni</i>. Both copies then apply it to prelates, quoting the wall and towers of the Song of Songs and making the prelate the tower and the subordinate the wall.</p>
+<p>The comparison also clarifies the first reader’s <i lang="la">celestis humilitas</i> as <i lang="la">cisterna humilis est</i>. Stockholm adds <i lang="la">uel natiuitatis</i> and a clause on the water after <i lang="la">humilitas incarnationis</i>, where Saint-Omer goes straight to Bethlehem. At the gate Stockholm has <i lang="la">ingressus domus</i> against <i lang="la">ingressus in domum</i>. Both make Christ’s birth the entrance to paradise, say that reaching the water requires crossing the Philistine camp and interpret the three warriors through <i lang="la">elemosinam, ieiunium, orationem</i>. The names explain how these practices work together. Saint-Omer connects Sobochai’s conversion with fasting and his burning with almsgiving. Stockholm appears to pass directly from fasting to the example of almsgiving, without <i lang="la">incendium refertur ad elemosinam</i>. Both associate Abishai with incense and prayer, then Jonathan with grace. The shared sequence can be followed to the start of David’s refusal to drink.</p>
+<p>The normalized assisted reading in Stockholm includes <i lang="la">turris est prelatus, murus subditus … non ualent sine Ionatha qui interpretatur donum columbe et significat gratiam</i>.</p>
+<p>The passage from the defence of the field through Jonathan’s name agrees with Saint-Omer 26. Stockholm expands the gloss on the water. The attribution follows the Saint-Omer catalogue.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 7224. <a href="https://lbiiif.riksarkivet.se/arkis!R1007224_00003/full/max/0/default.jpg">Bild 3</a></li><li>Saint-Omer, Bibliothèque de l’Agglomération du Pays de Saint-Omer, MS 26, thirteenth century, f. 65va. <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/i/?IIIF=/ef/8a/bc/9d/ef8abc9d-eb34-407b-a1c8-880ae35cc504/iiif/627656201_MS0026_0071.tif/full/^!5000,5000/0/default.jpg">Saint-Omer 26, f. 65va</a> · <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/notices/item/21856-commentaire-sur-les-livres-de-josue-des-juges-de-ruth-des-rois-l-ecclesiaste-et-l-ecclesiastique">Saint-Omer catalogue and attribution</a> · <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/viewer/21856/#page=71">Library viewer</a> · <a href="https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=13_23&amp;id=liber&amp;numLivre=13">Ordinary gloss on 2 Samuel 23, Stetit</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Stephen Langton, <span lang="la">Commentaria in libros Regum</span></td></tr><tr><th>Persons</th><td>Author: Stephen Langton</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 3</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Commentaria in libros Regum</span></td></tr><tr><th>Persons</th><td>Stephen Langton</td></tr><tr><th>Content description</th><td>2 Samuel 23:10–17 (II Regum). David’s well at Bethlehem represents the humility of the Incarnation. The warriors introduce almsgiving, fasting and prayer. All three need the grace signified by Jonathan.</td></tr><tr><th>Remarks</th><td>The passage from the defence of the field through Jonathan’s name agrees with Saint-Omer 26. Stockholm expands the gloss on the water. The attribution follows the Saint-Omer catalogue.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Saint-Omer, Bibliothèque de l’Agglomération du Pays de Saint-Omer, MS 26, thirteenth century, f. 65va.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

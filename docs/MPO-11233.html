@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>56106 Kryddräkenskaper 1:12 1557 · MPO-11233</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11233">folder on GitHub</a></nav><main id="main"><h1>56106 Kryddräkenskaper 1:12 1557 <span style='font-size:.6em;color:var(--muted)'>(MPO-11233)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Bibelkommentar, 14th century</p><p><b>Nicholas of Gorran, <span lang="la">Postilla super Evangelium sancti</span> Matthaei, Matthew 1:18 and 2:16–17</b></p><p>The commentator gives two reasons for Herod’s delay, then explains how the place and age limits were meant to catch the child. He derives bimatus from bis and annus and gives the adjective in three genders.</p><p><a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038460b/f11/3520,460,1240,1550/max/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011233">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011233_00003/full/600,/0/default.jpg" alt="Fragment 56106 Kryddräkenskaper 1:12 1557, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11233 · Nicholas of Gorran, <span lang="la">Postilla super Evangelium sancti</span> Matthaei, Matthew 1:18 and 2:16–17</h2>
+<p><b>Identification.</b> The commentator gives two reasons for Herod’s delay, then explains how the place and age limits were meant to catch the child. He derives bimatus from bis and annus and gives the adjective in three genders.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011233">Riksarkivet viewer</a> shows the parchment catalogued under 56106 Kryddräkenskaper 1:12 1557. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11233 as <i>Bibelkommentar</i> (14th century). Codex 1625.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011233_00003/full/max/0/default.jpg">Bild 3</a> · Right column, between the underlined Illusus esset a magis and <span lang="la">Tunc adimpletum est</span>, y 360–860.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/elm.md">first reading, elm 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">dilacio(n)is ea(m) dup(licem) assig(nant). p(rim)a q(uia) s(e) credebat magos decep
+tos et i(de)o p(er) ipsu(m) no(n) rediisse ta(m)q(uam) co(n)fusos. S(ed) postea uul
+gatu(m) h(uius) q(uod) in te(m)plo d(omi)ni se de puero cognouit se illusisse.
+et tu(n)c in morte(m) et p(ro)p(er)ius? pueros occidit. Alia r(ati)o e(st) q(uia)
+iuit roma(m) ut co(n)suleret sup(er) hiis q(ue) dicebant(ur) de chr(ist)o. om(ne)s
+pueros ut chr(istu)s n(on) effugeret. in bethlee(m) et in o(mn)ib(us) finib(us) ut null(us)
+locus ipsu(m) absconderet. a bimatu et i(nfra). ut n(on) te(m)p(or)e etatis ei(us)
+excluderetur. bimatu(m) u(er)o d(icu)nt spaciu(m) duor(um) an(n)or(um) a bis et an(n)o.
+Inde d(icitu)r bim(us) ma. mu(m). s(cilicet) a duor(um) an(n)or(um) et te(m)p(or)e. s(cilicet) tu(n)c. a
+bimatu g(re)ce? et i(nfra). s(cilicet) o(mne)s q(ui) h(ab)ebant duos an(n)os u(e)l min(us).
+Alii d(icu)nt a bimatu et i(nfra). .i. a biennio et post natos usq(ue)</pre>
+<h3>Comparison</h3>
+<p>MPO locates the two leaves in Matthew 1 and 2. Stockholm Bild 3 and Paris Latin 9418 (view 11, right page, first column) give the same two explanations for the delay in killing the children. Herod thought the Magi had been deceived and were ashamed to return. News from the Temple changed his mind. The alternative begins <i lang="la">alia ratio est quia ivit Romam ut consuleret</i>. Paris helps read <i lang="la">cognovit se illusum</i> for the first reader’s <i>se illusisse</i> and <i>properans</i> for <i lang="la">properius</i>.</p>
+<p>Both copies move from <i lang="la">ut nullus locus ipsum absconderet</i> to the age limit, the derivation of <i lang="la">bimatus</i> and the forms of the adjective. Stockholm gives <i lang="la">bimus, ma, mum</i> and Paris <i lang="la">bimus, bima, mum</i>. Both add <i lang="la">trimus</i>. Paris has <i lang="la">a biennio et minus</i> before <i lang="la">omnes qui habebant duos annos vel minus</i>. Stockholm appears to retain <i lang="la">et minus</i> but lacks <i>a biennio</i> here. In the alternative interpretation Paris has two groups, <i lang="la">prius natos et post natos</i>, where Stockholm has only <i lang="la">post natos</i>. A copyist could have skipped between the two occurrences of <i>natos</i>. Both report a limit of five years, question its basis <i>in originali</i> and turn to fulfilment of the prophecy. The Ordinary Gloss also explains <i lang="la">bimatus</i> and <i lang="la">adimpletum</i>, but lacks this sequence of alternatives and grammatical forms.</p>
+<p>On the other leaf, Bild 1, the right column distinguishes the order of Christ’s generation from its manner, then Joseph’s doubt from its resolution, as in Paris, view 8, left column. Kraków BJ 1322 III has both passages in scans 17 and 28. Its catalogue names Nicholas of Gorran, as does the Innsbruck catalogue for Cod. 439 (Stegmüller RB 5777), which transcribes <i>magistri Gorre</i> in the colophon.</p>
+<p>The two shorter readings in Stockholm at Matthew 2:16 do not establish a separate recension. The attribution to Nicholas of Gorran follows the Kraków and Innsbruck catalogues.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11233. <a href="https://lbiiif.riksarkivet.se/arkis!R1011233_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011233_00001/full/max/0/default.jpg">Bild 1</a></li><li>Paris, Bibliothèque nationale de France, Latin 9418, views 8 and 11. Kraków, Biblioteka Jagiellońska, BJ Rkp. 1322 III, [1390], scans 17 and 28. Katalog der Handschriften der Universitätsbibliothek Innsbruck, part 5 (2008), Cod. 439, p. 296. <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038460b/f11/3520,460,1240,1550/max/0/default.jpg">Paris, Herod and the age limit</a> · <a href="https://gallica.bnf.fr/ark:/12148/btv1b10038460b/f11.item">Paris, view 11</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038460b/f8/900,2950,1250,1230/max/0/default.jpg">Paris, Matthew 1:18</a> · <a href="https://jbc.bj.uj.edu.pl/Content/650191/NDIGORP045182.pdf#page=28">Kraków, scan 28</a> · <a href="https://jbc.bj.uj.edu.pl/Content/650191/NDIGORP045182.pdf#page=17">Kraków, scan 17</a> · <a href="https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=55_2&amp;id=liber&amp;numLivre=55">Ordinary Gloss on Matthew 2</a> · <a href="https://jbc.bj.uj.edu.pl/en/dlibra/publication/657395/edition/650191/postilla-super-evangelium-s-matthaei-nicolas-de-gorran-1232-ca-1295">Kraków catalogue and attribution</a> · <a href="https://austriaca.at/0xc1aa5572%200x001985ce.pdf#page=56">Innsbruck Cod. 439, p. 296</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Nicholas of Gorran, <span lang="la">Postilla super Evangelium sancti</span> Matthaei</td></tr><tr><th>Persons</th><td>Author: Nicholas of Gorran</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 3, Bild 1</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Postilla super Evangelium sancti</span> Matthaei</td></tr><tr><th>Persons</th><td>Nicholas of Gorran</td></tr><tr><th>Content description</th><td>Matthew 1:18 and 2:16–17. The commentator gives two reasons for Herod’s delay, then explains how the place and age limits were meant to catch the child. He derives bimatus from bis and annus and gives the adjective in three genders.</td></tr><tr><th>Remarks</th><td>The two shorter readings in Stockholm at Matthew 2:16 do not establish a separate recension. The attribution to Nicholas of Gorran follows the Kraków and Innsbruck catalogues.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Paris, Bibliothèque nationale de France, Latin 9418, views 8 and 11. Kraków, Biblioteka Jagiellońska, BJ Rkp. 1322 III, [1390], scans 17 and 28. Katalog der Handschriften der Universitätsbibliothek Innsbruck, part 5 (2008), Cod. 439, p. 296.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

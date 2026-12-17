@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51309 Lokala tullräkenskaper 295:I 1549 · MPO-7226</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-7226">folder on GitHub</a></nav><main id="main"><h1>51309 Lokala tullräkenskaper 295:I 1549 <span style='font-size:.6em;color:var(--muted)'>(MPO-7226)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Sermones, 14th century</p><p><b>Stephen Langton, <span lang="la">Commentaria in libros Regum</span>, 2 Samuel 8:7–18 (II Regum)</b></p><p>After reconciling the numbers slain in battle, the commentary distinguishes the official who acts for the king from the scribe. It reports the title of chancellor for each before turning to the royal guard.</p><p><a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/i/?IIIF=/ef/8a/bc/9d/ef8abc9d-eb34-407b-a1c8-880ae35cc504/iiif/627656201_MS0026_0062.tif/full/^!5000,5000/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1007226">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1007226_00002/full/600,/0/default.jpg" alt="Fragment 51309 Lokala tullräkenskaper 295:I 1549, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-7226 · Stephen Langton, <span lang="la">Commentaria in libros Regum</span>, 2 Samuel 8:7–18 (II Regum)</h2>
+<p><b>Identification.</b> After reconciling the numbers slain in battle, the commentary distinguishes the official who acts for the king from the scribe. It reports the title of chancellor for each before turning to the royal guard.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1007226">Riksarkivet viewer</a> shows the parchment catalogued under 51309 Lokala tullräkenskaper 295:I 1549. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 7226 as <i lang="la">Sermones</i> (14th century). Codex 982.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1007226_00002/full/max/0/default.jpg">Bild 2</a> · Right column, from the golden arms to the royal guard, y 983–1369.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/elm.md">first reading, elm 9</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">q(uod) [<span lang="en">illegible</span>] alt(er) [<span lang="en">illegible</span>] d(icitu)r q(uod) iacob interfecit .xii. milia. et de illis loq(ui)
+tur de [<span lang="en">illegible</span>] Iosep(hus). et abisai? .ad .xxiii. c(apitulo) .iii. [<span lang="en">illegible</span>] et ydum(e)a(m) [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] q(uo)d lectu(m) e(st) illud q(uod) dicit Iacob. maior seruiet minori. Ydu
+meus h(ic) subicitur [<span lang="en">illegible</span>] a co(n)spectu. q(uia) n(on) e(st) in diebus istis. [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] a scribis. a consiliariis et erat a co(n)siliis [<span lang="en">illegible</span>] qui [<span lang="en">illegible</span>] regis
+tenebat eu(m) erudicio legis [<span lang="en">illegible</span>] scriba erat ille qui ex ore
+regis scribebat in hystoriis. h(ic) a(utem) d(icitu)r q(uo)d scriba erat cancellarius. [<span lang="en">illegible</span>]
+xxxv. sup(er) [<span lang="en">illegible</span>] tocie? filii asaph a co(n)siliis d(icitu)r [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] et h(oc) q(uo)d diu(er)sis modis accipit(ur) [<span lang="en">illegible</span>] et phe[illegible]
+[<span lang="en">illegible</span>] .s(cilicet) legiones exercitus? [<span lang="en">illegible</span>] fort(es) erant custodientes</pre>
+<h3>Comparison</h3>
+<p>MPO lists sermons and places the first leaf at 2 Samuel 7:7–10:1. The main text, distinct from the legal strip sewn to it, matches both columns of Saint-Omer 26, f. 56v. The library attributes the commentary on Kings to Stephen Langton. Near the foot of column a the gloss on <i lang="la">arma aurea</i> gives the parallel reading <i>pharetras aureas</i> from Chronicles. Both explain David’s <i lang="la">nomen</i> as fame or a triumphal arch he erected. Saul raised an arch to his own harm, while David did not suffer for his. Saint-Omer spells out the distinction, <i lang="la">secundum intentionem iudicat Deus</i>. Both reconcile eighteen thousand with twelve thousand by crediting a king with his men’s deeds.</p>
+<p>Saint-Omer distinguishes <i>Ioab</i> with twelve thousand from <i>Iacob</i> at <i>maior seruiet minori</i>. Stockholm appears to have <i>Iacob</i> in both places. The first reader’s <i>a conspectu</i> resolves as <i lang="la">a commentariis</i>, called indeclinable and compared with <i lang="la">a secretis</i>. Both copies explain who acted in the king’s place. Stockholm has <i lang="la">ex ore regis</i> where Saint-Omer appears to read <i lang="la">ex ore legis</i>.</p>
+<p>The <i lang="la">Historia</i> is cited for calling the scribe chancellor. The interlinear gloss on the son of Asaph in Isaiah gives the same title to the official <i lang="la">a commentariis</i>. Both copies then turn to the legions of Cerethi and Phelethi as guards. This sequence continues across the column break in Saint-Omer.</p>
+<p>The main commentary agrees with Saint-Omer 26 across the change of column on f. 56v, with a possible name variant for Joab. The attribution follows the Saint-Omer catalogue.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 7226. <a href="https://lbiiif.riksarkivet.se/arkis!R1007226_00002/full/max/0/default.jpg">Bild 2</a></li><li>Saint-Omer, Bibliothèque de l’Agglomération du Pays de Saint-Omer, MS 26, thirteenth century, f. 56va–b. <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/i/?IIIF=/ef/8a/bc/9d/ef8abc9d-eb34-407b-a1c8-880ae35cc504/iiif/627656201_MS0026_0062.tif/full/^!5000,5000/0/default.jpg">Saint-Omer 26, f. 56va–b</a> · <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/notices/item/21856-commentaire-sur-les-livres-de-josue-des-juges-de-ruth-des-rois-l-ecclesiaste-et-l-ecclesiastique">Saint-Omer catalogue and attribution</a> · <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/viewer/21856/#page=62">Library viewer</a> · <a href="https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=13_8&amp;id=hug&amp;numLivre=13&amp;sidebarCollapseOpen=true">Hugh of Saint-Cher on 2 Samuel 8</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Stephen Langton, <span lang="la">Commentaria in libros Regum</span></td></tr><tr><th>Persons</th><td>Author: Stephen Langton</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Commentaria in libros Regum</span></td></tr><tr><th>Persons</th><td>Stephen Langton</td></tr><tr><th>Content description</th><td>2 Samuel 8:7–18 (II Regum). After reconciling the numbers slain in battle, the commentary distinguishes the official who acts for the king from the scribe. It reports the title of chancellor for each before turning to the royal guard.</td></tr><tr><th>Remarks</th><td>The main commentary agrees with Saint-Omer 26 across the change of column on f. 56v, with a possible name variant for Joab. The attribution follows the Saint-Omer catalogue.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Saint-Omer, Bibliothèque de l’Agglomération du Pays de Saint-Omer, MS 26, thirteenth century, f. 56va–b.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

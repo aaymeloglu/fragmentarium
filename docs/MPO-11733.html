@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>481.1 Riksarkivets ämbetsarkiv D II da:2 1630-talet · MPO-11733</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11733">folder on GitHub</a></nav><main id="main"><h1>481.1 Riksarkivets ämbetsarkiv D II da:2 1630-talet <span style='font-size:.6em;color:var(--muted)'>(MPO-11733)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Theologischer Text, 15th century</p><p><b>Ludolph of Saxony, <span lang="la">Vita Christi</span>, Part I, chapter 31 §§4–5 and chapter 34, passage before §5 and opening of §5</b></p><p>Ludolph compares human traditions to a gnat and God’s commands to a camel. The other photograph shows his account of how Christ fulfils the Law.</p><p><a href="https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=262">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011733">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011733_00002/full/600,/180/default.jpg" alt="Fragment 481.1 Riksarkivets ämbetsarkiv D II da:2 1630-talet, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11733 · Ludolph of Saxony, <span lang="la">Vita Christi</span>, Part I, chapter 31 §§4–5 and chapter 34, passage before §5 and opening of §5</h2>
+<p><b>Identification.</b> Ludolph compares human traditions to a gnat and God’s commands to a camel. The other photograph shows his account of how Christ fulfils the Law.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011733">Riksarkivet viewer</a> shows the parchment catalogued under 481.1 Riksarkivets ämbetsarkiv D II da:2 1630-talet. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11733 as <i>Theologischer Text</i> (15th century). Codex 1662.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011733_00002/full/max/0/default.jpg">Bild 2</a> · Left column, red D of Dupliciter through the next paragraph on the Pharisees, y 350–911, after rotating 180°.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/reed.md">first reading, reed 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">sicut detractores bona facta medicor(um) p(ro)p(ri)a
+interrogat(ur) sua denigra(n)s Dupliciter ig(itur) erra(n)bat
+q(ui)a putabat se e(ss)e iustu(m) ut ceteri sup(er)bi et ob
+hoc cu(m) i(n) peccatis se tenere(n)t phariseo q(ui) se iusti
+ficabat et alios (con)de(m)pnabat Vera iusticia co(m)pas
+sione(m) h(abe)t falsa dedignatione(m) Solet in iustis p(er)
+caritate(m) indignari Sed aliud e(st) q(uo)d agit(ur) typo
+sup(er)bie aliud q(uo)d zelo discipline huius pharisei
+[<span lang="en">illegible</span>] si qui i(n) (con)uiuio suo suscepit d(omi)n(u)m et quali
+ter proponit celestes cu(m) appetitu et exeq(ui)t(ur)
+cu(m) diligentia cultu(m) suu(m) i(n)t(er)ioru(m) et designa
+tionem animalium imitator dei ac mandata natura</pre>
+<h3>Comparison</h3>
+<p>MPO lists chapter XXXIIII at Ir and describes Ir and IIv as sewn to the host and inaccessible. The photographs do not establish which faces they show. Bild 2 matches chapter 31 on Matthew’s feast. After <i lang="la">bona facta</i> a normalized assisted reading is <i lang="la">membrorum Christi [irrogantes seu?] denigrantes</i>. Rigollot has only <i lang="la">denigrantes</i> after <i lang="la">Christi</i> on p. 253.</p>
+<p>Both texts move from slander to the Pharisees’ double error about themselves and repentant sinners, then from compassion and false indignation to the gnat and camel. The first reading’s <i lang="la">cultum</i> and <i lang="la">animalium</i> obscure <i lang="la">culicem suarum traditionum</i> and <i lang="la">camelum mandatorum Dei</i>. Mercy answers the Pharisees’ murmuring at the start of §5, followed by <i lang="la">actio nostra est lectio et instructio</i>.</p>
+<p>Bild 1, read a quarter turn clockwise, matches chapter 34 on p. 276. Before §5 the left column attributes to Bernard the monstrous combination of a boastful tongue and idle hands. The leaf passes quickly to the discussion of Matthew 5:17 in §5, leaving out much of the print’s discussion of praise. The two ways of fulfilling the Law, adding what it lacks and doing what it contains, lead to the change from mutable to immutable form. These two runs of exposition agree with the <i lang="la">Vita Jesu Christi</i> attributed to Ludolph on the title page.</p>
+<p>Bild 2 follows chapter 31 closely across §§4–5. Bild 1 shortens the transition from the Bernard quotation to the discussion of fulfilling the Law in chapter 34.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11733. <a href="https://lbiiif.riksarkivet.se/arkis!R1011733_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011733_00001/full/max/0/default.jpg">Bild 1</a></li><li>Ludolphus de Saxonia, Vita Jesu Christi, ed. L. M. Rigollot, Paris and Brussels, 1878, vol. 1, pp. 253 and 276. <a href="https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=262">Matthew’s feast, p. 253</a> · <a href="https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=285">Fulfilling the Law, p. 276</a> · <a href="https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=260">Chapter 31 heading, p. 251</a> · <a href="https://librinostri.catholica.cz/download/LudDeSaxVitChr1-text.pdf#page=2">Volume 1 title page</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Ludolph of Saxony, <span lang="la">Vita Christi</span></td></tr><tr><th>Persons</th><td>Author: Ludolph of Saxony</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 2, Bild 1</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Vita Christi</span></td></tr><tr><th>Persons</th><td>Ludolph of Saxony</td></tr><tr><th>Content description</th><td>Part I, chapter 31 §§4–5 and chapter 34, passage before §5 and opening of §5. Ludolph compares human traditions to a gnat and God’s commands to a camel. The other photograph shows his account of how Christ fulfils the Law.</td></tr><tr><th>Remarks</th><td>Bild 2 follows chapter 31 closely across §§4–5. Bild 1 shortens the transition from the Bernard quotation to the discussion of fulfilling the Law in chapter 34.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Ludolphus de Saxonia, Vita Jesu Christi, ed. L. M. Rigollot, Paris and Brussels, 1878, vol. 1, pp. 253 and 276.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

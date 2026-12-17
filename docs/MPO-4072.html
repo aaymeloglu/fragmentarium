@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.09 Västmanlands handlingar 1571:7B:9 · MPO-4072</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-4072">folder on GitHub</a></nav><main id="main"><h1>5121.09 Västmanlands handlingar 1571:7B:9 <span style='font-size:.6em;color:var(--muted)'>(MPO-4072)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Psalmenkommentar, 15th century</p><p><b>Lietbert of Saint-Ruf, Flores psalmorum, Psalm 90:9–10</b></p><p>Christ died after many others but rose before them all. His ascent gives those who despair on earth a reason to hope for their own resurrection.</p><p><a href="https://gallica.bnf.fr/ark:/12148/btv1b107215566/f214.item">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1004072">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1004072_00003/full/600,/0/default.jpg" alt="Fragment 5121.09 Västmanlands handlingar 1571:7B:9, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-4072 · Lietbert of Saint-Ruf, Flores psalmorum, Psalm 90:9–10</h2>
+<p><b>Identification.</b> Christ died after many others but rose before them all. His ascent gives those who despair on earth a reason to hope for their own resurrection.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1004072">Riksarkivet viewer</a> shows the parchment catalogued under 5121.09 Västmanlands handlingar 1571:7B:9. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 4072 as <i>Psalmenkommentar</i> (15th century). Codex 565.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1004072_00003/full/max/0/default.jpg">Bild 3</a> · Right column beneath the fold, y 505–930.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/pine.md">first reading, pine 2</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">tuis Mortuus e(st) post inferos resurrexit an(te)
+omnes et in celu(m) ascendit p(re)cessit en(im) in capite
+q(uo)d me(m)bra sperent Merito ig(itur) clamat d(omi)no suo Uni-
+tas corporis capiti suo Qu(oniam) tu es d(omi)ne spes mea
+altissimu(m) posuisti refugiu(m) tuu(m) Id est i(de)o
+resurrexisti a mortuis et in celu(m) ascendisti
+ut altu(m) poneres refugiu(m) tuu(m) Ascendis ut
+fieres spes mea qui in t(er)ra desperabam et me
+resurrecturu(m) esse no(n) credebam non accedet ad
+te malu(m) et flagellum no(n) appropinquabit tab(er)na-
+culo tuo In carne inhabitavit v(er)bu(m) et caro</pre>
+<h3>Comparison</h3>
+<p>MPO cites Augustine’s exposition of the psalm. Both copies move from the resurrection and ascent to the hope of the members. In Stockholm <i lang="la">post multos</i> corrects <i lang="la">post inferos</i>. The two parallel appeals replace the first reading’s <i lang="la">Merito igitur clamat</i> and <i lang="la">Unitas corporis</i>. The second <i>Dicat</i> runs across a line break.</p>
+<p>Normalized assisted reading of Stockholm with Paris</p>
+<p><i lang="la">Mortuus est post multos, resurrexit ante omnes et in celum ascendit. Precessit enim in capite quod membra sperent. Dicat ergo ecclesia domino suo, dicat corpus capiti suo.</i></p>
+<p>Both copies link <i lang="la">ut altum poneres refugium tuum</i> to the speaker’s despair on earth and disbelief in his own resurrection. After the tent verse both identify the flesh of the Word as God’s tent. The shared gloss continues with the commander fighting for his soldiers, <i lang="la">in ipso imperator militavit pro nobis, in ipso ab hoste temptatus est, ne miles deficeret</i>.</p>
+<p>In Augustine, <i lang="la">resurrexit ante omnes</i> is followed by <i lang="la">Hoc passus est moriendo</i> and a question about when the Church will rise. Both manuscripts skip that discussion. They insert the ascent into heaven here, just before <i>Precessit</i>, where Augustine mentions the ascent later in his explanation of the refuge.</p>
+<p>The proposed author and title follow the cited FAMA attribution for Paris Latin 2492. The excerpts do not establish either.</p>
+<p>The comparison covers only the quoted passage. The extent of the commentary in the Stockholm book is unknown.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 4072. <a href="https://lbiiif.riksarkivet.se/arkis!R1004072_00003/full/max/0/default.jpg">Bild 3</a></li><li>Paris, Bibliothèque nationale de France, Latin 2492, scan 214, right page, second column. <a href="https://gallica.bnf.fr/ark:/12148/btv1b107215566/f214.item">Paris scan 214</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b107215566/f214/full/2800,/0/default.jpg">Photograph 214</a> · <a href="https://fama.irht.cnrs.fr/manuscrit/34045">FAMA, Paris Latin 2492</a> · <a href="https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_111_testo.htm">Augustine, Psalm 90 II</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Lietbert of Saint-Ruf, Flores psalmorum</td></tr><tr><th>Persons</th><td>Author: Lietbert of Saint-Ruf</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 3</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Flores psalmorum</td></tr><tr><th>Persons</th><td>Lietbert of Saint-Ruf</td></tr><tr><th>Content description</th><td>Psalm 90:9–10. Christ died after many others but rose before them all. His ascent gives those who despair on earth a reason to hope for their own resurrection.</td></tr><tr><th>Remarks</th><td>The comparison covers only the quoted passage. The extent of the commentary in the Stockholm book is unknown.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Paris, Bibliothèque nationale de France, Latin 2492, scan 214, right page, second column.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

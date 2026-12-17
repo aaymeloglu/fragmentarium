@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5142 Baltiska fogderäkenskaper 132:2 F 399 Wittensten 1594 · MPO-8301</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-8301">folder on GitHub</a></nav><main id="main"><h1>5142 Baltiska fogderäkenskaper 132:2 F 399 Wittensten 1594 <span style='font-size:.6em;color:var(--muted)'>(MPO-8301)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Bibelkommentar, 15th century</p><p><b>Nicholas of Lyra, <span lang="la">Postilla litteralis super</span> Bibliam, Ezekiel 46:23–24 and 47:1</b></p><p>Lyra objects to placing kitchens along the porticoes. A building over the kitchens would block the light to the chambers. If the kitchens stood open to the sky, rising smoke and stench would make the chambers uninhabitable. He then divides the account of the temple waters into three parts.</p><p><a href="https://www.digitale-sammlungen.de/en/view/bsb10141269?page=600">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1008301">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1008301_00004/full/600,/0/default.jpg" alt="Fragment 5142 Baltiska fogderäkenskaper 132:2 F 399 Wittensten 1594, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-8301 · Nicholas of Lyra, <span lang="la">Postilla litteralis super</span> Bibliam, Ezekiel 46:23–24 and 47:1</h2>
+<p><b>Identification.</b> Lyra objects to placing kitchens along the porticoes. A building over the kitchens would block the light to the chambers. If the kitchens stood open to the sky, rising smoke and stench would make the chambers uninhabitable. He then divides the account of the temple waters into three parts.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1008301">Riksarkivet viewer</a> shows the parchment catalogued under 5142 Baltiska fogderäkenskaper 132:2 F 399 Wittensten 1594. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 8301 as <i>Bibelkommentar</i> (15th century). Codex 1170.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1008301_00004/full/max/0/default.jpg">Bild 4</a> · Left column across the blue E, y 225–1275, continuing at the top right.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/elm.md">first reading, elm 3</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">.i. illa p(ar)te uictimar(um) pacificar(um) q(ue) cedunt
+in usu(m) offerentiu(m) p(ro) eo q(uo)d [<span lang="en">illegible</span>] cedebat
+in usu(m) sacerdotu(m) coquebat(ur) in gazophilaciis
+sacerdotu(m) ut dictu(m) est s(upra). xlvii cap(itulum)
+Et co(n)uertit me. hic ponit(ur)
+q(ua)rtu(m) mirandu(m) q(uo)d est de
+aquis egredientib(us) de
+te(m)plo. et diuidit(ur) in tres p(ar)tes.
+na(m) p(rim)o describit(ur) ear(um) ortus. s(ecund)o p(ro)
+gressus .i(bi). et co(n)uertit me. t(erci)o ort(us)?
+et effectus .i(bi). et eduxit me. Cir(c)a p(rimu)m
+d(icit). Et co(n)uertit me ad porta(m) dom(us)</pre>
+<h3>Comparison</h3>
+<p>MPO locates the transition to Ezekiel 47 on 2v of this bifolium and quotes the opening. It suggests Lyra for Daniel in the same codex (MPO 8002). The Lyon title page names Lyra, and the lower columns on f. 286v distinguish his commentary from the intervening addition and reply. Stockholm passes straight from one part of his commentary to the next.</p>
+<p>At left the objection to placing kitchens along the porticoes runs from <i>expositores latini</i> to <i lang="la">fumus et fetor ascendentes de coquinis</i> in both witnesses. Both then place the kitchens in the small courts and distinguish portions for worshippers and priests. Before <i lang="la">cedebat</i>, the abbreviation for <i lang="la">pars</i> resembles that in <i lang="la">pars meridionalis</i> at right. Lyon’s <i lang="la">pars autem que</i> fits better than the first reading’s <i lang="la">pro eo quod</i>, though the corrected word remains uncertain.</p>
+<p>Stockholm’s red XLVII and the waters fix the chapter despite Lyon’s irregular XLXII heading. Lyon’s <i lang="la">quintum incidens</i> helps read the contraction beside the blue E, where MPO has <i lang="la">quantum incidens</i> and the first reader proposed <i lang="la">quartum mirandum</i>. After <i lang="la">ortus</i> and <i lang="la">progressus</i>, the third division reads <i lang="la">ornatus et effectus</i> with Lyon. Stockholm opens with <i lang="la">Et convertit me</i> against Lyon’s <i lang="la">Et convertit ad me</i>. Both go on to reject a source beneath the portico threshold in favour of the Holy of Holies. Stockholm continues at right into the <i lang="la">progressus</i> of the waters, beyond the Lyon crop. The comparison covers only Bild 4.</p>
+<p>The kitchen argument and the three divisions of the waters follow Lyra across the chapter break without the intervening printed material.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 8301. <a href="https://lbiiif.riksarkivet.se/arkis!R1008301_00004/full/max/0/default.jpg">Bild 4</a></li><li>Nicholas of Lyra, <span lang="la">Postilla litteralis</span>, in <span lang="la">Bibliorum sacrorum tomus quartus</span> (Lyon, 1545), f. 286v, Munich, Bayerische Staatsbibliothek, bsb10141269, scan 600. <a href="https://www.digitale-sammlungen.de/en/view/bsb10141269?page=600">Lyon 1545, f. 286v</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb10141269?page=3">Title page naming Lyra</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50b/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Nicholas of Lyra, <span lang="la">Postilla litteralis super</span> Bibliam</td></tr><tr><th>Persons</th><td>Author: Nicholas of Lyra</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Postilla litteralis super</span> Bibliam</td></tr><tr><th>Persons</th><td>Nicholas of Lyra</td></tr><tr><th>Content description</th><td>Ezekiel 46:23–24 and 47:1. Lyra objects to placing kitchens along the porticoes. A building over the kitchens would block the light to the chambers. If the kitchens stood open to the sky, rising smoke and stench would make the chambers uninhabitable. He then divides the account of the temple waters into three parts.</td></tr><tr><th>Remarks</th><td>The kitchen argument and the three divisions of the waters follow Lyra across the chapter break without the intervening printed material.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Nicholas of Lyra, Postilla litteralis, in Bibliorum sacrorum tomus quartus (Lyon, 1545), f. 286v, Munich, Bayerische Staatsbibliothek, bsb10141269, scan 600.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
