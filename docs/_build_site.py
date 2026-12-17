@@ -134,7 +134,6 @@ p.lede { max-width:104ch; margin-bottom:16px; }
 #catalogue .shelf { color:var(--ink); text-decoration:none; }
 #catalogue .where { display:block; margin-top:1px; }
 #catalogue .source { white-space:nowrap; }
-#catalogue .source::after { content:" ↗"; font-size:12px; display:inline-block; margin-left:2px; }
 #catalogue .date { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; }
 #catalogue .date span { display:none; }
 #catalogue details { margin:0; font-size:14px; }
