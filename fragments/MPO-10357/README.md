@@ -1,4 +1,4 @@
-# MPO-10357 · Nicholas of Lyra, Postilla litteralis super Bibliam, Exodus 20:3–7
+# MPO-10357 · Nicholas of Lyra, Postilla litteralis super Bibliam, Exodus 20:3 through the opening of 20:8
 
 **Identification.** Lyra asks how far the consequences of parents’ conduct extend to their children. He then explains a Jewish division of the opening of the Decalogue into two commandments.
 
@@ -6,7 +6,7 @@ The [Riksarkivet viewer](https://sok.riksarkivet.se/bildvisning/R1010357) shows 
 
 ## Reading
 
-[Bild 1](https://lbiiif.riksarkivet.se/arkis!R1010357_00001/full/max/0/default.jpg) · Right column, y 520–900, and left column, y 694–1106.
+[Bild 1](https://lbiiif.riksarkivet.se/arkis!R1010357_00001/full/max/0/default.jpg) · Right column, y 520–1120, and left column, y 694–1106.
 
 The [first reading, bay 6](../../audits/mpo-50/bay.md) was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.
 
@@ -28,9 +28,11 @@ p(ro)hibet […] latria(m)? impendi […]
 
 MPO locates the fragments in Exodus and quotes a verse on fear of punishment. The photographed right column gives a more specific clue. The contrast between mercy rewarding children for their fathers’ goodness and justice punishing them for their fathers’ wrongdoing leads into *duo precepta*. The Gloss-e text clarifies the first reader’s tentative *bonitas divina* and *bonitatem paternam* as *bonitas dando* and *bonitate patrum*. The intervening blot still obscures letters. In the division that follows, Israel’s deliverance from Egypt with *tot signis mirabilibus* belongs to the affirmative first command, and the cult of other gods to the negative second.
 
-The left column offers a separate check. Lyra’s interpretation of invented idols includes wings added *ad volandum*. It proceeds to *Coram me*, glossed in terms of place and time, then to carving images and the prohibition concerning things in heaven. The surviving words *ad volandum*, *loco vel tempore*, *sculptile* and *alio modo* fit this order. The fuller biblical lemmata on the leaf extend beyond the repeated *etc.* of the electronic edition. The attribution follows the Gloss-e index for the literal postil. The damaged lines and the catalogue’s verse have not been reconstructed from the edition.
+Farther down the right column the discussion of the divine name leads to *sine pena evadentem*. The underlined *Memento ut diem sabbati* follows. Traces of *postquam removit impedimenta* below it agree with the edition’s transition from obstacles to worship to the observance of the Sabbath.
 
-Image 1 matches the literal postil on idolatry and on the division of the commandments. Surface loss prevents a full collation.
+The left column offers a separate check. An interpretation of invented idols that Lyra reports under *Alii dicunt* includes wings added *ad volandum*. It proceeds to *Coram me*, glossed in terms of place and time, then to carving images and the prohibition concerning things in heaven. The surviving words *ad volandum*, *loco vel tempore*, *sculptile* and *alio modo* fit this order. The fuller biblical lemmata on the leaf extend beyond the repeated *etc.* of the electronic edition. The attribution follows the Gloss-e index for the literal postil. The damaged lines and the catalogue’s verse have not been reconstructed from the edition.
+
+Bild 1 matches the literal postil on idolatry, the division of the commandments and the transition to the Sabbath. Surface loss prevents a full collation.
 
 ## Sources and coverage
 

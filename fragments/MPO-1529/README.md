@@ -30,7 +30,7 @@ montes .i. excelsior(es) scil(icet) […] et princi
 
 MPO quotes the gloss on repentance prompted by another person. Just below it both copies introduce the voice of believers in the early Church. Hugh takes the mountains as apostles who first receive the rays of the true sun. The Paris image helps correct the first reading’s *racione?* to *radios*. The sea is the gentile world submerged in the bitter sins of idolatry. The commentary explains the apostles’ move to preach among the nations, citing Paul and Barnabas in Acts 13.
 
-Paris separates *Sonuerunt* from *et turbate sunt aque* with the gloss *apostoli*, then explains *populi ad penitentiam* through the sound of preaching. This also accounts for the two short forms the first reading tentatively took for *aque* and *eque* in Stockholm. A Jerome rubric then shifts the mountains from apostles to worldly powers and rulers. This change of interpretation and the preceding transition identify the arrangement in the *Collectarium* attributed to Peter of Herentals.
+Paris separates *Sonuerunt* from *et turbate sunt aque* with the gloss *apostoli*, then explains *populi ad penitentiam* through the sound of preaching. Stockholm likewise reads *Sonuerunt apostoli et turbate sunt aque*. The first reading tentatively gave *aque* and *eque* for the two nouns. A Jerome rubric then shifts the mountains from apostles to worldly powers and rulers. This change of interpretation and the preceding transition identify the arrangement in the *Collectarium* attributed to Peter of Herentals.
 
 The comparison covers the gloss on repentance through the two explanations of the mountains on Bild 2.
 

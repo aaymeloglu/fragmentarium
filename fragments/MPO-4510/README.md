@@ -28,11 +28,11 @@ aboli fieret regnu(m) dei. Sed quo(nia)m cepit reg
 
 ## Comparison
 
-MPO puts a question mark beside Psalm 98. Lille opens the psalm in the first column on the right page of scan 145. After the angel’s promise of David’s throne comes the attempt to make Christ king, his flight, contempt for earthly dignity and *Regnum meum non est de hoc mundo*. The line after *imperio* in Stockholm shows a correction. Lille reads *aufugit*.
+MPO puts a question mark beside Psalm 98. Lille opens the psalm in the first column on the right page of scan 145. After the angel’s promise of David’s throne comes the attempt to make Christ king, his flight, contempt for earthly dignity and *Regnum meum non est de hoc mundo*. The line after *imperio* in Stockholm shows a correction. Both copies read *aufugit* where the first reader gave *confugit*.
 
-The homilist contrasts earthly and heavenly rule, then bodily and spiritual rule. The victory over the heart leads into the same series of reversals, beginning with the devil and Christ. The initial reading ends with *veritas* where Lille has *virtutes*. The order and wording of the exposition distinguish this passage from Augustine’s own sermon on the psalm. The attribution follows the IRHT description of Lille and the FAMA work record.
+The homilist contrasts earthly and heavenly rule, then bodily and spiritual rule. The victory over the heart leads into the same series of reversals, beginning with the devil and Christ. Stockholm’s *virtutes*, misread as *veritas*, agrees with Lille. Both continue into *Ab humilitate incepit* and the taking of the form of a servant. The order and wording of the exposition distinguish this passage from Augustine’s own sermon on the psalm. The attribution follows the IRHT description of Lille and the FAMA work record.
 
-This identifies the passage on Psalm 98. The attribution does not extend to the unplaced third leaf.
+The comparison covers Psalm 98 on the second leaf. The first and third leaves were not compared.
 
 ## Sources and coverage
 

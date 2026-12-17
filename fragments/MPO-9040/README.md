@@ -25,16 +25,16 @@ su(n)t debitores in q(uo) deterio(r)is co(n)dicionis su(n)t q(uam) bruta a(n)i(m
 
 ## Comparison
 
-MPO transcribes the heading and the opening of the section on idleness. Further on, both the fragment and the outermost right column in Paris move from the burial of a living man to Ecclesiastes 9:4. The reading *canis vilis* conflates two words distinguished in the parallel, *canis vivus*, explained as *aliquis vilis strenue operans*.
+MPO transcribes the heading and the opening of the section on idleness. Further on, both the fragment and the outermost right column in Paris move from the burial of a living man to Ecclesiastes 9:4. Stockholm preserves *[ca]nis vivus* followed by *aliquis vilis strenue operans*, just as in Paris. The first reading’s *canis vilis* conflates the two phrases.
 
-The same gloss on Jude 12 follows in both. A tree planted in autumn bears fruit late. An idler who hopes to bear the fruit of penance only at death often dies without it. The explanation of *bis mortui* ends with the debt of both temporal and eternal death. The interpretive links between these quotations locate the passage in Peraldus.
+The same gloss on Jude 12 follows in both. A tree planted in autumn bears fruit late. An idler who hopes to bear the fruit of penance only at death often dies without it. The explanation of *bis mortui* ends with the debt of both temporal and eternal death. Both then turn to *Tertia stultitia* and a vineyard yielding *mille asinatas* of wine. The interpretive links between these quotations locate the passage in Peraldus.
 
 The comparison covers the section on idleness. It leaves open whether the larger collection was copied in full.
 
 ## Sources and coverage
 
 - Riksarkivet, MPO 9040. [Bild 2](https://lbiiif.riksarkivet.se/arkis!R1009040_00002/full/max/0/default.jpg)
-- Paris, BnF, Latin 15919, scan 163. Compare Summa virtutum ac vitiorum, p. 371 (indexed excerpt). [Paris scan 163](https://gallica.bnf.fr/ark:/12148/btv1b100366233/f163.item) · [Direct image 163](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100366233/f163/full/1800,/0/default.jpg) · [BnF description](https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b100366233/manifest.json) · [Print, p. 371](https://books.google.com/books?id=_sk7AAAAcAAJ&pg=PA371)
+- Paris, BnF, Latin 15919, scan 163. Search lead only, Summa virtutum ac vitiorum, p. 371 (indexed excerpt, page not inspected). [Paris scan 163](https://gallica.bnf.fr/ark:/12148/btv1b100366233/f163.item) · [Direct image 163](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100366233/f163/full/1800,/0/default.jpg) · [BnF description](https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b100366233/manifest.json) · [Print, p. 371](https://books.google.com/books?id=_sk7AAAAcAAJ&pg=PA371)
 - [Image packets and reading provenance](../../audits/mpo-50/README.md)
 
 AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.

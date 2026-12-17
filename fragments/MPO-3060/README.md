@@ -26,7 +26,7 @@ cat(i)o(n)es et tonitrua horribil(ia) ut h(abetur) exo(di) .ix.
 
 ## Comparison
 
-MPO identifies the psalms and lists Lyra’s *Moralia* among previous negative comparisons. The match is with his literal exposition. At *Commota est* the Gloss-e text names Rabbi Solomon as authority for a Hebrew custom of recalling the deliverance of the entire people when speaking of individual rescues. The abbreviation before *modus* on the fragment is difficult.
+MPO identifies the psalms and lists Lyra’s *Moralia* among previous negative comparisons. The match is with his literal exposition. At *Commota est* the Gloss-e text names Rabbi Solomon as authority for a Hebrew custom of recalling the deliverance of the entire people when speaking of individual rescues. With the edition as a guide, the signs before *modus* look like *Ra. Sa.*, compatible with Rabbi Solomon. The expansion remains tentative.
 
 The two readings of the earthquake follow in sequence. The people of Egypt tremble, then the literal lightning and thunder of Exodus 9 shake the earth. The edition clarifies *coruscationes* where the reader divided the word. Just below the excerpt the same comparison of divine anger to human anger leads to fire mixed with hail and the explanation of *Inclinavit* without change of place.
 

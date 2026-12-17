@@ -1667,6 +1667,14 @@
         [
           "Catalogue",
           "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ],
+        [
+          "Scan 196",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f196.item"
+        ],
+        [
+          "Direct image 196",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f196/full/1800,/0/default.jpg"
         ]
       ],
       "fragmentarium": {
@@ -1682,7 +1690,7 @@
           }
         ],
         "bibliography": [
-          "Paris, BnF, Latin 432, scans 198–199."
+          "Paris, BnF, Latin 432, scans 198–199 and, for the tentative placement, 196."
         ],
         "persons": [
           {
@@ -1759,8 +1767,8 @@
             "locus": "Bild 1, Bild 2",
             "text_language": "Latin",
             "title": "Collectarium in Psalmos",
-            "description": "Psalm 50, title and commentary through verse 3. MPO leaves the first leaf unplaced. David’s glance at Bathsheba leads into a warning about the theatre, followed by Augustine on sin’s hold over the body.",
-            "remarks": "The previously unplaced first leaf belongs to the commentary on Psalm 50, including its preface and the petition for mercy. Large parts are lost.",
+            "description": "Psalm 50, part of the prefatory commentary and verse 3. MPO leaves the first leaf unplaced. David’s glance at Bathsheba leads into a warning about the theatre, followed by Augustine on sin’s hold over the body.",
+            "remarks": "The comparison places the previously unassigned first leaf. Large parts are lost. The second leaf was not compared.",
             "persons": "Peter of Herentals"
           }
         ],
@@ -1790,7 +1798,7 @@
       "status": "identified",
       "confidence": "high",
       "kind": "theology",
-      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 50, title and commentary through verse 3",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 50, part of the prefatory commentary and verse 3",
       "note": "MPO leaves the first leaf unplaced. David’s glance at Bathsheba leads into a warning about the theatre, followed by Augustine on sin’s hold over the body.",
       "catalogue_date": "14th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001534/manifest",
@@ -1890,7 +1898,7 @@
             "text_language": "Latin",
             "title": "Collectarium in Psalmos",
             "description": "Psalm 54:24. A note on the sword from Matthew leads into the compiler’s citation of Gregory on making good a wasted life, then to Hugh on Romans 6.",
-            "remarks": "The match covers the end of Psalm 54 on Bild 2, where the endings in the Matthew citation are uncertain.",
+            "remarks": "The match covers the end of Psalm 54 on Bild 2.",
             "persons": "Peter of Herentals"
           }
         ],
@@ -2281,7 +2289,7 @@
             "locus": "Bild 2",
             "text_language": "Latin",
             "title": "Collectarium in Psalmos",
-            "description": "Psalm 47:3–5. A city with many houses illustrates the local churches within the universal Church. The surviving strip continues through the image of a physician to the kings who worshipped idols.",
+            "description": "Psalm 47:3–5. The city with many houses illustrates the local churches within the universal Church. Farther down the strip, the commentary turns to the kings who worshipped idols.",
             "remarks": "The comparison places the surviving strip on Psalm 47. The other scraps remain unplaced.",
             "persons": "Peter of Herentals"
           }
@@ -2299,7 +2307,7 @@
       "image": 2,
       "catalogue": "Psalmenkommentar",
       "location": "Surviving line ends, y 922–1265",
-      "cue": "erat in cultu ydolorum",
+      "cue": "tyranni sapientes … erat in cultu",
       "reading": "Image packet before search",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001565_00002/full/max/0/default.jpg",
       "other_photographs": {},
@@ -2311,7 +2319,7 @@
       "confidence": "high",
       "kind": "theology",
       "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 47:3–5",
-      "note": "A city with many houses illustrates the local churches within the universal Church. The surviving strip continues through the image of a physician to the kings who worshipped idols.",
+      "note": "The city with many houses illustrates the local churches within the universal Church. Farther down the strip, the commentary turns to the kings who worshipped idols.",
       "catalogue_date": "14th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001565/manifest",
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001565_00002/full/240,/0/default.jpg",
@@ -2346,7 +2354,7 @@
             "text_language": "Latin",
             "title": "Collectarium in Psalmos",
             "description": "Psalm 69:1–2. Nicholas explains why the psalm opens the canonical hours. A gloss on temptation leads to Hugh on the distraction of those at prayer.",
-            "remarks": "The comparison covers the opening of Psalm 69 on Bild 1, including a variant in the gloss on prayer.",
+            "remarks": "The comparison covers the opening of Psalm 69 on Bild 1 through Hugh’s gloss on distraction at prayer.",
             "persons": "Peter of Herentals"
           }
         ],
@@ -2363,7 +2371,7 @@
       "image": 1,
       "catalogue": "Psalmenkommentar",
       "location": "Right column, below the blue D, y 523–1257",
-      "cue": "principium huius psalmi recitandum esset in ecclesia",
+      "cue": "principium huius psalmi recordandum esset in ecclesia",
       "reading": "Image packet before search",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001585_00001/full/max/0/default.jpg",
       "other_photographs": {},
@@ -2534,7 +2542,7 @@
             "text_language": "Latin",
             "title": "Flores psalmorum",
             "description": "Psalm 98:1, Dominus regnavit. Christ declines an earthly crown and conquers an invisible enemy. Charity replaces avarice and humility replaces pride.",
-            "remarks": "This identifies the passage on Psalm 98. The attribution does not extend to the unplaced third leaf.",
+            "remarks": "The comparison covers Psalm 98 on the second leaf. The first and third leaves were not compared.",
             "persons": "Lietbert of Saint-Ruf"
           }
         ],
@@ -2598,7 +2606,7 @@
             "text_language": "Latin",
             "title": "Commentarius in Evangelium S. Lucae",
             "description": "XXIV, §§31–33, on Luke 24:24–26. Bonaventure distinguishes the disciples’ belief that the body had been removed from their uncertainty about the Resurrection. He then explains the two parts of Christ’s rebuke on the road to Emmaus.",
-            "remarks": "The passage on Luke 24:24 omits nunc exprimit de duobus compared with the Quaracchi text.",
+            "remarks": "The passage on Luke 24:24 omits nunc exprimit de duobus compared with the Quaracchi text. The second leaf was not compared.",
             "persons": "Bonaventure"
           }
         ],
@@ -2656,13 +2664,13 @@
             "locus": "Bild 1",
             "text_language": "Latin",
             "title": "Postilla in totam Bibliam",
-            "description": "Ezekiel 28:26 and the mystical exposition of 28:2. At the end of Ezekiel 28, Hugh explains the return from Babylon, then returns to the prince of Tyre as an image of pride. The indictment widens to include a theologian who thinks he knows everything.",
-            "remarks": "The leaf includes the literal comment on Ezekiel 28:26 before the mystical exposition of 28:2. The two passages run together here.",
+            "description": "Ezekiel 28:25–26 and the mystical exposition of 28:2. At the end of Ezekiel 28, Hugh explains the return from Babylon, then returns to the prince of Tyre as an image of pride. The indictment widens to include a theologian who thinks he knows everything.",
+            "remarks": "The leaf goes directly from the literal comment on Ezekiel 28:25–26 to the mystical exposition of 28:2.",
             "persons": "Hugh of Saint-Cher"
           }
         ],
         "bibliography": [
-          "Hugh of Saint-Cher, Postilla in totam Bibliam, ed. Martin Morard, Sacra Pagina, IRHT-CNRS (2026), Ezekiel 28, literal exposition at 26, letters t–z, and Mystice, letters b–e (V, 97va–b)."
+          "Hugh of Saint-Cher, Postilla in totam Bibliam, ed. Martin Morard, Sacra Pagina, IRHT-CNRS (2026), Ezekiel 28, literal exposition at 25–26, letters r–z, and Mystice, letters b–e (V, 97va–b)."
         ],
         "persons": [
           {
@@ -2685,7 +2693,7 @@
       "status": "identified",
       "confidence": "high",
       "kind": "theology",
-      "identification": "Hugh of Saint-Cher, Postilla in totam Bibliam, Ezekiel 28:26 and the mystical exposition of 28:2",
+      "identification": "Hugh of Saint-Cher, Postilla in totam Bibliam, Ezekiel 28:25–26 and the mystical exposition of 28:2",
       "note": "At the end of Ezekiel 28, Hugh explains the return from Babylon, then returns to the prince of Tyre as an image of pride. The indictment widens to include a theologian who thinks he knows everything.",
       "catalogue_date": "13th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1005306/manifest",
@@ -2719,13 +2727,13 @@
             "locus": "Bild 4",
             "text_language": "Latin",
             "title": "Postilla litteralis super Bibliam",
-            "description": "Daniel 9:27 and 10:1. Nicholas argues that the vision in Daniel 10 continues through the next two chapters. The preceding exposition of the final week of Daniel 9 also matches his literal postil.",
+            "description": "Daniel 9:26–27 and 10:1. Nicholas argues that the vision in Daniel 10 continues through the next two chapters. The preceding exposition of the final week of Daniel 9 also matches his literal postil.",
             "remarks": "The comparison confirms the catalogue’s tentative suggestion of Lyra in the literal postil on both sides of the chapter division.",
             "persons": "Nicholas of Lyra"
           }
         ],
         "bibliography": [
-          "Nicholas of Lyra, Postilla litteralis, ed. Martin Morard, Sacra Pagina, IRHT-CNRS (2026), Daniel 9, §§15–18, and 10, §§1–4 (IV, 1629)."
+          "Nicholas of Lyra, Postilla litteralis, ed. Martin Morard, Sacra Pagina, IRHT-CNRS (2026), Daniel 9, end of §14 and §§15–18, and Daniel 10, §§1–4 (IV, 1629)."
         ],
         "persons": [
           {
@@ -2736,8 +2744,8 @@
       },
       "image": 4,
       "catalogue": "Bibelkommentar",
-      "location": "Left column, y 610–1110, and right column at the blue I, y 435–1110",
-      "cue": "sed mihi videtur quod est una tantum, ut magis patebit legendo litteram",
+      "location": "Left column, y 364–1110, and right column at the blue I, y 435–1110",
+      "cue": "idem ego ostendi in pluribus locis",
       "reading": "Image packet before search",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008002_00004/full/max/0/default.jpg",
       "other_photographs": {},
@@ -2748,7 +2756,7 @@
       "status": "identified",
       "confidence": "high",
       "kind": "theology",
-      "identification": "Nicholas of Lyra, Postilla litteralis super Bibliam, Daniel 9:27 and 10:1",
+      "identification": "Nicholas of Lyra, Postilla litteralis super Bibliam, Daniel 9:26–27 and 10:1",
       "note": "Nicholas argues that the vision in Daniel 10 continues through the next two chapters. The preceding exposition of the final week of Daniel 9 also matches his literal postil.",
       "catalogue_date": "15th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1008002/manifest",
@@ -2837,8 +2845,8 @@
             "locus": "Bild 1",
             "text_language": "Latin",
             "title": "Postilla litteralis super Bibliam",
-            "description": "Exodus 20:3–7. Lyra asks how far the consequences of parents’ conduct extend to their children. He then explains a Jewish division of the opening of the Decalogue into two commandments.",
-            "remarks": "Image 1 matches the literal postil on idolatry and on the division of the commandments. Surface loss prevents a full collation.",
+            "description": "Exodus 20:3 through the opening of 20:8. Lyra asks how far the consequences of parents’ conduct extend to their children. He then explains a Jewish division of the opening of the Decalogue into two commandments.",
+            "remarks": "Bild 1 matches the literal postil on idolatry, the division of the commandments and the transition to the Sabbath. Surface loss prevents a full collation.",
             "persons": "Nicholas of Lyra"
           }
         ],
@@ -2854,7 +2862,7 @@
       },
       "image": 1,
       "catalogue": "Bibelkommentar",
-      "location": "Right column, y 520–900, and left column, y 694–1106",
+      "location": "Right column, y 520–1120, and left column, y 694–1106",
       "cue": "dando bona filiis pro bonitate patrum",
       "reading": "Image packet before search",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010357_00001/full/max/0/default.jpg",
@@ -2866,7 +2874,7 @@
       "status": "identified",
       "confidence": "high",
       "kind": "theology",
-      "identification": "Nicholas of Lyra, Postilla litteralis super Bibliam, Exodus 20:3–7",
+      "identification": "Nicholas of Lyra, Postilla litteralis super Bibliam, Exodus 20:3 through the opening of 20:8",
       "note": "Lyra asks how far the consequences of parents’ conduct extend to their children. He then explains a Jewish division of the opening of the Decalogue into two commandments.",
       "catalogue_date": "15th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1010357/manifest",
@@ -2989,7 +2997,7 @@
             "text_language": "Latin",
             "title": "Glose super Unum ex quatuor",
             "description": "Passion, tearing of the veil, resurrection of the saints and the centurion, Matthew 27:51–54 with Mark 15:38–39. The Gospel harmony gloss compares the risen Christ and the saints with Jacob crossing the Jordan alone and returning with a company. The same gloss then discusses the Virgin and the centurion.",
-            "remarks": "The Passion glosses agree with the anonymous commentary on the Gospel harmony in BnF Latin 15585."
+            "remarks": "The Passion glosses agree with the commentary on the Gospel harmony in BnF Latin 15585, unattributed in the descriptions consulted."
           }
         ],
         "bibliography": [
@@ -3053,8 +3061,8 @@
             "locus": "Bild 2",
             "text_language": "Latin",
             "title": "Sermones de tempore",
-            "description": "Sermon on 1 Corinthians 15:10, Gratia Dei sum id quod sum. John of Abbeville’s sermon moves from a wound that needs the plaster of confession to the clothing in Ezekiel 16. Its many threads and colours distinguish gifts essential for salvation from gifts that adorn it.",
-            "remarks": "A sermon on grace as transmitted in BnF Latin 2909. Ezekiel 16 supplies the extended illustration following Paul’s words.",
+            "description": "Sermon for the eleventh Sunday, Notum vobis facio evangelium (1 Corinthians 15:1), passage on 15:10 and Ezekiel 16. John of Abbeville’s sermon moves from a wound that needs the plaster of confession to the clothing in Ezekiel 16. Its many threads and colours distinguish gifts essential for salvation from gifts that adorn it.",
+            "remarks": "The surviving passage develops 1 Corinthians 15:10 within the sermon opening at 15:1 in BnF Latin 2909.",
             "persons": "John of Abbeville"
           }
         ],
@@ -3082,7 +3090,7 @@
       "status": "identified",
       "confidence": "high",
       "kind": "theology",
-      "identification": "John of Abbeville, Sermones de tempore, Sermon on 1 Corinthians 15:10, Gratia Dei sum id quod sum",
+      "identification": "John of Abbeville, Sermones de tempore, Sermon for the eleventh Sunday, Notum vobis facio evangelium (1 Corinthians 15:1), passage on 15:10 and Ezekiel 16",
       "note": "John of Abbeville’s sermon moves from a wound that needs the plaster of confession to the clothing in Ezekiel 16. Its many threads and colours distinguish gifts essential for salvation from gifts that adorn it.",
       "catalogue_date": "13th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1004083/manifest",
@@ -3100,6 +3108,10 @@
         [
           "Electronic text",
           "https://summa.fwoar.co/albert/de-spiritu-et-respiratione/De-Spiritu-Et-Respiratione.html"
+        ],
+        [
+          "Borgnet, p. 219",
+          "https://www.arts.uwaterloo.ca/~albertus/PDFs/Borgnet-volumen%2009.pdf#page=223"
         ]
       ],
       "fragmentarium": {
@@ -3110,12 +3122,12 @@
             "text_language": "Latin",
             "title": "De spiritu et respiratione",
             "description": "I, tractate 1, chapter 4. Albert defines the bodily spirit that serves the soul, then explains each part of the definition in turn.",
-            "remarks": "The continuous comparison uses the electronic text. The heading and exposition place this passage in natural philosophy.",
+            "remarks": "The heading, definition and explanation agree with the chapter printed in Albert’s Opera omnia, IX, p. 219b.",
             "persons": "Albert the Great"
           }
         ],
         "bibliography": [
-          "Albert the Great, De spiritu et respiratione I.1.4, electronic text, Quid sit secundum veritatem spiritus animalis."
+          "Albert the Great, De spiritu et respiratione I.1.4, Opera omnia, ed. Auguste Borgnet, IX (Paris, 1890), p. 219b, and electronic text."
         ],
         "persons": [
           {
@@ -3187,6 +3199,10 @@
         [
           "IRHT, work and incipit",
           "https://bibale.irht.cnrs.fr/FAMA.php/38761"
+        ],
+        [
+          "FAMA work record",
+          "https://fama.irht.cnrs.fr/en/oeuvre/268507"
         ]
       ],
       "fragmentarium": {
@@ -3272,7 +3288,7 @@
           }
         ],
         "bibliography": [
-          "Paris, BnF, Latin 15919, scan 163. Compare Summa virtutum ac vitiorum, p. 371 (indexed excerpt)."
+          "Paris, BnF, Latin 15919, scan 163. Search lead only, Summa virtutum ac vitiorum, p. 371 (indexed excerpt, page not inspected)."
         ],
         "persons": [
           {
@@ -3406,8 +3422,8 @@
             "locus": "Bild 1",
             "text_language": "Latin",
             "title": "Glossa in Summam de paenitentia Raimundi de Pennaforti",
-            "description": "I.7, De apostatis. A gloss asks whether a returning apostate may bring an accusation, testify or receive promotion. The same ordered list and its continuation appear in Troyes and in the printed gloss on Raymond of Peñafort.",
-            "remarks": "The identification concerns the gloss. The authorship of this particular entry remains open."
+            "description": "I.7, De apostatis. A gloss explains that a reconciled apostate who resumes the habit may bring an accusation, testify or receive promotion. Troyes and the printed gloss on Raymond of Peñafort give the same list in the same order.",
+            "remarks": "Only the narrow right column was compared. The wide left column and the authorship of this particular gloss remain open."
           }
         ],
         "bibliography": [
@@ -3429,7 +3445,7 @@
       "confidence": "high",
       "kind": "law",
       "identification": "Glossa in Summam de paenitentia Raimundi de Pennaforti, I.7, De apostatis",
-      "note": "A gloss asks whether a returning apostate may bring an accusation, testify or receive promotion. The same ordered list and its continuation appear in Troyes and in the printed gloss on Raymond of Peñafort.",
+      "note": "A gloss explains that a reconciled apostate who resumes the habit may bring an accusation, testify or receive promotion. Troyes and the printed gloss on Raymond of Peñafort give the same list in the same order.",
       "catalogue_date": "second half of the 13th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011512/manifest",
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011512_00001/full/240,/270/default.jpg",
@@ -3468,7 +3484,7 @@
             "text_language": "Latin",
             "title": "Opus postillarum (Sermones de tempore, pars aestivalis)",
             "description": "First and second Sundays after Easter, on John 20:19 and 10:11–16. Christ stands surety for a debt and gives his life even for enemies. The sermon on the other sheep follows, with another match on the preceding Sunday’s Gospel.",
-            "remarks": "The two Eastertide sermons agree with Pal. lat. 450 with differences in rubric and the close before John 10:16.",
+            "remarks": "Both Eastertide sermons agree with Pal. lat. 450, including the reminder about the surety before John 10:16. The rubric on Bild 1 differs.",
             "persons": "Jordan of Quedlinburg"
           }
         ],
@@ -3542,7 +3558,7 @@
             "text_language": "Latin",
             "title": "Reductorium morale",
             "description": "Book V, De nocte and De festo neomenie. Bersuire explains why the horns blown at the new moon recalled pastoral ancestors. His shift from Sabbath observance to the new moon and then to Christ’s birth also occurs in the Paris copy.",
-            "remarks": "The Paris manuscript lacks the same red headings and has a shorter version of the passage on shepherds.",
+            "remarks": "In the passage on the shepherds Stockholm has pecudum vel pecorum where Paris has pecorum. Paris lacks the same red headings.",
             "persons": "Pierre Bersuire"
           }
         ],
@@ -3663,8 +3679,8 @@
           "https://archive.org/details/bub_gb_ktbtnlekQP8C/page/n415/mode/1up"
         ],
         [
-          "Title page",
-          "https://archive.org/details/bub_gb_ktbtnlekQP8C/page/n6/mode/1up"
+          "Title page, part II",
+          "https://archive.org/details/bub_gb_ktbtnlekQP8C/page/n254/mode/1up"
         ],
         [
           "Commentary and lecture numbers",
@@ -3678,13 +3694,13 @@
             "locus": "Bild 2, Bild 1, Bild 3",
             "text_language": "Latin",
             "title": "Commentarius in librum Sapientiae",
-            "description": "Lectio 212 on the end of Wisdom and lectio 213, the epilogue. Holcot closes his commentary by explaining how a theologian should read Scripture. The other leaf lists four sorts of sinners who magnify themselves, in contrast to God magnifying his people.",
+            "description": "End of Wisdom and epilogue, lectures 212–213 in the 1689 edition. Holcot closes his commentary by explaining how a theologian should read Scripture. The other leaf lists four sorts of sinners who magnify themselves, in contrast to God magnifying his people.",
             "remarks": "The leaves preserve material from the two concluding lectures in reverse image order. The recast edition differs in divisions, citations and wording.",
             "persons": "Robert Holcot"
           }
         ],
         "bibliography": [
-          "Robert Holcot, Phoenix rediviva, seu Postilla super librum Sapientiae Salomonis, recast by Raymund Ortz (Cologne, Arnold Metternich, 1689), pp. 363–366."
+          "Robert Holcot, Phoenix rediviva, seu Postilla super librum Sapientiae Salomonis, recast by Raymund Ortz (Cologne, Arnold Metternich, 1689), pars secunda, pp. 363–366."
         ],
         "persons": [
           {
@@ -3710,7 +3726,7 @@
       "status": "identified",
       "confidence": "high",
       "kind": "theology",
-      "identification": "Robert Holcot, Commentarius in librum Sapientiae, Lectio 212 on the end of Wisdom and lectio 213, the epilogue",
+      "identification": "Robert Holcot, Commentarius in librum Sapientiae, End of Wisdom and epilogue, lectures 212–213 in the 1689 edition",
       "note": "Holcot closes his commentary by explaining how a theologian should read Scripture. The other leaf lists four sorts of sinners who magnify themselves, in contrast to God magnifying his people.",
       "catalogue_date": "14th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1002551/manifest",
@@ -3744,8 +3760,8 @@
             "locus": "Bild 2, Bild 3",
             "text_language": "Latin",
             "title": "Speculum beatae Mariae Virginis",
-            "description": "Lectiones X and XI. Conrad compares Mary's mercy to the sun outshining the moon. He then asks whether God, who could make a greater world or sky, could make a greater mother.",
-            "remarks": "The manuscript expands the introduction to Bernard on p. 133 and varies the wording about the son on p. 134.",
+            "description": "Lectiones X and XI. Conrad compares Mary’s mercy to the sun outshining the moon. He argues that God could make a greater world or heaven but could make no greater mother than the mother of God.",
+            "remarks": "The manuscript expands the introduction to Bernard on p. 133. The comparison also covers the image of dawn in the next lesson.",
             "persons": "Conrad of Saxony"
           }
         ],
@@ -3776,7 +3792,7 @@
       "confidence": "high",
       "kind": "theology",
       "identification": "Conrad of Saxony, Speculum beatae Mariae Virginis, Lectiones X and XI",
-      "note": "Conrad compares Mary's mercy to the sun outshining the moon. He then asks whether God, who could make a greater world or sky, could make a greater mother.",
+      "note": "Conrad compares Mary’s mercy to the sun outshining the moon. He argues that God could make a greater world or heaven but could make no greater mother than the mother of God.",
       "catalogue_date": "second half of the 13th to first half of the 14th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1010881/manifest",
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1010881_00002/full/240,/0/default.jpg",
@@ -3799,14 +3815,14 @@
         ]
       ],
       "fragmentarium": {
-        "title": "Officium Corporis Christi",
+        "title": "Lectiones de festo Corporis Christi",
         "content": [
           {
             "locus": "Bild 3",
             "text_language": "Latin",
-            "title": "Officium Corporis Christi",
-            "description": "Matins readings, indulgences and manna. A schedule of indulgences for Corpus Christi leads straight into the lesson on manna in the desert. A lectionary from Beaune preserves both in sequence.",
-            "remarks": "The comparison identifies the sequence of lessons. It leaves the local use, compiler and type of the parent book open."
+            "title": "Lectiones de festo Corporis Christi",
+            "description": "Indulgences and manna. A schedule of indulgences for Corpus Christi leads straight into the lesson on manna in the desert. A lectionary from Beaune preserves both in sequence.",
+            "remarks": "The comparison identifies the text of two Corpus Christi lessons. The type and liturgical use of the parent book remain open."
           }
         ],
         "bibliography": [
@@ -3827,7 +3843,7 @@
       "status": "identified",
       "confidence": "high",
       "kind": "liturgy",
-      "identification": "Officium Corporis Christi, Matins readings, indulgences and manna",
+      "identification": "Lectiones de festo Corporis Christi, Indulgences and manna",
       "note": "A schedule of indulgences for Corpus Christi leads straight into the lesson on manna in the desert. A lectionary from Beaune preserves both in sequence.",
       "catalogue_date": "14th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1004222/manifest",
@@ -3845,6 +3861,10 @@
         [
           "Chapters 16–17, col. 245",
           "https://www.mercaba.es/germania/oficio_divino_II_de_pedro_damian.pdf#page=8"
+        ],
+        [
+          "Opening, cols. 231–232",
+          "https://www.mercaba.es/germania/oficio_divino_II_de_pedro_damian.pdf#page=1"
         ]
       ],
       "fragmentarium": {
@@ -3860,7 +3880,7 @@
           }
         ],
         "bibliography": [
-          "Peter Damian, Opusculum XI, Liber qui dicitur Dominus vobiscum, chapters 16–17, PL 145, col. 245."
+          "Peter Damian, Opusculum XI, Liber qui appellatur Dominus vobiscum, PL 145, cols. 231–232 (opening) and 245 (chapters 16–17)."
         ],
         "persons": [
           {
@@ -3872,7 +3892,7 @@
       "image": 4,
       "catalogue": "Theologischer Traktat",
       "location": "Right column, end of chapter above the blue S and text below, y 500–1110",
-      "cue": "nonnulla in ecclesiasticis observationibus",
+      "cue": "prolatione verborum … universitatis officium",
       "reading": "Source-assisted",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003603_00004/full/max/0/default.jpg",
       "other_photographs": {

@@ -30,7 +30,7 @@ cu(m) int(er)dicta possessoria hoc adipiscende possessio(n)is
 
 The catalogue quotes the beginning of the question and records several unsuccessful comparisons. At the foot of Paris f. 45v the red heading leads into *Superius tractatum est de ordine cognitionis*. Paris helps resolve the initial S and the contrast of claims brought *a diversis partibus* or *ab eadem*.
 
-The comparison continues across the turn to f. 46r. Both witnesses ask when the questions coincide and when they do not. They count as many possessory questions as there are possessory interdicts and begin with acquiring possession, *adipiscende possessionis*. The continuation supplies evidence beyond the heading and MPO’s incipit. The catalogue of Latin 14325 places this part of the volume in Geoffrey’s Summa.
+The comparison continues across the turn to f. 46r. Both witnesses ask when the questions coincide and when they do not. Stockholm appears to go directly from *questiones possessionis* to *concurrunt cum*, where Paris repeats *questio possessionis*. Both count as many possessory questions as there are possessory interdicts and distinguish acquiring, retaining and recovering possession. The continuation supplies evidence beyond the heading and MPO’s incipit. The catalogue of Latin 14325 places this part of the volume in Geoffrey’s Summa.
 
 MPO records causa as an addition in another hand in the heading. The identification rests on the exposition below it.
 

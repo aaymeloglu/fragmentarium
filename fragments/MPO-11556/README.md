@@ -31,11 +31,11 @@ nob(is) decid(er)e de mente. […] magis
 
 MPO records the two Gospel openings and leaves the sermons unidentified. Its related entry for Fr 3543 in Codex 1666 already suggests comparing a postil of Iordanus de Saxonia. Heidelberg names the author of Vatican Pal. lat. 450 as Iordanus de Quedlinburg, the Augustinian also called Jordan of Saxony.
 
-In Bild 4 and Pal. lat. 450, f. 21rb, the surety for the human race pays the debt. Matthew 20 introduces a distinction between great and greater charity, since Christ died even for enemies. Jeremiah 12 and Isaiah 53 follow. The Vatican text supports *attendenda* for the first reader’s *tradenda* and *fideiussoris* for *redemptionis?*. Stockholm continues with a reminder of the surety before the next lemma. The Vatican copy moves to a shorter close at the top of f. 21va. Both then explain *Et alias oves habeo* as the third part on how Christ brings different sheep into one fold, starting with the predestined among the Gentiles.
+In Bild 4 and Pal. lat. 450, f. 21rb, the surety for the human race pays the debt. Matthew 20 introduces a distinction between great and greater charity, since Christ died even for enemies. Jeremiah 12 and Isaiah 53 follow. The Vatican text supports *attendenda* for the first reader’s *tradenda* and *fideiussoris* for *redemptionis?*. The reminder *Gratiam fideiussoris ne obliviscaris, dedit enim pro te animam suam* occurs in both copies. It falls at the top of f. 21va in the Vatican manuscript, across the turn from the preceding sentence. Both then explain *Et alias oves habeo* as the third part on how Christ brings different sheep into one fold, starting with the predestined among the Gentiles.
 
 Bild 1, right column, independently matches f. 17ra. After *Cum esset sero* the preacher passes from the bodily visit to the disciples to the spiritual visit to the soul. Both specify its preparation, the manner of the coming and what Christ does in the soul. The Vatican rubric here reads *Subsermo tertius* where Stockholm has *Sermo de eodem*.
 
-The two Eastertide sermons agree with Pal. lat. 450 with differences in rubric and the close before John 10:16.
+Both Eastertide sermons agree with Pal. lat. 450, including the reminder about the surety before John 10:16. The rubric on Bild 1 differs.
 
 ## Sources and coverage
 

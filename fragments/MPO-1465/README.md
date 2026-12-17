@@ -29,7 +29,7 @@ habeo ponendi a(n)i(m)am mea(m) et potesta(te)m
 
 ## Comparison
 
-MPO quotes Nicholas on Judas at *Etenim homo pacis mee*. The preceding passage on Bild 2 supplies a longer comparison. Cassiodorus explains the charge through the words to Pilate. *Nicolaus* then introduces another reading with *Vel constituerunt*, the order to guard the dead Christ for fear that the disciples might carry him away. Paris breaks the sentence across ff. 75v–76r. Stockholm has *ideo subditur* after Matthew 27 where Paris reads *unde subdit*.
+MPO quotes Nicholas on Christ’s enemies from the right column of f. 1r. The quotation belongs to the gloss on *Etenim homo pacis mee*. The preceding passage on Bild 2 supplies a longer comparison. Cassiodorus explains the charge through the words to Pilate. *Nicolaus* then introduces another reading with *Vel constituerunt*, the order to guard the dead Christ for fear that the disciples might carry him away. Paris breaks the sentence across ff. 75v–76r. After Matthew 27 Stockholm reads *ideo* where Paris has *unde*. The ending of the following verb is worn.
 
 On *Numquid qui dormit*, Hugh gives the attackers’ expectation that Christ would never rise. Cassiodorus answers *Immo adicere potuit ut protinus resurgat*. The appeal to John 10 leads directly back to Nicholas on Judas, the familiar disciple who carried the money. The intervening voices and the return to Nicholas support the work catalogued under Petrus de Herenthals. The first reading’s *protinus* fits this context.
 

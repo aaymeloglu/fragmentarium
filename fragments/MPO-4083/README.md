@@ -1,4 +1,4 @@
-# MPO-4083 · John of Abbeville, Sermones de tempore, Sermon on 1 Corinthians 15:10, Gratia Dei sum id quod sum
+# MPO-4083 · John of Abbeville, Sermones de tempore, Sermon for the eleventh Sunday, Notum vobis facio evangelium (1 Corinthians 15:1), passage on 15:10 and Ezekiel 16
 
 **Identification.** John of Abbeville’s sermon moves from a wound that needs the plaster of confession to the clothing in Ezekiel 16. Its many threads and colours distinguish gifts essential for salvation from gifts that adorn it.
 
@@ -28,13 +28,13 @@ The [first reading, bay 11](../../audits/mpo-50/bay.md) was made from a numbered
 
 ## Comparison
 
-MPO calls this a biblical commentary and recognizes 1 Corinthians 15:10. The sermon beginning on Paris, BnF, Latin 2909, f. 158r treats human corruption, fault and grace in turn. On f. 158v and the Stockholm strip the image of an untreated wound develops into a warning against spreading sin by example, the *confessionis emplastrum* and the alternatives of despair and presumption. Both go on to Paul’s account of grace and then to the washing, anointing and clothing of Ezekiel 16.
+MPO calls this a biblical commentary and recognizes 1 Corinthians 15:10. On f. 158r of Paris, BnF, Latin 2909, the sermon opens with *Notum vobis facio evangelium* (1 Corinthians 15:1) and identifies the eleventh Sunday in *In hac dominica xi*. It treats human corruption, fault and grace in turn. On f. 158v and the Stockholm strip the image of an untreated wound develops into a warning against spreading sin by example, the *confessionis emplastrum* and the alternatives of despair and presumption. Both go on to Paul’s account of grace and then to the washing, anointing and clothing of Ezekiel 16.
 
 Paris helps correct two uncertain points in the image reading. The shoes are *calciavi te iacincto*, associated with spiritual works and the colour of heaven. The figure met *in aera* is the judge coming through the air. Paris gives *argento eloquentie*, while Stockholm appears to read *auro eloquencie*. The many threads of the final garment and its colours introduce the same distinction between substance and ornament. Both witnesses proceed to virtues, miracles and the gift of tongues. The binding hides several words at the left edge.
 
 The BnF description assigns ff. 1v–203 of Latin 2909 to the sermons of Johannes Halgrinus de Abbatisvilla. The attribution follows that catalogue for this part of the collection.
 
-A sermon on grace as transmitted in BnF Latin 2909. Ezekiel 16 supplies the extended illustration following Paul’s words.
+The surviving passage develops 1 Corinthians 15:10 within the sermon opening at 15:1 in BnF Latin 2909.
 
 ## Sources and coverage
 

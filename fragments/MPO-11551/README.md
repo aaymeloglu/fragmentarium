@@ -27,11 +27,11 @@ in corpore regnare et si tunc · s(cilicet) ante resurre(ctio)ne(m)
 
 MPO notes the parallel Gospel texts and quotes the wheel within a wheel and the spirit in the bark. In Paris, BnF, Latin 15585, view 214, the temple veil becomes the covering of Scripture, then the division into two testaments leads to those very images. In the left column in Stockholm the abbreviated contrast *per summum* and *per imum* follows as it does in Paris.
 
-The following Paris opening supplies a second long sequence. The gloss distinguishes *multis* from *omnibus*, contrasts Jerome and Augustine on the duration of the saints’ appearance, invokes Jacob at the Jordan, and draws an inference about the Virgin. Paris has *probabilius* where the image reader gave *plausibilius*, and adds *suo* after *baculo*. Stockholm places *in corpore* before *regnare*, Paris after it. The transition to the centurion’s confession, the Arians and the faith of the Gentiles agrees beyond the patristic citations.
+The following Paris opening supplies a second long sequence. The gloss distinguishes *multis* from *omnibus*, contrasts Jerome and Augustine on the duration of the saints’ appearance, invokes Jacob at the Jordan, and draws an inference about the Virgin. Stockholm appears to agree with Paris in *probabilius*, read initially as *plausibilius*. Paris adds *suo* after *baculo*. Stockholm places *in corpore* before *regnare*, Paris after it. The transition to the centurion’s confession, the Arians and the faith of the Gentiles agrees beyond the patristic citations.
 
 The BnF manifest titles this commentary *Glose super Unum ex quatuor*. Bibale also lists the postil under Latin 15585. Neither source names its author. The match concerns this sequence of glosses on the Passion.
 
-The Passion glosses agree with the anonymous commentary on the Gospel harmony in BnF Latin 15585.
+The Passion glosses agree with the commentary on the Gospel harmony in BnF Latin 15585, unattributed in the descriptions consulted.
 
 ## Sources and coverage
 

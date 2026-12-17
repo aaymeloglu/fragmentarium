@@ -1,6 +1,6 @@
 # MPO-10881 · Conrad of Saxony, Speculum beatae Mariae Virginis, Lectiones X and XI
 
-**Identification.** Conrad compares Mary's mercy to the sun outshining the moon. He then asks whether God, who could make a greater world or sky, could make a greater mother.
+**Identification.** Conrad compares Mary’s mercy to the sun outshining the moon. He argues that God could make a greater world or heaven but could make no greater mother than the mother of God.
 
 The [Riksarkivet viewer](https://sok.riksarkivet.se/bildvisning/R1010881) shows the parchment catalogued under 2408 Bremensia 115 1563. The [MPO catalogue, version 1.1](https://zenodo.org/records/24537476) lists it under 10881 as *Theologischer Traktat* (second half of the 13th to first half of the 14th century).
 
@@ -31,11 +31,11 @@ alia mat(er) q(ua)m virgo, nec
 
 The catalogue describes an anonymous Marian text with quotations attributed to Bernard. On Bild 2 the left column follows *lectio* X, p. 133, from *innumerabilem miseriam* through the comparison of Mary's earlier and later mercy with moon and sun. The witness has *Audi quid de hoc beatus Bernardus sentiat. Ait enim sic* where the print goes straight to *ait*. The right column takes up the next division, God's mother, with Elizabeth's greeting and the argument from world, heaven and mother in that order (p. 134).
 
-The paired comparisons on p. 134 clarify the first reading. The manuscript's *cui talis decentissimus fuit* corresponds to *cui talis filius decentissimus* in print. The following *qua maiorem* makes Mary the measure of comparison. At the start of Bernard's next quotation the witness appears to read *dominum* where the edition has *Deum*.
+The paired comparisons on p. 134 clarify the first reading. The print has *cui talis filius decentissimus*. Strokes after *talis* and at the column edge in Stockholm could mark a correction, so the apparent omission of *filius* is uncertain. The following *qua maiorem* makes Mary the measure of comparison. At the start of Bernard's next quotation the witness appears to read *dominum* where the edition has *Deum*.
 
 Bild 3, left and right columns, moves to *lectio* XI (p. 159). After a quotation on hostile powers it introduces Mary as dawn, then workers at sunrise, Nehemiah's spears and the gloss *nos ipsi, non nostri vicarii*. Both the divisions and the prose around the citations agree with Conrad's work as edited under his name at Quaracchi. The two leaves represent separate passages.
 
-The manuscript expands the introduction to Bernard on p. 133 and varies the wording about the son on p. 134.
+The manuscript expands the introduction to Bernard on p. 133. The comparison also covers the image of dawn in the next lesson.
 
 ## Sources and coverage
 

@@ -28,11 +28,11 @@ conf(er)eba(n)t q(uia) no(n)du(m) sapieba(n)t celes
 
 MPO places the leaves at Luke 24:23–28 and 40–45 and quotes the identification of Peter and John. On the first recto the left column continues with the purpose of calling two witnesses, *ut firmum sit eorum testimonium*, and their hesitation about the Resurrection. These are the argument and vocabulary of §31 across pp. 594–595 of the Quaracchi edition. Its title page names Bonaventure and the commentary.
 
-The manuscript passes from *de Petro* to *ut firmum*, omitting the edition’s *nunc exprimit de duobus*. The print has *igitur, qui* where the first reader proposed *ergo quod*, and *terrebantur, sed non laetificabantur* where that reading suggested *turbabantur* and *certificabantur*. The latter two manuscript verbs remain difficult. Both texts go on from hesitation to the contrast between heavenly and earthly things and the quotation from Isaiah.
+The manuscript passes from *de Petro* to *ut firmum*, omitting the edition’s *nunc exprimit de duobus*. The print has *igitur, qui* where the first reader proposed *ergo quod*. The manuscript reads *terrebantur sed non letificabantur*, agreeing with the print. The first reader’s *turbabantur* and *certificabantur* were misreadings. Both texts go on from hesitation to the contrast between heavenly and earthly things and the quotation from Isaiah.
 
 In the right column §32 explains *stultos* by the descent from spirit to flesh, cites Galatians 3, then explains *tardos* by reluctance to believe Christ’s glory and Resurrection. Section 33 follows with *opportunum et convenientissimum* and the remedy for sins. This sequence across changes of lemma identifies the commentary. The comparison with the printed pages covers this part of the first leaf.
 
-The passage on Luke 24:24 omits nunc exprimit de duobus compared with the Quaracchi text.
+The passage on Luke 24:24 omits nunc exprimit de duobus compared with the Quaracchi text. The second leaf was not compared.
 
 ## Sources and coverage
 

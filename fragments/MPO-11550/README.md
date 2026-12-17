@@ -26,16 +26,16 @@ in eo mot(us) et mouens? q(uia) ultimo […] ad act(us) uite
 
 ## Comparison
 
-MPO quotes the heading with a question over *animalis*. The red chapter number *IIII* is visible on the fragment. The electronic text gives the heading between chapters III and V without a separate chapter number. The chapter headed *Quid sit secundum veritatem spiritus animalis* opens with a review of earlier opinions. The following definition describes a body composed of elements, having the form of air and serving the soul as an instrument in all acts of life.
+MPO quotes the heading with a question over *animalis*. The red chapter number *IIII* is visible on the fragment. The electronic text gives the heading between chapters III and V without a separate chapter number. Borgnet’s edition prints chapter IV and the heading *Quid sit secundum veritatem spiritus animalis* on p. 219, column b. Albert opens by proposing to gather what is true from the opinions just reviewed. The following definition describes a body composed of elements, having the form of air and serving the soul as an instrument in all acts of life.
 
-The exposition then explains the genus, the material composition, the distinction from other mixtures and the role of spirit in an animate body. The phrase *motum et movens* leads to vegetative activity, sensation and movement. This analysis identifies the chapter even where the definition might circulate by itself. The electronic text gives *compositum* where the first reader proposed *primum*. The abbreviated adjective in the photograph remains difficult.
+The exposition then explains the genus, the material composition, the distinction from other mixtures and the role of spirit in an animate body. The phrase *motum et movens* leads to vegetative activity, sensation and movement. This analysis identifies the chapter even where the definition might circulate by itself. The abbreviation where the first reader proposed *primum* fits *compositum* in the printed and electronic texts.
 
-The continuous comparison uses the electronic text. The heading and exposition place this passage in natural philosophy.
+The heading, definition and explanation agree with the chapter printed in Albert’s Opera omnia, IX, p. 219b.
 
 ## Sources and coverage
 
 - Riksarkivet, MPO 11550. [Bild 1](https://lbiiif.riksarkivet.se/arkis!R1011550_00001/full/max/0/default.jpg)
-- Albert the Great, De spiritu et respiratione I.1.4, electronic text, Quid sit secundum veritatem spiritus animalis. [Electronic text](https://summa.fwoar.co/albert/de-spiritu-et-respiratione/De-Spiritu-Et-Respiratione.html)
+- Albert the Great, De spiritu et respiratione I.1.4, Opera omnia, ed. Auguste Borgnet, IX (Paris, 1890), p. 219b, and electronic text. [Electronic text](https://summa.fwoar.co/albert/de-spiritu-et-respiratione/De-Spiritu-Et-Respiratione.html) · [Borgnet, p. 219](https://www.arts.uwaterloo.ca/~albertus/PDFs/Borgnet-volumen%2009.pdf#page=223)
 - [Image packets and reading provenance](../../audits/mpo-50/README.md)
 
 AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.

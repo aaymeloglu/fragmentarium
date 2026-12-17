@@ -16,17 +16,27 @@ Each AI reader saw only numbered PNGs of the full images, rotated where indicate
 - [Bay](bay.md) · [inputs](bay.json).
 - [Elm](elm.md) · [inputs](elm.json).
 
-The published reports quote the first readings. The comparisons use normalized spelling for Latin anchors. Corrections, reconstructions and checks of additional passages after a lead are source-assisted. The reports do not establish a full transcription, textual descent or physical joins. There has been no human palaeographic review.
+The published reports quote the first readings except where the match rests on a different photograph, as in MPO 3603. The comparisons use normalized spelling for Latin anchors. Corrections, reconstructions and checks of additional passages after a lead are source-assisted. The reports do not establish a full transcription, textual descent or physical joins. There has been no human palaeographic review.
 
 ## Results
 
 Of 50 new records, 34 have passage identifications and 16 remain open. All eleven follow-ups to Codex 219 matched Peter of Herentals. This brings the group to sixteen records with separate comparisons. The very narrow remnant in [MPO 1565](../../fragments/MPO-1565/README.md) preserves the end of the comparison of the Church to a city and the turn to the kings in Psalm 47.
+
+The [Biblissima description of Paris, BnF, Latin 432](https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db) transcribes the explicit naming Petrus de Herenthals and dating completion of the compilation to January 1374. The separate colophon on f. 263v dates the Paris copy to 1416. Neither date establishes when the Stockholm fragments were copied.
 
 Of the 39 fresh selections, 23 matched. Three have Nicholas of Lyra’s literal postil, on Exodus, Psalms and Daniel. The 23 also include Thomas of Chobham’s Summa confessorum, identified from the text in Paris NAL 1001, and an index to John de Burgh’s manual. The [ledger](../../data/mpo.json) now covers 90 MPO numbers across three samples, with 61 identifications and 29 open records.
 
 ## Checks and limits
 
 We searched the machine readings of 32,763 digitisations in [CoMMA](../../tools/COMMA.md) for all 50 records. Each identification rests on a comparison with the photographed text and a manuscript or edition. The reports link the passages and distinguish print search snippets from page comparisons. On [MPO 3603](../../fragments/MPO-3603/README.md) the first attempt was on the badly damaged Bild 3. The match comes from the catalogue quotation and a source-assisted comparison of Bild 4. Other checks of additional sides also used the candidate text.
+
+### Second model review
+
+On 17 December 2026 Claude Fable 5.2 reviewed all 34 proposed identifications. It saw the proposed reports, crops of the Stockholm photographs and corresponding manuscript images or edition passages. This was a source-assisted check. It supported all 34 passage matches. The review did not cover the 16 open records, independently verify every attribution or check every face. The first readings remain unchanged.
+
+The revised comparisons distinguish misreadings from textual differences, including the wording on prayer in [MPO 1585](../../fragments/MPO-1585/README.md). The claim for [MPO 4222](../../fragments/MPO-4222/README.md) covers the text of two lessons. The type of book remains uncertain. The possible placement of Bild 3 in [MPO 1532](../../fragments/MPO-1532/README.md) remains outside the proposed catalogue fields.
+
+### Earlier identifications
 
 The catalogue’s literature field is empty for these 50 records. The descriptions, cross-references and exclusions supplied important leads. For instance, the entry for another record of Codex 1666 already suggests Jordan’s postil. Searches for earlier identifications by record number, host, author and work were selective. No claim of priority follows from these checks.
 

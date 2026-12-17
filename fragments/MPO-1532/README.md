@@ -30,14 +30,16 @@ si uoluisses […]
 
 MPO already quotes Nicholas on Hebrew use of the future for the optative. In Bild 2 and Paris scan 199, column b, this remark leads into *et os meum*, the mouth closed by sin. Hugh comments on *laudem tuam* before Nicholas resumes with a petition for restoration. Both the order of the labels and surviving words around the abraded patches support the comparison.
 
-The top of Bild 1 carries *super nivem dealbabor*. Paris scan 198, column a, compares spiritual whitening with bodily whitening and then introduces Hugh on hyssop. The change to Hugh survives in red. The handwriting is badly worn here. The first reader’s tentative reference to original justice is not needed to establish this passage. The [additional readings](../../audits/mpo-50/ash.md) are images 18 and 1. Bild 3 yielded only scattered words.
+The top of Bild 1 carries *super nivem dealbabor*. Paris scan 198, column a, compares spiritual whitening with bodily whitening and then introduces Hugh on hyssop. The change to Hugh survives in red. The handwriting is badly worn here. The first reader’s tentative reference to original justice is not needed to establish this passage. The [additional readings](../../audits/mpo-50/ash.md) are images 18 and 1.
+
+The first reading of Bild 3 yielded scattered words. Comparison with scan 196, column b, suggests Psalm 50:6. In the right column near the middle, parts of *qui non habet in se quod reprehendatur* and *malum coram te feci* appear to precede the Jerome rubric and *ut iustificeris in sermonibus*. Nicholas follows lower down, as in Paris. The surface is too damaged to follow the passage continuously. This placement remains probable and is excluded from the proposed catalogue fields.
 
 MPO notes continuity with MPO 1534. The identification rests on the passages on this record itself.
 
 ## Sources and coverage
 
 - Riksarkivet, MPO 1532. [Bild 2](https://lbiiif.riksarkivet.se/arkis!R1001532_00002/full/max/0/default.jpg) · [Bild 1](https://lbiiif.riksarkivet.se/arkis!R1001532_00001/full/max/0/default.jpg) · [Bild 3](https://lbiiif.riksarkivet.se/arkis!R1001532_00003/full/max/0/default.jpg)
-- Paris, BnF, Latin 432, scans 198–199. [Scan 199](https://gallica.bnf.fr/ark:/12148/btv1b105111002/f199.item) · [Direct image 199](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f199/full/1800,/0/default.jpg) · [Scan 198](https://gallica.bnf.fr/ark:/12148/btv1b105111002/f198.item) · [Direct image 198](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f198/full/1800,/0/default.jpg) · [Catalogue](https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db)
+- Paris, BnF, Latin 432, scans 198–199 and, for the tentative placement, 196. [Scan 199](https://gallica.bnf.fr/ark:/12148/btv1b105111002/f199.item) · [Direct image 199](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f199/full/1800,/0/default.jpg) · [Scan 198](https://gallica.bnf.fr/ark:/12148/btv1b105111002/f198.item) · [Direct image 198](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f198/full/1800,/0/default.jpg) · [Catalogue](https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db) · [Scan 196](https://gallica.bnf.fr/ark:/12148/btv1b105111002/f196.item) · [Direct image 196](https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f196/full/1800,/0/default.jpg)
 - [Image packets and reading provenance](../../audits/mpo-50/README.md)
 
 AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.

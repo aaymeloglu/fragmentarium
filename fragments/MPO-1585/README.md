@@ -27,11 +27,11 @@ multus. ut mente(m) ab or(ati)o(n)e diuidat et fruc
 
 ## Comparison
 
-MPO quotes Hugh on the Passion at the start of Psalm 69. In the Paris copy, Hugh’s explanation of the title gives way to *Nicolaus* on David’s foresight. Both witnesses place the opening of the psalm *in principio omnium horarum canonicarum vel iuxta principium*. The comparison resolves the first reading’s *veluti?* as *vel iuxta*. Stockholm has *recitandum* where Paris appears to read *recordandum*.
+MPO quotes Hugh on the Passion at the start of Psalm 69. In the Paris copy, Hugh’s explanation of the title gives way to *Nicolaus* on David’s foresight. Both witnesses place the opening of the psalm *in principio omnium horarum canonicarum vel iuxta principium*. The comparison resolves the first reading’s *veluti?* as *vel iuxta*. Both copies appear to read *recordandum* where the first reading gave *recitandum*.
 
-At the column break in Paris the appeal for help against temptations continues with *Glosa* and then *Hugo super regulam beati Augustini*. The same labels precede the image of the devil sending a tumult of thoughts to worshippers, *immittit orantibus cogitationum tumultus*. Paris reads *cum orare debemus*, Stockholm *cum orare volumus*. The selection and ordering of these comments identify the compilation catalogued under Petrus de Herenthals.
+At the column break in Paris the appeal for help against temptations continues with *Glosa* and then *Hugo super regulam beati Augustini*. The same labels precede the image of the devil sending a tumult of thoughts to worshippers, *immittit orantibus cogitationum tumultus*. Both read *cum orare debemus*. The first reading’s *volumus* is a misreading. A few lines later the word divided between lines in Stockholm appears to be *utilitatem* in *utilitatem orandi*. The selection and ordering of these comments identify the compilation catalogued under Petrus de Herenthals.
 
-The comparison covers the opening of Psalm 69 on Bild 1, including a variant in the gloss on prayer.
+The comparison covers the opening of Psalm 69 on Bild 1 through Hugh’s gloss on distraction at prayer.
 
 ## Sources and coverage
 

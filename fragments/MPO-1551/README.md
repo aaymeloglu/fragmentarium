@@ -27,7 +27,7 @@ ru(m) ac simplex no(n) fuit dolosus magis ap
 
 ## Comparison
 
-MPO locates this leaf at the end of Psalm 49. On Bild 1 the Cassiodorus rubric introduces a shift from theft and adultery to the heart and the deceitful tongue. Paris helps read the next phrase as *in istius seculi delectationibus*. The short gloss on *concinnabat* appears to differ, with *preparabat* in Stockholm and *ponebat* in Paris.
+MPO locates this leaf at the end of Psalm 49. On Bild 1 the Cassiodorus rubric introduces a shift from theft and adultery to the heart and the deceitful tongue. Paris helps read the next phrase as *in istius seculi delectationibus*. The short gloss on *concinnabat* appears to differ, with what looks like *componebat* in Stockholm and *ponebat* in Paris. The initial sign in Stockholm favours *com-* over the first reading’s *pre-*.
 
 A Jerome rubric introduces three forms of deceit in both copies, false praise, malicious advice and fine words paired with evil deeds. Next comes the art of flattering the listener, *aliquo lepore verborum audientium auribus blandiantur*. A cross-reference to words smoother than oil precedes Hugh on falsely accusing a brother. The shift to Hugh after the same chain of glosses identifies the composition catalogued under Petrus de Herenthals. The names here follow the rubrics. The original authorship of each extract remains unchecked.
 

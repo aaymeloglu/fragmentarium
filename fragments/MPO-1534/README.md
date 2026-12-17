@@ -1,4 +1,4 @@
-# MPO-1534 · Peter of Herentals, Collectarium in Psalmos, Psalm 50, title and commentary through verse 3
+# MPO-1534 · Peter of Herentals, Collectarium in Psalmos, Psalm 50, part of the prefatory commentary and verse 3
 
 **Identification.** MPO leaves the first leaf unplaced. David’s glance at Bathsheba leads into a warning about the theatre, followed by Augustine on sin’s hold over the body.
 
@@ -28,7 +28,7 @@ MPO identifies the second leaf but leaves both faces of the first without a psal
 
 The quotation alone would identify an embedded source. In both copies it gives way to Augustine on fleshly weakness, *Non dixit non sit, sed non regnet*, then the question *Numquid tu fortior quam David?* and the Cassiodorus rubric. The transition is visible beside the tear. On the reverse, Bild 2, the faint sequence includes Nicholas, Jerome and *iniquitatem meam* followed by Cassiodorus on God's abundant mercy, as on Paris f. 95r. This combination places the leaf in the compilation catalogued as Peter of Herentals’s *Collectarium*. The damaged passages do not permit continuous collation.
 
-The previously unplaced first leaf belongs to the commentary on Psalm 50, including its preface and the petition for mercy. Large parts are lost.
+The comparison places the previously unassigned first leaf. Large parts are lost. The second leaf was not compared.
 
 ## Sources and coverage
 

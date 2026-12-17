@@ -28,11 +28,11 @@ reme(m)oraba(n)t. Per luna(m) intell(igitur) deus iuxta
 
 The catalogue places these leaves in book V and asks about Bartholomew the Englishman. CoMMA pointed to Paris, BnF, Latin 14276, catalogued as books I–IX of Pierre Bersuire's *Reductorium morale*. On view 165, left page, second column, the Sabbath discussion ends with *interfici vel dampnari*, just as on Bild 3. A new initial begins *Neomenia erat antiquitus festivitas nove lune*. This resolves the first reading's *inter … festa* and connects the first two black text lines across the red heading.
 
-The fragment gives *in principio nove lune* where Paris specifies the first day. The horns and the gathering of the people lead to the memory of shepherds. The fragment's *in corneis tubis* corresponds to *in corneis suis* across the opening in Paris. Both turn from the moon as God to the Redeemer's birth, then to the trumpet as preaching before Septuagesima. The Paris witness runs on without the same rubrication.
+The fragment gives *in principio nove lune* where Paris specifies the first day. The horns and the gathering of the people lead to the memory of shepherds. The fragment's *in corneis tubis* corresponds to *in corneis suis* across the opening in Paris. Both turn from the moon as God to the Redeemer's birth, then to the trumpet as preaching before Septuagesima. The Paris witness runs on without the same rubrication. The shared moral interpretations across successive chapters favour Bersuire over the catalogue’s tentative comparison with Bartholomew.
 
 On Bild 1 the common etymology *Nox a nocendo* is followed by a specific explanation about depriving the eye of its act of seeing, then Earth's shadow, interception of sunlight and nocturnal terrors. The same sequence appears one opening earlier in Paris (view 164, left page, second column).
 
-The Paris manuscript lacks the same red headings and has a shorter version of the passage on shepherds.
+In the passage on the shepherds Stockholm has pecudum vel pecorum where Paris has pecorum. Paris lacks the same red headings.
 
 ## Sources and coverage
 

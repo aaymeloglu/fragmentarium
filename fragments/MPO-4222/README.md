@@ -1,4 +1,4 @@
-# MPO-4222 · Officium Corporis Christi, Matins readings, indulgences and manna
+# MPO-4222 · Lectiones de festo Corporis Christi, Indulgences and manna
 
 **Identification.** A schedule of indulgences for Corpus Christi leads straight into the lesson on manna in the desert. A lectionary from Beaune preserves both in sequence.
 
@@ -28,11 +28,11 @@ eb(us) octa(varum) centu(m) die(rum) i(n)dulge(n)cia(m) mi
 
 ## Comparison
 
-MPO quotes an explanation of John 6 on another part of the fragment. In Bild 3 the grants for Matins, Mass and each Vespers are followed by forty days for each lesser hour and a hundred for each day of the octave. Beaune has *presencialiter* where the first reader gives *personaliter*, and different verb forms in the conditions.
+MPO quotes an explanation of John 6 on another part of the fragment. In Bild 3 the grants for Matins, Mass and each Vespers are followed by forty days for each lesser hour and a hundred for each day of the octave. The Stockholm abbreviation across the line break is consistent with Beaune’s *presencialiter*. The verb endings are uncertain. At first Vespers Stockholm has *Illis eciam* where Beaune reads *Illis autem*.
 
-The end of the grant, *perpetuis temporibus duraturam*, runs into *Huius sacramenti figura* and *Panem angelorum manducavit homo*. In the second column of the left page at Beaune the large H marks that very break. The passage joins two lessons of the feast. Quoting the indulgence alone would miss the liturgical setting.
+The end of the grant, *perpetuis temporibus duraturam*, runs into *Huius sacramenti figura* and *Panem angelorum manducavit homo*. In the second column of the left page at Beaune a large H and the red numeral *vi* mark the start of the sixth lesson. Stockholm has a break here but no visible lesson number. The passage could also have been reused in a treatise or sermon.
 
-The comparison identifies the sequence of lessons. It leaves the local use, compiler and type of the parent book open.
+The comparison identifies the text of two Corpus Christi lessons. The type and liturgical use of the parent book remain open.
 
 ## Sources and coverage
 

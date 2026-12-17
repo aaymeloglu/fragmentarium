@@ -27,11 +27,11 @@ do reparam(us). Hugo […]
 
 ## Comparison
 
-MPO identifies Psalms 54–55 and quotes Hugh on Judas from a different passage. Here the comment on the deceitful murderer ends with *per insidias et iniquissimum dolum alienum querit exitium*. Both copies then bring in Nicholas on the early death of such men and cite Matthew 26. Paris reads *acceperint … peribunt*. The first reading has singular verbs, but abrasion makes this possible variant uncertain.
+MPO identifies Psalms 54–55 and quotes Hugh on Judas from a different passage. Here the comment on the deceitful murderer ends with *per insidias et iniquissimum dolum alienum querit exitium*. Both copies then bring in Nicholas on the early death of such men and cite Matthew 26. Despite the wear, Stockholm appears to agree with Paris in the plurals *acceperint … peribunt*. The first reading’s singulars are doubtful.
 
-The rubric *Collector* introduces Gregory’s fifth book on Job. Paris has *moraliter exponit dicens*, helping explain the compressed reference read tentatively as *moralium* on the fragment. The next lines supply *in voluptatibus ductum* where Stockholm is worn. Both return from Gregory’s account of redeeming time by tears to Hugh on Romans 6, *Sicut exhibuistis membra vestra*. That framing of the extract identifies the *Collectarium* attributed to Peter of Herentals.
+The rubric *Collector* introduces Gregory’s fifth book on Job. Paris has *moraliter exponit dicens*, helping explain the compressed reference read tentatively as *moralium* on the fragment. Part of *exponit* may survive in the margin. The next lines supply *in voluptatibus ductum* where Stockholm is worn. Both return from Gregory’s account of redeeming time by tears to Hugh on Romans 6, *Sicut exhibuistis membra vestra*. That framing of the extract identifies the *Collectarium* attributed to Peter of Herentals.
 
-The match covers the end of Psalm 54 on Bild 2, where the endings in the Matthew citation are uncertain.
+The match covers the end of Psalm 54 on Bild 2.
 
 ## Sources and coverage
 

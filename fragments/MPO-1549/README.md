@@ -29,7 +29,7 @@ o(mn)es hoc q(uo)d sequitur terra dedit fructum
 
 MPO already quotes Jerome on Mary giving birth to her son from our earth, clay and mud. The more revealing comparison begins earlier. Both copies explain praise as service to God and turn to the call of the nations. Those who prepare through good works are called to faith. The gloss moves from *Unde Petrus videns vocationem Cornelii iusti* to Acts 10 and returns to the psalm through *Ideo subditur* and *in viam salutis eterne*. Stockholm reads *sine personarum acceptione*, Paris appears to have *exceptione*.
 
-At *Terra dedit fructum suum* the Jerome passage quoted in MPO leads directly to Hugh on the word *suum*. Both contrast the union of male and female with the Virgin’s own flesh and turn to loving the Virgin. That sequence extends beyond the catalogue quotation and identifies the compilation attributed to Petrus de Herenthals in the Paris catalogue. The first reading’s gap after *divini* can be filled as *cultus servitutem* with Paris.
+At *Terra dedit fructum suum* the Jerome passage quoted in MPO leads directly to Hugh on the word *suum*. Both contrast *non ex commixtione seminis natum* with birth from the Virgin’s own flesh and turn to loving the Virgin. That sequence extends beyond the catalogue quotation and identifies the compilation attributed to Petrus de Herenthals in the Paris catalogue. Where the first reading has *diuina* and a gap, Paris gives *divini cultus servitutem*.
 
 Bild 4 was compared from the call of the nations through Hugh’s gloss following Jerome.
 

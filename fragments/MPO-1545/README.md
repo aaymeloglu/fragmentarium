@@ -28,9 +28,9 @@ q(ue) ta(m) uinctos qua(m) sepultos p(e)cc(at)is. gra(tia) xp(ist)i
 
 ## Comparison
 
-MPO places this leaf in Psalm 67. Its quotation about captives in limbo comes from the other leaf. On Bild 2, Nicholas cites Augustine on John, then asks about converting people already hardened in sin. Stockholm appears to read *Et adhuc maioris fortitudinis* where Paris has *Sed adhuc*. The gloss defines the rebellious as those persecuting the good and defending their sins. Cassiodorus follows with burial *in fetida et carnali actione*.
+MPO places this leaf in Psalm 67. Its quotation about captives in limbo comes from the other leaf. On Bild 2, Nicholas cites Augustine on John, then asks about converting people already hardened in sin. The gloss defines the rebellious as those persecuting the good and defending their sins. Cassiodorus follows with burial *in fetida et carnali actione*.
 
-The contrast between prisoners released and dead raised, *illi soluti, isti resuscitati sunt*, leads in both copies to a rubric *Collector*. The compiler moves from spiritual fulfilment to the scriptural figure, and Hugh explains *Deus cum egrederis* through the departure from Egypt. This transition identifies the containing text catalogued in Paris as the *Collectarium*. The comparison supports the initial *fetida* and the sense of *profecto*. The wording of the compiler’s intervening sentence differs in the two copies.
+The contrast between prisoners released and dead raised, *illi soluti, isti resuscitati sunt*, leads in both copies to a rubric *Collector*. The compiler moves from spiritual fulfilment to the scriptural figure, and Hugh explains *Deus cum egrederis* through the departure from Egypt. This transition identifies the containing text catalogued in Paris as the *Collectarium*. The comparison supports the initial *fetida* and the sense of *profecto*. In the compiler’s sentence Stockholm appears to have *adimpletum* where Paris reads *impletum*.
 
 Bild 2 preserves the transition from Nicholas through Cassiodorus and the compiler to Hugh.
 

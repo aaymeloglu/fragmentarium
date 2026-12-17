@@ -30,7 +30,7 @@ a. lib(er)a me de meis p(e)cc(at)is et eripe me a
 
 MPO locates the opening of Psalm 70 and cites Peter the Chanter on the other face. On Bild 1, Cassiodorus contrasts an unending *infelix confusio* with *in presenti vita feliciter confundimur*. Hugh’s next comment calls divine justice the penitential court or penance itself. The two witnesses give the same reason for calling it both God’s and mine, *quia ipsam dat* and *quia ipsam ex Dei dono accepi*. Stockholm has *In tua iusticia* where Paris has *In iusticia tua*.
 
-Nicholas then explains *Inclina ad me* as a man bending his ear to hear a petitioner. Cassiodorus takes up the same gesture with divine grace bending down to free humanity. This second transition across the columns of Latin 432 confirms the arrangement of authorities in Peter of Herentals’s compilation. The initial reading’s expansion of *Cassio(dorus)* agrees with the fuller heading lower down.
+Nicholas then explains *Inclina ad me* as a man bending his ear to hear a petitioner. Cassiodorus takes up the same gesture with divine grace bending down to free humanity. This second transition across the columns of Latin 432 confirms the arrangement of authorities in Peter of Herentals’s compilation.
 
 The comparison runs through the linked explanations of justice and the inclined ear on Bild 1.
 

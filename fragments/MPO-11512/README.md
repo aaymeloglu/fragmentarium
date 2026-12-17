@@ -1,6 +1,6 @@
 # MPO-11512 · Glossa in Summam de paenitentia Raimundi de Pennaforti, I.7, De apostatis
 
-**Identification.** A gloss asks whether a returning apostate may bring an accusation, testify or receive promotion. The same ordered list and its continuation appear in Troyes and in the printed gloss on Raymond of Peñafort.
+**Identification.** A gloss explains that a reconciled apostate who resumes the habit may bring an accusation, testify or receive promotion. Troyes and the printed gloss on Raymond of Peñafort give the same list in the same order.
 
 The [Riksarkivet viewer](https://sok.riksarkivet.se/bildvisning/R1011512) shows the parchment catalogued under S 10. The [MPO catalogue, version 1.1](https://zenodo.org/records/24537476) lists it under 11512 as *Kommentar zu den Dekretalen Gregors IX* (second half of the 13th century).
 
@@ -28,13 +28,13 @@ vel dignitatis. Nec a
 
 ## Comparison
 
-MPO puts the discussion of heretics and schismatics under Decretals V.7–8. The gloss on Raymond’s Summa has these subjects in I.5–6 and follows them with apostates in I.7. In Troyes the left page, second column, has *De apostatis*, then *Egimus de hereticis* and *Interim ab accusatione*. Stockholm has the same transition.
+MPO puts the discussion of heretics and schismatics under Decretals V.7–8. The gloss on Raymond’s Summa has these subjects in I.5–6 and follows them with apostates in I.7. In Troyes the left page, second column, has *De apostatis*, then *Egimus de hereticis* and *Interim ab accusatione*. Stockholm has the same transition in the narrow right column. The preceding gloss on schismatics also mentions Dathan and Abiron in both witnesses.
 
-The gloss limits the exclusion to the period of apostasy. Reconciliation and resumption of the habit lead to the same exceptions in order. Beyond the excerpt both texts add *privilegio clericali*, *Sic suscepto* and the bishop’s power to dispense in other cases. The indexed passage on p. 67 supplies *postea* for the reader’s *propter ea*.
+The gloss limits the exclusion to the period of apostasy. Stockholm appears to agree with Troyes in *Quod ideo dicit*, initially read as a question. Beyond the excerpt both texts add *privilegio clericali*, *Sic suscepto* and the bishop’s power to dispense in other cases. The indexed passage on p. 67 supplies *postea* for the reader’s *propter ea*.
 
 The print names John of Freiburg. The introduction to the Pontifical Institute of Mediaeval Studies translation assigns the commentary printed under his name to William of Rennes. This does not settle authorship of every gloss.
 
-The identification concerns the gloss. The authorship of this particular entry remains open.
+Only the narrow right column was compared. The wide left column and the authorship of this particular gloss remain open.
 
 ## Sources and coverage
 
