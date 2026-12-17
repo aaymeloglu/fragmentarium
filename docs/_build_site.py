@@ -89,12 +89,12 @@ th.filtered, th.filtered .filter > button { color:var(--accent); }
 INDEX_STYLE = """
 .wrap { padding-top:16px; }
 p.lede { max-width:104ch; margin-bottom:16px; }
-.section-head { display:flex; align-items:center; gap:14px; margin:18px 0 10px; }
+.section-head { display:flex; align-items:center; gap:14px; margin:16px 0 10px; }
 .section-head h2 { margin:0; font-size:22px; line-height:1.25; }
 .section-head::after { content:""; flex:1; border-top:1px solid var(--rule); }
 .section-head a, .action { order:1; font:inherit; font-size:15px; color:var(--accent); text-underline-offset:3px; }
 .action { background:none; border:0; padding:4px 0; cursor:pointer; text-decoration:underline; }
-.discoveries { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:25px; }
+.discoveries { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:17px; }
 .discovery { display:grid; grid-template-columns:104px 1fr; align-items:center; gap:14px; color:inherit; text-decoration:none; line-height:1.35; }
 .discovery img { width:100%; height:122px; object-fit:cover; background:var(--rule); border-radius:3px; }
 .discovery small { display:block; font-size:13px; color:var(--muted); }
@@ -113,6 +113,49 @@ p.lede { max-width:104ch; margin-bottom:16px; }
 .controls .shown { font-size:15px; }
 .action:disabled { color:var(--muted); text-decoration:none; cursor:default; }
 :focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+/* The catalogue keeps its table headings and sort controls at every width. */
+#catalogue table { table-layout:fixed; font-size:15px; line-height:1.3; overflow-wrap:anywhere; }
+#catalogue th, #catalogue td { padding:3px 10px; vertical-align:middle; }
+#catalogue th, #catalogue thead td { padding-block:7px; background:var(--bg); }
+#catalogue .thumb { width:60px; padding-right:0; }
+#catalogue .thumb img { width:40px; height:40px; object-fit:cover; border-radius:2px; }
+#catalogue th[data-sort-key=fragment] { width:33%; }
+#catalogue th[data-sort-key=date] { width:172px; text-align:right; }
+#catalogue tbody tr:hover, #catalogue tbody tr:focus-within { background:var(--bg); }
+#catalogue .report { font-size:16px; line-height:1.2; text-decoration:none; }
+#catalogue .report:hover, #catalogue .shelf:hover { text-decoration:underline; text-underline-offset:2px; }
+#catalogue .shelf { color:var(--ink); text-decoration:none; }
+#catalogue .where { display:block; margin-top:1px; }
+#catalogue .source { white-space:nowrap; }
+#catalogue .date { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; }
+#catalogue .date span { display:none; }
+#catalogue details { margin:0; font-size:14px; }
+#catalogue summary { color:var(--accent); line-height:1.45; }
+#catalogue summary span { color:var(--muted); }
+#catalogue summary:hover { text-decoration:underline; text-underline-offset:2px; }
+#catalogue .cat { margin:4px 0; line-height:1.45; font-style:normal; color:var(--ink); }
+#catalogue .cat b { font-weight:normal; color:var(--muted); }
+@supports selector(:has(details[open])) {
+  #catalogue .identification:not(:has(details[open])) .report {
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+}
+@media (max-width:760px) {
+  #catalogue table, #catalogue thead, #catalogue tbody { display:block; }
+  #catalogue thead tr { display:flex; align-items:center; justify-content:space-between; background:var(--bg); border-bottom:1px solid var(--rule); }
+  #catalogue th[data-sort-key] { border:0; width:auto; font-size:11px; padding:0; }
+  #catalogue .sort { padding:12px 10px; }
+  #catalogue thead .thumb { display:none; }
+  #catalogue th[scope=col] { position:absolute; clip-path:inset(50%); }
+  #catalogue tbody tr:not([hidden]) { display:grid; grid-template-columns:44px minmax(0,1fr); gap:5px 10px; padding:12px 10px; }
+  #catalogue tbody tr + tr { border-top:1px solid var(--rule); }
+  #catalogue td { grid-column:2; padding:0; border:0; }
+  #catalogue tbody td.thumb { display:block; width:auto; grid-column:1; grid-row:1 / 4; }
+  #catalogue .date { font-size:13px; text-align:left; }
+  #catalogue .identification:not(:has(details[open])) .report { -webkit-line-clamp:3; }
+  #catalogue .date span { display:inline; }
+  #catalogue summary { padding-block:3px; }
+}
 @media (max-width:1030px) {
   .discovery { grid-template-columns:75px 1fr; gap:10px; }
   .discovery img { height:108px; }
@@ -562,13 +605,18 @@ INDEX_JS = r"""<script>
   const neutral = headers[0].querySelector('span').textContent;
   let kind = '', sort = 'date', dir = 'desc';
 
+  // Include closed descriptions in searches, excluding controls and their labels.
+  const searchText = new Map(rows.map(row => [row, Array.from(
+    row.querySelectorAll('.report, summary span, .cat, .fragment, time'), el => el.textContent
+  ).join(' ').toLowerCase()]));
+
   // Count all subjects within the current search and holding, before narrowing to one.
   function filter(){
     const query = q.value.toLowerCase(), mpo = query.match(/\bmpo(?:[\s-]*(\d+))?\b/);
     const words = (mpo ? query.replace(mpo[0], '') : query).split(/\s+/).filter(Boolean);
     const counts = {'': 0};
     for (const row of rows) {
-      const data = row.dataset, text = row.textContent.toLowerCase();
+      const data = row.dataset, text = searchText.get(row);
       const match = (!holding.value || data.holding === holding.value)
         && (!mpo || (mpo[1] ? data.id === 'MPO-' + Number(mpo[1]) : data.id.startsWith('MPO-')))
         && words.every(word => text.includes(word));
@@ -598,7 +646,9 @@ INDEX_JS = r"""<script>
       header.querySelector('span').textContent = active ? (asc ? '↑' : '↓') : neutral;
     }
     // Always start from publication order so tied dates survive sharing and Back.
-    const key = row => sort === 'date' ? row.cells[3].dataset.sort : row.cells[1].textContent.trim().toLowerCase();
+    const key = row => sort === 'date'
+      ? row.querySelector('.date').dataset.sort
+      : row.querySelector('.shelf').textContent.toLowerCase();
     const sorted = rows.slice().sort((a, b) => {
       const x = key(a), y = key(b);
       return (x < y ? -1 : x > y ? 1 : 0) * (asc ? 1 : -1);
@@ -871,6 +921,16 @@ def subject_buttons(kinds):
     )
 
 
+def index_identification(row):
+    """Emphasize an exact work title without inferring authors or dropping qualifications."""
+    text = row["identification"]
+    title = row["fragmentarium"].get("title")
+    if title and (text == title or text.startswith(title + ", ")):
+        return (f'<b>{prose_lang(html.escape(title, quote=False))}</b>'
+                + prose_lang(html.escape(text[len(title):], quote=False)))
+    return prose_lang(html.escape(text, quote=False))
+
+
 def build():
     data = json.loads((ROOT / "data" / "fragments.json").read_text())
     mpo = json.loads((ROOT / "data" / "mpo.json").read_text())
@@ -890,13 +950,14 @@ def build():
         page_languages(r)
         rows.append(
             f'<tr data-holding="{html.escape(r["institution"])}" data-kind="{r["kind"]}" data-id="{r["id"]}">'
-            # The picture repeats the shelfmark link beside it, so it is kept out of the tab order and the accessibility tree.
+            # The picture repeats the adjacent report link. Keep it out of the tab order and accessibility tree.
             f'<td class="thumb"><a href="{r["id"]}.html" tabindex="-1" aria-hidden="true"><img src="{html.escape(r["thumbnail"])}" alt="" loading="lazy"></a></td>'
-            f'<td><a href="{r["id"]}.html"><b>{html.escape(r["shelfmark"])}</b></a><br><span class="where">{html.escape(r["institution"])}</span>'
-            f'<br><span class="cat">Catalogued as: {html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</span>'
-            f'<br><span class="where"><a href="{html.escape(r["record"])}">{r["id"]}</a></span></td>'
-            f'<td>{prose_lang(html.escape(r["identification"], quote=False))}<br><span class="where">{KINDS[r["kind"]]}</span></td>'
-            f'<td data-sort="{r["identified_on"]}"><time datetime="{r["identified_on"]}">{r["identified_on"]}</time></td>'
+            f'<td class="identification"><a class="report" href="{r["id"]}.html">{index_identification(r)}</a>'
+            f'<details><summary aria-label="Details for {r["id"]}, {html.escape(KINDS[r["kind"]])}">Details <span>· {KINDS[r["kind"]]}</span></summary>'
+            f'<div class="cat"><b>Catalogued as</b> {html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</div></details></td>'
+            f'<td class="fragment"><a class="shelf" href="{r["id"]}.html">{html.escape(r["shelfmark"])}</a>'
+            f'<span class="where">{html.escape(r["institution"])} · <a class="source" href="{html.escape(r["record"])}">{r["id"]}</a></span></td>'
+            f'<td class="date" data-sort="{r["identified_on"]}"><span>Identified </span><time datetime="{r["identified_on"]}">{r["identified_on"]}</time></td>'
             '</tr>'
         )
     page_languages()
@@ -917,8 +978,9 @@ def build():
         '<button type="button" class="action" id="clear">Reset</button></div>'
         '<div class="scroll" role="region" aria-label="Identifications" tabindex="0">'
         '<table class="idx sortable"><thead><tr><td class="thumb"></td>'
+        '<th scope="col">Identification</th>'
         f'<th data-sort-key="fragment" aria-sort="none"><button class="sort" type="button">Fragment {SORT_MARK}</button></th>'
-        f'<th>Identification</th><th data-sort-key="date" aria-sort="descending"><button class="sort" type="button">Date identified {SORT_MARK}</button></th></tr></thead><tbody>'
+        f'<th data-sort-key="date" aria-sort="descending"><button class="sort" type="button">Date identified {SORT_MARK}</button></th></tr></thead><tbody>'
         + "".join(rows)
         + '</tbody></table></div><p class="empty" id="no-results" hidden>No fragments match these filters. Change the search or choose another holding or subject.</p></section>'
         + INDEX_JS
