@@ -7256,11 +7256,19 @@
         "title": "Augustine of Hippo, In Iohannis evangelium tractatus and Sermo 44",
         "content": [
           {
-            "locus": "Bild 1",
+            "locus": "Bild 1, both columns up to the red rubric",
             "text_language": "Latin",
-            "title": "In Iohannis evangelium tractatus and Sermo 44",
-            "description": "Tractate 50, §§9–10, followed by the opening of Sermo 44, §1. Augustine follows Judas from his objection to Mary's perfume to his theft from the common purse. The excerpt ends with Peter and Judas sharing one bread, just before the sermon opening noted in MPO.",
-            "remarks": "The excerpt from Tractate 50 ends at §10. A separate rubric introduces Sermo 44, §1, of which only the opening two lines are visible.",
+            "title": "In Iohannis evangelium tractatus",
+            "description": "Tractate 50, §§9–10, on Judas’s objection to the anointing and his theft from the common purse.",
+            "remarks": "The excerpt stops before §11. The leaf reads ut pervenias ad premium where the edition has ut venias ad praemia.",
+            "persons": "Augustine of Hippo"
+          },
+          {
+            "locus": "Bild 1, bottom of right column after the red rubric",
+            "text_language": "Latin",
+            "title": "Sermo 44",
+            "description": "Opening of §1. Inc. De Domino et Salvatore nostro, fratres dilectissimi, ante multa tempora.",
+            "remarks": "Only the first two lines are visible. The larger collection remains unidentified.",
             "persons": "Augustine of Hippo"
           }
         ],
@@ -7396,25 +7404,18 @@
         ]
       ],
       "fragmentarium": {
-        "title": "Astesanus of Asti, Summa de casibus conscientiae, Tabula secundum ordinem alphabeti",
+        "title": "Tabula secundum ordinem alphabeti to the Summa de casibus conscientiae of Astesanus of Asti",
         "content": [
           {
             "locus": "Bild 2",
             "text_language": "Latin",
-            "title": "Summa de casibus conscientiae, Tabula secundum ordinem alphabeti",
+            "title": "Tabula secundum ordinem alphabeti to the Summa de casibus conscientiae of Astesanus of Asti",
             "description": "Alphabetical index, Filius to Filii presbiterorum and Hereticus. The index moves from proving filiation to obedience, a son’s power to contract and his liability for his father’s debts. The same questions and article references occur in the alphabetical table to Astesanus’s Summa.",
-            "remarks": "Astesanus is the author of the indexed Summa. The compiler of the table is unknown. The first Filius entry abbreviates the reference given in full in the print.",
-            "persons": "Astesanus of Asti"
+            "remarks": "Astesanus is the author of the indexed Summa. The compiler of the table is unknown. The first Filius entry abbreviates the reference given in full in the print."
           }
         ],
         "bibliography": [
           "Astesanus de Ast, Summa de casibus, Strasbourg, no later than 9 May 1474, GW 2752, Freiburg, Universitätsbibliothek, Ink. 2.K 3941,a, Bl. 427b and 428a."
-        ],
-        "persons": [
-          {
-            "role": "Author",
-            "name": "Astesanus of Asti"
-          }
         ]
       },
       "image": 2,
@@ -7431,7 +7432,7 @@
       "status": "identified",
       "confidence": "high",
       "kind": "law",
-      "identification": "Astesanus of Asti, Summa de casibus conscientiae, Tabula secundum ordinem alphabeti, Filius, Filii presbiterorum and Hereticus",
+      "identification": "Tabula secundum ordinem alphabeti to the Summa de casibus conscientiae of Astesanus of Asti, Filius, Filii presbiterorum and Hereticus",
       "note": "The index moves from proving filiation to obedience, a son’s power to contract and his liability for his father’s debts. The same questions and article references occur in the alphabetical table to Astesanus’s Summa.",
       "catalogue_date": "14th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1007660/manifest",
@@ -8626,11 +8627,19 @@
         "title": "Justinian I, Novellae (Authenticum)",
         "content": [
           {
-            "locus": "Bild 1, Bild 2",
+            "locus": "Bild 1 and Bild 2, upper piece",
             "text_language": "Latin",
-            "title": "Novellae (Authenticum)",
-            "description": "Novel 117, chapters 8–10 (excerpts) and Novel 131, chapters 13 and 14.1. One piece preserves grounds for divorce available to each spouse. The other concerns bishops disposing of property and restrictions on transferring or managing land on which a church stands.",
-            "remarks": "The upper piece preserves parts of Novel 117 on both faces and the lower piece has Novel 131 on Bild 1. No identification of the gloss is proposed.",
+            "title": "Novellae (Authenticum), Novel 117",
+            "description": "Parts of chapters 8–10 on grounds for divorce and penalties.",
+            "remarks": "Bild 2 precedes Bild 1 in the text. The order of viro and nolente appears to differ from the edition in chapter 8.",
+            "persons": "Justinian I"
+          },
+          {
+            "locus": "Bild 1, lower piece",
+            "text_language": "Latin",
+            "title": "Novellae (Authenticum), Novel 131",
+            "description": "Chapters 13 and 14.1 on the disposal of property by bishops and land on which a church stands.",
+            "remarks": "The two columns correspond to the text on pp. 661 and 663 of the edition. The gloss remains unidentified.",
             "persons": "Justinian I"
           }
         ],

@@ -242,7 +242,13 @@ def test_mpo_random_draw():
     draw = json.loads((ROOT / "audits/mpo-random-draw.json").read_text())
     frame = draw["frame"]
     assert len(frame) == len(set(frame)) == 308
-    assert set(frame).isdisjoint({16, 7601, 8786, 8787})
+    # The pilot predates the JSON packets. Include its eleven unpublished attempts.
+    earlier = {33, 2527, 2840, 2865, 2998, 3225, 3614, 4068, 6153, 6157, 7281}
+    earlier.update(r["mpo"] for r in MPO["matches"] if r["sample"] in {"Initial", "Follow-up"})
+    for name in ("mpo-second", "mpo-50", "mpo-50b"):
+        earlier.update(n for n, _ in mpo_packet_records(name))
+    assert len(earlier) == 144  # 140 attempts and four catalogue checks
+    assert earlier.isdisjoint(frame)
 
     def rank(n):
         return hashlib.sha256(f"{draw['seed']}:{n}".encode()).digest()
@@ -253,7 +259,11 @@ def test_mpo_random_draw():
     assert len(images) == 50
     assert {n for n, _ in images} == batch
     rows = {r["mpo"]: r for r in MPO["matches"]}
-    assert batch <= rows.keys() | set(MPO["unresolved"])
+    assert len(batch & rows.keys()) == 35
+    assert len(batch & set(MPO["unresolved"])) == 15
+    for n in (295, 28383):
+        assert len(rows[n]["fragmentarium"]["content"]) == 2
+    assert "persons" not in rows[7660]["fragmentarium"]
     assert rows[28383]["institution"] == "Stockholm, Kungliga biblioteket"
     for (n, bild), source in images.items():
         if n in rows:

@@ -1,4 +1,4 @@
-# MPO-7660 · Astesanus of Asti, Summa de casibus conscientiae, Tabula secundum ordinem alphabeti, Filius, Filii presbiterorum and Hereticus
+# MPO-7660 · Tabula secundum ordinem alphabeti to the Summa de casibus conscientiae of Astesanus of Asti, Filius, Filii presbiterorum and Hereticus
 
 **Identification.** The index moves from proving filiation to obedience, a son’s power to contract and his liability for his father’s debts. The same questions and article references occur in the alphabetical table to Astesanus’s Summa.
 
