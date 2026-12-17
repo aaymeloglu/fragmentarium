@@ -204,3 +204,15 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     assert archive.read_text() == 'historical artifact'
     for page in docs.glob('*.html'):
         assert f'href="{withdrawn["id"]}.html"' not in page.read_text()
+
+
+def test_browse_by_work_keeps_generic_descriptions_separate():
+    def work(title, kind="theology"):
+        return site.work_title({"kind": kind, "fragmentarium": {"title": title}})
+
+    assert work("Missal", "liturgy") == ""
+    assert site.work_title({"kind": "law", "fragmentarium": {}}) == ""
+    assert work("Nicholas of Lyra, Postilla litteralis super Psalmos") == work(
+        "Nicolaus de Lyra, Postilla litteralis super Bibliam")
+    assert work("Ludolph of Saxony, Vita Iesu Christi") == work("Ludolph of Saxony, Vita Christi")
+    assert work("Nicholas of Gorran, In Psalmos") != work("Peter of Herentals, Collectarium in Psalmos")
