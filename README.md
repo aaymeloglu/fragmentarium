@@ -12,9 +12,25 @@ with a report linking the manuscript passage to the matching edition, and the
 [research progress page](https://aaymeloglu.github.io/fragmentarium/burndown.html) covering every
 Fragmentarium record examined so far.
 
-Choose a subject to filter the table. Its counts reflect the current search and holding.
-**Copy link to view** saves the search, holding, subject and sort order in a shareable link.
+Choose a subject to filter the table. Its counts reflect the search, holding and catalogue status.
+**Copy link to view** saves the filters and sort order in a shareable link.
 For example, browse [medicine and science in Stockholm](https://aaymeloglu.github.io/fragmentarium/?holding=Stockholm%2C+Riksarkivet&kind=science#catalogue).
+
+A pale green row marked **Catalogue updated** means the public source now reflects an
+identification. Open **Details** to compare the original entry with the revised title and
+see any qualifications. **No update recorded** leaves the question open.
+
+On 17 December 2026 we checked all 218 published Fragmentarium records against their original
+entries. Of the [40 updated records](https://aaymeloglu.github.io/fragmentarium/?status=updated#catalogue),
+38 linked to the corresponding report and two credited the identification in the text.
+For example, [F-ln58](https://fragmentarium.ms/overview/F-ln58) now names Nicolaus de Byard.
+[F-eflq](https://fragmentarium.ms/overview/F-eflq) retains a tentative attribution.
+
+To record a change, check the public title or description against the original and add the
+ID to [catalogue updates](data/catalogue-updates.json). Save the source URL, revised title,
+date checked (`checked_on`) and any qualification (`note`). The check date records when we
+saw the change. Editorial feedback alone does not qualify. For an MPO update, use the
+`MPO-` ID and link to the specific catalogue release. Rebuild the site after editing.
 
 To feature a report under **Recent discoveries**, add its ID, title and a short summary
 to [the editorial selections](data/discoveries.json) and rebuild the site. The three
@@ -109,6 +125,7 @@ RETRIEVAL.md                   where to search and how to reach each source
 prompts/                       the reading prompt and the briefs for reader, research and report sessions
 data/fragments.json            attempt ledger: catalogue data, result, confidence, identified_on, examined, links
 data/unidentified-*.csv        the corpus list, from tools/sweep.py (the latest file is current)
+data/catalogue-updates.json    verified changes to public catalogue entries
 data/mpo.json                  Swedish MPO catalogue records and proposed identifications
 fragments/<id>/                individual reports and preserved readings
 audits/                        batch notes: what was tried, what worked, what to change
