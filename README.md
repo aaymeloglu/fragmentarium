@@ -12,6 +12,14 @@ with a report linking the manuscript passage to the matching edition, and the
 [research progress page](https://aaymeloglu.github.io/fragmentarium/burndown.html) covering every
 Fragmentarium record examined so far.
 
+Choose a subject to filter the table. Its counts reflect the current search and holding.
+**Copy link to view** saves the search, holding, subject and sort order in a shareable link.
+For example, browse [medicine and science in Stockholm](https://aaymeloglu.github.io/fragmentarium/?holding=Stockholm%2C+Riksarkivet&kind=science#catalogue).
+
+To feature a report under **Recent discoveries**, add its ID, title and a short summary
+to [the editorial selections](data/discoveries.json) and rebuild the site. The three
+most recently identified selections still in the published table appear automatically.
+
 The same table includes [Swedish parchment covers](https://aaymeloglu.github.io/fragmentarium/index.html?holding=Stockholm%2C+Riksarkivet).
 Choose **Stockholm, Riksarkivet** under holdings to see them. These reports use MPO numbers
 and draw on the [MPO ledger](data/mpo.json). The site builds offline.
