@@ -39,7 +39,7 @@ The identification concerns the gloss. The authorship of this particular entry r
 ## Sources and coverage
 
 - Riksarkivet, MPO 11512. [Bild 1](https://lbiiif.riksarkivet.se/arkis!R1011512_00001/full/max/0/default.jpg)
-- Troyes, Médiathèque Jacques-Chirac, MS 1930, scan 185, left page, column b. Compare Summa S. Raymundi de Peniafort cum glossis, I.7, p. 67 (indexed excerpt). [Troyes scan 185](https://iiif.irht.cnrs.fr/iiif/ark:/63955/vhi697sn4qn0/full/2800,/0/default.jpg) · [Printed gloss, p. 67](https://books.google.com/books?id=_fo9AAAAcAAJ&pg=PA67) · [Note on the edition, p. 7](https://www.pims.ca/wp-content/uploads/pdf/mst41.pdf#page=13) · [Order of titles](https://summa.upsa.es/high.raw?id=0000004933&name=00000001.original.pdf#page=14)
+- Troyes, Médiathèque Jacques-Chirac, MS 1930, scan 185, left page, column b. Compare Summa S. Raymundi de Peniafort cum glossis, I.7, p. 67 (indexed excerpt). [Troyes scan 185](https://iiif.irht.cnrs.fr/iiif/ark:/63955/vhi697sn4qn0/full/2800,/0/default.jpg) · [Printed gloss, p. 67](https://books.google.com/books?id=_fo9AAAAcAAJ&pg=PA67) · [Note on the edition, p. 7](https://pims.ca/wp-content/uploads/pdf/mst41.pdf#page=13) · [Order of titles](https://summa.upsa.es/high.raw?id=0000004933&name=00000001.original.pdf#page=14)
 - [Image packets and reading provenance](../../audits/mpo-50/README.md)
 
 AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.

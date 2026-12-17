@@ -22,7 +22,7 @@ The published reports quote the first readings. The comparisons use normalized s
 
 Of 50 new records, 34 have passage identifications and 16 remain open. All eleven follow-ups to Codex 219 matched Peter of Herentals. This brings the group to sixteen records with separate comparisons. The very narrow remnant in [MPO 1565](../../fragments/MPO-1565/README.md) preserves the end of the comparison of the Church to a city and the turn to the kings in Psalm 47.
 
-Of the 39 fresh selections, 23 matched. Three have Nicholas of Lyra’s literal postil, on Exodus, Psalms and Daniel. The 23 also include an anonymous passage shared with Paris NAL 1001 and an index to John de Burgh’s manual. The [ledger](../../data/mpo.json) now covers 90 MPO numbers across three samples, with 61 identifications and 29 open records.
+Of the 39 fresh selections, 23 matched. Three have Nicholas of Lyra’s literal postil, on Exodus, Psalms and Daniel. The 23 also include Thomas of Chobham’s Summa confessorum, identified from the text in Paris NAL 1001, and an index to John de Burgh’s manual. The [ledger](../../data/mpo.json) now covers 90 MPO numbers across three samples, with 61 identifications and 29 open records.
 
 ## Checks and limits
 
