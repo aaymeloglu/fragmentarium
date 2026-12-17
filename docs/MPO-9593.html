@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5103 Strödda kamerala handlingar 47:1 1580-1581 · MPO-9593</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-9593">folder on GitHub</a></nav><main id="main"><h1>5103 Strödda kamerala handlingar 47:1 1580-1581 <span style='font-size:.6em;color:var(--muted)'>(MPO-9593)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Lectura zu den Dekretalen Gregors IX, 14th century</p><p><b>Pierre de Sampson (attributed), <span lang="la">Distinctiones super Decretalibus</span>, Book II, X 2.18.3 and 2.19.6</b></p><p>The discussion of a confession outside court distinguishes crime, ownership, possession and contract. A later example tests how to challenge witnesses to kinship.</p><p><a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/i/?IIIF=/09/6a/e6/91/096ae691-fc04-4732-ad1d-fbf2f3a10789/iiif/627656201_MS0546_0065.tif/5052,1596,1256,2650/628,/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1009593">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1009593_00003/full/600,/0/default.jpg" alt="Fragment 5103 Strödda kamerala handlingar 47:1 1580-1581, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-9593 · Pierre de Sampson (attributed), <span lang="la">Distinctiones super Decretalibus</span>, Book II, X 2.18.3 and 2.19.6</h2>
+<p><b>Identification.</b> The discussion of a confession outside court distinguishes crime, ownership, possession and contract. A later example tests how to challenge witnesses to kinship.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1009593">Riksarkivet viewer</a> shows the parchment catalogued under 5103 Strödda kamerala handlingar 47:1 1580-1581. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 9593 as <i lang="de">Lectura zu den Dekretalen Gregors IX</i> (14th century). Codex 1371.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1009593_00003/full/max/0/default.jpg">Bild 3</a> · Left column at the large blue E, y 500–1215.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/birch.md">first reading, birch 1</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Extra de iudic(iis)? et q(uestione)? circa monast(eriu)m.
+Confessio que fit cor(am) q(uo) non e(st) tal(is) d(icitu)r
+iudex? q(uia) aut confitet(ur) quis iudici aut ex(tra)
+iudic(iu)m. si iudici aut tenet(ur) confit(er)i hoc
+dic(es). Si u(ero) cor(am) iudic(em) distinguend(um) q(uia) aut
+confitet(ur) q(uo)d occidit et aut est p(ar)atus rei ali
+cui aut esse poss(e) et aut est al(ia) certu(m)?
+Si q(ui)s
+crim(en) co(n)fitetur quis simplic(it)er q(uo)d nocet
+actio sua. s(ecundum) de iudic(iis) [<span lang="en">illegible</span>] et al(ia) ac(tio)
+tio rei. C. de confes(sis) l. una. et q(uo)d null(us) ex crim(i)
+nali de crim(in)e n(isi) p(er) uiam accusationis [<span lang="en">illegible</span>]</pre>
+<h3>Comparison</h3>
+<p>MPO lists X 2.18.3 in an unnamed <i lang="la">lectura</i>. On Bild 2, left column, <i lang="la">Ex parte abbatis</i> opens the account of the monastery’s representative admitting something in error, as in Saint-Omer 546, f. 59va. The address to students (<i lang="la">iuvenes scire debent</i>) in the right column also occurs on Saint-Omer f. 60ra and MPO 9594 Bild 1. The position of the latter passage is unresolved. Bild 3, left column, takes up the same lemma again at the blue E, as on f. 60rb. The comparison corrects the first reading’s <i lang="la">Extra de iudiciis</i> to <i lang="la">Ex parte abbatis</i> and <i lang="la">quod occidit</i> to <i>de crimine</i>. After <i>in iudicio</i> the second branch is <i lang="la">extra iudicium</i>. Both distinguish crime, ownership, possession and contract, then discuss scandal, loss of reputation and punishment <i lang="la">ad arbitrium iudicis</i>. Stockholm appears to read <i lang="la">circa monasterium</i> where Saint-Omer has <i lang="la">circa materiam confessionis</i>. Stockholm passes from <i lang="la">pena ordinaria</i> to <i lang="la">ad arbitrium iudicis</i> without an evident equivalent of Saint-Omer’s <i>pena extraordinaria</i>. Both go on to <i lang="la">falsa causa adiecta</i>, the example of goods said to belong to the mother and <i lang="la">numquam nuda traditio</i>.</p>
+<p>On Bild 4, lower right, <i lang="la">Iuravit</i> and <i lang="la">nullo eos</i> introduce X 2.19.6. Saint-Omer f. 61rb has the same question about proving a negative against witnesses, then the alternative of alleging a different degree of kinship (<i>illos esse in gradu alio</i>). This extends the comparison beyond MPO’s last listed chapter, X 2.19.2. Bernard de Montmirat’s <i lang="la">Distinctiones</i> in Vat. lat. 2542, ff. 91vb–92ra, share the four cases but introduce them under <i lang="la">Cum monasterium</i> and pass from confessions to witnesses without this <i lang="la">Iuravit</i> discussion.</p>
+<p>Bertram lists Saint-Omer 546 under the <i lang="la">Distinctiones</i> of Pierre de Sampson (pp. 64–67). The attribution follows his grouping, subject to his warning about overlap with Bernard’s work (pp. 43–44).</p>
+<p>The match is to the text of Saint-Omer 546. The attribution follows Bertram’s grouping. Bernard de Montmirat shares much of the discussion, and both Saint-Omer f. 58vb and MPO 9594 Bild 2 appear to cite Pierre de Sampson in the third person. The passage cannot establish authorship.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 9593. <a href="https://lbiiif.riksarkivet.se/arkis!R1009593_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009593_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009593_00004/full/max/0/default.jpg">Bild 4</a></li><li>Saint-Omer, Bibliothèque d’agglomération du Pays de Saint-Omer, MS 546, ff. 59va, 60ra–b and 61rb. Martin Bertram, “Pierre de Sampson et Bernard de Montmirat”, Cahiers de Fanjeaux 29 (1994), pp. 43–44, 64–67. <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/i/?IIIF=/09/6a/e6/91/096ae691-fc04-4732-ad1d-fbf2f3a10789/iiif/627656201_MS0546_0065.tif/5052,1596,1256,2650/628,/0/default.jpg">Saint-Omer, f. 60rb, confessions</a> · <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/i/?IIIF=/09/6a/e6/91/096ae691-fc04-4732-ad1d-fbf2f3a10789/iiif/627656201_MS0546_0065.tif/full/3608,/0/default.jpg">Saint-Omer, ff. 59v–60r</a> · <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/i/?IIIF=/09/6a/e6/91/096ae691-fc04-4732-ad1d-fbf2f3a10789/iiif/627656201_MS0546_0066.tif/full/3608,/0/default.jpg">Saint-Omer, ff. 60v–61r</a> · <a href="https://bibliotheque-numerique.bibliotheque-agglo-stomer.fr/notices/item/18301-note-sur-les-decretales">Saint-Omer catalogue, MS 546</a> · <a href="https://www.persee.fr/renderPage/cafan_0575-061x_1994_act_29_1_1607/cafan_0575-061X_1994_act_29_1_T1_0064_0000_710.jpg">Bertram, p. 64</a> · <a href="https://www.persee.fr/renderPage/cafan_0575-061x_1994_act_29_1_1607/cafan_0575-061X_1994_act_29_1_T1_0067_0000_710.jpg">Bertram, p. 67</a> · <a href="https://www.persee.fr/renderPage/cafan_0575-061x_1994_act_29_1_1602/cafan_0575-061X_1994_act_29_1_T1_0044_0000_710.jpg">Bertram, p. 44</a> · <a href="https://www.persee.fr/doc/cafan_0575-061x_1994_act_29_1_1607">Bertram, manuscript catalogue</a> · <a href="https://digi.vatlib.it/view/MSS_Vat.lat.2542/0188">Bernard, f. 91v</a> · <a href="https://digi.vatlib.it/view/MSS_Vat.lat.2542/0189">Bernard, f. 92r</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Pierre de Sampson (attributed), <span lang="la">Distinctiones super Decretalibus</span></td></tr><tr><th>Persons</th><td>Author: Pierre de Sampson (attributed)</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 3, Bild 2, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Distinctiones super Decretalibus</span></td></tr><tr><th>Persons</th><td>Pierre de Sampson (attributed)</td></tr><tr><th>Content description</th><td>Book II, on X 2.18.3 (<span lang="la">Ex parte abbatis</span>) and X 2.19.6 (Iuravit). The discussion of a confession outside court distinguishes crime, ownership, possession and contract. A later example tests how to challenge witnesses to kinship.</td></tr><tr><th>Remarks</th><td>The match is to the text of Saint-Omer 546. The attribution follows Bertram’s grouping. Bernard de Montmirat shares much of the discussion, and both Saint-Omer f. 58vb and MPO 9594 Bild 2 appear to cite Pierre de Sampson in the third person. The passage cannot establish authorship.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Saint-Omer, Bibliothèque d’agglomération du Pays de Saint-Omer, MS 546, ff. 59va, 60ra–b and 61rb. Martin Bertram, “Pierre de Sampson et Bernard de Montmirat”, Cahiers de Fanjeaux 29 (1994), pp. 43–44, 64–67.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

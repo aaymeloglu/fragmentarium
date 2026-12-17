@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51310 Varuhus och handling 82:8 Kalmar 1567 · MPO-7885</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-7885">folder on GitHub</a></nav><main id="main"><h1>51310 Varuhus och handling 82:8 Kalmar 1567 <span style='font-size:.6em;color:var(--muted)'>(MPO-7885)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Sermones?, second half of the 14th to first half of the 15th century</p><p><b><span lang="la">Tabula super Opus imperfectum in Matthaeum</span>, Fides to Figurabatur, Herodes to Homicidium, Iacob to Ieconias</b></p><p>An alphabetical index to the anonymous Matthew homilies transmitted under John Chrysostom’s name. Its entries direct a reader to numbered homilies and lettered subdivisions, including a long series on Herod in homily 2.</p><p><a href="https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.2.2%2F229_B.2.2_f113v.jp2/full/2800,/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1007885">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1007885_00003/full/600,/0/default.jpg" alt="Fragment 51310 Varuhus och handling 82:8 Kalmar 1567, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-7885 · <span lang="la">Tabula super Opus imperfectum in Matthaeum</span>, Fides to Figurabatur, Herodes to Homicidium, Iacob to Ieconias</h2>
+<p><b>Identification.</b> An alphabetical index to the anonymous Matthew homilies transmitted under John Chrysostom’s name. Its entries direct a reader to numbered homilies and lettered subdivisions, including a long series on Herod in homily 2.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1007885">Riksarkivet viewer</a> shows the parchment catalogued under 51310 Varuhus och handling 82:8 Kalmar 1567. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 7885 as <i lang="la">Sermones?</i> (second half of the 14th to first half of the 15th century). Codex 1087.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1007885_00003/full/max/0/default.jpg">Bild 3</a> · left column at the blue paragraph sign near the foot, y 1030–1290.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/larch.md">first reading, larch 9</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Hero(des) de Herodis et H(er)od(um)? 2. c. sine?
+[<span lang="en">illegible</span>] circumcis(us) e(st) p(ro) te no(n) et sic om(n)is nasi-
+[<span lang="en">illegible</span>] fugit de nocte. Mattheo. 2. d. [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] (Christu)m. c. q(uo)d i(n)de cu(m) quis misisset
+[<span lang="en">illegible</span>] filios occidisset. 2. b. Herodes ut p(ro)
+[<span lang="en">illegible</span>] celo regni p(er)t(ur)bacio(n)e mago(rum) 2. o. p(ro)
+[<span lang="en">illegible</span>] u(er)ba de (Christ)o 2. f. et eis fatuu(m)? [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] magi 4. a. id rediit. 2. f. Herodes
+[<span lang="en">illegible</span>] o(mn)es filios et pueros iudeo(rum) u(n)ius
+[<span lang="en">illegible</span>] sua morte. 2. q. H(ier)emiam? fuit p(ri)mu(m) et cora(m)
+[<span lang="en">illegible</span>] lib(er) uocis? cap(ut) d(omi)ni 12. f. Io(hannes) dixit p(er)fic(it) q(uod) dei</pre>
+<h3>Comparison</h3>
+<p>The catalogue tentatively suggests sermons and records an unidentified alphabetical text, E to I, in Codex 1087. The upright columns belong to an index. On Bild 3, low in the left column beside the overlapping strip, the blue sign after the Herod entries introduces <i lang="la">Homicidium</i>, correcting the tentative reading of a name. The entry contrasts the act before people with the intention before God. A normalized assisted reading is <i lang="la">Homicidium … coram [hominibus], voluntas coram Deo</i>, 12 f. The strip hides part of <i lang="la">hominibus</i>. The homily itself contrasts <i>in facto</i> and <i>in voluntate</i> (Trinity, f. 31va), supporting the probable expansion <i>voluntas</i>. Cambridge, Trinity College B.2.2, f. 114rb, has the same entry and locator. It summarizes the Herod material with <i lang="la">et multa de Herode per totam omeliam</i>. After 12 f Cambridge turns to Moses as a homicide, while Stockholm continues with what a person cannot do and the good angel.</p>
+<p>Bild 1, lower right, supplies a longer test against f. 113va. The comparison of faith to a root and confession to its fruit leads on to prosperity, adversity and good works. The references 32 f and 29 e occur in reverse order in Cambridge. Both continue through <i lang="la">fides est talentum</i> (53 d–e), hearing Scripture, <i lang="la">fides et bona voluntas</i> (53 o–p), then <i lang="la">fiducia magna</i> (33 g) and figures of Christ from Isaac and Jacob to the wise man (<i lang="la">per virum sapientem</i>, 20 b). Stockholm expands on the talent. Between <i lang="la">Fide pascitur</i> and <i>Fiducia</i>, Cambridge alone has an entry on <i lang="la">gratiam fidei</i> (22 g).</p>
+<p>On Bild 4, upper left, compare f. 114vb. Jacob and his twelve sons signify Christ and the apostles (1 b). After Esau (19 g) and the destruction of Jerusalem come boasting figured by the dropsical man, the idolater compared to an ass, dropsy again and Jeconiah. The Fides and Iacob sequences and their internal references identify the table. In the shorter Herod comparison the clearest shared entry is <i lang="la">Homicidium</i>. Van Banning lists the Cambridge table under no. 192 and questions the attribution to Grosseteste. The compiler remains unnamed. No identification is proposed for the sewn strip.</p>
+<p>The Herod entries preserve detail abbreviated in the Cambridge table, and the compiler and precise recension remain open.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 7885. <a href="https://lbiiif.riksarkivet.se/arkis!R1007885_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1007885_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1007885_00004/full/max/0/default.jpg">Bild 4</a></li><li>Cambridge, Trinity College, MS B.2.2 (James 45), fourteenth century, ff. 31va, 109v, 113va, 114rb, 114vb. J. van Banning, <span lang="la">Opus imperfectum in Matthaeum</span>, Praefatio, CCSL 87B (Turnhout, 1988), pp. ccli–cclvi, cccxvi–cccxvii. <a href="https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.2.2%2F229_B.2.2_f113v.jp2/full/2800,/0/default.jpg">Trinity f. 113v</a> · <a href="https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.2.2%2F230_B.2.2_f114r.jp2/full/2800,/0/default.jpg">Trinity f. 114r</a> · <a href="https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.2.2%2F231_B.2.2_f114v.jp2/full/1400,/0/default.jpg">Trinity f. 114v</a> · <a href="https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.2.2%2F065_B.2.2_f031v.jp2/full/1200,/0/default.jpg">Trinity f. 31v, homily 12</a> · <a href="https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.2.2%2F221_B.2.2_f109v.jp2/full/1600,/0/default.jpg">Trinity f. 109v, numbered homily list</a> · <a href="https://mss-cat.trin.cam.ac.uk/Manuscript/B.2.2">Trinity catalogue, James 45</a> · <a href="https://azbyka.ru/otechnik/assets/uploads/CCSL/CCSL_087B_Opus_imperfectum_in_Matthaeum.pdf#page=252">Van Banning on the Herod entries</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Tabula super Opus imperfectum in Matthaeum</span></td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 3, Bild 1, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Tabula super Opus imperfectum in Matthaeum</span></td></tr><tr><th>Content description</th><td>Fides to Figurabatur, Herodes to Homicidium, Iacob to Ieconias. An alphabetical index to the anonymous Matthew homilies transmitted under John Chrysostom’s name. Its entries direct a reader to numbered homilies and lettered subdivisions, including a long series on Herod in homily 2.</td></tr><tr><th>Remarks</th><td>The Herod entries preserve detail abbreviated in the Cambridge table, and the compiler and precise recension remain open.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Cambridge, Trinity College, MS B.2.2 (James 45), fourteenth century, ff. 31va, 109v, 113va, 114rb, 114vb. J. van Banning, Opus imperfectum in Matthaeum, Praefatio, CCSL 87B (Turnhout, 1988), pp. ccli–cclvi, cccxvi–cccxvii.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

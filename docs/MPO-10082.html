@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5119 Boskaps m fl längder Dalarna 1:2 1629 · MPO-10082</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-10082">folder on GitHub</a></nav><main id="main"><h1>5119 Boskaps m fl längder Dalarna 1:2 1629 <span style='font-size:.6em;color:var(--muted)'>(MPO-10082)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Sermones?, 15th century</p><p><b>Bertrand de la Tour, Sermones quadragesimales epistolares, Wednesday and Thursday after Reminiscere, on Esther 13 and Jeremiah 17</b></p><p>Bertrand compares the blinded Zedekiah to a barren shrub and explains how he entered Babylon without seeing it. A list of Persian kings on the other leaf belongs to the preceding day&#x27;s exposition of Esther.</p><p><a href="https://www.digitale-sammlungen.de/en/view/bsb00007352?page=162">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1010082">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1010082_00003/full/600,/0/default.jpg" alt="Fragment 5119 Boskaps m fl längder Dalarna 1:2 1629, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-10082 · Bertrand de la Tour, Sermones quadragesimales epistolares, Wednesday and Thursday after Reminiscere, on Esther 13 and Jeremiah 17</h2>
+<p><b>Identification.</b> Bertrand compares the blinded Zedekiah to a barren shrub and explains how he entered Babylon without seeing it. A list of Persian kings on the other leaf belongs to the preceding day's exposition of Esther.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1010082">Riksarkivet viewer</a> shows the parchment catalogued under 5119 Boskaps m fl längder Dalarna 1:2 1629. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 10082 as <i lang="la">Sermones?</i> (15th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1010082_00003/full/max/0/default.jpg">Bild 3</a> · reconstructed page, right column, from the proverb about danger to the shrub growing in solitude, approximately y 610–1110.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/birch.md">first reading, birch 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">sepulcr(um)? sed melius fuit mori
+[<span lang="en">illegible</span>] eius q(uia) m(u)lta sunt ame(n)cia?
+[illegible]me(n)t(um) et p(ro) dolor(e) affliccione(m) [<span lang="en">illegible</span>]
+[illegible]bor(e) mercedem? Vn(de) fuit mo(r)
+[illegible]us suis libris. sicut mirica in de
+s(er)to. et no(n) uidebit bonu(m) i(n) habi
+[<span lang="en">illegible</span>] pare(n)s? q(ui) uen(it) et cu(m) alijs accepit
+[illegible]us utru(m)q(ue) n(on) uidit q(uia) cec(us) habu
+[illegible]one(m) nutrierunt. Vn(de) ita fuit p(ro)phe
+[illegible]ze d(omi)n(u)s n(on) uidit. sedechias
+[<span lang="en">illegible</span>] absolucione(m). Vt no(n) uidit et tu(m) [<span lang="en">illegible</span>]
+[illegible]auit. Et sicut mirica cec[illegible]</pre>
+<h3>Comparison</h3>
+<p>MPO suggests sermons and notes Genesis 19:17 and Jeremiah 17:6–8. On Bild 3, right column, the 1501 Strasbourg print (f. 73vb) supplies a much more specific sequence. Stockholm has <i lang="la">salutis viam</i> for the print’s <i lang="la">viam salutis</i> and appears to add <i lang="la">est</i> after <i lang="la">Felix</i>. The printed saying <i lang="la">Felix quem faciunt aliena pericula cautum</i> leads to Lot's wife, then to Joachim and Zedekiah as examples of Jeremiah's <i>mirica</i>. The first reading covers only part of this comparison, from the apparent burial reference to the beginning of <i lang="la">Et sicut mirica crescit</i>. A normalized assisted reading of the central phrase is <i lang="la">sine liberis sicut mirica sine fructu</i>. Zedekiah loses his sons as the shrub lacks fruit. After the allusion to Ezekiel the place name is <i>Babilonem</i>, misread as <i lang="la">absolutionem</i>. Zedekiah entered the city blind. Stockholm appears to put <i>multam</i> before <i>habuit</i> where the print reverses them.</p>
+<p>On Bild 4, middle left, the second Joachim surrenders to the king of Babylon. The placement of his throne beside the ruler's leads straight into the transplanted tree, as on f. 74ra–b. On the other leaf, Bild 2, the surviving column matches Wednesday's introduction to Esther on f. 68va–b. The speculation about the names of Babylonian kings ends with <i lang="la">de hoc non est multum curandum</i>. Both copies then locate the second monarchy at Susa and pass from Darius and Cyrus to the different names given to Cambyses in Ezra and Judith. Stockholm appears to read <i lang="la">ex filia</i> for the print's <i lang="la">ex filio</i> in the genealogy of Cyrus.</p>
+<p>The attribution to Bertrand de la Tour follows the printed edition and the Munich catalogue. The print passes directly from Tuesday's conclusion to Wednesday. A machine transcription of Bordeaux MS 59 suggests a parallel for the additional Lot passage on Bild 1 before the Esther exposition. The Bordeaux image remains unchecked, so Bild 1 is excluded from the identification.</p>
+<p>The two Lenten expositions are attested on images 2–4. The comparison does not establish the original leaf order.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 10082. <a href="https://lbiiif.riksarkivet.se/arkis!R1010082_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010082_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010082_00004/full/max/0/default.jpg">Bild 4</a></li><li>Bertrand de la Tour, Sermones quadragesimales epistolares, Strasbourg, [Georg Husner], 1501, VD16 B 2199, ff. LXVIIIv and LXXIIIv–LXXIVr. Munich, Bayerische Staatsbibliothek, 4 P.lat. 176. <a href="https://www.digitale-sammlungen.de/en/view/bsb00007352?page=162">Thursday, f. 73v</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb00007352?page=163">Thursday, f. 74r</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb00007352?page=152">Wednesday, f. 68v</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb00007352?page=5">Title and Munich catalogue</a> · <a href="https://ccfr.bnf.fr/portailccfr/ark:/16871/004D28010201">Bordeaux MS 59, catalogue and colophon</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Bertrand de la Tour, Sermones quadragesimales epistolares</td></tr><tr><th>Persons</th><td>Author: Bertrand de la Tour</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 3, Bild 2, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Sermones quadragesimales epistolares</td></tr><tr><th>Persons</th><td>Bertrand de la Tour</td></tr><tr><th>Content description</th><td>Wednesday and Thursday after Reminiscere, on Esther 13 and Jeremiah 17. Bertrand compares the blinded Zedekiah to a barren shrub and explains how he entered Babylon without seeing it. A list of Persian kings on the other leaf belongs to the preceding day's exposition of Esther.</td></tr><tr><th>Remarks</th><td>The two Lenten expositions are attested on images 2–4. The comparison does not establish the original leaf order.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Bertrand de la Tour, Sermones quadragesimales epistolares, Strasbourg, [Georg Husner], 1501, VD16 B 2199, ff. LXVIIIv and LXXIIIv–LXXIVr. Munich, Bayerische Staatsbibliothek, 4 P.lat. 176.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

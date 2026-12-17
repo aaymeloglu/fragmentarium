@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S 222 · MPO-11574</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11574">folder on GitHub</a></nav><main id="main"><h1>S 222 <span style='font-size:.6em;color:var(--muted)'>(MPO-11574)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Philosophischer Traktat?, 15th century</p><p><b>John of Ripa, <span lang="la">Lectura super primum Sententiarum</span>, Distinction I, on the causality of the created will</b></p><p>The discussion moves from degrees of light and the dependence of form on matter to the causality of the created will. The author sets aside the question of natural action and argues that a finite will has only finite essential causality in its free acts.</p><p><a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0194">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011574">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011574_00001/full/600,/270/default.jpg" alt="Fragment S 222, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11574 · John of Ripa, <span lang="la">Lectura super primum Sententiarum</span>, Distinction I, on the causality of the created will</h2>
+<p><b>Identification.</b> The discussion moves from degrees of light and the dependence of form on matter to the causality of the created will. The author sets aside the question of natural action and argues that a finite will has only finite essential causality in its free acts.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011574">Riksarkivet viewer</a> shows the parchment catalogued under S 222. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11574 as <i>Philosophischer Traktat?</i> (15th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011574_00001/full/max/0/default.jpg">Bild 1</a> · right column, blue paragraph mark at y 540 through the red mark at y 800 and its proof, after rotating 90° counterclockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/maple.md">first reading, maple 6</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Et sit ista p(ri)ma p(ro)p(ositi)o. Cuius ueritatis?
+certe sunt s(ecundu)m s(an)c(t)os doctores certitates co(ntra)rie?
+Ista p(ri)ma p(ro)p(ositi)o p(ro)b(atur) sic. vna deno(m)i(nat)io p(er)fecc(i)o(n)is simp(liciter)
+in ente. Alia est diffe(re)n(t)ia s(ecundu)m caritatem? ut
+eternitas et eternum. p(er)fecc(i)o(n)is simp(liciter) p(ro)p(ri)e q(ui)a
+v(trum)q(ue) istorum est s(ecundu)m se ita melius? p(er) se eter(n)o [<span lang="en">illegible</span>]
+p(ro)bo. ista e(st) de eius p(er)fecc(i)o(n)is simp(liciter) q(uod) no(n)
+sit in eo ens carens illa et p(er) se est p(er)fecc(i)o(n)is
+h(uius) celestis? sed e(st) p(er) se ens no(n) h(ab)et [<span lang="en">illegible</span>]
+et eius v(er)o p(er)fecc(i)o(n)is q(uod) [<span lang="en">illegible</span>] si u(er)o ig(itur)
+in quol(ibe)t de p(er)fecc(i)o(n)ib(us) q(ue) n(on) p(ro)pria celis e(st)</pre>
+<h3>Comparison</h3>
+<p>MPO tentatively calls the leaf a philosophical treatise and quotes a line about pure act. On Bild 2, left column, the argument goes from increasing light and degrees of dependence to form and matter, then to pure act and intrinsic and extrinsic possibility. The same examples and reply occur in Vat. lat. 1083, f. 90vb. The catalogue’s <i lang="la">ad rogationem quartam</i> appears to represent <i lang="la">ad rationem quod licet</i> in the clause on pure act.</p>
+<p>On Bild 1, right column, and in Vat. lat. 1083, f. 91ra, the second point concerns <i>de causalitate essentiali voluntatis create</i>. Does the will contribute causally to the natural act by which it tends towards its object, or does the object alone cause that act? In Stockholm the phrase appears to be <i lang="la">ante omnem actum liberum et deliberatum</i>, with <i lang="la">ante</i> a proposed expansion. The author sets this question aside and considers only free acts, including willing and refusing.</p>
+<p>Normalized source-assisted reading, Bild 1, right column</p>
+<p>… de <span lang="la">hoc non</span> curo ad presens … velle et nolle … <span lang="la">Et sit ista prima</span> conclusio. Cuilibet voluntati create finite solum finita <span lang="la">essentialis causalitas</span> correspondet … <span lang="la">Omnis denominatio perfectionis</span> simpliciter in entitate finita <span lang="la">est solum</span> finita …</p>
+<p>Both witnesses appear to call this the first conclusion. Stockholm begins <i lang="la">Et sit</i> against Vatican <i lang="la">Sit</i>. The Vatican text appears to lack <i lang="la">solum</i> before <i>finita</i> in the conclusion. Both have it in the proof. The wording about finite causality accounts for the first reading’s apparent reference to holy doctors.</p>
+<p>The arguments on both faces agree closely with Vat. lat. 1083. The proposed identification as John of Ripa’s <i lang="la">Lectura</i> follows the attribution of that witness cited below. The earlier comparison with Paul of Venice’s abridgment reports the same conclusion as the fourth there. The agreement identifies the fuller text but cannot exclude reuse in another work.</p>
+<p>Both faces match the fuller text in Vat. lat. 1083. The numbering of questions in that manuscript may differ from the modern edition.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11574. <a href="https://lbiiif.riksarkivet.se/arkis!R1011574_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011574_00002/full/max/0/default.jpg">Bild 2</a></li><li>Biblioteca Apostolica Vaticana, Vat. lat. 1083, ff. 90vb–91rb, with question opening at f. 89va and table at f. 281vb. See Francis Ruello, Le Projet théologique de Jean de Ripa O.F.M. (XIVème Siècle), Traditio. <a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0194">Vatican, f. 91r, created will</a> · <a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0193">Vatican, f. 90v, pure act</a> · <a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0191">Vatican, f. 89v, third question</a> · <a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0575">Vatican, f. 281v, table</a> · <a href="https://www.cambridge.org/core/journals/traditio/article/abs/le-projet-theologique-de-jean-de-ripa-ofm-xiveme-siecle/A3876EDB3C0492652F735F2A4C7E2A1A">Ruello on Ripa and Vat. lat. 1083</a> · <a href="https://ancientlibrary.net/paul-of-venice-abbreviatio-super-primum-sententiarum-iohannis-de-ripa/">Paul of Venice, abridgment, d. 1, q. 3, a. 1</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>John of Ripa, <span lang="la">Lectura super primum Sententiarum</span></td></tr><tr><th>Persons</th><td>Author: John of Ripa</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Lectura super primum Sententiarum</span></td></tr><tr><th>Persons</th><td>John of Ripa</td></tr><tr><th>Content description</th><td>Distinction I. Bild 2, light, form and matter, and pure act (Vat. lat. 1083, f. 90vb). Bild 1, second point on the causality of the created will (f. 91ra–b). The discussion moves from degrees of light and the dependence of form on matter to the causality of the created will. The author sets aside the question of natural action and argues that a finite will has only finite essential causality in its free acts.</td></tr><tr><th>Remarks</th><td>Both faces match the fuller text in Vat. lat. 1083. The numbering of questions in that manuscript may differ from the modern edition.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Biblioteca Apostolica Vaticana, Vat. lat. 1083, ff. 90vb–91rb, with question opening at f. 89va and table at f. 281vb. See Francis Ruello, Le Projet théologique de Jean de Ripa O.F.M. (XIVème Siècle), Traditio.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
