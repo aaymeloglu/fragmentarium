@@ -118,7 +118,14 @@ p.lede { max-width:104ch; margin-bottom:16px; }
 #catalogue th, #catalogue td { padding:3px 10px; vertical-align:middle; }
 #catalogue th, #catalogue thead td { padding-block:7px; background:var(--bg); }
 #catalogue .thumb { width:60px; padding-right:0; }
-#catalogue .thumb img { width:40px; height:40px; object-fit:cover; border-radius:2px; }
+#catalogue .thumb a { display:block; width:40px; }
+#catalogue .thumb a > img { width:40px; height:40px; object-fit:cover; border-radius:2px; }
+#catalogue .enlargement { position:fixed; z-index:5; padding-left:8px; }
+#catalogue .enlargement img {
+  object-fit:contain; border:1px solid var(--rule);
+  background:var(--surface); box-shadow:0 6px 22px #0004; border-radius:4px;
+}
+@media print { #catalogue .enlargement { display:none; } }
 #catalogue th[data-sort-key=fragment] { width:33%; }
 #catalogue th[data-sort-key=date] { width:172px; text-align:right; }
 #catalogue tbody tr:hover, #catalogue tbody tr:focus-within { background:var(--bg); }
@@ -127,6 +134,7 @@ p.lede { max-width:104ch; margin-bottom:16px; }
 #catalogue .shelf { color:var(--ink); text-decoration:none; }
 #catalogue .where { display:block; margin-top:1px; }
 #catalogue .source { white-space:nowrap; }
+#catalogue .source::after { content:" ↗"; font-size:12px; display:inline-block; margin-left:2px; }
 #catalogue .date { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; }
 #catalogue .date span { display:none; }
 #catalogue details { margin:0; font-size:14px; }
@@ -605,6 +613,78 @@ INDEX_JS = r"""<script>
   const neutral = headers[0].querySelector('span').textContent;
   let kind = '', sort = 'date', dir = 'desc';
 
+  // Keep a single, uncropped preview inside the thumbnail link. Its padding
+  // bridges the gap so the pointer can move onto the image without closing it.
+  const preview = document.createElement('span');
+  preview.className = 'enlargement';
+  let previewTimer, trigger;
+
+  function dismiss(){
+    clearTimeout(previewTimer);
+    trigger = null;
+    preview.remove();
+  }
+
+  function showPreview(link, keyboard){
+    const thumb = link.querySelector('img');
+    const rect = (keyboard ? link.closest('tr') : thumb).getBoundingClientRect();
+    const left = thumb.getBoundingClientRect().right;
+    const viewport = document.documentElement;
+    const above = rect.top > viewport.clientHeight - rect.bottom;
+    const space = above ? rect.top : viewport.clientHeight - rect.bottom;
+    const maxHeight = Math.min(560, (keyboard ? space : viewport.clientHeight) - 32);
+    const maxWidth = Math.min(440, viewport.clientWidth - left - 24);
+    if (maxWidth < 100 || maxHeight < 100) return;
+
+    const ratio = thumb.naturalWidth / thumb.naturalHeight || 0.75;
+    const width = Math.min(maxWidth, maxHeight * ratio);
+    const height = width / ratio;
+    // On keyboard focus, leave the focused identification visible.
+    const top = keyboard ? (above ? rect.top - height - 12 : rect.bottom + 12)
+                         : (rect.top + rect.bottom - height) / 2;
+    preview.style.top = Math.max(8, Math.min(top, viewport.clientHeight - height - 8)) + 'px';
+    preview.style.left = left + 'px';
+
+    const image = new Image();
+    image.alt = '';
+    image.style.width = Math.round(width) + 'px';
+    image.style.height = Math.round(height) + 'px';
+    // Show the cached thumbnail while the library serves the report-size image.
+    const large = thumb.src.replace('/240,/', '/600,/');
+    if (thumb.naturalWidth && large !== thumb.src) {
+      image.src = thumb.src;
+      const full = new Image();
+      full.onload = () => { image.src = large; };
+      full.src = large;
+    } else {
+      image.onerror = () => { if (image.parentNode === preview) dismiss(); };
+      image.src = large;
+    }
+    preview.replaceChildren(image);
+    link.append(preview);
+  }
+
+  function schedule(link, target){
+    dismiss();
+    trigger = target;
+    previewTimer = setTimeout(() => showPreview(link, target !== link), 150);
+  }
+
+  for (const row of rows) {
+    const link = row.querySelector('.thumb a'), report = row.querySelector('.report');
+    link.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse') schedule(link, link);
+    });
+    link.addEventListener('pointerleave', () => { if (trigger === link) dismiss(); });
+    report.addEventListener('focus', () => {
+      if (report.matches(':focus-visible')) schedule(link, report);
+    });
+    report.addEventListener('blur', () => { if (trigger === report) dismiss(); });
+  }
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') dismiss(); });
+  window.addEventListener('scroll', dismiss, {passive: true});
+  window.addEventListener('resize', dismiss);
+
   // Include closed descriptions in searches, excluding controls and their labels.
   const searchText = new Map(rows.map(row => [row, Array.from(
     row.querySelectorAll('.report, summary span, .cat, .fragment, time'), el => el.textContent
@@ -612,6 +692,7 @@ INDEX_JS = r"""<script>
 
   // Count all subjects within the current search and holding, before narrowing to one.
   function filter(){
+    dismiss();
     const query = q.value.toLowerCase(), mpo = query.match(/\bmpo(?:[\s-]*(\d+))?\b/);
     const words = (mpo ? query.replace(mpo[0], '') : query).split(/\s+/).filter(Boolean);
     const counts = {'': 0};
@@ -956,7 +1037,9 @@ def build():
             f'<details><summary aria-label="Details · {html.escape(KINDS[r["kind"]])} for {r["id"]}">Details <span>· {html.escape(KINDS[r["kind"]])}</span></summary>'
             f'<div class="cat"><b>Catalogued as</b> {html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</div></details></td>'
             f'<td class="fragment"><a class="shelf" href="{r["id"]}.html">{html.escape(r["shelfmark"])}</a>'
-            f'<span class="where">{html.escape(r["institution"])} · <a class="source" href="{html.escape(r["record"])}">{r["id"]}</a></span></td>'
+            f'<span class="where">{html.escape(r["institution"])} · '
+            f'<a class="source" target="_blank" rel="noopener noreferrer" aria-label="{r["id"]} (opens in a new tab)" '
+            f'title="Open record in a new tab" href="{html.escape(r["record"])}">{r["id"]}</a></span></td>'
             f'<td class="date" data-sort="{r["identified_on"]}"><span>Identified </span><time datetime="{r["identified_on"]}">{r["identified_on"]}</time></td>'
             '</tr>'
         )

@@ -101,7 +101,11 @@ def test_compact_rows_keep_the_full_identification_and_original_catalogue_entry(
         assert f'<summary aria-label="Details · {subject} for {key}">' in details
         assert html.escape(record["catalogue_title"]) in details
         assert html.escape(record["catalogue_date"]) in details
-        assert f'href="{html.escape(record["record"])}">{key}</a>' in row
+        source = row.split('<a class="source"')[1].split('</a>')[0]
+        assert f'href="{html.escape(record["record"])}">{key}' in source
+        assert 'target="_blank"' in source and 'rel="noopener noreferrer"' in source
+        assert 'opens in a new tab' in source
+        assert row.count('target="_blank"') == 1
 
 
 def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path, monkeypatch):
