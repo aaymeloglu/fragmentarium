@@ -20,7 +20,7 @@ The decorated P begins the turn to magical works. The first class depends on the
 
 The two terms in the first example occur in reverse order on the fragment and the printed page. The lamp follows in both. This pair of examples within the same division of the argument gives a closer match than the general subject of magic.
 
-MPO tentatively suggests Pierre Bersuire’s *Reductorium morale naturale*. Four records of Codex 715 agree at different points with William’s *De universo*. The assignment of MPO 9573 and 11563 to the same codex gives no independent evidence of the texts on those two unchecked pieces.
+MPO tentatively suggests Pierre Bersuire’s *Reductorium morale naturale*. All six records of Codex 715 agree at different points with William’s *De universo*, including [MPO 9573](../MPO-9573/README.md) and [MPO 11563](../MPO-11563/README.md).
 
 Other comparisons for this codex include [MPO 5301](../MPO-5301/README.md), [MPO 3372](../MPO-3372/README.md), [MPO 7230](../MPO-7230/README.md).
 

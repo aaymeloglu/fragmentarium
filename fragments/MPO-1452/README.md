@@ -38,7 +38,7 @@ et fallaciter ostendunt se humiles. amon
 
 The passage follows material attributed to Hugh on three persecutions. The tents of Edom signify the greedy, the Ishmaelites the gluttonous. Moab leads to lust through the story of Lot. After the Hagarenes, Gebal leads to hypocrites and Ammon to the angry.
 
-The biblical verse supplies the order of the peoples. The derivations, moral interpretations and additional references running across both Paris pages identify the compilation. Only this passage of MPO 1452 has been compared. The fifteen other records assigned to Codex 219 require separate checks.
+The biblical verse supplies the order of the peoples. The derivations, moral interpretations and additional references running across both Paris pages identify the compilation. Only this passage of MPO 1452 has been compared. Five of the sixteen records assigned to Codex 219 now have passage comparisons. Eleven remain unchecked. See also [MPO 1453](../MPO-1453/README.md), [MPO 1530](../MPO-1530/README.md), [MPO 1531](../MPO-1531/README.md) and [MPO 1548](../MPO-1548/README.md).
 
 ## Sources and coverage
 

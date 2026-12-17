@@ -6,10 +6,12 @@
     2527,
     2840,
     2865,
+    2995,
     2998,
     3225,
     3614,
     4068,
+    5195,
     6153,
     6157,
     7281
@@ -46,7 +48,7 @@
             "title": "De universo",
             "persons": "William of Auvergne",
             "description": "I.iii.27 and II, opening chapters, pp. 796, 807–808. Bild 2 moves from pagan gods failing to foresee the end of their cult to the Christian and Saracen kingdoms. The reading of the contraction after solo is uncertain. Bild 3 introduces magic, then the Greek and Arab followers of Aristotle on separate intelligences.",
-            "remarks": "MPO tentatively suggests Pierre Bersuire. Four records share the sequence of arguments and examples in William. MPO 9573 and 11563 remain unchecked."
+            "remarks": "MPO tentatively suggests Pierre Bersuire. Selected passages in all six records of Codex 715 match William’s De universo."
           }
         ],
         "bibliography": [
@@ -103,7 +105,7 @@
             "title": "De universo",
             "persons": "William of Auvergne",
             "description": "I.i, p. 651. The argument against a single motion for all the planets proceeds from the fixed stars to the unequal periods of the Moon and Sun.",
-            "remarks": "MPO tentatively suggests Pierre Bersuire. Four records share the sequence of arguments and examples in William. MPO 9573 and 11563 remain unchecked."
+            "remarks": "MPO tentatively suggests Pierre Bersuire. Selected passages in all six records of Codex 715 match William’s De universo."
           }
         ],
         "bibliography": [
@@ -159,7 +161,7 @@
             "title": "De universo",
             "persons": "William of Auvergne",
             "description": "II.ii.122, p. 972. The third position of the Thrones leads to the madman’s sword, the Hebrew king choosing wisdom, and the blind guide. The print helps read the word for wise people in the opening.",
-            "remarks": "MPO tentatively suggests Pierre Bersuire. Four records share the sequence of arguments and examples in William. MPO 9573 and 11563 remain unchecked."
+            "remarks": "MPO tentatively suggests Pierre Bersuire. Selected passages in all six records of Codex 715 match William’s De universo."
           }
         ],
         "bibliography": [
@@ -215,7 +217,7 @@
             "title": "De universo",
             "persons": "William of Auvergne",
             "description": "II.iii.22, p. 1059. After the three kinds of magical acts come sleight of hand, mere appearances and the lamp made with wax and snakeskin. The hand movements appear in a different order in print.",
-            "remarks": "MPO tentatively suggests Pierre Bersuire. Four records share the sequence of arguments and examples in William. MPO 9573 and 11563 remain unchecked."
+            "remarks": "MPO tentatively suggests Pierre Bersuire. Selected passages in all six records of Codex 715 match William’s De universo."
           }
         ],
         "bibliography": [
@@ -615,7 +617,7 @@
             "title": "Collectarium in Psalmos",
             "persons": "Peter of Herentals",
             "description": "Psalm 82, Paris, BnF Latin 432, ff. 160r–v. The quotation attributed to Hugh on three persecutions precedes an extended sequence of peoples and vices. The order, explanations and cross-references continue through Moab, the Hagarenes, Gebal and Ammon.",
-            "remarks": "The text combines material from several earlier authorities. The other fifteen records of Codex 219 require separate checks."
+            "remarks": "The text combines material from several earlier authorities. Five of the sixteen records assigned to Codex 219 now have passage comparisons. Eleven remain unchecked."
           }
         ],
         "bibliography": [
@@ -822,6 +824,802 @@
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1003377_00001/full/240,/0/default.jpg",
       "verify": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vxy556k39duv/full/2950,/0/default.jpg",
       "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1453,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1587:1A:3",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001453",
+      "source_links": [
+        [
+          "167v",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f340.item"
+        ],
+        [
+          "Catalogue",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 4",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalms 86–87. A sermon attributed to Fulgentius closes Psalm 86. The prayer that follows it and the opening of Psalm 87 match the sequence in Paris.",
+            "remarks": "MPO lists authorities quoted in this commentary. Their order and the connecting prose identify the compilation. Compare another passage in Codex 219 at MPO 1452.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 432, f. 167v (scan 340)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column at the red source label",
+      "cue": "consideremus dilectissimi desiderabilem huius civitatis felicitatem",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001453_00004/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1453",
+      "order": 15,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalms 86–87",
+      "note": "A sermon attributed to Fulgentius closes Psalm 86. The prayer that follows it and the opening of Psalm 87 match the sequence in Paris.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001453/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001453_00004/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f340.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1530,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1588:14:2",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001530",
+      "source_links": [
+        [
+          "173rb",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f351.item"
+        ],
+        [
+          "Catalogue",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 4",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 89:2–3. An objection about change in God leads to Cassiodorus and Augustine. Nicholas then lists three ways God calls people back to grace.",
+            "remarks": "MPO lists authorities quoted in this commentary. Their order and the connecting prose identify the compilation. Compare another passage in Codex 219 at MPO 1452.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 432, f. 173rb (scan 351)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column at the blue paragraph mark before Nycolaus",
+      "cue": "aliquando monitis aliquando flagellis aliquando beneficiis",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001530_00004/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1530",
+      "order": 16,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 89:2–3",
+      "note": "An objection about change in God leads to Cassiodorus and Augustine. Nicholas then lists three ways God calls people back to grace.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001530/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001530_00004/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f351.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1531,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1588:14:3",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001531",
+      "source_links": [
+        [
+          "169v",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f344.item"
+        ],
+        [
+          "Catalogue",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 88:2. The sixth and seventh mercies lead into Gregory’s question about how mercy can exist where there is no misery.",
+            "remarks": "MPO lists authorities quoted in this commentary. Their order and the connecting prose identify the compilation. Compare another passage in Codex 219 at MPO 1452.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 432, f. 169v (scan 344)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Surviving right column at the sixth and seventh mercies",
+      "cue": "in odio preteritorum malorum in contemptu presentis seculi",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001531_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1531",
+      "order": 17,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 88:2",
+      "note": "The sixth and seventh mercies lead into Gregory’s question about how mercy can exist where there is no misery.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001531/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001531_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f344.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1548,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1589:9:1",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001548",
+      "source_links": [
+        [
+          "121v",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f248.item"
+        ],
+        [
+          "Catalogue",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 64:2–4. Hugh explains the words of the wicked through three actions. The devil suggests, Eve persuades and Adam excuses himself.",
+            "remarks": "MPO lists authorities quoted in this commentary. Their order and the connecting prose identify the compilation. Compare another passage in Codex 219 at MPO 1452.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 432, f. 121v (scan 248)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column near the torn lower edge",
+      "cue": "demonis suggerentis et Eve persuadentis",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001548_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1548",
+      "order": 18,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 64:2–4",
+      "note": "Hugh explains the words of the wicked through three actions. The devil suggests, Eve persuades and Adam excuses himself.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001548/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001548_00001/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f248.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 9573,
+      "codex": "Codex 715",
+      "host": "5103 Strödda kamerala handlingar 38:6:2 1572-1576",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1009573",
+      "source_links": [
+        [
+          "p. 924",
+          "https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n923/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "William of Auvergne, De universo",
+        "content": [
+          {
+            "locus": "Bild 4",
+            "text_language": "Latin",
+            "title": "De universo",
+            "description": "II, p. 924. Accounts of people riding demons in the form of horses lead to a question about the angel who carried a prophet to Babylon by his hair.",
+            "remarks": "MPO tentatively suggests Pierre Bersuire’s Reductorium morale naturale. Selected passages in all six records of Codex 715 match William’s De universo.",
+            "persons": "William of Auvergne"
+          }
+        ],
+        "bibliography": [
+          "William of Auvergne, Opera omnia, I (1674), p. 924."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "William of Auvergne"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
+      "location": "Left column at the blue paragraph mark",
+      "cue": "angelus bonus prophetam quendam arreptum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1009573_00004/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-9573",
+      "order": 19,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "William of Auvergne, De universo, II, p. 924",
+      "note": "Accounts of people riding demons in the form of horses lead to a question about the angel who carried a prophet to Babylon by his hair.",
+      "catalogue_date": "second half of the 14th to first half of the 15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1009573/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1009573_00004/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n923/mode/1up"
+    },
+    {
+      "mpo": 11563,
+      "codex": "Codex 715",
+      "host": "S 209 Uppland 1552",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011563",
+      "source_links": [
+        [
+          "p. 1020",
+          "https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n1018/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "William of Auvergne, De universo",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "De universo",
+            "description": "II, p. 1020. William links the cunning of evil spirits to their madness. Neither fear of God nor the prospect of punishment stops them attacking people.",
+            "remarks": "MPO tentatively suggests Pierre Bersuire’s Reductorium morale naturale. Selected passages in all six records of Codex 715 match William’s De universo.",
+            "persons": "William of Auvergne"
+          }
+        ],
+        "bibliography": [
+          "William of Auvergne, Opera omnia, I (1674), p. 1020."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "William of Auvergne"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Berchorius, Petrus? · Reductorium morale naturale?",
+      "location": "Faded right column at the green paragraph mark, after rotating 90° counterclockwise",
+      "cue": "astucias et fraudes",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011563_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-11563",
+      "order": 20,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "William of Auvergne, De universo, II, p. 1020",
+      "note": "William links the cunning of evil spirits to their madness. Neither fear of God nor the prospect of punishment stops them attacking people.",
+      "catalogue_date": "second half of the 14th to first half of the 15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011563/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011563_00002/full/240,/270/default.jpg",
+      "verify": "https://archive.org/details/bub_gb_gZ3wLSpTUsIC/page/n1018/mode/1up"
+    },
+    {
+      "mpo": 11559,
+      "codex": "",
+      "host": "S 204",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011559",
+      "source_links": [
+        [
+          "p. 581",
+          "https://archive.org/details/operaomnia07bona/page/581/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Bonaventure, Commentarius in Evangelium S. Lucae",
+        "content": [
+          {
+            "locus": "Bild 3",
+            "text_language": "Latin",
+            "title": "Commentarius in Evangelium S. Lucae",
+            "description": "XXIII, §§53–54. Bonaventure gives three reasons why a natural eclipse could not explain the darkness at the Crucifixion, then recounts what Dionysius saw in Egypt.",
+            "remarks": "The comparison concerns the exposition on either side of the Gospel quotation. The preceding discussion of the hour appears shorter in Stockholm.",
+            "persons": "Bonaventure"
+          }
+        ],
+        "bibliography": [
+          "Bonaventure, Opera omnia, VII (Quaracchi, 1895), p. 581."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Bonaventure"
+          }
+        ]
+      },
+      "image": 3,
+      "catalogue": "Bibelkommentar",
+      "location": "Right column below the underlined Gospel text, after rotating 90° clockwise",
+      "cue": "non potest per tres horas durare",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011559_00003/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-11559",
+      "order": 21,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Bonaventure, Commentarius in Evangelium S. Lucae, XXIII, §§53–54",
+      "note": "Bonaventure gives three reasons why a natural eclipse could not explain the darkness at the Crucifixion, then recounts what Dionysius saw in Egypt.",
+      "catalogue_date": "14th or 15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011559/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011559_00003/full/240,/90/default.jpg",
+      "verify": "https://archive.org/details/operaomnia07bona/page/581/mode/1up"
+    },
+    {
+      "mpo": 11553,
+      "codex": "",
+      "host": "S 189 1611-1633",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011553",
+      "source_links": [
+        [
+          "p. 182",
+          "https://archive.org/details/vitajesuchristie03ludouoft/page/182/mode/1up"
+        ],
+        [
+          "p. 181",
+          "https://archive.org/details/vitajesuchristie03ludouoft/page/181/mode/1up"
+        ],
+        [
+          "p. 198",
+          "https://archive.org/details/vitajesuchristie03ludouoft/page/198/mode/1up"
+        ],
+        [
+          "p. 199",
+          "https://archive.org/details/vitajesuchristie03ludouoft/page/199/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Ludolph of Saxony, Vita Iesu Christi",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 3, Bild 4",
+            "text_language": "Latin",
+            "title": "Vita Iesu Christi",
+            "description": "II.27–28 and II.30. The chapter on Christ weeping over Jerusalem explains why the Gospel was read in August. The other leaf preserves two passages from chapter 30.",
+            "remarks": "The two leaves preserve separate sections. MPO 10877 also contains Ludolph. No physical connection between those records is proposed.",
+            "persons": "Ludolph of Saxony"
+          }
+        ],
+        "bibliography": [
+          "Ludolph of Saxony, Vita Jesu Christi, ed. Rigollot, III (1878), pp. 181–182, 198–199."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Ludolph of Saxony"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Theologischer Text",
+      "location": "Right column at the blue initial I, after rotating 90° counterclockwise",
+      "cue": "lacrime sunt signum tristicie",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011553_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1011553_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1011553_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-11553",
+      "order": 22,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Ludolph of Saxony, Vita Iesu Christi, II.27–28 and II.30",
+      "note": "The chapter on Christ weeping over Jerusalem explains why the Gospel was read in August. The other leaf preserves two passages from chapter 30.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011553/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011553_00002/full/240,/270/default.jpg",
+      "verify": "https://archive.org/details/vitajesuchristie03ludouoft/page/182/mode/1up"
+    },
+    {
+      "mpo": 11748,
+      "codex": "",
+      "host": "760001 Kopiesamlingen I 70",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011748",
+      "source_links": [
+        [
+          "p. 142",
+          "https://archive.org/details/bub_gb_tCGIpg2pnrMC/page/142/mode/1up"
+        ],
+        [
+          "p. 143",
+          "https://archive.org/details/bub_gb_tCGIpg2pnrMC/page/143/mode/1up"
+        ],
+        [
+          "p. 144",
+          "https://archive.org/details/bub_gb_tCGIpg2pnrMC/page/144/mode/1up"
+        ],
+        [
+          "p. 149",
+          "https://archive.org/details/bub_gb_tCGIpg2pnrMC/page/149/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Simon Fidati of Cascia, Gesta Salvatoris",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1",
+            "text_language": "Latin",
+            "title": "Gesta Salvatoris",
+            "description": "books III and IV. The challenge to Herod over his oath occurs at the end of book III. The other visible page belongs to book IV, where Simon discusses slavery and freedom.",
+            "remarks": "The two visible pages are separated in the edition. MPO reports the inner faces inaccessible.",
+            "persons": "Simon Fidati of Cascia"
+          }
+        ],
+        "bibliography": [
+          "Simon of Cascia, Gesta Salvatoris Domini nostri Jesu Christi seu Commentaria super IV Evangelia, I (Regensburg, 1733), pp. 142–144, 149."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Simon Fidati of Cascia"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Theologischer Text",
+      "location": "Right column beside the red E, after rotating 90° clockwise",
+      "cue": "si bonum iurasti quid ergo tristaris",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011748_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1011748_00001/full/max/0/default.jpg"
+      },
+      "id": "MPO-11748",
+      "order": 23,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Simon Fidati of Cascia, Gesta Salvatoris, books III and IV",
+      "note": "The challenge to Herod over his oath occurs at the end of book III. The other visible page belongs to book IV, where Simon discusses slavery and freedom.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011748/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011748_00002/full/240,/90/default.jpg",
+      "verify": "https://archive.org/details/bub_gb_tCGIpg2pnrMC/page/142/mode/1up"
+    },
+    {
+      "mpo": 11588,
+      "codex": "",
+      "host": "S 244 Finland 1547",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011588",
+      "source_links": [
+        [
+          "Alençon 167va",
+          "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vt4pss16s6y5/full/2950,/0/default.jpg"
+        ],
+        [
+          "167rb",
+          "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vt3h0cyocr70/full/2950,/0/default.jpg"
+        ],
+        [
+          "p. 539",
+          "https://books.google.com/books?id=zA74pK0WICwC&pg=PA539"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Pauline commentary shared with Alençon 97",
+        "content": [
+          {
+            "locus": "Bild 4",
+            "text_language": "Latin",
+            "title": "Pauline commentary shared with Alençon 97",
+            "description": "1 Timothy 5:17–18. The gloss on double honour for elders matches Alençon 97, f. 167va. The author remains uncertain.",
+            "remarks": "MPO ends its range at 5:17. The comment on the ox extends into 5:18. MPO 3377 matches the same Alençon volume on another epistle. The texts do not establish that the Stockholm pieces belonged to one book."
+          }
+        ],
+        "bibliography": [
+          "Alençon, fonds principal 97, ff. 167rb–va. Compare the lemma in In omnes divi Pauli epistolas elucidatio, p. 539 (search excerpt only)."
+        ]
+      },
+      "image": 4,
+      "catalogue": "Bibelkommentar",
+      "location": "Right column below the blue paragraph mark, after rotating 90° counterclockwise",
+      "cue": "in futuro honore auree et aureole",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011588_00004/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-11588",
+      "order": 24,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Pauline commentary shared with Alençon 97, 1 Timothy 5:17–18",
+      "note": "The gloss on double honour for elders matches Alençon 97, f. 167va. The author remains uncertain.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011588/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011588_00004/full/240,/270/default.jpg",
+      "verify": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vt4pss16s6y5/full/2950,/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1183,
+      "codex": "",
+      "host": "5121.06 Västergötlands handlingar 1572:17:2",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001183",
+      "source_links": [
+        [
+          "John 1",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=58&chapitre=58_1"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Glossa ordinaria",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2, Bild 4, Bild 3",
+            "text_language": "Latin",
+            "title": "Glossa ordinaria",
+            "description": "John 1. Both leaves preserve parts of the ordinary Gloss on John. Their marginal and interlinear readings include variants and additions.",
+            "remarks": "The comparison identifies one layer of the apparatus. The diagrams and other additions remain unassigned. The variants alone cannot establish descent from a particular copy."
+          }
+        ],
+        "bibliography": [
+          "Martin Morard et al., eds., Glossa ordinaria cum Biblia latina, John 1, Gloss-e."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Biblia cum glossa",
+      "location": "Right margin at the red P",
+      "cue": "postquam sublimi volatu ultra omnem creaturam",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001183_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1001183_00002/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1001183_00004/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1001183_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-1183",
+      "order": 25,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Glossa ordinaria, John 1",
+      "note": "Both leaves preserve parts of the ordinary Gloss on John. Their marginal and interlinear readings include variants and additions.",
+      "catalogue_date": "13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001183/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001183_00001/full/240,/0/default.jpg",
+      "verify": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=liber&numLivre=58&chapitre=58_1"
+    },
+    {
+      "mpo": 3036,
+      "codex": "",
+      "host": "5121.18 Norrlands lappmarker 1576:6",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1003036",
+      "source_links": [
+        [
+          "189v",
+          "https://gallica.bnf.fr/ark:/12148/btv1b90668099/f192.item"
+        ],
+        [
+          "189r",
+          "https://gallica.bnf.fr/ark:/12148/btv1b90668099/f191.item"
+        ],
+        [
+          "193v–194r",
+          "https://gallica.bnf.fr/ark:/12148/btv1b90668099/f196.item"
+        ],
+        [
+          "194v",
+          "https://gallica.bnf.fr/ark:/12148/btv1b90668099/f197.item"
+        ],
+        [
+          "Manuscript index",
+          "https://www.musmed.fr/CMN/Fpn_lat_12000.htm"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Psalter gloss attributed to Peter the Chanter",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1, Bild 3, Bild 4",
+            "text_language": "Latin",
+            "title": "Psalter gloss attributed to Peter the Chanter",
+            "description": "Psalms 129, 132 and 133. The gloss on the morning watch matches the commentary transmitted under Peter the Chanter’s name. A second leaf shares its unusual explanation of the hem of Aaron’s garment.",
+            "remarks": "The match is to a version of this gloss. The order and length vary. Neither direct copying nor a physical connection with Codex 483 is established."
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 12011, ff. 189r–v, 193v–194v. The manuscript index describes the text as Glose psalterii secundum Cantorem."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column at the small red A",
+      "cue": "a primitiis bonorum operum usque ad noctem",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003036_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1003036_00001/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1003036_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1003036_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-3036",
+      "order": 26,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Psalter gloss attributed to Peter the Chanter, Psalms 129, 132 and 133",
+      "note": "The gloss on the morning watch matches the commentary transmitted under Peter the Chanter’s name. A second leaf shares its unusual explanation of the hem of Aaron’s garment.",
+      "catalogue_date": "13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1003036/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1003036_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b90668099/f192.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 2118,
+      "codex": "",
+      "host": "5121.06 Västergötlands handlingar 1626:21:2",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1002118",
+      "source_links": [
+        [
+          "Exiit qui seminat, p. 35",
+          "https://kapucini.cz/wp-content/uploads/2022/03/1279_Exiit-qui-seminat.pdf#page=2"
+        ],
+        [
+          "Unam sanctam",
+          "https://la.wikisource.org/wiki/Unam_sanctam"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Nicholas III, Exiit qui seminat, and Boniface VIII, Unam sanctam",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "persons": "Nicholas III",
+            "title": "Exiit qui seminat",
+            "description": "Restriction on glosses and exception for grammatical explanation near the end of the constitution.",
+            "remarks": "The Franciscan rule quoted in the record is embedded in the papal text."
+          },
+          {
+            "locus": "Bilder 3–4",
+            "text_language": "Latin",
+            "persons": "Boniface VIII",
+            "title": "Unam sanctam",
+            "description": "The closing argument from the authority given to Peter to the singular in principio of Genesis.",
+            "remarks": "Main text only. The surrounding commentary is unassigned."
+          }
+        ],
+        "bibliography": [
+          "Nicholas III, Exiit qui seminat (1279), p. 35. Boniface VIII, Unam sanctam (1302), concluding passage."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Nicholas III"
+          },
+          {
+            "role": "Author",
+            "name": "Boniface VIII"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Expositio super regulam fratrum minorum?",
+      "location": "Right column at the blue paragraph mark",
+      "cue": "itaque sub pena excommunicationis ac privationis officii",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1002118_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1002118_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1002118_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-2118",
+      "order": 27,
+      "identified_on": "2026-12-16",
+      "examined": "2026-12-16",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Nicholas III, Exiit qui seminat, and Boniface VIII, Unam sanctam",
+      "note": "One leaf concerns glosses on the Franciscan rule. The other preserves the conclusion of Unam sanctam, surrounded by commentary.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1002118/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1002118_00002/full/240,/0/default.jpg",
+      "verify": "https://kapucini.cz/wp-content/uploads/2022/03/1279_Exiit-qui-seminat.pdf#page=2"
     }
   ],
   "institution": "Stockholm, Riksarkivet"

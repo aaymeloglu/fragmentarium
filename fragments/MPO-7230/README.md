@@ -20,7 +20,7 @@ The opening initial O begins the account of the order of the Thrones, placed thi
 
 The three examples occur in that order under chapter 122 in the left column of p. 972. The short phrases in the table are separated by intervening text. The opening reference to the wise is difficult to read without the edition.
 
-MPO tentatively suggests Pierre Bersuire’s *Reductorium morale naturale*. Four records of Codex 715 agree at different points with William’s *De universo*. The assignment of MPO 9573 and 11563 to the same codex gives no independent evidence of the texts on those two unchecked pieces.
+MPO tentatively suggests Pierre Bersuire’s *Reductorium morale naturale*. All six records of Codex 715 agree at different points with William’s *De universo*, including [MPO 9573](../MPO-9573/README.md) and [MPO 11563](../MPO-11563/README.md).
 
 Other comparisons for this codex include [MPO 5301](../MPO-5301/README.md), [MPO 3372](../MPO-3372/README.md), [MPO 8661](../MPO-8661/README.md).
 

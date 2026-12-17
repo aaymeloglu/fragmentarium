@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.06 Västergötlands handlingar 1626:21:2 · MPO-2118</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-2118">folder on GitHub</a></nav><main id="main"><h1>5121.06 Västergötlands handlingar 1626:21:2 <span style='font-size:.6em;color:var(--muted)'>(MPO-2118)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Expositio super regulam fratrum minorum?, 14th century</p><p><b>Nicholas III, Exiit qui seminat, and Boniface VIII, Unam sanctam</b></p><p>One leaf concerns glosses on the Franciscan rule. The other preserves the conclusion of Unam sanctam, surrounded by commentary.</p><p><a href="https://kapucini.cz/wp-content/uploads/2022/03/1279_Exiit-qui-seminat.pdf#page=2">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1002118">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-16">2026-12-16</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1002118_00002/full/600,/0/default.jpg" alt="Fragment 5121.06 Västergötlands handlingar 1626:21:2, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-2118 · Nicholas III, Exiit qui seminat, and Boniface VIII, Unam sanctam</h2>
+<p><b>Identification.</b> One leaf concerns glosses on the Franciscan rule. The other preserves the conclusion of Unam sanctam, surrounded by commentary.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1002118">Riksarkivet viewer</a> shows the parchment catalogued under 5121.06 Västergötlands handlingar 1626:21:2. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 2118 as <i lang="la">Expositio super regulam fratrum minorum?</i> (14th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1002118_00002/full/max/0/default.jpg">Bild 2</a> · Right column at the blue paragraph mark.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-second/lake.md">image reading, lake 3</a> preceded the targeted searches. The numbered image came without a catalogue description. This excerpt preserves the first reader’s uncertainties.</p>
+<pre lang="la">Itaq(ue) s(ub) p(e)na exco(mmunicatio)nis
+ac p(ri)uatio(n)is officii […] district(e)?
+p(re)cipitur ut p(re)se(n)s […] cu(m) qua(m) legi
+co(n)tigit sic plana (et) si(m)pl(ici)? […] exponatur
+ad litt(er)am. co(n)corda(n)ti(is)? […] seu diu(er)se
+adi(un)cte? opiniones alio(rum) seu exposi
+toru(m). […] illuminatio? […]
+glose no(n) […] nisi forsa(n) per
+q(uod) ibi u(e)l ubi sensu(s) […] co(n)structio(n)e […]
+[…] co(n)st(ructi)o q(ue) gra(m)matical(is) ad litt(er)am […]
+intelligibil(is) exponat(ur) nec intellectu(s)
+ip(s)i(us) p(er) legente(m) depraue(tur) i(n) aliquo […]
+[…] ad aliud […]
+[…] p(re)dictu(m) q(uam) doctores hic oport(et)?</pre>
+<h3>Comparison</h3>
+<p>MPO tentatively describes an exposition of the Franciscan rule and quotes chapter 5 of the rule. That quotation also occurs in <i lang="la">Exiit qui seminat</i>. Near the end of Nicholas III’s text, Bild 2 moves from Francis’s instruction against glossing the rule to a ban under pain of excommunication and deprivation of office. The ban covers concordances, opinions and glosses, allows grammatical clarification and forbids distorting the sense. Compare the paragraph beginning <i lang="la">Itaque sub pena</i> on printed p. 35. Several words describing the grammatical exception remain difficult.</p>
+<p>The comparison for the second leaf was source-assisted. MPO quotes parts of both sides. In the larger script of Bild 3, authority exercised through a human being is divine, given to Peter and his successors. A reference to binding on earth leads into <i lang="la">quicunque igitur</i>. In Bild 4 resistance to this authority leads to the Manichaean objection and the distinction between <i lang="la">non in principiis</i> and <i lang="la">in principio</i>. These consecutive clauses locate the text near the end of Boniface VIII’s <i lang="la">Unam sanctam</i>.</p>
+<p>These are two texts in a single MPO record. The identification leaves the authorship of the surrounding glosses open.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 2118. <a href="https://lbiiif.riksarkivet.se/arkis!R1002118_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1002118_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1002118_00004/full/max/0/default.jpg">Bild 4</a></li><li>Nicholas III, Exiit qui seminat (1279), p. 35. Boniface VIII, Unam sanctam (1302), concluding passage. <a href="https://kapucini.cz/wp-content/uploads/2022/03/1279_Exiit-qui-seminat.pdf#page=2">Exiit qui seminat, p. 35</a> · <a href="https://la.wikisource.org/wiki/Unam_sanctam">Unam sanctam</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-second/README.md">Image packets and reading provenance</a></li></ul>
+<p>The high-confidence identification covers the passages compared here. AI readers checked them against the sources. There has been no independent human palaeographic review. Neither a complete transcription nor priority is claimed.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Nicholas III, Exiit qui seminat, and Boniface VIII, Unam sanctam</td></tr><tr><th>Persons</th><td>Author: Nicholas III; Author: Boniface VIII</td></tr><tr class="item"><th colspan="2">Content item 1</th></tr><tr><th>Locus</th><td>Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Exiit qui seminat</td></tr><tr><th>Persons</th><td>Nicholas III</td></tr><tr><th>Content description</th><td>Restriction on glosses and exception for grammatical explanation near the end of the constitution.</td></tr><tr><th>Remarks</th><td>The Franciscan rule quoted in the record is embedded in the papal text.</td></tr><tr class="item"><th colspan="2">Content item 2</th></tr><tr><th>Locus</th><td>Bilder 3–4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Unam sanctam</td></tr><tr><th>Persons</th><td>Boniface VIII</td></tr><tr><th>Content description</th><td>The closing argument from the authority given to Peter to the singular in principio of Genesis.</td></tr><tr><th>Remarks</th><td>Main text only. The surrounding commentary is unassigned.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Nicholas III, Exiit qui seminat (1279), p. 35. Boniface VIII, Unam sanctam (1302), concluding passage.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
