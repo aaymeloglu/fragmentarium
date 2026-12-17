@@ -1,0 +1,62 @@
+{
+  "packet": "lake",
+  "basis": "Image-only passages, before targeted searches. AI reader. Full photograph converted to PNG, rotated where indicated.",
+  "images": [
+    {
+      "image": 1,
+      "mpo": 2995,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1002995_00001/full/max/0/default.jpg",
+      "source_sha256": "5507ca2fa6b436b057338e86bf4b4923901b538a1114adcb3cd54ad94940e1da",
+      "counterclockwise_degrees": 0,
+      "width": 1119,
+      "height": 1710,
+      "png_sha256": "429510872f4e6cae992ef85a321aed5a3a6c59e898501d608afe168148abeb00"
+    },
+    {
+      "image": 2,
+      "mpo": 1183,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1001183_00001/full/max/0/default.jpg",
+      "source_sha256": "f342c17bce814444f8821c4fb78489846f8f8e3dae2a00072e4239636d543df1",
+      "counterclockwise_degrees": 0,
+      "width": 1270,
+      "height": 1691,
+      "png_sha256": "0ca3fb9e679991277fef24f0b46f363ae789ddbb3524bbfd65a0c09870c1fac8"
+    },
+    {
+      "image": 3,
+      "mpo": 2118,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1002118_00002/full/max/0/default.jpg",
+      "source_sha256": "34da4b164533395408d9933e55f8f29282143ef25f64cc24d9958e50d2a54a55",
+      "counterclockwise_degrees": 0,
+      "width": 1177,
+      "height": 1873,
+      "png_sha256": "f0c009b78331399004a89464a4a58add66bbdf3855aa375af1f9f6126e092c74"
+    },
+    {
+      "image": 4,
+      "mpo": 3036,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1003036_00002/full/max/0/default.jpg",
+      "source_sha256": "74850662e5dc071122998d8ff3a7b575b51955c3d4c0dbc75617c3e93ca7b863",
+      "counterclockwise_degrees": 0,
+      "width": 1564,
+      "height": 2228,
+      "png_sha256": "30c248031987f98feb13fd9e0d2a4bbec770382762699f9895f57e83634d8cbc"
+    },
+    {
+      "image": 5,
+      "mpo": 5195,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1005195_00001/full/max/0/default.jpg",
+      "source_sha256": "96d584495d70f281660a002ad2e72bbb49be82aac4a1e7a9101fe483bb083bb7",
+      "counterclockwise_degrees": 0,
+      "width": 1728,
+      "height": 1152,
+      "png_sha256": "86bcbe78ce54335e41da3353749d1bed367d7de714cb8fef4e4e66fcf0ae46be"
+    }
+  ],
+  "response_sha256": "f96f904ffc4f7aadef63e7e605699aa85ea6b90ba445bae94e519c88199c5f13"
+}
