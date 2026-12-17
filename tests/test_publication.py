@@ -82,6 +82,32 @@ def test_index_rows_are_short_and_filterable():
         assert html.escape(row['note']) in (ROOT / f'docs/{row["id"]}.html').read_text()
 
 
+def test_compact_rows_keep_the_full_identification_and_original_catalogue_entry():
+    page = (ROOT / 'docs/index.html').read_text()
+    headers, body = page.split('<tbody>')
+    assert headers.index('>Identification</th>') < headers.index('data-sort-key="fragment"')
+    rendered = {key: row for key, row in re.findall(r'<tr [^>]*data-id="([^"]+)">(.*?)</tr>', body, re.S)}
+    records = json.loads((ROOT / 'data/fragments.json').read_text())
+    records.extend(site.mpo_rows(json.loads((ROOT / 'data/mpo.json').read_text())))
+    for record in filter(site.publishable, records):
+        key = record["id"]
+        row = rendered[key]
+        report = f'<a class="report" href="{key}.html">'
+        assert row.index(report) < row.index('class="fragment"')
+        title = row.split(report)[1].split('</a>')[0]
+        assert html.unescape(re.sub(r'<[^>]+>', '', title)) == record["identification"]
+        details = row.split('<details>')[1].split('</details>')[0]
+        subject = html.escape(site.KINDS[record["kind"]])
+        assert f'<summary aria-label="Details · {subject} for {key}">' in details
+        assert html.escape(record["catalogue_title"]) in details
+        assert html.escape(record["catalogue_date"]) in details
+        source = row.split('<a class="source"')[1].split('</a>')[0]
+        assert f'href="{html.escape(record["record"])}">{key}' in source
+        assert 'target="_blank"' in source and 'rel="noopener noreferrer"' in source
+        assert 'opens in a new tab' in source
+        assert row.count('target="_blank"') == 1
+
+
 def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path, monkeypatch):
     shutil.copytree(ROOT / 'data', tmp_path / 'data')
     shutil.copytree(ROOT / 'fragments', tmp_path / 'fragments')
