@@ -34,7 +34,7 @@ The phrase about magic introduces a list of topics. The author then addresses hi
 
 On Bild 2, p. 796 supplies a second check. The gods could not anticipate the end of their own worship. The discussion passes to the kingdoms of the Christians and Saracens. The contraction after *solo* is uncertain. The print gives *dicto*. The comparison rests on the surrounding argument.
 
-MPO tentatively suggests Pierre Bersuire’s *Reductorium morale naturale*. Four records of Codex 715 agree at different points with William’s *De universo*. The assignment of MPO 9573 and 11563 to the same codex gives no independent evidence of the texts on those two unchecked pieces.
+MPO tentatively suggests Pierre Bersuire’s *Reductorium morale naturale*. All six records of Codex 715 agree at different points with William’s *De universo*, including [MPO 9573](../MPO-9573/README.md) and [MPO 11563](../MPO-11563/README.md).
 
 Other comparisons for this codex include [MPO 3372](../MPO-3372/README.md), [MPO 7230](../MPO-7230/README.md), [MPO 8661](../MPO-8661/README.md).
 

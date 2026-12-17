@@ -20,7 +20,7 @@ The red paragraph mark introduces a denial. If all the planets shared the motion
 
 The end of the left column on p. 651 supplies the premise and the start of the right column supplies the solar period. The position of *est* differs in the two readings. This identification is limited to Bild 4.
 
-MPO tentatively suggests Pierre Bersuire’s *Reductorium morale naturale*. Four records of Codex 715 agree at different points with William’s *De universo*. The assignment of MPO 9573 and 11563 to the same codex gives no independent evidence of the texts on those two unchecked pieces.
+MPO tentatively suggests Pierre Bersuire’s *Reductorium morale naturale*. All six records of Codex 715 agree at different points with William’s *De universo*, including [MPO 9573](../MPO-9573/README.md) and [MPO 11563](../MPO-11563/README.md).
 
 Other comparisons for this codex include [MPO 5301](../MPO-5301/README.md), [MPO 7230](../MPO-7230/README.md), [MPO 8661](../MPO-8661/README.md).
 

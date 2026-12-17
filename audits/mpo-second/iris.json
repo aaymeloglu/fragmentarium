@@ -1,0 +1,62 @@
+{
+  "packet": "iris",
+  "basis": "Image-only passages, before targeted searches. AI reader. Full photograph converted to PNG, rotated where indicated.",
+  "images": [
+    {
+      "image": 1,
+      "mpo": 1453,
+      "bild": 4,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1001453_00004/full/max/0/default.jpg",
+      "source_sha256": "18027cf7081a271360c98413d1c3e4062ee2c909413be353154c95b189e1f812",
+      "counterclockwise_degrees": 0,
+      "width": 1309,
+      "height": 1724,
+      "png_sha256": "4ab367a555a6dd0508aff6344fc1e2d044c5897d5c748b0d6861395db4ce2ba6"
+    },
+    {
+      "image": 2,
+      "mpo": 1530,
+      "bild": 4,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1001530_00004/full/max/0/default.jpg",
+      "source_sha256": "39268b900f09775bcac117105030d002e0044572323086647ceebce179194880",
+      "counterclockwise_degrees": 0,
+      "width": 1108,
+      "height": 1703,
+      "png_sha256": "36a174ded20302ce35ac5d604d0c26fa35938a039171cfdffa49e84872f0df17"
+    },
+    {
+      "image": 3,
+      "mpo": 1531,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1001531_00002/full/max/0/default.jpg",
+      "source_sha256": "8581213ec2377d44f255a8bd627b801f81fa109bc9710192251acd07f38d52b7",
+      "counterclockwise_degrees": 0,
+      "width": 998,
+      "height": 1709,
+      "png_sha256": "c921101798afab8c4f3fa75acc840345e3825374011ac14d7f38d706b7813b96"
+    },
+    {
+      "image": 4,
+      "mpo": 1548,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1001548_00001/full/max/0/default.jpg",
+      "source_sha256": "135e9d0f5b62b4e6a7fe7740df506ff69f45683add428a10c3b721aca30496e6",
+      "counterclockwise_degrees": 0,
+      "width": 1183,
+      "height": 1586,
+      "png_sha256": "6f51f6a900386587bec4a3f682c21cef98595ba95252f2a9a3f2a4e7b9c7dad8"
+    },
+    {
+      "image": 5,
+      "mpo": 9573,
+      "bild": 4,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1009573_00004/full/max/0/default.jpg",
+      "source_sha256": "bedb166f49b78b91587f43bd78135a4cb31657d0af887a2db9ffa9deb4cb43ff",
+      "counterclockwise_degrees": 0,
+      "width": 1102,
+      "height": 1649,
+      "png_sha256": "7e5c54e6ee4fdd9e2ac173af22a9d819babdb85344e4d0efee7598b5ca98f819"
+    }
+  ],
+  "response_sha256": "7f4625513fbdc50a124e778ee687ab151787cacd2a6eb72bb7a7916178b5a158"
+}

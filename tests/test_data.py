@@ -1,4 +1,5 @@
 """Checks that keep data/fragments.json, the fragment folders and the built site consistent."""
+import hashlib
 import json
 from datetime import date
 import re
@@ -137,10 +138,12 @@ def test_mpo_reports_and_index():
     index = (ROOT / "docs/index.html").read_text()
     matches = MPO["matches"]
     numbers = {r["mpo"] for r in matches}
-    assert len(numbers) == len(matches) == 14
-    assert len(set(MPO["unresolved"])) == len(MPO["unresolved"]) == 11
+    assert len(numbers) == len(matches)
+    assert len(set(MPO["unresolved"])) == len(MPO["unresolved"])
     assert numbers.isdisjoint(MPO["unresolved"])
-    assert len({r["fragmentarium"]["title"] for r in matches}) == 7
+    pilot = [r for r in matches if r["sample"] in {"Initial", "Follow-up"}]
+    assert len(pilot) == 14
+    assert len({r["fragmentarium"]["title"] for r in pilot}) == 7
     assert sum(r["sample"] == "Initial" for r in matches) == 9
     assert 'href="mpo.html"' not in index
     assert f'{MPO["institution"]} ({len(matches)})</option>' in index
@@ -148,7 +151,7 @@ def test_mpo_reports_and_index():
     for r in matches:
         assert r["id"] == f'MPO-{r["mpo"]}'
         assert not block_faults(r["fragmentarium"]), r["mpo"]
-        assert r["fragmentarium"]["content"][0]["title"]
+        assert r["fragmentarium"]["content"] and all(item["title"] for item in r["fragmentarium"]["content"])
         assert r["source_links"] and r["cue"]
         assert r["reading"] in {"Image packet before search", "Image packet after a lead", "Source-assisted"}
         if r["reading"] == "Source-assisted":
@@ -169,3 +172,26 @@ def test_mpo_reports_and_index():
         urls = [MPO["catalogue"], r["viewer"], r["photograph"], *r.get("other_photographs", {}).values()]
         urls.extend(url for _, url in r["source_links"])
         assert all(f'href="{escape(url)}"' in report for url in urls)
+
+
+def test_mpo_second_batch_readings():
+    rows = {r["mpo"]: r for r in MPO["matches"]}
+    seen = set()
+    for packet in (ROOT / "audits/mpo-second").glob("*.json"):
+        inputs = json.loads(packet.read_text())
+        response = packet.with_suffix(".md").read_bytes()
+        assert hashlib.sha256(response).hexdigest() == inputs["response_sha256"]
+        reading = response.decode()
+        for image in inputs["images"]:
+            n = image["mpo"]
+            assert n not in seen
+            seen.add(n)
+            assert f'## {image["image"]}\n' in reading
+            if n in rows:
+                assert rows[n]["photograph"] == image["source"]
+                assert rows[n]["image"] == image["bild"]
+            else:
+                assert n in MPO["unresolved"]
+    assert len(seen) == 15
+    assert seen - rows.keys() == {2995, 5195}
+    assert len(rows[2118]["fragmentarium"]["content"]) == 2
