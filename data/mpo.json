@@ -3,18 +3,34 @@
   "version": "1.1",
   "unresolved": [
     33,
+    575,
     2527,
     2840,
     2865,
     2995,
     2998,
     3225,
+    3448,
+    3561,
     3614,
     4068,
     5195,
     6153,
     6157,
-    7281
+    7264,
+    7281,
+    7580,
+    8519,
+    9794,
+    9952,
+    10809,
+    11502,
+    11534,
+    11547,
+    11552,
+    11580,
+    11587,
+    11593
   ],
   "matches": [
     {
@@ -617,7 +633,7 @@
             "title": "Collectarium in Psalmos",
             "persons": "Peter of Herentals",
             "description": "Psalm 82, Paris, BnF Latin 432, ff. 160r–v. The quotation attributed to Hugh on three persecutions precedes an extended sequence of peoples and vices. The order, explanations and cross-references continue through Moab, the Hagarenes, Gebal and Ammon.",
-            "remarks": "The text combines material from several earlier authorities. Five of the sixteen records assigned to Codex 219 now have passage comparisons. Eleven remain unchecked."
+            "remarks": "The text combines material from several earlier authorities. Selected passages in all sixteen records assigned to Codex 219 match this compilation."
           }
         ],
         "bibliography": [
@@ -1624,6 +1640,2222 @@
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1002118/manifest",
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1002118_00002/full/240,/0/default.jpg",
       "verify": "https://kapucini.cz/wp-content/uploads/2022/03/1279_Exiit-qui-seminat.pdf#page=2"
+    },
+    {
+      "mpo": 1532,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1588:15:1",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001532",
+      "source_links": [
+        [
+          "Scan 199",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f199.item"
+        ],
+        [
+          "Direct image 199",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f199/full/1800,/0/default.jpg"
+        ],
+        [
+          "Scan 198",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f198.item"
+        ],
+        [
+          "Direct image 198",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f198/full/1800,/0/default.jpg"
+        ],
+        [
+          "Catalogue",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1, Bild 3",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 50:9, 17. A note about Hebrew grammar gives way to Hugh on praise, then back to Nicholas on grace. A separate passage on whitening the soul confirms the match.",
+            "remarks": "MPO notes continuity with MPO 1534. The identification rests on the passages on this record itself.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 432, scans 198–199."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Right column near the top, y 86–457",
+      "cue": "Hebrei enim non habent optativum modum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001532_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1001532_00001/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1001532_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-1532",
+      "order": 28,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 50:9, 17",
+      "note": "A note about Hebrew grammar gives way to Hugh on praise, then back to Nicholas on grace. A separate passage on whitening the soul confirms the match.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001532/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001532_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f199.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1534,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1588:15:3",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001534",
+      "source_links": [
+        [
+          "Latin 432, 94ra–b",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f193.item"
+        ],
+        [
+          "Direct image 193",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f193/full/1800,/0/default.jpg"
+        ],
+        [
+          "Latin 432, 94va–b",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f194.item"
+        ],
+        [
+          "Direct image 194",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f194/full/1800,/0/default.jpg"
+        ],
+        [
+          "Latin 432, 95ra",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f195.item"
+        ],
+        [
+          "Direct image 195",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f195/full/1800,/0/default.jpg"
+        ],
+        [
+          "Biblissima catalogue and colophon",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 50, title and commentary through verse 3. MPO leaves the first leaf unplaced. David’s glance at Bathsheba leads into a warning about the theatre, followed by Augustine on sin’s hold over the body.",
+            "remarks": "The previously unplaced first leaf belongs to the commentary on Psalm 50, including its preface and the petition for mercy. Large parts are lost.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 432, fifteenth century, ff. 94ra–b, 94va–b and 95ra (scans 193–195)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Psalmenkommentar",
+      "location": "Right column, y 113–333 and 588–884, then Bild 2 left column, y 493–823",
+      "cue": "David tantus et talis lesus est et tu te putas non posse ledi",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001534_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1001534_00002/full/max/0/default.jpg"
+      },
+      "id": "MPO-1534",
+      "order": 29,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 50, title and commentary through verse 3",
+      "note": "MPO leaves the first leaf unplaced. David’s glance at Bathsheba leads into a warning about the theatre, followed by Augustine on sin’s hold over the body.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001534/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001534_00001/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f193.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1551,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1589:10A:2 (avt)",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001551",
+      "source_links": [
+        [
+          "Latin 432, 93rb",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f191.item"
+        ],
+        [
+          "Direct image 191",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f191/full/1800,/0/default.jpg"
+        ],
+        [
+          "Biblissima catalogue and colophon",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 49:19–20. The commentary moves from the deceitful tongue to false praise and the way liars flatter their listeners. Hugh then introduces the false charge against a brother.",
+            "remarks": "The comparison covers the comments on the deceitful tongue and the transition to the charge against a brother on Bild 1.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 432, fifteenth century, f. 93rb (scan 191)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column, y 198–970, at Cassiodorus and Jerome",
+      "cue": "et qui falso laudat dolum facit",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001551_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1551",
+      "order": 30,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 49:19–20",
+      "note": "The commentary moves from the deceitful tongue to false praise and the way liars flatter their listeners. Hugh then introduces the false charge against a brother.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001551/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001551_00001/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f191.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1454,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1587:1B",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001454",
+      "source_links": [
+        [
+          "Latin 432, 104va–b",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f214.item"
+        ],
+        [
+          "Direct image 214",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f214/full/1800,/0/default.jpg"
+        ],
+        [
+          "Biblissima catalogue and colophon",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 54:24. A note on the sword from Matthew leads into the compiler’s citation of Gregory on making good a wasted life, then to Hugh on Romans 6.",
+            "remarks": "The match covers the end of Psalm 54 on Bild 2, where the endings in the Matthew citation are uncertain.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 432, fifteenth century, f. 104va–b (scan 214)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column, y 30–776, across the rubric Collector",
+      "cue": "in voluptatibus ductum ad penitentie lamenta dividere",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001454_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1454",
+      "order": 31,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 54:24",
+      "note": "A note on the sword from Matthew leads into the compiler’s citation of Gregory on making good a wasted life, then to Hugh on Romans 6.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001454/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001454_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f214.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1465,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1587:7:1",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001465",
+      "source_links": [
+        [
+          "Latin 432, 75vb",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f156.item"
+        ],
+        [
+          "Direct image 156",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f156/full/1800,/0/default.jpg"
+        ],
+        [
+          "Latin 432, 76ra",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f157.item"
+        ],
+        [
+          "Direct image 157",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f157/full/1800,/0/default.jpg"
+        ],
+        [
+          "Biblissima catalogue and colophon",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 40:9–10. Cassiodorus interprets the unjust speech as pressure on Pilate. Nicholas offers the order to guard the tomb, followed by Hugh and Cassiodorus on the Resurrection.",
+            "remarks": "The match concerns Bild 2, including the alternative interpretations and the first comment on Judas.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 432, fifteenth century, ff. 75vb and 76ra (scans 156 and 157)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Right column, from Cassiodorus to Nicholas on Judas, y 253–989",
+      "cue": "Vel constituerunt verbum iniquum quando ordinaverunt Christum mortuum in sepulcro custodiri",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001465_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1465",
+      "order": 32,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 40:9–10",
+      "note": "Cassiodorus interprets the unjust speech as pressure on Pilate. Nicholas offers the order to guard the tomb, followed by Hugh and Cassiodorus on the Resurrection.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001465/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001465_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f156.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1529,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1588:14:1",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001529",
+      "source_links": [
+        [
+          "Latin 432, 85rb",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f175.item"
+        ],
+        [
+          "Direct image 175",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f175/full/1800,/0/default.jpg"
+        ],
+        [
+          "Biblissima catalogue and colophon",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 45:2–4. The apostles are mountains that receive the rays of Christ’s teaching before the sea of the nations. The commentary then explains the sound of the waters as preaching and repentance.",
+            "remarks": "The comparison covers the gloss on repentance through the two explanations of the mountains on Bild 2.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 432, fifteenth century, f. 85rb (scan 175)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Right column, from Glosa to the foot, y 606–1224",
+      "cue": "apostoli radios doctrine veri solis Christi primo suscipientes",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001529_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1529",
+      "order": 33,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 45:2–4",
+      "note": "The apostles are mountains that receive the rays of Christ’s teaching before the sea of the nations. The commentary then explains the sound of the waters as preaching and repentance.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001529/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001529_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f175.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1545,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1589:7:2",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001545",
+      "source_links": [
+        [
+          "Latin 432, 127rb",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f259.item"
+        ],
+        [
+          "Direct image 259",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f259/full/1800,/0/default.jpg"
+        ],
+        [
+          "Biblissima catalogue and colophon",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 67:7–8. Nicholas on the difficulty of conversion leads into a gloss on opposing justice, Cassiodorus on the dead and the compiler’s return to the Exodus.",
+            "remarks": "Bild 2 preserves the transition from Nicholas through Cassiodorus and the compiler to Hugh.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 432, fifteenth century, f. 127rb (scan 259)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Right column, y 101–716, from Nicolaus to Hugo",
+      "cue": "persequendo bonos et resistendo iusticie defendentes peccata sua",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001545_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1545",
+      "order": 34,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 67:7–8",
+      "note": "Nicholas on the difficulty of conversion leads into a gloss on opposing justice, Cassiodorus on the dead and the compiler’s return to the Exodus.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001545/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001545_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f259.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1546,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1589:7:3",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001546",
+      "source_links": [
+        [
+          "Latin 432, 136va–b",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f278.item"
+        ],
+        [
+          "Direct image 278",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f278/full/1800,/0/default.jpg"
+        ],
+        [
+          "Biblissima catalogue and colophon",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 70:1–2. Cassiodorus contrasts eternal shame with the happiness of feeling shame now. Hugh explains how justice can belong both to God and to the penitent.",
+            "remarks": "The comparison runs through the linked explanations of justice and the inclined ear on Bild 1.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 432, fifteenth century, f. 136va–b (scan 278)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Psalmenkommentar",
+      "location": "Right column, from the rubric Cassiodorus, y 176–839",
+      "cue": "Iusticia dei est forum penitenciale vel ipsa penitencia",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001546_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1546",
+      "order": 35,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 70:1–2",
+      "note": "Cassiodorus contrasts eternal shame with the happiness of feeling shame now. Hugh explains how justice can belong both to God and to the penitent.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001546/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001546_00001/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f278.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1549,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1589:9:2",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001549",
+      "source_links": [
+        [
+          "Latin 432, 126rb",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f257.item"
+        ],
+        [
+          "Direct image 257",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f257/full/1800,/0/default.jpg"
+        ],
+        [
+          "Biblissima catalogue and colophon",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 4",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 66:4–7. Peter’s encounter with Cornelius illustrates the call to faith. Jerome and Hugh then explain how the earth gives its fruit.",
+            "remarks": "Bild 4 was compared from the call of the nations through Hugh’s gloss following Jerome.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 432, fifteenth century, f. 126rb (scan 257)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Psalmenkommentar",
+      "location": "Right column, y 489–1215, at Letentur et exultent",
+      "cue": "se disponentes per opera iusta vocando ad fidem",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001549_00004/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1549",
+      "order": 36,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 66:4–7",
+      "note": "Peter’s encounter with Cornelius illustrates the call to faith. Jerome and Hugh then explain how the earth gives its fruit.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001549/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001549_00004/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f257.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1565,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1588:16:1 (avt)",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001565",
+      "source_links": [
+        [
+          "Paris scan 180",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f180.item"
+        ],
+        [
+          "Direct image 180",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f180/full/1800,/0/default.jpg"
+        ],
+        [
+          "Catalogue",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 47:3–5. A city with many houses illustrates the local churches within the universal Church. The surviving strip continues through the image of a physician to the kings who worshipped idols.",
+            "remarks": "The comparison places the surviving strip on Psalm 47. The other scraps remain unplaced.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 432, scan 180, column a, lower half."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Surviving line ends, y 922–1265",
+      "cue": "erat in cultu ydolorum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001565_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1565",
+      "order": 37,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 47:3–5",
+      "note": "A city with many houses illustrates the local churches within the universal Church. The surviving strip continues through the image of a physician to the kings who worshipped idols.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001565/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001565_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f180.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1585,
+      "codex": "Codex 219",
+      "host": "5121.06 Västergötlands handlingar 1590:9:2",
+      "sample": "Related",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001585",
+      "source_links": [
+        [
+          "Latin 432, 135va–b",
+          "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f276.item"
+        ],
+        [
+          "Direct image 276",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f276/full/1800,/0/default.jpg"
+        ],
+        [
+          "Biblissima catalogue and colophon",
+          "https://iiif.biblissima.fr/collections/manifest/d9b8580476f05a81f47b4cf1317f0d353d16c3db"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter of Herentals, Collectarium in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Collectarium in Psalmos",
+            "description": "Psalm 69:1–2. Nicholas explains why the psalm opens the canonical hours. A gloss on temptation leads to Hugh on the distraction of those at prayer.",
+            "remarks": "The comparison covers the opening of Psalm 69 on Bild 1, including a variant in the gloss on prayer.",
+            "persons": "Peter of Herentals"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 432, fifteenth century, f. 135va–b (scan 276)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter of Herentals"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Psalmenkommentar",
+      "location": "Right column, below the blue D, y 523–1257",
+      "cue": "principium huius psalmi recitandum esset in ecclesia",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001585_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1585",
+      "order": 38,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 69:1–2",
+      "note": "Nicholas explains why the psalm opens the canonical hours. A gloss on temptation leads to Hugh on the distraction of those at prayer.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001585/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001585_00001/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f276.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 11562,
+      "codex": "",
+      "host": "S 208",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011562",
+      "source_links": [
+        [
+          "Psalm 58",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_58&id=magna&numLivre=26"
+        ],
+        [
+          "Psalm 67",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_67&id=magna&numLivre=26"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter Lombard, Magna glossatura in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 3",
+            "text_language": "Latin",
+            "title": "Magna glossatura in Psalmos",
+            "description": "Psalm 58:7–9 and the opening of Psalm 67. The sword is the word of God. It kills to give life and strikes to heal. Two readings of the question about who has heard the preachers follow in the same order as in Lombard.",
+            "remarks": "The attribution applies to the shared exposition. The witness may transmit an abridgment or compilation.",
+            "persons": "Peter Lombard"
+          }
+        ],
+        "bibliography": [
+          "Martin Morard, ed., Petrus Lombardus, Magna glossatura, Gloss-e, Psalm 58 at Ecce loquentur and Psalm 67 prologue."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter Lombard"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column, y 932–1112, after rotating 90° counterclockwise",
+      "cue": "illo quippe gladio occidunt malos ut vivant",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011562_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1011562_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-11562",
+      "order": 39,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter Lombard, Magna glossatura in Psalmos, Psalm 58:7–9 and the opening of Psalm 67",
+      "note": "The sword is the word of God. It kills to give life and strikes to heal. Two readings of the question about who has heard the preachers follow in the same order as in Lombard.",
+      "catalogue_date": "14th or 15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011562/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011562_00002/full/240,/270/default.jpg",
+      "verify": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_58&id=magna&numLivre=26"
+    },
+    {
+      "mpo": 3060,
+      "codex": "",
+      "host": "5121.18 Norrlands lappmarker 1606:8",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1003060",
+      "source_links": [
+        [
+          "Psalm 17",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_17&id=lyr&numLivre=26"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Nicholas of Lyra, Postilla litteralis super Psalmos",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Postilla litteralis super Psalmos",
+            "description": "Psalm 17:8–10. David explains a personal deliverance by recalling the Exodus. The commentary then reads the shaking of the earth as the terror of the Egyptians.",
+            "remarks": "The text of the commentary extends well beyond the biblical lemmata. The identification concerns Bild 2.",
+            "persons": "Nicholas of Lyra"
+          }
+        ],
+        "bibliography": [
+          "Martin Morard, ed., Nicolaus de Lyra, Postilla litteralis, Psalm 17, Gloss-e, comments 4–9 at Commota est and following."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Nicholas of Lyra"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column, beginning at the blue paragraph mark, y 437–690",
+      "cue": "in particularibus liberationibus facere mentionem de liberatione Egyptiaca",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003060_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-3060",
+      "order": 40,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Nicholas of Lyra, Postilla litteralis super Psalmos, Psalm 17:8–10",
+      "note": "David explains a personal deliverance by recalling the Exodus. The commentary then reads the shaking of the earth as the terror of the Egyptians.",
+      "catalogue_date": "first half of the 14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1003060/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1003060_00002/full/240,/0/default.jpg",
+      "verify": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=26_17&id=lyr&numLivre=26"
+    },
+    {
+      "mpo": 4510,
+      "codex": "",
+      "host": "5121.10 Dalarnas handlingar 1572:13:1",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1004510",
+      "source_links": [
+        [
+          "Lille scan 145",
+          "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vvfys4q4ocv7/full/2800,/0/default.jpg"
+        ],
+        [
+          "IRHT record",
+          "https://api.irht.cnrs.fr/ark:/63955/fkoo0e5k58e2/manifest.json"
+        ],
+        [
+          "FAMA",
+          "https://fama.irht.cnrs.fr/en/oeuvre/272818"
+        ],
+        [
+          "Augustine on Psalm 98",
+          "https://www.augustinus.it/latino/esposizioni_salmi/esposizione_salmo_119_testo.htm"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Lietbert of Saint-Ruf, Flores psalmorum",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Flores psalmorum",
+            "description": "Psalm 98:1, Dominus regnavit. Christ declines an earthly crown and conquers an invisible enemy. Charity replaces avarice and humility replaces pride.",
+            "remarks": "This identifies the passage on Psalm 98. The attribution does not extend to the unplaced third leaf.",
+            "persons": "Lietbert of Saint-Ruf"
+          }
+        ],
+        "bibliography": [
+          "Lille, Bibliothèque municipale, MS 537 (CGM 13), scan 145, right page, first column."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Lietbert of Saint-Ruf"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Psalmenkommentar",
+      "location": "Left column, y 344–841",
+      "cue": "expugnando invisibilem hostem de cordibus",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1004510_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-4510",
+      "order": 41,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Lietbert of Saint-Ruf, Flores psalmorum, Psalm 98:1, Dominus regnavit",
+      "note": "Christ declines an earthly crown and conquers an invisible enemy. Charity replaces avarice and humility replaces pride.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1004510/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1004510_00001/full/240,/0/default.jpg",
+      "verify": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vvfys4q4ocv7/full/2800,/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 11549,
+      "codex": "",
+      "host": "S 182",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011549",
+      "source_links": [
+        [
+          "§31, p. 594",
+          "https://archive.org/details/operaomnia07bona/page/594/mode/1up"
+        ],
+        [
+          "§§31–33, p. 595",
+          "https://archive.org/details/operaomnia07bona/page/595/mode/1up"
+        ],
+        [
+          "Volume title page",
+          "https://archive.org/details/operaomnia07bona/page/n10/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Bonaventure, Commentarius in Evangelium S. Lucae",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Commentarius in Evangelium S. Lucae",
+            "description": "XXIV, §§31–33, on Luke 24:24–26. Bonaventure distinguishes the disciples’ belief that the body had been removed from their uncertainty about the Resurrection. He then explains the two parts of Christ’s rebuke on the road to Emmaus.",
+            "remarks": "The passage on Luke 24:24 omits nunc exprimit de duobus compared with the Quaracchi text.",
+            "persons": "Bonaventure"
+          }
+        ],
+        "bibliography": [
+          "Bonaventure, Commentarius in Evangelium S. Lucae, Opera omnia VII, ed. Collegium S. Bonaventurae (Quaracchi, 1895), pp. 594–595, XXIV, §§31–33."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Bonaventure"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Bibelkommentar",
+      "location": "Left column at Et abierunt, y 620–920, and right column, y 340–900, after rotating 90° counterclockwise",
+      "cue": "ut firmum sit eorum testimonium ad credendum corpus esse sublatum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011549_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-11549",
+      "order": 42,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Bonaventure, Commentarius in Evangelium S. Lucae, XXIV, §§31–33, on Luke 24:24–26",
+      "note": "Bonaventure distinguishes the disciples’ belief that the body had been removed from their uncertainty about the Resurrection. He then explains the two parts of Christ’s rebuke on the road to Emmaus.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011549/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011549_00001/full/240,/270/default.jpg",
+      "verify": "https://archive.org/details/operaomnia07bona/page/594/mode/1up"
+    },
+    {
+      "mpo": 5306,
+      "codex": "Codex 1695",
+      "host": "5121.05 Smålands handlingar 1548:2:1",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1005306",
+      "source_links": [
+        [
+          "Ezekiel 28, literal and mystical sections",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=hug&numLivre=37&chapitre=37_28"
+        ],
+        [
+          "Hugh of Saint-Cher, edition index",
+          "https://gloss-e.irht.cnrs.fr/php/livres-liste.php?id=hug"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Hugh of Saint-Cher, Postilla in totam Bibliam",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Postilla in totam Bibliam",
+            "description": "Ezekiel 28:26 and the mystical exposition of 28:2. At the end of Ezekiel 28, Hugh explains the return from Babylon, then returns to the prince of Tyre as an image of pride. The indictment widens to include a theologian who thinks he knows everything.",
+            "remarks": "The leaf includes the literal comment on Ezekiel 28:26 before the mystical exposition of 28:2. The two passages run together here.",
+            "persons": "Hugh of Saint-Cher"
+          }
+        ],
+        "bibliography": [
+          "Hugh of Saint-Cher, Postilla in totam Bibliam, ed. Martin Morard, Sacra Pagina, IRHT-CNRS (2026), Ezekiel 28, literal exposition at 26, letters t–z, and Mystice, letters b–e (V, 97va–b)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Hugh of Saint-Cher"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Bibelkommentar",
+      "location": "Right column, y 855–1196 and y 1197–1570, at Fili hominis dic principi Tyri",
+      "cue": "aliquis magnus theologus qui omnia reputat se scire quasi Deus",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1005306_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-5306",
+      "order": 43,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Hugh of Saint-Cher, Postilla in totam Bibliam, Ezekiel 28:26 and the mystical exposition of 28:2",
+      "note": "At the end of Ezekiel 28, Hugh explains the return from Babylon, then returns to the prince of Tyre as an image of pride. The indictment widens to include a theologian who thinks he knows everything.",
+      "catalogue_date": "13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1005306/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1005306_00001/full/240,/0/default.jpg",
+      "verify": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=hug&numLivre=37&chapitre=37_28"
+    },
+    {
+      "mpo": 8002,
+      "codex": "Codex 1170",
+      "host": "51305 Provianträkenskaper 34:3 Stockholm 1591-1594",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1008002",
+      "source_links": [
+        [
+          "Daniel 10, first division",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=lyr&numLivre=38&chapitre=38_10"
+        ],
+        [
+          "Daniel 9, final week",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=lyr&numLivre=38&chapitre=38_9"
+        ],
+        [
+          "Nicholas of Lyra, edition index",
+          "https://gloss-e.irht.cnrs.fr/php/livres-liste.php?id=lyr"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Nicholas of Lyra, Postilla litteralis super Bibliam",
+        "content": [
+          {
+            "locus": "Bild 4",
+            "text_language": "Latin",
+            "title": "Postilla litteralis super Bibliam",
+            "description": "Daniel 9:27 and 10:1. Nicholas argues that the vision in Daniel 10 continues through the next two chapters. The preceding exposition of the final week of Daniel 9 also matches his literal postil.",
+            "remarks": "The comparison confirms the catalogue’s tentative suggestion of Lyra in the literal postil on both sides of the chapter division.",
+            "persons": "Nicholas of Lyra"
+          }
+        ],
+        "bibliography": [
+          "Nicholas of Lyra, Postilla litteralis, ed. Martin Morard, Sacra Pagina, IRHT-CNRS (2026), Daniel 9, §§15–18, and 10, §§1–4 (IV, 1629)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Nicholas of Lyra"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Bibelkommentar",
+      "location": "Left column, y 610–1110, and right column at the blue I, y 435–1110",
+      "cue": "sed mihi videtur quod est una tantum, ut magis patebit legendo litteram",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008002_00004/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-8002",
+      "order": 44,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Nicholas of Lyra, Postilla litteralis super Bibliam, Daniel 9:27 and 10:1",
+      "note": "Nicholas argues that the vision in Daniel 10 continues through the next two chapters. The preceding exposition of the final week of Daniel 9 also matches his literal postil.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1008002/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1008002_00004/full/240,/0/default.jpg",
+      "verify": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=lyr&numLivre=38&chapitre=38_10"
+    },
+    {
+      "mpo": 8655,
+      "codex": "Codex 1625",
+      "host": "51308 Skeppsgårdshandlingar 34:1 1578-1579",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1008655",
+      "source_links": [
+        [
+          "Aquinas on John 4, lectio 1",
+          "https://www.corpusthomisticum.org/cih03.html#87444"
+        ],
+        [
+          "Parallel excerpts in the Catena aurea",
+          "https://www.corpusthomisticum.org/cjo03.html"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Thomas Aquinas, Super Evangelium S. Ioannis lectura",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Super Evangelium S. Ioannis lectura",
+            "description": "Chapter 4, lectio 1, on John 4:2–3. Aquinas turns the disciples’ work of baptizing into advice on delegation for senior churchmen. The abbreviation read as Conradus in the catalogue marks his transition to the journey into Galilee.",
+            "remarks": "The two transitions in lectio 1 support consequenter in place of the proposed citation of Conradus.",
+            "persons": "Thomas Aquinas"
+          }
+        ],
+        "bibliography": [
+          "Thomas Aquinas, Super Evangelium S. Ioannis lectura, cap. 4, lectio 1 (Turin, 1952), Corpus Thomisticum, revised by Enrique Alarcón, no. 87444."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Thomas Aquinas"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Bibelkommentar",
+      "location": "Right column, y 280–808, then y 824–1405",
+      "cue": "maiores ecclesiarum prelati in hiis que per alios fieri possunt",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008655_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-8655",
+      "order": 45,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Thomas Aquinas, Super Evangelium S. Ioannis lectura, Chapter 4, lectio 1, on John 4:2–3",
+      "note": "Aquinas turns the disciples’ work of baptizing into advice on delegation for senior churchmen. The abbreviation read as Conradus in the catalogue marks his transition to the journey into Galilee.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1008655/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1008655_00001/full/240,/0/default.jpg",
+      "verify": "https://www.corpusthomisticum.org/cih03.html#87444"
+    },
+    {
+      "mpo": 10357,
+      "codex": "",
+      "host": "522.03 Finska cameralia 43:4 1613-1614",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1010357",
+      "source_links": [
+        [
+          "Exodus 20, literal postil",
+          "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=lyr&numLivre=04&chapitre=04_20"
+        ],
+        [
+          "Nicholas of Lyra, edition index",
+          "https://gloss-e.irht.cnrs.fr/php/livres-liste.php?id=lyr"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Nicholas of Lyra, Postilla litteralis super Bibliam",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Postilla litteralis super Bibliam",
+            "description": "Exodus 20:3–7. Lyra asks how far the consequences of parents’ conduct extend to their children. He then explains a Jewish division of the opening of the Decalogue into two commandments.",
+            "remarks": "Image 1 matches the literal postil on idolatry and on the division of the commandments. Surface loss prevents a full collation.",
+            "persons": "Nicholas of Lyra"
+          }
+        ],
+        "bibliography": [
+          "Nicholas of Lyra, Postilla litteralis, ed. Martin Morard, Sacra Pagina, IRHT-CNRS (2026), Exodus 20, markers 666–671."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Nicholas of Lyra"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Bibelkommentar",
+      "location": "Right column, y 520–900, and left column, y 694–1106",
+      "cue": "dando bona filiis pro bonitate patrum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010357_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-10357",
+      "order": 46,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Nicholas of Lyra, Postilla litteralis super Bibliam, Exodus 20:3–7",
+      "note": "Lyra asks how far the consequences of parents’ conduct extend to their children. He then explains a Jewish division of the opening of the Decalogue into two commandments.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1010357/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1010357_00001/full/240,/0/default.jpg",
+      "verify": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?id=lyr&numLivre=04&chapitre=04_20"
+    },
+    {
+      "mpo": 5226,
+      "codex": "",
+      "host": "5121.05 Smålands handlingar 1533:1B:3",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1005226",
+      "source_links": [
+        [
+          "Gratias agens, view 578",
+          "https://gallica.bnf.fr/ark:/12148/btv1b10032833w/f578.item"
+        ],
+        [
+          "Direct image 578",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10032833w/f578/full/1800,/0/default.jpg"
+        ],
+        [
+          "Dedit eis and the cup, view 579",
+          "https://gallica.bnf.fr/ark:/12148/btv1b10032833w/f579.item"
+        ],
+        [
+          "Direct image 579",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10032833w/f579/full/1800,/0/default.jpg"
+        ],
+        [
+          "BnF catalogue",
+          "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc750433"
+        ],
+        [
+          "Candiard on Latin 14265",
+          "https://www.academia.edu/5111561/Les_commentaires_des_Actes_des_ap%C3%B4tres_dans_l_Occident_latin_des_P%C3%A8res_%C3%A0_Hugues_de_Saint_Cher"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Nicholas of Gorran, Postilla super Marcum",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Postilla super Marcum",
+            "description": "Mark 14:23–24. The commentary links thanksgiving over the cup with patience in suffering. The next gloss explains Christ’s gift as a sign of the immensity of grace.",
+            "remarks": "The passage in the exposed full columns matches the Mark postil in BnF Latin 14265, attributed to Nicholas of Gorran by Adrien Candiard.",
+            "persons": "Nicholas of Gorran"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 14265, Super Marcum, digital views 578–579. Adrien Candiard, Les commentaires du livre des Actes des Apôtres dans l’Occident latin (EPHE, 2007–2008), pp. 103–104."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Nicholas of Gorran"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Bibelkommentar",
+      "location": "Right-hand leaf, left column, y 560–980, then right column, y 185–550",
+      "cue": "propinato nobis calice tribulationis",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1005226_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-5226",
+      "order": 47,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Nicholas of Gorran, Postilla super Marcum, Mark 14:23–24",
+      "note": "The commentary links thanksgiving over the cup with patience in suffering. The next gloss explains Christ’s gift as a sign of the immensity of grace.",
+      "catalogue_date": "13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1005226/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1005226_00001/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b10032833w/f578.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 11551,
+      "codex": "Codex 1669",
+      "host": "S 186 Danmark 1585",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011551",
+      "source_links": [
+        [
+          "Veil, view 214",
+          "https://gallica.bnf.fr/ark:/12148/btv1b100366144/f214.item"
+        ],
+        [
+          "Direct image 214",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100366144/f214/full/1800,/0/default.jpg"
+        ],
+        [
+          "Resurrection and centurion, view 215",
+          "https://gallica.bnf.fr/ark:/12148/btv1b100366144/f215.item"
+        ],
+        [
+          "Direct image 215",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100366144/f215/full/1800,/0/default.jpg"
+        ],
+        [
+          "Bibale, Latin 15585",
+          "https://bibale.irht.cnrs.fr/30808"
+        ],
+        [
+          "BnF catalogue",
+          "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc76185q"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Glose super Unum ex quatuor",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Glose super Unum ex quatuor",
+            "description": "Passion, tearing of the veil, resurrection of the saints and the centurion, Matthew 27:51–54 with Mark 15:38–39. The Gospel harmony gloss compares the risen Christ and the saints with Jacob crossing the Jordan alone and returning with a company. The same gloss then discusses the Virgin and the centurion.",
+            "remarks": "The Passion glosses agree with the anonymous commentary on the Gospel harmony in BnF Latin 15585."
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 15585, Glose super Unum ex quatuor, ff. 212r–212v, digital views 214–215."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Bibelkommentar",
+      "location": "Left column, y 600–869, and right column, y 450–1055",
+      "cue": "qui in baculo solus transivit Iordanem et cum turma regressus est",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011551_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-11551",
+      "order": 48,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Glose super Unum ex quatuor, Passion, tearing of the veil, resurrection of the saints and the centurion, Matthew 27:51–54 with Mark 15:38–39",
+      "note": "The Gospel harmony gloss compares the risen Christ and the saints with Jacob crossing the Jordan alone and returning with a company. The same gloss then discusses the Virgin and the centurion.",
+      "catalogue_date": "13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011551/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011551_00001/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b100366144/f214.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 4083,
+      "codex": "",
+      "host": "5121.09 Västmanlands handlingar 1572:3:3",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1004083",
+      "source_links": [
+        [
+          "Sermon, f. 158v",
+          "https://gallica.bnf.fr/ark:/12148/btv1b525094162/f324.item"
+        ],
+        [
+          "Direct image 324",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525094162/f324/full/1800,/0/default.jpg"
+        ],
+        [
+          "Beginning, f. 158r",
+          "https://gallica.bnf.fr/ark:/12148/btv1b525094162/f323.item"
+        ],
+        [
+          "Direct image 323",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525094162/f323/full/1800,/0/default.jpg"
+        ],
+        [
+          "BnF catalogue",
+          "https://archivesetmanuscrits.bnf.fr/ark:/12148/cc60722v"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Abbeville, Sermones de tempore",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Sermones de tempore",
+            "description": "Sermon on 1 Corinthians 15:10, Gratia Dei sum id quod sum. John of Abbeville’s sermon moves from a wound that needs the plaster of confession to the clothing in Ezekiel 16. Its many threads and colours distinguish gifts essential for salvation from gifts that adorn it.",
+            "remarks": "A sermon on grace as transmitted in BnF Latin 2909. Ezekiel 16 supplies the extended illustration following Paul’s words.",
+            "persons": "John of Abbeville"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 2909, ff. 158r–158v, especially f. 158v, lower half, sermon collection attributed to John of Abbeville."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "John of Abbeville"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Bibelkommentar",
+      "location": "Single strip, y 95–760 and y 780–1585, across the red underline",
+      "cue": "quid simus per gratiam dicens",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1004083_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-4083",
+      "order": 49,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "John of Abbeville, Sermones de tempore, Sermon on 1 Corinthians 15:10, Gratia Dei sum id quod sum",
+      "note": "John of Abbeville’s sermon moves from a wound that needs the plaster of confession to the clothing in Ezekiel 16. Its many threads and colours distinguish gifts essential for salvation from gifts that adorn it.",
+      "catalogue_date": "13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1004083/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1004083_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b525094162/f324.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 11550,
+      "codex": "",
+      "host": "S 183",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011550",
+      "source_links": [
+        [
+          "Electronic text",
+          "https://summa.fwoar.co/albert/de-spiritu-et-respiratione/De-Spiritu-Et-Respiratione.html"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Albert the Great, De spiritu et respiratione",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "De spiritu et respiratione",
+            "description": "I, tractate 1, chapter 4. Albert defines the bodily spirit that serves the soul, then explains each part of the definition in turn.",
+            "remarks": "The continuous comparison uses the electronic text. The heading and exposition place this passage in natural philosophy.",
+            "persons": "Albert the Great"
+          }
+        ],
+        "bibliography": [
+          "Albert the Great, De spiritu et respiratione I.1.4, electronic text, Quid sit secundum veritatem spiritus animalis."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Albert the Great"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Theologischer Text",
+      "location": "Right column at the heading and blue initial, y 603–850, after rotating 90° counterclockwise",
+      "cue": "formam aeris anime organice deserviens",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011550_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-11550",
+      "order": 50,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "science",
+      "identification": "Albert the Great, De spiritu et respiratione, I, tractate 1, chapter 4",
+      "note": "Albert defines the bodily spirit that serves the soul, then explains each part of the definition in turn.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011550/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011550_00001/full/240,/270/default.jpg",
+      "verify": "https://summa.fwoar.co/albert/de-spiritu-et-respiratione/De-Spiritu-Et-Respiratione.html"
+    },
+    {
+      "mpo": 11661,
+      "codex": "",
+      "host": "S 379",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011661",
+      "source_links": [
+        [
+          "Paris scan 152",
+          "https://gallica.bnf.fr/ark:/12148/btv1b10033259g/f152.item"
+        ],
+        [
+          "Direct image 152",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10033259g/f152/full/1800,/0/default.jpg"
+        ],
+        [
+          "BnF record",
+          "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b10033259g/manifest.json"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "De tribus et quattuor virtutibus",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "De tribus et quattuor virtutibus",
+            "description": "Instruction for priests, theological virtues. Faith lights the soul, hope lifts it and charity sets it on fire. A parallel in Paris continues with the reason charity is the mother of the virtues and what a priest must teach penitents.",
+            "remarks": "The shared passage is identifiable. A formal title and author for the larger manual remain undetermined."
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, NAL 1001, scan 152, right page, section on the theological virtues."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Theologischer Traktat?",
+      "location": "Right column at the blue P, y 700–960, after rotating 90° clockwise",
+      "cue": "caritas est virtus que inflammat animam",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011661_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-11661",
+      "order": 51,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "De tribus et quattuor virtutibus, Instruction for priests, theological virtues",
+      "note": "Faith lights the soul, hope lifts it and charity sets it on fire. A parallel in Paris continues with the reason charity is the mother of the virtues and what a priest must teach penitents.",
+      "catalogue_date": "possibly 13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011661/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011661_00001/full/240,/90/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b10033259g/f152.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 9040,
+      "codex": "Codex 724",
+      "host": "5101.17 Löningsregister 13:4 Småland 1554",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1009040",
+      "source_links": [
+        [
+          "Paris scan 163",
+          "https://gallica.bnf.fr/ark:/12148/btv1b100366233/f163.item"
+        ],
+        [
+          "Direct image 163",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100366233/f163/full/1800,/0/default.jpg"
+        ],
+        [
+          "BnF description",
+          "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b100366233/manifest.json"
+        ],
+        [
+          "Print, p. 371",
+          "https://books.google.com/books?id=_sk7AAAAcAAJ&pg=PA371"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "William Peraldus, Summa de vitiis",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Summa de vitiis",
+            "description": "On sloth, De peccato otiositatis. A powerful idler is the dead lion of Ecclesiastes. A humble worker is the living dog. Jude’s twice-dead autumn trees stand for those who put off repentance until death.",
+            "remarks": "The comparison covers the section on idleness. It leaves open whether the larger collection was copied in full.",
+            "persons": "William Peraldus"
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 15919, scan 163. Compare Summa virtutum ac vitiorum, p. 371 (indexed excerpt)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "William Peraldus"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Theologischer Traktat",
+      "location": "Left column, y 455–721",
+      "cue": "leo mortuus est aliquis magnus otiosus",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1009040_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-9040",
+      "order": 52,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "William Peraldus, Summa de vitiis, On sloth, De peccato otiositatis",
+      "note": "A powerful idler is the dead lion of Ecclesiastes. A humble worker is the living dog. Jude’s twice-dead autumn trees stand for those who put off repentance until death.",
+      "catalogue_date": "13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1009040/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1009040_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b100366233/f163.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 3165,
+      "codex": "",
+      "host": "5121.03 Närkes handlingar 1602:3A:2 (avt)",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1003165",
+      "source_links": [
+        [
+          "Folio 45v",
+          "https://gallica.bnf.fr/ark:/12148/btv1b525167401/f94.item"
+        ],
+        [
+          "Direct image 94",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525167401/f94/full/1800,/0/default.jpg"
+        ],
+        [
+          "Folio 46r",
+          "https://gallica.bnf.fr/ark:/12148/btv1b525167401/f95.item"
+        ],
+        [
+          "Direct image 95",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b525167401/f95/full/1800,/0/default.jpg"
+        ],
+        [
+          "Catalogue",
+          "https://iiif.biblissima.fr/collections/manifest/92c9b68444e118723574254634655a876a216a8f"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Geoffrey of Trani, Summa super titulis Decretalium",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Summa super titulis Decretalium",
+            "description": "II.12, De causa possessionis et proprietatis. After the order of proceedings, Geoffrey asks when disputes about possession and ownership coincide. He counts the kinds of possessory action by the remedies available.",
+            "remarks": "MPO records causa as an addition in another hand in the heading. The identification rests on the exposition below it.",
+            "persons": "Geoffrey of Trani"
+          }
+        ],
+        "bibliography": [
+          "Paris, BnF, Latin 14325, ff. 45vb–46ra, scans 94–95."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Geoffrey of Trani"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Kommentar zu den Dekretalen Gregors IX",
+      "location": "Central column at the red heading, y 752–1066",
+      "cue": "tot esse questiones possessionis quot sunt interdicta possessoria",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003165_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-3165",
+      "order": 53,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Geoffrey of Trani, Summa super titulis Decretalium, II.12, De causa possessionis et proprietatis",
+      "note": "After the order of proceedings, Geoffrey asks when disputes about possession and ownership coincide. He counts the kinds of possessory action by the remedies available.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1003165/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1003165_00002/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b525167401/f94.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 11512,
+      "codex": "",
+      "host": "S 10",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011512",
+      "source_links": [
+        [
+          "Troyes scan 185",
+          "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vhi697sn4qn0/full/2800,/0/default.jpg"
+        ],
+        [
+          "Printed gloss, p. 67",
+          "https://books.google.com/books?id=_fo9AAAAcAAJ&pg=PA67"
+        ],
+        [
+          "Note on the edition, p. 7",
+          "https://www.pims.ca/wp-content/uploads/pdf/mst41.pdf#page=13"
+        ],
+        [
+          "Order of titles",
+          "https://summa.upsa.es/high.raw?id=0000004933&name=00000001.original.pdf#page=14"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Glossa in Summam de paenitentia Raimundi de Pennaforti",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Glossa in Summam de paenitentia Raimundi de Pennaforti",
+            "description": "I.7, De apostatis. A gloss asks whether a returning apostate may bring an accusation, testify or receive promotion. The same ordered list and its continuation appear in Troyes and in the printed gloss on Raymond of Peñafort.",
+            "remarks": "The identification concerns the gloss. The authorship of this particular entry remains open."
+          }
+        ],
+        "bibliography": [
+          "Troyes, Médiathèque Jacques-Chirac, MS 1930, scan 185, left page, column b. Compare Summa S. Raymundi de Peniafort cum glossis, I.7, p. 67 (indexed excerpt)."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Kommentar zu den Dekretalen Gregors IX",
+      "location": "Narrow right column, y 704–974, after rotating 90° counterclockwise",
+      "cue": "si revertatur et reconcilietur ecclesie et resumat habitum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011512_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-11512",
+      "order": 54,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Glossa in Summam de paenitentia Raimundi de Pennaforti, I.7, De apostatis",
+      "note": "A gloss asks whether a returning apostate may bring an accusation, testify or receive promotion. The same ordered list and its continuation appear in Troyes and in the printed gloss on Raymond of Peñafort.",
+      "catalogue_date": "second half of the 13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011512/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011512_00001/full/240,/270/default.jpg",
+      "verify": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vhi697sn4qn0/full/2800,/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 11556,
+      "codex": "Codex 1666",
+      "host": "S 193",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011556",
+      "source_links": [
+        [
+          "Surety, f. 21r",
+          "https://digi.vatlib.it/view/MSS_Pal.lat.450/0049"
+        ],
+        [
+          "Other sheep, f. 21v",
+          "https://digi.vatlib.it/view/MSS_Pal.lat.450/0050"
+        ],
+        [
+          "Visit to the disciples, f. 17r",
+          "https://digi.vatlib.it/view/MSS_Pal.lat.450/0041"
+        ],
+        [
+          "Heidelberg catalogue",
+          "https://digi.ub.uni-heidelberg.de/diglit/bav_pal_lat_450"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Jordan of Quedlinburg, Opus postillarum (Sermones de tempore, pars aestivalis)",
+        "content": [
+          {
+            "locus": "Bild 4, Bild 1",
+            "text_language": "Latin",
+            "title": "Opus postillarum (Sermones de tempore, pars aestivalis)",
+            "description": "First and second Sundays after Easter, on John 20:19 and 10:11–16. Christ stands surety for a debt and gives his life even for enemies. The sermon on the other sheep follows, with another match on the preceding Sunday’s Gospel.",
+            "remarks": "The two Eastertide sermons agree with Pal. lat. 450 with differences in rubric and the close before John 10:16.",
+            "persons": "Jordan of Quedlinburg"
+          }
+        ],
+        "bibliography": [
+          "Jordan of Quedlinburg, Opus postillarum, pars aestivalis. Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 450 (1451), ff. 17ra, 21rb–va."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Jordan of Quedlinburg"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Sermones",
+      "location": "Left column, y 777–1118 and the red E below it, after rotating 90° counterclockwise",
+      "cue": "Tanta gratia fideiussoris numquam debet nobis decidere de mente",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011556_00004/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1011556_00001/full/max/0/default.jpg"
+      },
+      "id": "MPO-11556",
+      "order": 55,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Jordan of Quedlinburg, Opus postillarum (Sermones de tempore, pars aestivalis), First and second Sundays after Easter, on John 20:19 and 10:11–16",
+      "note": "Christ stands surety for a debt and gives his life even for enemies. The sermon on the other sheep follows, with another match on the preceding Sunday’s Gospel.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011556/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011556_00004/full/240,/270/default.jpg",
+      "verify": "https://digi.vatlib.it/view/MSS_Pal.lat.450/0049",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 7658,
+      "codex": "",
+      "host": "51306 Räntekammarböcker 1526-1630 50:3 1573",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1007658",
+      "source_links": [
+        [
+          "New moon across the opening",
+          "https://gallica.bnf.fr/ark:/12148/btv1b9066084h/f165.item"
+        ],
+        [
+          "Direct image 165",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9066084h/f165/full/1800,/0/default.jpg"
+        ],
+        [
+          "Night",
+          "https://gallica.bnf.fr/ark:/12148/btv1b9066084h/f164.item"
+        ],
+        [
+          "Direct image 164",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9066084h/f164/full/1800,/0/default.jpg"
+        ],
+        [
+          "Enzyklothek, Paris witness and attribution",
+          "https://enzyklothek.de/werk/bersuire-1390-%E2%80%93-reductorium-morale-5e2a40fe-be5f-491b-917d-afce7118e35a"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Pierre Bersuire, Reductorium morale",
+        "content": [
+          {
+            "locus": "Bild 3, Bild 1",
+            "text_language": "Latin",
+            "title": "Reductorium morale",
+            "description": "Book V, De nocte and De festo neomenie. Bersuire explains why the horns blown at the new moon recalled pastoral ancestors. His shift from Sabbath observance to the new moon and then to Christ’s birth also occurs in the Paris copy.",
+            "remarks": "The Paris manuscript lacks the same red headings and has a shorter version of the passage on shepherds.",
+            "persons": "Pierre Bersuire"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 14276, Reductorium morale, books I–IX, Gallica views 164–165."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Pierre Bersuire"
+          }
+        ]
+      },
+      "image": 3,
+      "catalogue": "Theologischer Traktat",
+      "location": "Left column, at large red N, y 841–1369",
+      "cue": "Et in corneis tubis parentes suos pastores fuisse pecudum vel pecorum rememorabant",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1007658_00003/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1007658_00001/full/max/0/default.jpg"
+      },
+      "id": "MPO-7658",
+      "order": 56,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Pierre Bersuire, Reductorium morale, Book V, De nocte and De festo neomenie",
+      "note": "Bersuire explains why the horns blown at the new moon recalled pastoral ancestors. His shift from Sabbath observance to the new moon and then to Christ’s birth also occurs in the Paris copy.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1007658/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1007658_00003/full/240,/0/default.jpg",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b9066084h/f165.item",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 2993,
+      "codex": "",
+      "host": "5121.18 Norrlands lappmarker 1555:4:4",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1002993",
+      "source_links": [
+        [
+          "Missa and Mulier",
+          "https://www.e-rara.ch/zuz/content/pageview/16444422"
+        ],
+        [
+          "Officiales and Officium",
+          "https://www.e-rara.ch/zuz/content/pageview/16444423"
+        ],
+        [
+          "Spectaculum",
+          "https://www.e-rara.ch/zuz/content/pageview/16444429"
+        ],
+        [
+          "Title and attribution",
+          "https://www.e-rara.ch/zuz/content/titleinfo/16444057"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Index to John de Burgh’s Pupilla oculi",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2, Bild 3",
+            "text_language": "Latin",
+            "title": "Index to John de Burgh’s Pupilla oculi",
+            "description": "Entries under M, O and S. The priest taken ill during Mass, the bishop whose Mass another priest finishes and the discovery of unsuitable bread or wine follow the index to John de Burgh’s pastoral manual.",
+            "remarks": "The manuscript indexes by part, chapter and letter where the print often refers to folios. The authorship of the index itself remains open."
+          }
+        ],
+        "bibliography": [
+          "John de Burgh, Pupilla oculi, ed. Augustinus Aggaeus (Strasbourg, Johann Knobloch for Paul Götz, 1514), VD16 J 3730, Index, Zürich digital copy pp. [363–364], [370]."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Vocabularius",
+      "location": "Left column, successive questions beginning Quid si sacerdos, y 134–525",
+      "cue": "Quid si sacerdos ob infirmitatem deficiat in ipsa prolacione verborum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1002993_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1002993_00002/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1002993_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-2993",
+      "order": 57,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Index to John de Burgh’s Pupilla oculi, Entries under M, O and S",
+      "note": "The priest taken ill during Mass, the bishop whose Mass another priest finishes and the discovery of unsuitable bread or wine follow the index to John de Burgh’s pastoral manual.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1002993/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1002993_00001/full/240,/0/default.jpg",
+      "verify": "https://www.e-rara.ch/zuz/content/pageview/16444422"
+    },
+    {
+      "mpo": 2551,
+      "codex": "",
+      "host": "5121.11 Gästriklands handlingar 1576:3:1",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1002551",
+      "source_links": [
+        [
+          "Epilogue, p. 365",
+          "https://archive.org/details/bub_gb_ktbtnlekQP8C/page/n417/mode/1up"
+        ],
+        [
+          "Meditation, p. 366",
+          "https://archive.org/details/bub_gb_ktbtnlekQP8C/page/n418/mode/1up"
+        ],
+        [
+          "Four groups, p. 363",
+          "https://archive.org/details/bub_gb_ktbtnlekQP8C/page/n415/mode/1up"
+        ],
+        [
+          "Title page",
+          "https://archive.org/details/bub_gb_ktbtnlekQP8C/page/n6/mode/1up"
+        ],
+        [
+          "Commentary and lecture numbers",
+          "https://reader.lombardpress.org/text/holcotwisdom"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Robert Holcot, Commentarius in librum Sapientiae",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1, Bild 3",
+            "text_language": "Latin",
+            "title": "Commentarius in librum Sapientiae",
+            "description": "Lectio 212 on the end of Wisdom and lectio 213, the epilogue. Holcot closes his commentary by explaining how a theologian should read Scripture. The other leaf lists four sorts of sinners who magnify themselves, in contrast to God magnifying his people.",
+            "remarks": "The leaves preserve material from the two concluding lectures in reverse image order. The recast edition differs in divisions, citations and wording.",
+            "persons": "Robert Holcot"
+          }
+        ],
+        "bibliography": [
+          "Robert Holcot, Phoenix rediviva, seu Postilla super librum Sapientiae Salomonis, recast by Raymund Ortz (Cologne, Arnold Metternich, 1689), pp. 363–366."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Robert Holcot"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Sermones",
+      "location": "Right column, beginning 3º Sacra scriptura, y 395–673",
+      "cue": "Ista meditacio temperat corporis voluptatem, mitigat mundi tempestatem",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1002551_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1002551_00001/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1002551_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-2551",
+      "order": 58,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Robert Holcot, Commentarius in librum Sapientiae, Lectio 212 on the end of Wisdom and lectio 213, the epilogue",
+      "note": "Holcot closes his commentary by explaining how a theologian should read Scripture. The other leaf lists four sorts of sinners who magnify themselves, in contrast to God magnifying his people.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1002551/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1002551_00002/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/bub_gb_ktbtnlekQP8C/page/n417/mode/1up"
+    },
+    {
+      "mpo": 10881,
+      "codex": "",
+      "host": "2408 Bremensia 115 1563",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1010881",
+      "source_links": [
+        [
+          "Lectio X, pp. 133–134",
+          "https://archive.org/details/speculumbeataema00conr/page/n164/mode/2up"
+        ],
+        [
+          "Lectio XI, p. 159",
+          "https://archive.org/details/speculumbeataema00conr/page/n190/mode/1up"
+        ],
+        [
+          "Quaracchi title page",
+          "https://archive.org/details/speculumbeataema00conr/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Conrad of Saxony, Speculum beatae Mariae Virginis",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 3",
+            "text_language": "Latin",
+            "title": "Speculum beatae Mariae Virginis",
+            "description": "Lectiones X and XI. Conrad compares Mary's mercy to the sun outshining the moon. He then asks whether God, who could make a greater world or sky, could make a greater mother.",
+            "remarks": "The manuscript expands the introduction to Bernard on p. 133 and varies the wording about the son on p. 134.",
+            "persons": "Conrad of Saxony"
+          }
+        ],
+        "bibliography": [
+          "Conrad of Saxony, Speculum beatae Mariae Virginis, ed. PP. Collegii S. Bonaventurae (Quaracchi, 1904), pp. 133–134, 159."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Conrad of Saxony"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Theologischer Traktat",
+      "location": "Right column, from Mater Domini through the quotation of Bernard, y 382–944",
+      "cue": "Maiorem mundum posset facere Deus, maius celum posset facere Deus",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010881_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1010881_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-10881",
+      "order": 59,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Conrad of Saxony, Speculum beatae Mariae Virginis, Lectiones X and XI",
+      "note": "Conrad compares Mary's mercy to the sun outshining the moon. He then asks whether God, who could make a greater world or sky, could make a greater mother.",
+      "catalogue_date": "second half of the 13th to first half of the 14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1010881/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1010881_00002/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/speculumbeataema00conr/page/n164/mode/2up"
+    },
+    {
+      "mpo": 4222,
+      "codex": "",
+      "host": "5121.09 Västmanlands handlingar 1582:7A:1",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1004222",
+      "source_links": [
+        [
+          "Beaune scan 30",
+          "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vd9no0lf3tn3/full/2800,/0/default.jpg"
+        ],
+        [
+          "IRHT record",
+          "https://api.irht.cnrs.fr/ark:/63955/fd3mdyc6xq5r/manifest.json"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Officium Corporis Christi",
+        "content": [
+          {
+            "locus": "Bild 3",
+            "text_language": "Latin",
+            "title": "Officium Corporis Christi",
+            "description": "Matins readings, indulgences and manna. A schedule of indulgences for Corpus Christi leads straight into the lesson on manna in the desert. A lectionary from Beaune preserves both in sequence.",
+            "remarks": "The comparison identifies the sequence of lessons. It leaves the local use, compiler and type of the parent book open."
+          }
+        ],
+        "bibliography": [
+          "Beaune, Bibliothèque municipale, MS 6, Lectionarium ad usum B. Mariae Belnensis ecclesiae, f. 25vb, scan 30."
+        ]
+      },
+      "image": 3,
+      "catalogue": "Theologischer Traktat",
+      "location": "Left column, y 470–1268",
+      "cue": "qui matutinali officio huius festi",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1004222_00003/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-4222",
+      "order": 60,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Officium Corporis Christi, Matins readings, indulgences and manna",
+      "note": "A schedule of indulgences for Corpus Christi leads straight into the lesson on manna in the desert. A lectionary from Beaune preserves both in sequence.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1004222/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1004222_00003/full/240,/0/default.jpg",
+      "verify": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vd9no0lf3tn3/full/2800,/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 3603,
+      "codex": "",
+      "host": "5121.01 Upplands handlingar 1573:17:8",
+      "sample": "Fresh",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1003603",
+      "source_links": [
+        [
+          "Chapters 16–17, col. 245",
+          "https://www.mercaba.es/germania/oficio_divino_II_de_pedro_damian.pdf#page=8"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter Damian, Liber Dominus vobiscum",
+        "content": [
+          {
+            "locus": "Bild 4, Bild 3",
+            "text_language": "Latin",
+            "title": "Liber Dominus vobiscum",
+            "description": "End of chapter 16 and opening of chapter 17. A passage on the solitary worshipper’s unity with the Church gives way to the hidden meaning of priestly vestments. The match is on the better-preserved side, Bild 4.",
+            "remarks": "The reading on Bild 4 depends on the comparison text. The independent attempt on Bild 3 does not establish this identification.",
+            "persons": "Peter Damian"
+          }
+        ],
+        "bibliography": [
+          "Peter Damian, Opusculum XI, Liber qui dicitur Dominus vobiscum, chapters 16–17, PL 145, col. 245."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Peter Damian"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Theologischer Traktat",
+      "location": "Right column, end of chapter above the blue S and text below, y 500–1110",
+      "cue": "nonnulla in ecclesiasticis observationibus",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003603_00004/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1003603_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-3603",
+      "order": 61,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Peter Damian, Liber Dominus vobiscum, End of chapter 16 and opening of chapter 17",
+      "note": "A passage on the solitary worshipper’s unity with the Church gives way to the hidden meaning of priestly vestments. The match is on the better-preserved side, Bild 4.",
+      "catalogue_date": "second half of the 12th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1003603/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1003603_00004/full/240,/0/default.jpg",
+      "verify": "https://www.mercaba.es/germania/oficio_divino_II_de_pedro_damian.pdf#page=8",
+      "print": "nonnulla in ecclesiasticis observationibus fiunt, quae in superficie quidem frivola videntur et levia",
+      "print_location": "PL 145, col. 245, chapter 17"
     }
   ],
   "institution": "Stockholm, Riksarkivet"
