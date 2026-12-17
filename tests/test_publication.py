@@ -80,6 +80,13 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     shutil.rmtree(tmp_path / 'fragments' / withdrawn['id'])
     data.append(dict(withdrawn, id='F-zzzz', order=999))
     data_path.write_text(json.dumps(data))
+    mpo_path = tmp_path / 'data/mpo.json'
+    mpo = json.loads(mpo_path.read_text())
+    removed = mpo['matches'][0]
+    removed['known_from'] = 'Earlier identification'
+    mpo_path.write_text(json.dumps(mpo))
+    old_mpo = docs / f'{removed["id"]}.html'
+    assert old_mpo.is_file()
     stale = docs / 'F-zzzz.html'
     stale.write_text('obsolete report')
     (docs / 'review.html').write_text('old review links')
@@ -88,6 +95,8 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     archive.write_text('historical artifact')
     site.build()
     assert not old_page.exists()
+    assert not old_mpo.exists()
+    assert f'href="{removed["id"]}.html"' not in (docs / "index.html").read_text()
     assert not stale.exists()
     assert not (docs / 'review.html').exists()
     assert archive.read_text() == 'historical artifact'

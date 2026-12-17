@@ -33,7 +33,7 @@ def test_fragment_pictures_are_named_and_index_thumbnails_are_decorative():
     assert thumbnails and all(' alt=""' in image for image in thumbnails)
     assert 'tabindex="-1" aria-hidden="true"><img' in index
     for path in PAGES:
-        if path.name.startswith("F-"):
+        if path.name.startswith(("F-", "MPO-")):
             pictures = re.findall(r'<img\b[^>]* alt="([^"]*)"', path.read_text())
             assert all(alt.startswith("Fragment ") for alt in pictures), path.name
 
