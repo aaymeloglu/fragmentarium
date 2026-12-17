@@ -113,7 +113,65 @@ p.lede { max-width:104ch; margin-bottom:16px; }
 .controls .shown { font-size:15px; }
 .action:disabled { color:var(--muted); text-decoration:none; cursor:default; }
 :focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
-/* The catalogue keeps its table headings and sort controls at every width. */
+/* The view switch uses the existing catalogue heading line. */
+#views:not([hidden]) { display:flex; gap:20px; }
+#views button {
+  font:inherit; color:var(--muted); background:none; border:0; padding:5px 0;
+  border-bottom:2px solid transparent; cursor:pointer; white-space:nowrap;
+}
+#views button[aria-pressed=true] { border-color:var(--accent); color:var(--accent); }
+#views button:hover { color:var(--accent); }
+#catalogue tbody tr.group { display:table-row; }
+#catalogue .group td { padding:0; }
+#catalogue .group button {
+  display:flex; width:100%; align-items:center; gap:10px; background:none; padding:6px 14px 6px 10px;
+  font:inherit; text-align:left; color:var(--ink); cursor:pointer; border:0;
+}
+#catalogue .group button:focus-visible { outline-offset:-3px; }
+#catalogue .group button::after {
+  content:""; width:7px; height:7px; border:solid var(--accent); border-width:0 1.5px 1.5px 0;
+  transform:rotate(-45deg); margin:0 4px; flex:none;
+}
+#catalogue .group button[aria-expanded=true]::after { transform:rotate(45deg); }
+#catalogue .group button[aria-expanded=true] { background:var(--bg); }
+#catalogue .group-picture { flex:none; margin-right:10px; }
+#catalogue .group-picture > img { width:40px; height:40px; object-fit:cover; border-radius:2px; }
+#catalogue .group b { font-size:16px; }
+#catalogue .group small:not(.updated) { display:block; color:var(--muted); font-size:14px; }
+#catalogue .group .count { margin-left:auto; color:var(--muted); white-space:nowrap; font-variant-numeric:tabular-nums; }
+#catalogue .member .thumb { box-shadow:inset 3px 0 var(--rule); }
+#catalogue .by-work .member .prefix { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
+#catalogue .by-work .member .report { font-weight:bold; }
+#catalogue table.grouped thead { visibility:collapse; }
+#catalogue .group .updated { margin:0; font-size:13px; }
+@media print {
+  #catalogue tbody tr.group { display:none; }
+  #catalogue .member[hidden] { display:table-row; }
+}
+@media (max-width:760px) {
+  #catalogue tbody tr.group:not([hidden]) { display:block; padding:0; }
+  #catalogue .group td { display:block; }
+  #catalogue .group button { padding:10px; }
+  #catalogue .group-picture { margin-right:4px; }
+  #catalogue .group .count { font-size:14px; }
+  #catalogue table.grouped thead { display:none; }
+  #catalogue .group .unit { position:absolute; clip-path:inset(50%); width:1px; overflow:hidden; }
+  #catalogue .group .updated { display:block; white-space:normal; }
+  #catalogue .group .count { max-width:24%; }
+  #catalogue .member .thumb { box-shadow:none; }
+  #catalogue .member { box-shadow:inset 3px 0 var(--rule); }
+  #views:not([hidden]) { gap:14px; }
+}
+@media (max-width:600px) {
+  #catalogue .section-head h2 { position:absolute; clip-path:inset(50%); }
+  #views button { font-size:16px; padding-block:8px; }
+  #catalogue .section-head { gap:6px; }
+}
+@media (max-width:360px) {
+  #views:not([hidden]) { gap:10px; }
+  #views button { font-size:15px; }
+}
+
 #catalogue table { table-layout:fixed; font-size:15px; line-height:1.3; overflow-wrap:anywhere; }
 #catalogue th, #catalogue td { padding:3px 10px; vertical-align:middle; }
 #catalogue th, #catalogue thead td { padding-block:7px; background:var(--bg); }
@@ -706,15 +764,115 @@ INDEX_JS = r"""<script>
   // Include closed descriptions in searches, excluding controls and their labels.
   const searchText = new Map(rows.map(row => [row, Array.from(
     row.querySelectorAll('.report, summary span, .cat > b, .cat span, .fragment, time'), el => el.textContent
-  ).join(' ').toLowerCase()]));
+  ).concat(row.dataset.work).join(' ').toLowerCase()]));
+
+  // Each disclosure owns the existing report rows, so details and links keep working.
+  const views = document.getElementById('views');
+  views.hidden = false;
+  document.getElementById('browse').textContent = 'Browse by';
+  const defaultView = 'date';
+  let view = defaultView;
+  const expanded = new Set();
+  const alphabet = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
+
+  function groupRow(label, members){
+    const row = document.createElement('tr');
+    row.className = 'group';
+    const cell = row.insertCell();
+    cell.colSpan = 4;
+    const updated = members.filter(r => r.dataset.status === 'updated').length;
+    if (updated === members.length) row.dataset.status = 'updated';
+    const button = document.createElement('button');
+    button.type = 'button';
+    const picture = document.createElement('span');
+    picture.className = 'group-picture';
+    picture.append(members[0].querySelector('.thumb img').cloneNode());
+    const name = document.createElement('span');
+    const title = document.createElement('b');
+    title.textContent = label;
+    name.append(title);
+    if (view === 'work') {
+      const places = new Set(members.map(r => r.dataset.holding));
+      const place = document.createElement('small');
+      place.textContent = places.size === 1 ? members[0].dataset.holding : places.size + ' holdings';
+      name.append(place);
+    }
+    const count = document.createElement('span');
+    count.className = 'count';
+    count.textContent = members.length;
+    const unit = document.createElement('span');
+    unit.className = 'unit';
+    unit.textContent = members.length === 1 ? ' fragment' : ' fragments';
+    count.append(unit);
+    if (updated) {
+      const changes = document.createElement('small');
+      changes.className = 'updated';
+      changes.textContent = updated === members.length ? 'Catalogue updated' : updated + ' updated';
+      count.append(changes);
+    }
+    button.append(picture, name, count);
+    cell.append(button);
+
+    function toggle(open){
+      button.setAttribute('aria-expanded', open);
+      for (const member of members) member.hidden = !open;
+    }
+    toggle(expanded.has(label));
+    button.addEventListener('click', () => {
+      if (expanded.has(label)) expanded.delete(label);
+      else expanded.add(label);
+      toggle(expanded.has(label));
+      disableReset();
+      status.textContent = 'Copy link';
+      save(false);
+    });
+    picture.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse') schedule(picture, picture);
+    });
+    picture.addEventListener('pointerleave', () => { if (trigger === picture) dismiss(); });
+    return row;
+  }
+
+  function display(matches){
+    const groups = new Map();
+    for (const row of matches) {
+      const key = row.dataset[view] || row.dataset.id;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(row);
+    }
+    // A single match or group can go directly to the individual fragments.
+    const grouped = groups.size > 1 && (view === 'holding' || groups.size < matches.length);
+    table.classList.toggle('grouped', grouped);
+    table.classList.toggle('by-work', view === 'work');
+    const output = [];
+    const entries = Array.from(groups);
+    if (grouped) {
+      // Surface recurring works first. Holdings are a directory ordered by city.
+      const label = row => row.dataset[view] || row.querySelector('.report').textContent;
+      entries.sort(([,x],[,y]) => (view === 'work' && y.length - x.length)
+        || alphabet.compare(label(x[0]), label(y[0])));
+    }
+    for (const [label, members] of entries) {
+      const fold = grouped && (view === 'holding' || members.length > 1);
+      if (fold) output.push(groupRow(label, members));
+      for (const member of members) {
+        member.classList.toggle('member', fold);
+        output.push(member);
+      }
+    }
+    body.replaceChildren(...output);
+    for (const button of views.querySelectorAll('button')) {
+      button.setAttribute('aria-pressed', button.dataset.view === view);
+    }
+  }
 
   // Count subjects within the other filters, before narrowing to one.
   function filter(){
     dismiss();
     const query = q.value.toLowerCase(), mpo = query.match(/\bmpo(?:[\s-]*(\d+))?\b/);
     const words = (mpo ? query.replace(mpo[0], '') : query).split(/\s+/).filter(Boolean);
-    const counts = {'': 0};
-    for (const row of rows) {
+    const counts = {'': 0}, matches = [];
+    for (const row of ordered) {
       const data = row.dataset, text = searchText.get(row);
       const match = (!holding.value || data.holding === holding.value)
         && (!catalogueStatus.value || data.status === catalogueStatus.value)
@@ -724,20 +882,30 @@ INDEX_JS = r"""<script>
         counts['']++;
         counts[data.kind] = (counts[data.kind] || 0) + 1;
       }
-      row.hidden = !match || (kind !== '' && data.kind !== kind);
+      if (match && (!kind || data.kind === kind)) {
+        row.hidden = false;
+        matches.push(row);
+      }
     }
     for (const button of subjects) {
       const key = button.dataset.kind;
       button.setAttribute('aria-pressed', key === kind);
       button.querySelector('span').textContent = counts[key] || 0;
     }
+    display(matches);
     const n = counts[kind] || 0;
     shown.textContent = 'Showing ' + n + ' of ' + rows.length + ' fragments.';
     document.getElementById('no-results').hidden = n !== 0;
-    clear.disabled = !q.value && !kind && !holding.value && !catalogueStatus.value && sort === 'date' && dir === 'desc';
-    status.textContent = 'Copy link to view';
+    disableReset();
+    status.textContent = 'Copy link';
   }
 
+  function disableReset(){
+    clear.disabled = !q.value && !kind && !holding.value && !catalogueStatus.value
+      && view === defaultView && !expanded.size && sort === 'date' && dir === 'desc';
+  }
+
+  let ordered;
   function order(){
     const asc = dir === 'asc';
     for (const header of headers) {
@@ -749,22 +917,23 @@ INDEX_JS = r"""<script>
     const key = row => sort === 'date'
       ? row.querySelector('.date').dataset.sort
       : row.querySelector('.shelf').textContent.toLowerCase();
-    const sorted = rows.slice().sort((a, b) => {
+    ordered = rows.slice().sort((a, b) => {
       const x = key(a), y = key(b);
       return (x < y ? -1 : x > y ? 1 : 0) * (asc ? 1 : -1);
     });
-    if (sorted.some((row, i) => row !== body.rows[i])) body.replaceChildren(...sorted);
   }
 
   function viewURL(){
     const url = new URL(location.href);
     const customSort = sort !== 'date' || dir !== 'desc';
-    const state = {q: q.value, holding: holding.value, kind, status: catalogueStatus.value,
+    const state = {view: view === defaultView ? '' : view, q: q.value, holding: holding.value, kind, status: catalogueStatus.value,
                    sort: customSort ? sort : '', dir: customSort ? dir : ''};
     for (const [key, value] of Object.entries(state)) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
     }
+    url.searchParams.delete('open');
+    for (const label of expanded) url.searchParams.append('open', label);
     if (!url.hash && url.search) url.hash = 'catalogue';
     return url.href;
   }
@@ -792,6 +961,10 @@ INDEX_JS = r"""<script>
   function restore(){
     clearTimeout(searchTimer);
     const params = new URLSearchParams(location.search);
+    const requestedView = params.get('view');
+    view = ['work', 'holding'].includes(requestedView) ? requestedView : defaultView;
+    expanded.clear();
+    for (const label of params.getAll('open')) expanded.add(label);
     q.value = params.get('q') || '';
     holding.value = params.get('holding') || '';
     if (holding.selectedIndex < 0) holding.value = '';
@@ -804,6 +977,17 @@ INDEX_JS = r"""<script>
     filter();
   }
 
+  for (const button of views.querySelectorAll('button')) {
+    button.addEventListener('click', () => {
+      if (view === button.dataset.view) return;
+      view = button.dataset.view;
+      expanded.clear();
+      sort = 'date';
+      dir = 'desc';
+      order();
+      update();
+    });
+  }
   q.addEventListener('input', () => {
     filter();
     clearTimeout(searchTimer);
@@ -825,6 +1009,8 @@ INDEX_JS = r"""<script>
   }
   clear.addEventListener('click', () => {
     q.value = holding.value = catalogueStatus.value = kind = '';
+    expanded.clear();
+    view = defaultView;
     sort = 'date';
     dir = 'desc';
     order();
@@ -990,14 +1176,15 @@ def mpo_rows(catalogue):
                    catalogue_url=catalogue["catalogue"])
 
 
-def discoveries(ordered):
-    """Feature the three newest editorial selections still in the published table."""
+def discoveries(published):
+    """Show up to three published reports in editorial order."""
     picks = json.loads((ROOT / "data/discoveries.json").read_text())
+    by_id = {row["id"]: row for row in published}
     links = []
-    for row in ordered:
-        if row["id"] not in picks:
+    for key, pick in picks.items():
+        if key not in by_id:
             continue
-        pick = picks[row["id"]]
+        row = by_id[key]
         city = row["institution"].split(",")[0]
         date = datetime.date.fromisoformat(row["identified_on"])
         links.append(
@@ -1011,8 +1198,8 @@ def discoveries(ordered):
             break
     if not links:
         return ""
-    return ('<section aria-labelledby="recent"><div class="section-head">'
-            '<h2 id="recent">Recent discoveries</h2><a href="#catalogue">Skip to catalogue ↓</a></div>'
+    return ('<section id="recent" aria-labelledby="selected"><div class="section-head">'
+            '<h2 id="selected">Selected discoveries</h2><a href="#catalogue">Skip to catalogue ↓</a></div>'
             '<div class="discoveries">' + "".join(links) + '</div></section>')
 
 
@@ -1025,10 +1212,29 @@ def subject_buttons(kinds):
     )
 
 
+# Consolidate only reviewed variants of the same work, never a generic book type.
+WORK_TITLES = {
+    "Nicolaus de Lyra, Postilla litteralis super Bibliam": "Nicholas of Lyra, Postilla litteralis super Bibliam",
+    "Nicholas of Lyra, Postilla litteralis": "Nicholas of Lyra, Postilla litteralis super Bibliam",
+    "Nicholas of Lyra, Postilla litteralis super Psalmos": "Nicholas of Lyra, Postilla litteralis super Bibliam",
+    "Ludolph of Saxony, Vita Iesu Christi": "Ludolph of Saxony, Vita Christi",
+}
+
+
+def work_title(row):
+    title = row["fragmentarium"].get("title", "")
+    if row["kind"] == "liturgy":
+        return ""
+    return WORK_TITLES.get(title, title)
+
+
 def index_identification(row):
     """Emphasize an exact work title without inferring authors or dropping qualifications."""
     text = row["identification"]
     title = row["fragmentarium"].get("title")
+    if title and title == work_title(row) and text.startswith(title + ", "):
+        return (f'<span class="prefix"><b>{prose_lang(html.escape(title, quote=False))}</b>, </span>'
+                + prose_lang(html.escape(text[len(title) + 2:], quote=False)))
     if title and (text == title or text.startswith(title + ", ")):
         return (f'<b>{prose_lang(html.escape(title, quote=False))}</b>'
                 + prose_lang(html.escape(text[len(title):], quote=False)))
@@ -1073,7 +1279,7 @@ def build():
         label = '<small class="updated">Catalogue updated</small>' if update else ''
         original = "Originally catalogued as" if update else "Catalogued as"
         rows.append(
-            f'<tr data-holding="{html.escape(r["institution"])}" data-kind="{r["kind"]}" data-status="{status}" data-id="{r["id"]}">'
+            f'<tr data-holding="{html.escape(r["institution"])}" data-kind="{r["kind"]}" data-work="{html.escape(work_title(r))}" data-status="{status}" data-id="{r["id"]}">'
             # The picture repeats the adjacent report link. Keep it out of the tab order and accessibility tree.
             f'<td class="thumb"><a href="{r["id"]}.html" tabindex="-1" aria-hidden="true"><img src="{html.escape(r["thumbnail"])}" alt="" loading="lazy"></a></td>'
             f'<td class="identification"><a class="report" href="{r["id"]}.html">{index_identification(r)}</a>'
@@ -1094,10 +1300,14 @@ def build():
         f'<a href="https://fragmentarium.ms/">Fragmentarium</a> and the Swedish National Archives’ <a href="{mpo["catalogue"]}">MPO catalogue</a>. '
         f'Each report presents the evidence for an AI identification. '
         f'<a href="{REPO}/blob/main/METHOD.md">Method</a>.</p>'
-        f'{discoveries(ordered)}'
+        f'{discoveries(published)}'
         '<section id="catalogue" aria-labelledby="browse"><div class="section-head">'
-        '<h2 id="browse">Browse by subject</h2>'
-        '<button type="button" id="copy" class="action"><span class="copy-status" role="status" id="copy-status">Copy link to view</span></button></div>'
+        '<h2 id="browse">Browse</h2>'
+        '<div id="views" role="group" aria-label="Browse by" hidden>'
+        '<button type="button" data-view="date">Date identified</button>'
+        '<button type="button" data-view="work">Work</button>'
+        '<button type="button" data-view="holding">Holding</button></div>'
+        '<button type="button" id="copy" class="action"><span class="copy-status" role="status" id="copy-status">Copy link</span></button></div>'
         f'<div id="kind" role="group" aria-label="Subject">{subject_buttons(kinds)}</div>'
         '<div class="controls"><input id="q" type="search" autocomplete="off" placeholder="Search ID, shelfmark, author, work" aria-label="Search">'
         f'<select id="holding" autocomplete="off" aria-label="Holding"><option value="">All holdings</option>{options(holdings)}</select>'

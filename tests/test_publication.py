@@ -38,13 +38,14 @@ def test_subject_counts_cover_both_catalogues():
     assert sorted(buttons[1:]) == sorted((key, 'false', str(n)) for key, n in counts.items())
 
 
-def test_recent_discoveries_link_to_published_reports_only():
+def test_selected_discoveries_follow_editorial_order_and_link_to_published_reports():
     page = (ROOT / 'docs/index.html').read_text()
     controls, table = page.split('<tbody>')
     picks = json.loads((ROOT / 'data/discoveries.json').read_text())
     featured = re.findall(r'<a class="discovery" href="([^"]+)\.html">', controls)
     ids = re.findall(r'<tr [^>]*data-id="([^"]+)"', table)
-    assert featured == [key for key in ids if key in picks][:3]
+    assert 'Selected discoveries' in controls
+    assert featured == [key for key in picks if key in ids][:3]
     for key in featured:
         assert html.escape(picks[key]['title']) in controls
         assert html.escape(picks[key]['summary']) in controls
@@ -169,6 +170,7 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     index = (docs / 'index.html').read_text()
     assert 'Catalogue updated (2)' in index
     assert index.count('class="discovery"') == 2
+    assert re.findall(r'<a class="discovery" href="([^"]+)\.html">', index) == list(picks)
     table = index.split('<tbody>')[1]
     positions = [table.index(f'href="{r["id"]}.html"') for r in reversed(published)]
     assert positions == sorted(positions)
@@ -204,3 +206,15 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     assert archive.read_text() == 'historical artifact'
     for page in docs.glob('*.html'):
         assert f'href="{withdrawn["id"]}.html"' not in page.read_text()
+
+
+def test_browse_by_work_keeps_generic_descriptions_separate():
+    def work(title, kind="theology"):
+        return site.work_title({"kind": kind, "fragmentarium": {"title": title}})
+
+    assert work("Missal", "liturgy") == ""
+    assert site.work_title({"kind": "law", "fragmentarium": {}}) == ""
+    assert work("Nicholas of Lyra, Postilla litteralis super Psalmos") == work(
+        "Nicolaus de Lyra, Postilla litteralis super Bibliam")
+    assert work("Ludolph of Saxony, Vita Iesu Christi") == work("Ludolph of Saxony, Vita Christi")
+    assert work("Nicholas of Gorran, In Psalmos") != work("Peter of Herentals, Collectarium in Psalmos")
