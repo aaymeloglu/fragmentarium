@@ -202,6 +202,10 @@ def test_mpo_batch_readings():
     assert len(rows[2118]["fragmentarium"]["content"]) == 2
     assert len(current) == 50 and len(third) == 52
     assert current.isdisjoint(previous)
+    # The initial attempts on Bild 3 of these records yielded no identification.
+    for n in (1532, 3603):
+        assert "Bild 3" in rows[n]["other_photographs"]
+        assert all("Bild 3" not in item["locus"] for item in rows[n]["fragmentarium"]["content"])
     for images in (second, third):
         for (n, bild), source in images.items():
             if n not in rows:
