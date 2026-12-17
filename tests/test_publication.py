@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import shutil
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("site_builder", ROOT / "docs/_build_site.py")
@@ -105,7 +106,42 @@ def test_compact_rows_keep_the_full_identification_and_original_catalogue_entry(
         assert f'href="{html.escape(record["record"])}">{key}' in source
         assert 'target="_blank"' in source and 'rel="noopener noreferrer"' in source
         assert 'opens in a new tab' in source
-        assert row.count('target="_blank"') == 1
+        assert row.replace(details, '').count('target="_blank"') == 1
+
+
+def test_source_updates_are_evidence_based_and_separate_from_identification_dates():
+    updates = json.loads((ROOT / 'data/catalogue-updates.json').read_text())
+    data = json.loads((ROOT / 'data/fragments.json').read_text())
+    data.extend(site.mpo_rows(json.loads((ROOT / 'data/mpo.json').read_text())))
+    published = {r["id"] for r in data if site.publishable(r)}
+    assert updates.keys() <= {r["id"] for r in data}
+    headers, body = (ROOT / 'docs/index.html').read_text().split('<tbody>')
+    listed = set(re.findall(r'data-status="updated" data-id="([^"]+)"', body))
+    assert listed == published.intersection(updates)
+    assert set(re.findall(r'data-status="unrecorded" data-id="([^"]+)"', body)) == published - listed
+    assert f'Catalogue updated ({len(listed)})' in headers
+    assert f'No update recorded ({len(published) - len(listed)})' in headers
+    for key, update in updates.items():
+        source = urlsplit(update["url"])
+        assert source.scheme == 'https' and source.netloc
+        assert datetime.date.fromisoformat(update["checked_on"])
+        assert update["title"].strip()
+        if key in published:
+            row = body.split(f'data-id="{key}">')[1].split('</tr>')[0]
+            assert 'Catalogue updated</small>' in row
+            assert html.escape(update["title"]) in row
+            assert html.escape(update["url"]) in row
+            assert 'Source checked ' + update['checked_on'] in row
+            if update.get('note'):
+                assert html.escape(update['note']) in row
+
+
+def test_mpo_update_can_point_to_a_release_separate_from_the_image_viewer():
+    change = dict(title="A & B", checked_on="2026-12-17", url="https://example.org/release")
+    rendered = site.catalogue_change(change, "https://example.org/viewer")
+    assert 'href="https://example.org/release"' in rendered and "A &amp; B" in rendered
+    assert 'href=' not in site.catalogue_change(change, change['url'])
+    assert site.catalogue_change(None, change['url']) == ''
 
 
 def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path, monkeypatch):
@@ -126,8 +162,12 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     mpo = json.loads((tmp_path / 'data/mpo.json').read_text())
     picks = {row['id']: {'title': 'Featured', 'summary': 'Example'} for row in [published[0], mpo['matches'][0]]}
     (tmp_path / 'data/discoveries.json').write_text(json.dumps(picks))
+    changes = {key: dict(title='Revised record', checked_on='2026-12-17', url='https://example.org/release')
+               for key in picks}
+    (tmp_path / 'data/catalogue-updates.json').write_text(json.dumps(changes))
     site.build()
     index = (docs / 'index.html').read_text()
+    assert 'Catalogue updated (2)' in index
     assert index.count('class="discovery"') == 2
     table = index.split('<tbody>')[1]
     positions = [table.index(f'href="{r["id"]}.html"') for r in reversed(published)]
@@ -155,6 +195,7 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     archive.parent.mkdir(parents=True)
     archive.write_text('historical artifact')
     site.build()
+    assert 'Catalogue updated (0)' in (docs / 'index.html').read_text()
     assert not old_page.exists()
     assert not old_mpo.exists()
     assert f'href="{removed["id"]}.html"' not in (docs / "index.html").read_text()

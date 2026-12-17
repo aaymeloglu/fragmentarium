@@ -163,6 +163,24 @@ p.lede { max-width:104ch; margin-bottom:16px; }
   #catalogue .date span { display:inline; }
   #catalogue summary { padding-block:3px; }
 }
+/* The tint marks a change at the source. Keep the label visible without colour. */
+#catalogue { --updated-bg:#edf4e9; --updated-ink:#355f40; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) #catalogue { --updated-bg:#212e23; --updated-ink:#b7d5ac; }
+}
+:root[data-theme="dark"] #catalogue { --updated-bg:#212e23; --updated-ink:#b7d5ac; }
+.controls #catalogue-status { flex:0 1 222px; }
+#catalogue tbody tr[data-status=updated] { background:var(--updated-bg); }
+#catalogue tbody tr[data-status=updated]:is(:hover,:focus-within) { box-shadow:inset 3px 0 var(--updated-ink); }
+#catalogue .updated { display:block; color:var(--updated-ink); font-size:13px; }
+#catalogue .change { margin-top:5px; }
+#catalogue .change a { color:var(--updated-ink); }
+@media (max-width:760px) {
+  #catalogue .updated { display:inline; margin-left:8px; }
+}
+@media (max-width:620px) {
+  .controls #catalogue-status { flex:1 1 100%; }
+}
 @media (max-width:1030px) {
   .discovery { grid-template-columns:75px 1fr; gap:10px; }
   .discovery img { height:108px; }
@@ -604,6 +622,7 @@ INDEX_JS = r"""<script>
 (function(){
   const q = document.getElementById('q'), holding = document.getElementById('holding');
   const subjects = document.querySelectorAll('#kind button');
+  const catalogueStatus = document.getElementById('catalogue-status');
   const shown = document.getElementById('shown'), clear = document.getElementById('clear');
   const status = document.getElementById('copy-status');
   const table = document.querySelector('#catalogue table'), body = table.tBodies[0];
@@ -686,10 +705,10 @@ INDEX_JS = r"""<script>
 
   // Include closed descriptions in searches, excluding controls and their labels.
   const searchText = new Map(rows.map(row => [row, Array.from(
-    row.querySelectorAll('.report, summary span, .cat, .fragment, time'), el => el.textContent
+    row.querySelectorAll('.report, summary span, .cat > b, .cat span, .fragment, time'), el => el.textContent
   ).join(' ').toLowerCase()]));
 
-  // Count all subjects within the current search and holding, before narrowing to one.
+  // Count subjects within the other filters, before narrowing to one.
   function filter(){
     dismiss();
     const query = q.value.toLowerCase(), mpo = query.match(/\bmpo(?:[\s-]*(\d+))?\b/);
@@ -698,6 +717,7 @@ INDEX_JS = r"""<script>
     for (const row of rows) {
       const data = row.dataset, text = searchText.get(row);
       const match = (!holding.value || data.holding === holding.value)
+        && (!catalogueStatus.value || data.status === catalogueStatus.value)
         && (!mpo || (mpo[1] ? data.id === 'MPO-' + Number(mpo[1]) : data.id.startsWith('MPO-')))
         && words.every(word => text.includes(word));
       if (match) {
@@ -714,7 +734,7 @@ INDEX_JS = r"""<script>
     const n = counts[kind] || 0;
     shown.textContent = 'Showing ' + n + ' of ' + rows.length + ' fragments.';
     document.getElementById('no-results').hidden = n !== 0;
-    clear.disabled = !q.value && !kind && !holding.value && sort === 'date' && dir === 'desc';
+    clear.disabled = !q.value && !kind && !holding.value && !catalogueStatus.value && sort === 'date' && dir === 'desc';
     status.textContent = 'Copy link to view';
   }
 
@@ -739,7 +759,8 @@ INDEX_JS = r"""<script>
   function viewURL(){
     const url = new URL(location.href);
     const customSort = sort !== 'date' || dir !== 'desc';
-    const state = {q: q.value, holding: holding.value, kind, sort: customSort ? sort : '', dir: customSort ? dir : ''};
+    const state = {q: q.value, holding: holding.value, kind, status: catalogueStatus.value,
+                   sort: customSort ? sort : '', dir: customSort ? dir : ''};
     for (const [key, value] of Object.entries(state)) {
       if (value) url.searchParams.set(key, value);
       else url.searchParams.delete(key);
@@ -774,6 +795,8 @@ INDEX_JS = r"""<script>
     q.value = params.get('q') || '';
     holding.value = params.get('holding') || '';
     if (holding.selectedIndex < 0) holding.value = '';
+    catalogueStatus.value = params.get('status') || '';
+    if (catalogueStatus.selectedIndex < 0) catalogueStatus.value = '';
     kind = Array.from(subjects).some(b => b.dataset.kind === params.get('kind')) ? params.get('kind') : '';
     sort = params.get('sort') === 'fragment' ? 'fragment' : 'date';
     dir = params.get('dir') === 'asc' ? 'asc' : 'desc';
@@ -788,6 +811,7 @@ INDEX_JS = r"""<script>
   });
   q.addEventListener('change', () => save(true));
   holding.addEventListener('change', update);
+  catalogueStatus.addEventListener('change', update);
   for (const button of subjects) {
     button.addEventListener('click', () => { kind = button.dataset.kind; update(); });
   }
@@ -800,7 +824,7 @@ INDEX_JS = r"""<script>
     });
   }
   clear.addEventListener('click', () => {
-    q.value = holding.value = kind = '';
+    q.value = holding.value = catalogueStatus.value = kind = '';
     sort = 'date';
     dir = 'desc';
     order();
@@ -1011,6 +1035,20 @@ def index_identification(row):
     return prose_lang(html.escape(text, quote=False))
 
 
+def catalogue_change(update, record_url):
+    """Keep the original description alongside the public title as observed."""
+    if not update:
+        return ""
+    checked = f'Source checked {html.escape(update["checked_on"])}'
+    # An MPO release or a separate catalogue description may differ from the viewer link.
+    if update["url"] != record_url:
+        checked = (f'<a href="{html.escape(update["url"])}" target="_blank" rel="noopener noreferrer" '
+                   f'aria-label="{checked} (opens in a new tab)">{checked}</a>')
+    note = f'<br>{html.escape(update["note"])}' if update.get("note") else ""
+    return (f'<div class="change"><b>{checked}</b> · '
+            f'<span>{html.escape(update["title"])}</span>{note}</div>')
+
+
 def build():
     data = json.loads((ROOT / "data" / "fragments.json").read_text())
     mpo = json.loads((ROOT / "data" / "mpo.json").read_text())
@@ -1018,6 +1056,8 @@ def build():
     published.extend(r for r in mpo_rows(mpo) if publishable(r))
     ordered = sorted(published, key=lambda r: (r["identified_on"], -r["order"]), reverse=True)
     published_ids = {r["id"] for r in published}
+    updates = json.loads((ROOT / "data/catalogue-updates.json").read_text())
+    updated_count = len(published_ids.intersection(updates))
     # Remove obsolete current reports, including results later withdrawn. Historical runs stay intact.
     for path in (*DOCS.glob("F-*.html"), *DOCS.glob("MPO-*.html")):
         if path.stem not in published_ids:
@@ -1028,18 +1068,23 @@ def build():
     rows = []
     for r in ordered:
         page_languages(r)
+        update = updates.get(r["id"])
+        status = "updated" if update else "unrecorded"
+        label = '<small class="updated">Catalogue updated</small>' if update else ''
+        original = "Originally catalogued as" if update else "Catalogued as"
         rows.append(
-            f'<tr data-holding="{html.escape(r["institution"])}" data-kind="{r["kind"]}" data-id="{r["id"]}">'
+            f'<tr data-holding="{html.escape(r["institution"])}" data-kind="{r["kind"]}" data-status="{status}" data-id="{r["id"]}">'
             # The picture repeats the adjacent report link. Keep it out of the tab order and accessibility tree.
             f'<td class="thumb"><a href="{r["id"]}.html" tabindex="-1" aria-hidden="true"><img src="{html.escape(r["thumbnail"])}" alt="" loading="lazy"></a></td>'
             f'<td class="identification"><a class="report" href="{r["id"]}.html">{index_identification(r)}</a>'
             f'<details><summary aria-label="Details · {html.escape(KINDS[r["kind"]])} for {r["id"]}">Details <span>· {html.escape(KINDS[r["kind"]])}</span></summary>'
-            f'<div class="cat"><b>Catalogued as</b> {html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</div></details></td>'
+            f'<div class="cat"><b>{original}</b> <span>{html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</span>'
+            f'{catalogue_change(update, r["record"])}</div></details></td>'
             f'<td class="fragment"><a class="shelf" href="{r["id"]}.html">{html.escape(r["shelfmark"])}</a>'
             f'<span class="where">{html.escape(r["institution"])} · '
             f'<a class="source" target="_blank" rel="noopener noreferrer" aria-label="{r["id"]} (opens in a new tab)" '
             f'title="Open record in a new tab" href="{html.escape(r["record"])}">{r["id"]}</a></span></td>'
-            f'<td class="date" data-sort="{r["identified_on"]}"><span>Identified </span><time datetime="{r["identified_on"]}">{r["identified_on"]}</time></td>'
+            f'<td class="date" data-sort="{r["identified_on"]}"><span>Identified </span><time datetime="{r["identified_on"]}">{r["identified_on"]}</time>{label}</td>'
             '</tr>'
         )
     page_languages()
@@ -1056,6 +1101,10 @@ def build():
         f'<div id="kind" role="group" aria-label="Subject">{subject_buttons(kinds)}</div>'
         '<div class="controls"><input id="q" type="search" autocomplete="off" placeholder="Search ID, shelfmark, author, work" aria-label="Search">'
         f'<select id="holding" autocomplete="off" aria-label="Holding"><option value="">All holdings</option>{options(holdings)}</select>'
+        '<select id="catalogue-status" autocomplete="off" aria-label="Catalogue status">'
+        '<option value="">All catalogue statuses</option>'
+        f'<option value="updated">Catalogue updated ({updated_count})</option>'
+        f'<option value="unrecorded">No update recorded ({len(published) - updated_count})</option></select>'
         '<p class="shown" id="shown" role="status"></p>'
         '<button type="button" class="action" id="clear">Reset</button></div>'
         '<div class="scroll" role="region" aria-label="Identifications" tabindex="0">'
@@ -1064,7 +1113,7 @@ def build():
         f'<th data-sort-key="fragment" aria-sort="none"><button class="sort" type="button">Fragment {SORT_MARK}</button></th>'
         f'<th data-sort-key="date" aria-sort="descending"><button class="sort" type="button">Date identified {SORT_MARK}</button></th></tr></thead><tbody>'
         + "".join(rows)
-        + '</tbody></table></div><p class="empty" id="no-results" hidden>No fragments match these filters. Change the search or choose another holding or subject.</p></section>'
+        + '</tbody></table></div><p class="empty" id="no-results" hidden>No fragments match these filters. Change your search or reset the filters.</p></section>'
         + INDEX_JS
     )
     total_mpo = len(mpo["matches"]) + len(mpo["unresolved"])
