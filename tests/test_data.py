@@ -148,6 +148,7 @@ def test_mpo_reports_and_index():
     assert 'href="mpo.html"' not in index
     assert f'{MPO["institution"]} ({len(matches)})</option>' in index
     assert {p.stem for p in (ROOT / "docs").glob("MPO-*.html")} == {r["id"] for r in matches}
+    table = index.split("<tbody>")[1]
     for r in matches:
         assert r["id"] == f'MPO-{r["mpo"]}'
         assert not block_faults(r["fragmentarium"]), r["mpo"]
@@ -159,7 +160,7 @@ def test_mpo_reports_and_index():
         assert r["viewer"].endswith(f'/R1{r["mpo"]:06d}')
         assert f'R1{r["mpo"]:06d}_{r["image"]:05d}/' in r["photograph"]
         assert r["kind"] in KINDS
-        row, = (tr for tr in index.split("<tr") if f'href="{r["id"]}.html"' in tr)
+        row, = (tr for tr in table.split("<tr") if f'href="{r["id"]}.html"' in tr)
         assert f'data-id="{r["id"]}"' in row
         assert f'data-holding="{MPO["institution"]}"' in row
         assert f'data-kind="{r["kind"]}"' in row

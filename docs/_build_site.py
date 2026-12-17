@@ -8,6 +8,8 @@ Python 3, standard library only. From the repo root:
 Writes docs/index.html (the table) and docs/<id>.html (one page per published identification, rendered from
 the fragment folder's README). Thumbnails load directly from the holding library's IIIF server.
 """
+import calendar
+import datetime
 import html
 import json
 import posixpath
@@ -84,14 +86,70 @@ th.filtered, th.filtered .filter > button { color:var(--accent); }
 """
 
 
-def page(title, body, crumbs="", foot="", *, image_credit=None):
+INDEX_STYLE = """
+.wrap { padding-top:16px; }
+p.lede { max-width:104ch; margin-bottom:16px; }
+.section-head { display:flex; align-items:center; gap:14px; margin:18px 0 10px; }
+.section-head h2 { margin:0; font-size:22px; line-height:1.25; }
+.section-head::after { content:""; flex:1; border-top:1px solid var(--rule); }
+.section-head a, .action { order:1; font:inherit; font-size:15px; color:var(--accent); text-underline-offset:3px; }
+.action { background:none; border:0; padding:4px 0; cursor:pointer; text-decoration:underline; }
+.discoveries { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:25px; }
+.discovery { display:grid; grid-template-columns:104px 1fr; align-items:center; gap:14px; color:inherit; text-decoration:none; line-height:1.35; }
+.discovery img { width:100%; height:122px; object-fit:cover; background:var(--rule); border-radius:3px; }
+.discovery small { display:block; font-size:13px; color:var(--muted); }
+.discovery strong { display:block; font-size:19px; color:var(--accent); margin:3px 0 5px; }
+.discovery:hover strong, .discovery:focus-visible strong { text-decoration:underline; text-underline-offset:3px; }
+.discovery .description { display:block; font-size:15px; }
+#catalogue { scroll-margin-top:12px; }
+#kind { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 12px; }
+#kind button { flex:auto; font:inherit; font-size:14px; padding:7px 8px; background:var(--surface); color:var(--ink); border:1px solid var(--rule); border-radius:4px; cursor:pointer; }
+#kind span { margin-left:3px; color:var(--muted); font-variant-numeric:tabular-nums; }
+#kind button:hover { border-color:var(--accent); }
+#kind [aria-pressed=true] { color:var(--bg); border-color:var(--accent); background:var(--accent); }
+#kind [aria-pressed=true] span { color:inherit; }
+.controls { gap:10px 14px; }
+.controls input, .controls select { flex:1 1 270px; font-size:16px; height:38px; }
+.controls .shown { font-size:15px; }
+.action:disabled { color:var(--muted); text-decoration:none; cursor:default; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+@media (max-width:1030px) {
+  .discovery { grid-template-columns:75px 1fr; gap:10px; }
+  .discovery img { height:108px; }
+  .discovery strong { font-size:17px; }
+  .discovery .description { font-size:14px; }
+}
+@media (max-width:800px) {
+  .discovery { grid-template-columns:1fr; align-content:start; }
+  .discovery img { height:85px; }
+  .discovery .description { display:none; }
+}
+@media (max-width:620px) {
+  .wrap { padding-top:6px; }
+  h1 { font-size:27px; line-height:1.2; margin-bottom:8px; }
+  p.lede { font-size:15px; line-height:1.4; }
+  .section-head { gap:7px; }
+  .section-head h2 { font-size:19px; }
+  .section-head a, .action { font-size:14px; }
+  .discoveries { grid-template-columns:1fr; gap:9px; margin-bottom:16px; }
+  .discovery { grid-template-columns:75px 1fr; }
+  .discovery img { height:54px; }
+  .discovery strong { margin:2px 0 0; }
+  #kind button { padding:6px 7px; font-size:14px; }
+  .controls { gap:8px 12px; }
+  .controls input, .controls select { flex-basis:100%; }
+}
+"""
+
+
+def page(title, body, crumbs="", foot="", *, image_credit=None, extra_style=""):
     if image_credit is None:
         image_credit = "Images are served by the holding libraries through IIIF and are not stored in this repository; rights remain with the institutions named on each Fragmentarium record."
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
-<style>{STYLE}</style></head>
+<style>{STYLE}{extra_style}</style></head>
 <body><a class="skip" href="#main">Skip to content</a><div class="wrap">{crumbs}<main id="main">{mark_notes(body)}</main>
 <footer>{foot}<p class="credit">{image_credit} Source and data: <a href="{REPO}">{REPO}</a>.</p></footer>
 </div></body></html>
@@ -494,35 +552,130 @@ FILTER_JS = """<script>
 
 INDEX_JS = r"""<script>
 (function(){
-  var q=document.getElementById('q'), holding=document.getElementById('holding'), kind=document.getElementById('kind');
-  var rows=Array.from(document.querySelectorAll('table.idx tbody tr')), shown=document.getElementById('shown'), empty=document.getElementById('no-results');
-  function apply(){
-    var query=q.value.toLowerCase(), mpo=query.match(/\bmpo(?:[\s-]*(\d+))?\b/);
-    var words=(mpo?query.replace(mpo[0],''):query).split(/\s+/).filter(Boolean), n=0;
-    rows.forEach(function(r){
-      var text=r.textContent.toLowerCase();
-      var ok=(!holding.value||r.dataset.holding===holding.value)&&(!kind.value||r.dataset.kind===kind.value)
-        &&(!mpo||(mpo[1]?r.dataset.id==='MPO-'+Number(mpo[1]):r.dataset.id.startsWith('MPO-')))
-        &&words.every(function(w){return text.indexOf(w)>=0;});
-      r.hidden=!ok; if(ok) n++;
-    });
-    shown.textContent='Showing '+n+' of '+rows.length+' fragments.';
-    empty.hidden=n!==0;
+  const q = document.getElementById('q'), holding = document.getElementById('holding');
+  const subjects = document.querySelectorAll('#kind button');
+  const shown = document.getElementById('shown'), clear = document.getElementById('clear');
+  const status = document.getElementById('copy-status');
+  const table = document.querySelector('#catalogue table'), body = table.tBodies[0];
+  const rows = Array.from(body.rows);
+  const headers = table.querySelectorAll('th[data-sort-key]');
+  const neutral = headers[0].querySelector('span').textContent;
+  let kind = '', sort = 'date', dir = 'desc';
+
+  // Count all subjects within the current search and holding, before narrowing to one.
+  function filter(){
+    const query = q.value.toLowerCase(), mpo = query.match(/\bmpo(?:[\s-]*(\d+))?\b/);
+    const words = (mpo ? query.replace(mpo[0], '') : query).split(/\s+/).filter(Boolean);
+    const counts = {'': 0};
+    for (const row of rows) {
+      const data = row.dataset, text = row.textContent.toLowerCase();
+      const match = (!holding.value || data.holding === holding.value)
+        && (!mpo || (mpo[1] ? data.id === 'MPO-' + Number(mpo[1]) : data.id.startsWith('MPO-')))
+        && words.every(word => text.includes(word));
+      if (match) {
+        counts['']++;
+        counts[data.kind] = (counts[data.kind] || 0) + 1;
+      }
+      row.hidden = !match || (kind !== '' && data.kind !== kind);
+    }
+    for (const button of subjects) {
+      const key = button.dataset.kind;
+      button.setAttribute('aria-pressed', key === kind);
+      button.querySelector('span').textContent = counts[key] || 0;
+    }
+    const n = counts[kind] || 0;
+    shown.textContent = 'Showing ' + n + ' of ' + rows.length + ' fragments.';
+    document.getElementById('no-results').hidden = n !== 0;
+    clear.disabled = !q.value && !kind && !holding.value && sort === 'date' && dir === 'desc';
+    status.textContent = 'Copy link to view';
   }
-  var selected=new URLSearchParams(location.search).get('holding');
-  if(selected && Array.from(holding.options).some(function(o){return o.value===selected;})) holding.value=selected;
-  [q,holding,kind].forEach(function(el){el.addEventListener('input',apply);});
-  apply();
+
+  function order(){
+    const asc = dir === 'asc';
+    for (const header of headers) {
+      const active = header.dataset.sortKey === sort;
+      header.setAttribute('aria-sort', active ? (asc ? 'ascending' : 'descending') : 'none');
+      header.querySelector('span').textContent = active ? (asc ? '↑' : '↓') : neutral;
+    }
+    // Always start from publication order so tied dates survive sharing and Back.
+    const key = row => sort === 'date' ? row.cells[3].dataset.sort : row.cells[1].textContent.trim().toLowerCase();
+    const sorted = rows.slice().sort((a, b) => {
+      const x = key(a), y = key(b);
+      return (x < y ? -1 : x > y ? 1 : 0) * (asc ? 1 : -1);
+    });
+    if (sorted.some((row, i) => row !== body.rows[i])) body.replaceChildren(...sorted);
+  }
+
+  function update(typing = false){
+    filter();
+    const url = new URL(location.href);
+    const customSort = sort !== 'date' || dir !== 'desc';
+    const state = {q: q.value, holding: holding.value, kind, sort: customSort ? sort : '', dir: customSort ? dir : ''};
+    for (const [key, value] of Object.entries(state)) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    }
+    if (!url.hash && url.search) url.hash = 'catalogue';
+    if (url.href !== location.href) {
+      if (typing) history.replaceState(null, '', url);
+      else history.pushState(null, '', url);
+    }
+  }
+
+  function restore(){
+    const params = new URLSearchParams(location.search);
+    q.value = params.get('q') || '';
+    holding.value = params.get('holding') || '';
+    if (holding.selectedIndex < 0) holding.value = '';
+    kind = Array.from(subjects).some(b => b.dataset.kind === params.get('kind')) ? params.get('kind') : '';
+    sort = params.get('sort') === 'fragment' ? 'fragment' : 'date';
+    dir = params.get('dir') === 'asc' ? 'asc' : 'desc';
+    order();
+    filter();
+  }
+
+  q.addEventListener('input', () => update(true));
+  holding.addEventListener('change', () => update());
+  for (const button of subjects) {
+    button.addEventListener('click', () => { kind = button.dataset.kind; update(); });
+  }
+  for (const header of headers) {
+    header.querySelector('button').addEventListener('click', () => {
+      dir = sort === header.dataset.sortKey && dir === 'asc' ? 'desc' : 'asc';
+      sort = header.dataset.sortKey;
+      order();
+      update();
+    });
+  }
+  clear.addEventListener('click', () => {
+    q.value = holding.value = kind = '';
+    sort = 'date';
+    dir = 'desc';
+    order();
+    update();
+    q.focus();
+  });
+  document.getElementById('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(location.href);
+      status.textContent = 'Link copied';
+    } catch {
+      window.prompt('Copy this link to the current view', location.href);
+    }
+  });
+  window.addEventListener('popstate', restore);
+  restore();
 })();
 </script>"""
 
-# The site's grouping of identifications by subject (`kind` in the ledger), in menu order.
+
+# The site's grouping of identifications by subject (`kind` in the ledger), shown most numerous first.
 KINDS = {"theology": "Bible, theology and saints' lives", "law": "Law", "science": "Medicine and science",
          "arts": "Philosophy, grammar and literature", "liturgy": "Liturgy", "document": "Archival documents"}
 
 
-def options(counts, labels=None):
-    return "".join(f'<option value="{html.escape(k)}">{html.escape((labels or {}).get(k, k))} ({n})</option>'
+def options(counts):
+    return "".join(f'<option value="{html.escape(k)}">{html.escape(k)} ({n})</option>'
                    for k, n in counts)
 
 
@@ -660,6 +813,41 @@ def mpo_rows(catalogue):
                    catalogue_url=catalogue["catalogue"])
 
 
+def discoveries(ordered):
+    """Feature the three newest editorial selections still in the published table."""
+    picks = json.loads((ROOT / "data/discoveries.json").read_text())
+    links = []
+    for row in ordered:
+        if row["id"] not in picks:
+            continue
+        pick = picks[row["id"]]
+        city = row["institution"].split(",")[0]
+        date = datetime.date.fromisoformat(row["identified_on"])
+        links.append(
+            f'<a class="discovery" href="{row["id"]}.html">'
+            f'<img src="{html.escape(row["thumbnail"])}" alt="">'
+            f'<span><small>{html.escape(city)} · <time datetime="{date}">{date.day} {calendar.month_abbr[date.month]} {date.year}</time></small>'
+            f'<strong>{html.escape(pick["title"])}</strong>'
+            f'<span class="description">{html.escape(pick["summary"])}</span></span></a>'
+        )
+        if len(links) == 3:
+            break
+    if not links:
+        return ""
+    return ('<section aria-labelledby="recent"><div class="section-head">'
+            '<h2 id="recent">Recent discoveries</h2><a href="#catalogue">Skip to catalogue ↓</a></div>'
+            '<div class="discoveries">' + "".join(links) + '</div></section>')
+
+
+def subject_buttons(kinds):
+    counts = [("", sum(kinds.values()))] + kinds.most_common()
+    return "".join(
+        f'<button type="button" data-kind="{key}" aria-pressed="{"false" if key else "true"}">'
+        f'{html.escape(KINDS[key].replace(" and ", " & ")) if key else "All subjects"} <span>{count}</span></button>'
+        for key, count in counts
+    )
+
+
 def build():
     data = json.loads((ROOT / "data" / "fragments.json").read_text())
     mpo = json.loads((ROOT / "data" / "mpo.json").read_text())
@@ -673,7 +861,7 @@ def build():
             path.unlink()
     (DOCS / "review.html").unlink(missing_ok=True)
     holdings = Counter(r["institution"] for r in published).most_common()
-    kinds = sorted(Counter(r["kind"] for r in published).items(), key=lambda kn: list(KINDS).index(kn[0]))
+    kinds = Counter(r["kind"] for r in published)
     rows = []
     for r in ordered:
         page_languages(r)
@@ -693,20 +881,24 @@ def build():
         "<h1>Fragmentarium: identifying the unidentified</h1>"
         f'<p class="lede">{len(published)} identifications of medieval manuscript fragments from '
         f'<a href="https://fragmentarium.ms/">Fragmentarium</a> and the Swedish National Archives’ <a href="{mpo["catalogue"]}">MPO catalogue</a>. '
-        f'Each report explains the evidence and links the manuscript to the matching edition or record, where one exists. '
-        f'Research and comparisons were performed by LLMs. '
+        f'Each report presents the evidence for an AI identification. '
         f'<a href="{REPO}/blob/main/METHOD.md">Method</a>.</p>'
-        '<div class="controls"><input id="q" type="search" placeholder="Search ID, shelfmark, author, work" aria-label="Search">'
-        f'<select id="holding" aria-label="Holding"><option value="">All holdings</option>{options(holdings)}</select>'
-        f'<select id="kind" aria-label="Kind"><option value="">All kinds</option>{options(kinds, KINDS)}</select>'
-        '<p class="shown" id="shown" role="status"></p></div>'
+        f'{discoveries(ordered)}'
+        '<section id="catalogue" aria-labelledby="browse"><div class="section-head">'
+        '<h2 id="browse">Browse by subject</h2>'
+        '<button type="button" id="copy" class="action"><span class="copy-status" role="status" id="copy-status">Copy link to view</span></button></div>'
+        f'<div id="kind" role="group" aria-label="Subject">{subject_buttons(kinds)}</div>'
+        '<div class="controls"><input id="q" type="search" autocomplete="off" placeholder="Search ID, shelfmark, author, work" aria-label="Search">'
+        f'<select id="holding" autocomplete="off" aria-label="Holding"><option value="">All holdings</option>{options(holdings)}</select>'
+        '<p class="shown" id="shown" role="status"></p>'
+        '<button type="button" class="action" id="clear">Reset</button></div>'
         '<div class="scroll" role="region" aria-label="Identifications" tabindex="0">'
         '<table class="idx sortable"><thead><tr><td class="thumb"></td>'
-        f'<th data-col="1" aria-sort="none"><button class="sort" type="button">Fragment {SORT_MARK}</button></th>'
-        f'<th>Identification</th><th data-col="3" aria-sort="descending"><button class="sort" type="button">Date identified {SORT_MARK}</button></th></tr></thead><tbody>'
+        f'<th data-sort-key="fragment" aria-sort="none"><button class="sort" type="button">Fragment {SORT_MARK}</button></th>'
+        f'<th>Identification</th><th data-sort-key="date" aria-sort="descending"><button class="sort" type="button">Date identified {SORT_MARK}</button></th></tr></thead><tbody>'
         + "".join(rows)
-        + '</tbody></table></div><p class="empty" id="no-results" hidden>No fragments match these filters. Change the search or choose another holding or kind.</p>'
-        + SORT_JS + INDEX_JS
+        + '</tbody></table></div><p class="empty" id="no-results" hidden>No fragments match these filters. Change the search or choose another holding or subject.</p></section>'
+        + INDEX_JS
     )
     total_mpo = len(mpo["matches"]) + len(mpo["unresolved"])
     foot = (f'<p class="credit">{len(data) + total_mpo} fragments examined across both catalogues. '
@@ -714,7 +906,7 @@ def build():
             '<a href="burndown.html">Fragmentarium research progress</a> · '
             f'<a href="{REPO}/blob/main/data/fragments.json">Fragmentarium ledger</a> · '
             f'<a href="{REPO}/blob/main/data/mpo.json">MPO ledger</a>.</p>')
-    (DOCS / "index.html").write_text(page("Fragmentarium: identifying the unidentified", body, foot=foot,
+    (DOCS / "index.html").write_text(page("Fragmentarium: identifying the unidentified", body, foot=foot, extra_style=INDEX_STYLE,
                                           image_credit="Images are served by the holding libraries through IIIF."))
     for r in ordered:
         md = (ROOT / "fragments" / r["id"] / "README.md").read_text()
