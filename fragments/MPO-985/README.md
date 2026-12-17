@@ -29,7 +29,7 @@ The left column distinguishes foreknowledge from predestination. In the right co
 
 Paul supplies the four verbs. The comment on tense and the second fourfold series are the more useful comparisons. Both occur in the same order in the electronic edition.
 
-The three leaves assigned to Codex 392 each returned Reims MS 137 as the first CoMMA result. The comparison here uses Gilbert’s *Glossa media* in Gloss-e. The catalogue’s tentative Peter the Chanter attribution does not account for the extended agreement with Gilbert’s gloss.
+The three passages checked in Codex 392 each returned Reims MS 137 as the first CoMMA result. The comparison here uses Gilbert’s *Glossa media* in Gloss-e. The catalogue’s tentative Peter the Chanter attribution does not account for the extended agreement with Gilbert’s gloss.
 
 Other comparisons for this codex include [MPO 512](../MPO-512/README.md), [MPO 649](../MPO-649/README.md).
 

@@ -32,7 +32,7 @@ arabes omnes quorum tractatus pervenerunt ad
 
 The phrase about magic introduces a list of topics. The author then addresses his reader directly, promising to shorten the account of the intelligences. He names Aristotle and turns to the Greeks and Arabs who followed him. Both the change of topic and that address to the reader occur on p. 808. The packet reader marked the name of Aristotle as uncertain.
 
-On Bild 2, p. 796 supplies a second check. The gods could not anticipate the end of their own worship. The discussion passes to the kingdoms of the Christians and Saracens. Two preliminary readings took the contraction after *solo* as *deo*. The print gives *dicto*. The surrounding argument supports the match even with that contraction left open.
+On Bild 2, p. 796 supplies a second check. The gods could not anticipate the end of their own worship. The discussion passes to the kingdoms of the Christians and Saracens. The contraction after *solo* is uncertain. The print gives *dicto*. The comparison rests on the surrounding argument.
 
 MPO tentatively suggests Pierre Bersuire’s *Reductorium morale naturale*. Four records of Codex 715 agree at different points with William’s *De universo*. The assignment of MPO 9573 and 11563 to the same codex gives no independent evidence of the texts on those two unchecked pieces.
 

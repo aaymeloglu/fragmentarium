@@ -96,7 +96,8 @@ document.querySelectorAll('table.sortable th[data-col]').forEach(function(th){
     shown.textContent='Showing '+n+' of '+rows.length+' fragments.';
     empty.hidden=n!==0;
   }
-  var selected=new URLSearchParams(location.search).get('holding');
+  var params=new URLSearchParams(location.search), selected=params.get('holding');
+  if(params.has('q')) q.value=params.get('q');
   if(selected && Array.from(holding.options).some(function(o){return o.value===selected;})) holding.value=selected;
   [q,holding,kind].forEach(function(el){el.addEventListener('input',apply);});
   apply();

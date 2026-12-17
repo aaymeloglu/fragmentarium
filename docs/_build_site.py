@@ -511,7 +511,8 @@ INDEX_JS = r"""<script>
     shown.textContent='Showing '+n+' of '+rows.length+' fragments.';
     empty.hidden=n!==0;
   }
-  var selected=new URLSearchParams(location.search).get('holding');
+  var params=new URLSearchParams(location.search), selected=params.get('holding');
+  if(params.has('q')) q.value=params.get('q');
   if(selected && Array.from(holding.options).some(function(o){return o.value===selected;})) holding.value=selected;
   [q,holding,kind].forEach(function(el){el.addEventListener('input',apply);});
   apply();
@@ -665,11 +666,21 @@ def mpo_rows(catalogue):
 def mpo_redirect(catalogue, published_ids):
     """Preserve entry points from the former pilot page, including work and photograph anchors."""
     target = "index.html?" + urlencode({"holding": catalogue["institution"]})
-    numbers = [r["mpo"] for r in catalogue["matches"] if r["id"] in published_ids]
+    # Work anchors used the first MPO number in each group. Restore the whole
+    # group in the index, while links to an individual fragment open its report.
+    links = {}
+    works = {}
+    for row in catalogue["matches"]:
+        title = row["fragmentarium"]["title"]
+        anchor = works.setdefault(title, f'#work-{row["mpo"]}')
+        if row["id"] not in published_ids:
+            continue
+        report = row["id"] + ".html"
+        links[f'#mpo-{row["mpo"]}'] = report
+        links[anchor] = target + "&" + urlencode({"q": title}) if anchor in links else report
     body = (f'<h1>Riksarkivet</h1><p><a href="{html.escape(target)}">Swedish fragments in the results table</a></p>'
-            '<script>const old=location.hash.match(/^#(?:work|mpo)-([0-9]+)$/);'
-            f'location.replace(old && {json.dumps(numbers)}.includes(Number(old[1]))'
-            f' ? "MPO-"+Number(old[1])+".html" : "{target}");</script>')
+            f'<script>const links={json.dumps(links)};'
+            f'location.replace(links[location.hash] || "{target}");</script>')
     (DOCS / "mpo.html").write_text(page("Riksarkivet", body, image_credit="Photographs hosted by Riksarkivet."))
 
 

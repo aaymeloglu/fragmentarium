@@ -30,7 +30,7 @@ The left column locates the image of God in the mind, in contrast to bodily feat
 
 The edition has the two comments in this order, with the subdivisions of desire and fear and the reversal of who is admitted. The surrounding exposition helps distinguish the gloss from a quotation of an earlier authority.
 
-The three leaves assigned to Codex 392 each returned Reims MS 137 as the first CoMMA result. The comparison here uses Gilbert’s *Glossa media* in Gloss-e. The catalogue’s tentative Peter the Chanter attribution does not account for the extended agreement with Gilbert’s gloss.
+The three passages checked in Codex 392 each returned Reims MS 137 as the first CoMMA result. The comparison here uses Gilbert’s *Glossa media* in Gloss-e. The catalogue’s tentative Peter the Chanter attribution does not account for the extended agreement with Gilbert’s gloss.
 
 Other comparisons for this codex include [MPO 649](../MPO-649/README.md), [MPO 985](../MPO-985/README.md).
 

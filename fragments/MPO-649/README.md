@@ -28,7 +28,7 @@ The verse raises the question of what sanctification means for a family with an 
 
 At the reference to blood the reader proposed *mensium*. The edition gives *menstruo*. The comparison rests on the sequence of the example, its limitation and the analogy, with that expansion left uncertain.
 
-The three leaves assigned to Codex 392 each returned Reims MS 137 as the first CoMMA result. The comparison here uses Gilbert’s *Glossa media* in Gloss-e. The catalogue’s tentative Peter the Chanter attribution does not account for the extended agreement with Gilbert’s gloss.
+The three passages checked in Codex 392 each returned Reims MS 137 as the first CoMMA result. The comparison here uses Gilbert’s *Glossa media* in Gloss-e. The catalogue’s tentative Peter the Chanter attribution does not account for the extended agreement with Gilbert’s gloss.
 
 Other comparisons for this codex include [MPO 512](../MPO-512/README.md), [MPO 985](../MPO-985/README.md).
 
