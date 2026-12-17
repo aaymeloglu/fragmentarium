@@ -135,7 +135,7 @@ p.lede { max-width:104ch; margin-bottom:16px; }
 #catalogue summary:hover { text-decoration:underline; text-underline-offset:2px; }
 #catalogue .cat { margin:4px 0; line-height:1.45; font-style:normal; color:var(--ink); }
 #catalogue .cat b { font-weight:normal; color:var(--muted); }
-@supports selector(:has(details[open])) {
+@media screen {
   #catalogue .identification:not(:has(details[open])) .report {
     display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
   }
@@ -953,7 +953,7 @@ def build():
             # The picture repeats the adjacent report link. Keep it out of the tab order and accessibility tree.
             f'<td class="thumb"><a href="{r["id"]}.html" tabindex="-1" aria-hidden="true"><img src="{html.escape(r["thumbnail"])}" alt="" loading="lazy"></a></td>'
             f'<td class="identification"><a class="report" href="{r["id"]}.html">{index_identification(r)}</a>'
-            f'<details><summary aria-label="Details for {r["id"]}, {html.escape(KINDS[r["kind"]])}">Details <span>· {KINDS[r["kind"]]}</span></summary>'
+            f'<details><summary aria-label="Details · {html.escape(KINDS[r["kind"]])} for {r["id"]}">Details <span>· {html.escape(KINDS[r["kind"]])}</span></summary>'
             f'<div class="cat"><b>Catalogued as</b> {html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</div></details></td>'
             f'<td class="fragment"><a class="shelf" href="{r["id"]}.html">{html.escape(r["shelfmark"])}</a>'
             f'<span class="where">{html.escape(r["institution"])} · <a class="source" href="{html.escape(r["record"])}">{r["id"]}</a></span></td>'

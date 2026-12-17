@@ -97,7 +97,8 @@ def test_compact_rows_keep_the_full_identification_and_original_catalogue_entry(
         title = row.split(report)[1].split('</a>')[0]
         assert html.unescape(re.sub(r'<[^>]+>', '', title)) == record["identification"]
         details = row.split('<details>')[1].split('</details>')[0]
-        assert '<summary' in details
+        subject = html.escape(site.KINDS[record["kind"]])
+        assert f'<summary aria-label="Details · {subject} for {key}">' in details
         assert html.escape(record["catalogue_title"]) in details
         assert html.escape(record["catalogue_date"]) in details
         assert f'href="{html.escape(record["record"])}">{key}</a>' in row
