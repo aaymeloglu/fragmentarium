@@ -6,8 +6,7 @@ Python 3, standard library only. From the repo root:
     python3 docs/_build_site.py
 
 Writes docs/index.html (the table) and docs/<id>.html (one page per published identification, rendered from
-the fragment folder's README), and a redirect for the original MPO pilot page. Images are never copied: thumbnails are hotlinked from the
-holding library's IIIF server.
+the fragment folder's README). Thumbnails load directly from the holding library's IIIF server.
 """
 import html
 import json
@@ -15,7 +14,6 @@ import posixpath
 import re
 from collections import Counter
 from pathlib import Path
-from urllib.parse import urlencode
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -511,8 +509,7 @@ INDEX_JS = r"""<script>
     shown.textContent='Showing '+n+' of '+rows.length+' fragments.';
     empty.hidden=n!==0;
   }
-  var params=new URLSearchParams(location.search), selected=params.get('holding');
-  if(params.has('q')) q.value=params.get('q');
+  var selected=new URLSearchParams(location.search).get('holding');
   if(selected && Array.from(holding.options).some(function(o){return o.value===selected;})) holding.value=selected;
   [q,holding,kind].forEach(function(el){el.addEventListener('input',apply);});
   apply();
@@ -663,27 +660,6 @@ def mpo_rows(catalogue):
                    catalogue_url=catalogue["catalogue"])
 
 
-def mpo_redirect(catalogue, published_ids):
-    """Preserve entry points from the former pilot page, including work and photograph anchors."""
-    target = "index.html?" + urlencode({"holding": catalogue["institution"]})
-    # Work anchors used the first MPO number in each group. Restore the whole
-    # group in the index, while links to an individual fragment open its report.
-    links = {}
-    works = {}
-    for row in catalogue["matches"]:
-        title = row["fragmentarium"]["title"]
-        anchor = works.setdefault(title, f'#work-{row["mpo"]}')
-        if row["id"] not in published_ids:
-            continue
-        report = row["id"] + ".html"
-        links[f'#mpo-{row["mpo"]}'] = report
-        links[anchor] = target + "&" + urlencode({"q": title}) if anchor in links else report
-    body = (f'<h1>Riksarkivet</h1><p><a href="{html.escape(target)}">Swedish fragments in the results table</a></p>'
-            f'<script>const links={json.dumps(links)};'
-            f'location.replace(links[location.hash] || "{target}");</script>')
-    (DOCS / "mpo.html").write_text(page("Riksarkivet", body, image_credit="Photographs hosted by Riksarkivet."))
-
-
 def build():
     data = json.loads((ROOT / "data" / "fragments.json").read_text())
     mpo = json.loads((ROOT / "data" / "mpo.json").read_text())
@@ -692,7 +668,6 @@ def build():
     ordered = sorted(published, key=lambda r: (r["identified_on"], -r["order"]), reverse=True)
     published_ids = {r["id"] for r in published}
     # Remove obsolete current reports, including results later withdrawn. Historical runs stay intact.
-    mpo_redirect(mpo, published_ids)
     for path in (*DOCS.glob("F-*.html"), *DOCS.glob("MPO-*.html")):
         if path.stem not in published_ids:
             path.unlink()

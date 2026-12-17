@@ -102,17 +102,3 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     assert archive.read_text() == 'historical artifact'
     for page in docs.glob('*.html'):
         assert f'href="{withdrawn["id"]}.html"' not in page.read_text()
-
-
-def test_original_mpo_links_preserve_work_groups():
-    from urllib.parse import parse_qs, urlsplit
-    redirect = (ROOT / 'docs/mpo.html').read_text()
-    links = json.loads(redirect.split('const links=', 1)[1].split(';location.replace', 1)[0])
-    for first, size in [(5301, 4), (512, 3), (11144, 3)]:
-        assert links[f'#mpo-{first}'] == f'MPO-{first}.html'
-        url = urlsplit(links[f'#work-{first}'])
-        params = parse_qs(url.query)
-        assert url.path == 'index.html'
-        assert params['holding'] == ['Stockholm, Riksarkivet']
-        rows = json.loads((ROOT / 'data/mpo.json').read_text())['matches']
-        assert sum(params['q'][0] in r['identification'] for r in rows) == size
