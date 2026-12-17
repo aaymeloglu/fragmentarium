@@ -606,8 +606,7 @@ INDEX_JS = r"""<script>
     if (sorted.some((row, i) => row !== body.rows[i])) body.replaceChildren(...sorted);
   }
 
-  function update(typing = false){
-    filter();
+  function viewURL(){
     const url = new URL(location.href);
     const customSort = sort !== 'date' || dir !== 'desc';
     const state = {q: q.value, holding: holding.value, kind, sort: customSort ? sort : '', dir: customSort ? dir : ''};
@@ -616,13 +615,31 @@ INDEX_JS = r"""<script>
       else url.searchParams.delete(key);
     }
     if (!url.hash && url.search) url.hash = 'catalogue';
-    if (url.href !== location.href) {
-      if (typing) history.replaceState(null, '', url);
-      else history.pushState(null, '', url);
+    return url.href;
+  }
+
+  // Filter immediately, but avoid hitting browser history limits on rapid input.
+  let searchTimer;
+  function save(replace){
+    clearTimeout(searchTimer);
+    const href = viewURL();
+    if (href === location.href) return;
+    try {
+      if (replace) history.replaceState(null, '', href);
+      else history.pushState(null, '', href);
+    } catch (error) {
+      // The copy button still has the current view if the browser refuses a write.
+      if (error.name !== 'SecurityError') throw error;
     }
   }
 
+  function update(){
+    filter();
+    save(false);
+  }
+
   function restore(){
+    clearTimeout(searchTimer);
     const params = new URLSearchParams(location.search);
     q.value = params.get('q') || '';
     holding.value = params.get('holding') || '';
@@ -634,8 +651,13 @@ INDEX_JS = r"""<script>
     filter();
   }
 
-  q.addEventListener('input', () => update(true));
-  holding.addEventListener('change', () => update());
+  q.addEventListener('input', () => {
+    filter();
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => save(true), 350);
+  });
+  q.addEventListener('change', () => save(true));
+  holding.addEventListener('change', update);
   for (const button of subjects) {
     button.addEventListener('click', () => { kind = button.dataset.kind; update(); });
   }
@@ -656,11 +678,12 @@ INDEX_JS = r"""<script>
     q.focus();
   });
   document.getElementById('copy').addEventListener('click', async () => {
+    const href = viewURL();
     try {
-      await navigator.clipboard.writeText(location.href);
-      status.textContent = 'Link copied';
+      await navigator.clipboard.writeText(href);
+      if (href === viewURL()) status.textContent = 'Link copied';
     } catch {
-      window.prompt('Copy this link to the current view', location.href);
+      window.prompt('Copy this link to the current view', href);
     }
   });
   window.addEventListener('popstate', restore);
