@@ -770,7 +770,8 @@ INDEX_JS = r"""<script>
   const views = document.getElementById('views');
   views.hidden = false;
   document.getElementById('browse').textContent = 'Browse by';
-  let view = 'work';
+  const defaultView = 'date';
+  let view = defaultView;
   const expanded = new Set();
   const alphabet = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
 
@@ -901,7 +902,7 @@ INDEX_JS = r"""<script>
 
   function disableReset(){
     clear.disabled = !q.value && !kind && !holding.value && !catalogueStatus.value
-      && view === 'work' && !expanded.size && sort === 'date' && dir === 'desc';
+      && view === defaultView && !expanded.size && sort === 'date' && dir === 'desc';
   }
 
   let ordered;
@@ -925,7 +926,7 @@ INDEX_JS = r"""<script>
   function viewURL(){
     const url = new URL(location.href);
     const customSort = sort !== 'date' || dir !== 'desc';
-    const state = {view: view === 'work' && !customSort ? '' : view, q: q.value, holding: holding.value, kind, status: catalogueStatus.value,
+    const state = {view: view === defaultView ? '' : view, q: q.value, holding: holding.value, kind, status: catalogueStatus.value,
                    sort: customSort ? sort : '', dir: customSort ? dir : ''};
     for (const [key, value] of Object.entries(state)) {
       if (value) url.searchParams.set(key, value);
@@ -960,8 +961,8 @@ INDEX_JS = r"""<script>
   function restore(){
     clearTimeout(searchTimer);
     const params = new URLSearchParams(location.search);
-    view = ['holding', 'date'].includes(params.get('view')) ? params.get('view') :
-      (params.has('sort') && !params.has('view') ? 'date' : 'work');
+    const requestedView = params.get('view');
+    view = ['work', 'holding'].includes(requestedView) ? requestedView : defaultView;
     expanded.clear();
     for (const label of params.getAll('open')) expanded.add(label);
     q.value = params.get('q') || '';
@@ -1009,7 +1010,7 @@ INDEX_JS = r"""<script>
   clear.addEventListener('click', () => {
     q.value = holding.value = catalogueStatus.value = kind = '';
     expanded.clear();
-    view = 'work';
+    view = defaultView;
     sort = 'date';
     dir = 'desc';
     order();
@@ -1302,9 +1303,9 @@ def build():
         '<section id="catalogue" aria-labelledby="browse"><div class="section-head">'
         '<h2 id="browse">Browse</h2>'
         '<div id="views" role="group" aria-label="Browse by" hidden>'
+        '<button type="button" data-view="date">Date identified</button>'
         '<button type="button" data-view="work">Work</button>'
-        '<button type="button" data-view="holding">Holding</button>'
-        '<button type="button" data-view="date">Date identified</button></div>'
+        '<button type="button" data-view="holding">Holding</button></div>'
         '<button type="button" id="copy" class="action"><span class="copy-status" role="status" id="copy-status">Copy link</span></button></div>'
         f'<div id="kind" role="group" aria-label="Subject">{subject_buttons(kinds)}</div>'
         '<div class="controls"><input id="q" type="search" autocomplete="off" placeholder="Search ID, shelfmark, author, work" aria-label="Search">'
