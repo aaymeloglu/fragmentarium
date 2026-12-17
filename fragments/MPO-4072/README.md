@@ -34,6 +34,8 @@ Normalized assisted reading of Stockholm with Paris
 
 Both copies link *ut altum poneres refugium tuum* to the speaker’s despair on earth and disbelief in his own resurrection. After the tent verse both identify the flesh of the Word as God’s tent. The shared gloss continues with the commander fighting for his soldiers, *in ipso imperator militavit pro nobis, in ipso ab hoste temptatus est, ne miles deficeret*.
 
+In Augustine, *resurrexit ante omnes* is followed by *Hoc passus est moriendo* and a question about when the Church will rise. Both manuscripts skip that discussion. They insert the ascent into heaven here, just before *Precessit*, where Augustine mentions the ascent later in his explanation of the refuge.
+
 The proposed author and title follow the cited FAMA attribution for Paris Latin 2492. The excerpts do not establish either.
 
 The comparison covers only the quoted passage. The extent of the commentary in the Stockholm book is unknown.

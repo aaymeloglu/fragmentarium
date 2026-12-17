@@ -217,6 +217,10 @@ def test_mpo_batch_readings():
     assert len(batch) == len(fourth) == 50
     assert batch.isdisjoint(previous | current)
     assert batch.isdisjoint(r["mpo"] for r in MPO["matches"] if r["sample"] in {"Initial", "Follow-up"})
+    unresolved = set(MPO["unresolved"])
+    assert controls.isdisjoint(rows.keys() | unresolved)
+    assert len(batch & rows.keys()) == 42
+    assert batch & unresolved == {3598, 7927, 9624, 9654, 9944, 10815, 11251, 11728}
     for images in (second, third, fourth):
         for (n, bild), source in images.items():
             if n not in rows:

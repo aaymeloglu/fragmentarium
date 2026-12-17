@@ -37,6 +37,8 @@ The servant who spends what he received and makes a gain resolves the first read
 
 In both copies *multas tribulationes propter verbum* follows *Ego autem humiliatus sum nimis* and precedes *Sed quid est ego autem*. Paris reads *fideliter tenebat fideliter impendebat*. Only *fideliter … fideliter impendebat* can be made out in Stockholm. Both continue through *homo potest humiliari* to *quam credit et loquitur. Unde apostolus cum*.
 
+After *quia credidit*, Augustine adds *Simul enim credidit* and explains the reward for speaking and the penalty for keeping silent. Both manuscripts pass from *quia credidit* straight to *Ego autem humiliatus sum nimis*, also dropping the intervening repetition of *Credidi*. This shared shortening helps distinguish the commentary from its source.
+
 The proposed author and title follow the cited FAMA attribution for Paris Latin 2492. The excerpts do not establish either.
 
 The comparison covers only the quoted passage. The extent of the commentary in the Stockholm book is unknown.

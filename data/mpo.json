@@ -4202,20 +4202,20 @@
       "viewer": "https://sok.riksarkivet.se/bildvisning/R1009180",
       "source_links": [
         [
-          "Paris scan 256",
-          "https://gallica.bnf.fr/ark:/12148/btv1b107215566/f256.item"
-        ],
-        [
-          "Photograph 256",
-          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b107215566/f256/4860,2021,1699,2247/700,/0/default.jpg"
-        ],
-        [
           "Paris scan 257",
           "https://gallica.bnf.fr/ark:/12148/btv1b107215566/f257.item"
         ],
         [
           "Photograph 257",
           "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b107215566/f257/full/2800,/0/default.jpg"
+        ],
+        [
+          "Paris scan 256",
+          "https://gallica.bnf.fr/ark:/12148/btv1b107215566/f256.item"
+        ],
+        [
+          "Photograph 256",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b107215566/f256/4860,2021,1699,2247/700,/0/default.jpg"
         ],
         [
           "FAMA, Paris Latin 2492",
@@ -4239,7 +4239,7 @@
           }
         ],
         "bibliography": [
-          "Paris, Bibliothèque nationale de France, Latin 2492, scans 256–257, last column to first column."
+          "Paris, Bibliothèque nationale de France, Latin 2492, scan 257, first column. Scan 256 gives the preceding context."
         ],
         "persons": [
           {
@@ -4267,7 +4267,7 @@
       "catalogue_date": "15th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1009180/manifest",
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1009180_00003/full/240,/0/default.jpg",
-      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b107215566/f256.item",
+      "verify": "https://gallica.bnf.fr/ark:/12148/btv1b107215566/f257.item",
       "verify_label": "Comparison manuscript"
     },
     {
@@ -5592,6 +5592,14 @@
           "https://gallica.bnf.fr/ark:/12148/btv1b10560026d/f35.item"
         ],
         [
+          "Detail of scan 35",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10560026d/f35/1272,2307,1198,1335/max/0/default.jpg"
+        ],
+        [
+          "Detail of scan 36",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10560026d/f36/615,246,1176,1404/max/0/default.jpg"
+        ],
+        [
           "Toulouse f. 16v",
           "https://gallica.bnf.fr/ark:/12148/btv1b10560026d/f36.item"
         ],
@@ -5664,6 +5672,10 @@
           "https://gallica.bnf.fr/ark:/12148/btv1b10560026d/f166.item"
         ],
         [
+          "Detail of scan 166",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10560026d/f166/1795,1065,1070,2113/max/0/default.jpg"
+        ],
+        [
           "Toulouse f. 192r, explicit",
           "https://gallica.bnf.fr/ark:/12148/btv1b10560026d/f387.item"
         ],
@@ -5730,6 +5742,10 @@
         [
           "Toulouse f. 11v",
           "https://gallica.bnf.fr/ark:/12148/btv1b10560026d/f26.item"
+        ],
+        [
+          "Detail of scan 26",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10560026d/f26/630,964,1141,2125/max/0/default.jpg"
         ],
         [
           "Toulouse f. 192r, explicit",
@@ -5991,6 +6007,10 @@
           "https://gallica.bnf.fr/ark:/12148/btv1b9066638b/f254.item"
         ],
         [
+          "Detail of scan 254",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9066638b/f254/1362,1112,1085,1271/max/0/default.jpg"
+        ],
+        [
           "Trumpets, f. 263v",
           "https://gallica.bnf.fr/ark:/12148/btv1b9066638b/f266.item"
         ],
@@ -6056,6 +6076,10 @@
         [
           "Nazirite vow, f. 257v",
           "https://gallica.bnf.fr/ark:/12148/btv1b9066638b/f260.item"
+        ],
+        [
+          "Detail of scan 260",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b9066638b/f260/2388,749,1026,1743/max/0/default.jpg"
         ],
         [
           "Written curse, f. 256r",
