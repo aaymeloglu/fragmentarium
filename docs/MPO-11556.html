@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S 193 · MPO-11556</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11556">folder on GitHub</a></nav><main id="main"><h1>S 193 <span style='font-size:.6em;color:var(--muted)'>(MPO-11556)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Sermones, 15th century</p><p><b>Jordan of Quedlinburg, <span lang="la">Opus postillarum</span> (<span lang="la">Sermones de tempore</span>, <span lang="la">pars aestivalis</span>), First and second Sundays after Easter, on John 20:19 and 10:11–16</b></p><p>Christ stands surety for a debt and gives his life even for enemies. The sermon on the other sheep follows, with another match on the preceding Sunday’s Gospel.</p><p><a href="https://digi.vatlib.it/view/MSS_Pal.lat.450/0049">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011556">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011556_00004/full/600,/270/default.jpg" alt="Fragment S 193, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11556 · Jordan of Quedlinburg, <span lang="la">Opus postillarum</span> (<span lang="la">Sermones de tempore</span>, <span lang="la">pars aestivalis</span>), First and second Sundays after Easter, on John 20:19 and 10:11–16</h2>
+<p><b>Identification.</b> Christ stands surety for a debt and gives his life even for enemies. The sermon on the other sheep follows, with another match on the preceding Sunday’s Gospel.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011556">Riksarkivet viewer</a> shows the parchment catalogued under S 193. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11556 as <i lang="la">Sermones</i> (15th century). Codex 1666.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011556_00004/full/max/0/default.jpg">Bild 4</a> · Left column, y 777–1118 and the red E below it, after rotating 90° counterclockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50/elm.md">first reading, elm 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">[…] Venit filius
+ho(min)is a(n)i(m)am sua(m) dare p(ro) multis
+H(oc) fuit magna caritas. S(ed) et
+tradenda e(st) maior caritas q(uia) a(n)i(m)am
+sua(m) tradidit p(ro) nob(is) no(n) q(ui)b(us)cu(m)q(ue)
+sed i(ni)micis? Ier(emias) 12 Dedi a(n)i(m)am
+mea(m) dilecta(m) i(n) manu(m) inimico(rum).
+Et no(n) q(uo)d? excellentissime […]
+[…] caritatis g(rati)am. […] a(n)i(m)am
+suam exposuit morti. Ysa(ias) 53
+Tradidit a(n)i(m)am suam et cu(m) sce
+leratis reputatus est. Ta(n)ta
+g(rati)a redem(ption)is? n(un)q(uam) debet
+nob(is) decid(er)e de mente. […] magis</pre>
+<h3>Comparison</h3>
+<p>MPO records the two Gospel openings and leaves the sermons unidentified. Its related entry for Fr 3543 in Codex 1666 already suggests comparing a postil of Iordanus de Saxonia. Heidelberg names the author of Vatican Pal. lat. 450 as Iordanus de Quedlinburg, the Augustinian also called Jordan of Saxony.</p>
+<p>In Bild 4 and Pal. lat. 450, f. 21rb, the surety for the human race pays the debt. Matthew 20 introduces a distinction between great and greater charity, since Christ died even for enemies. Jeremiah 12 and Isaiah 53 follow. The Vatican text supports <i>attendenda</i> for the first reader’s <i>tradenda</i> and <i lang="la">fideiussoris</i> for <i lang="la">redemptionis?</i>. The reminder <i lang="la">Gratiam fideiussoris ne obliviscaris, dedit enim pro te animam suam</i> occurs in both copies. It falls at the top of f. 21va in the Vatican manuscript, across the turn from the preceding sentence. Both then explain <i>Et alias oves habeo</i> as the third part on how Christ brings different sheep into one fold, starting with the predestined among the Gentiles.</p>
+<p>Bild 1, right column, independently matches f. 17ra. After <i lang="la">Cum esset sero</i> the preacher passes from the bodily visit to the disciples to the spiritual visit to the soul. Both specify its preparation, the manner of the coming and what Christ does in the soul. The Vatican rubric here reads <i lang="la">Subsermo tertius</i> where Stockholm has <i lang="la">Sermo de eodem</i>.</p>
+<p>Both Eastertide sermons agree with Pal. lat. 450, including the reminder about the surety before John 10:16. The rubric on Bild 1 differs.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11556. <a href="https://lbiiif.riksarkivet.se/arkis!R1011556_00004/full/max/0/default.jpg">Bild 4</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011556_00001/full/max/0/default.jpg">Bild 1</a></li><li>Jordan of Quedlinburg, <span lang="la">Opus postillarum</span>, <span lang="la">pars aestivalis</span>. Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 450 (1451), ff. 17ra, 21rb–va. <a href="https://digi.vatlib.it/view/MSS_Pal.lat.450/0049">Surety, f. 21r</a> · <a href="https://digi.vatlib.it/view/MSS_Pal.lat.450/0050">Other sheep, f. 21v</a> · <a href="https://digi.vatlib.it/view/MSS_Pal.lat.450/0041">Visit to the disciples, f. 17r</a> · <a href="https://digi.ub.uni-heidelberg.de/diglit/bav_pal_lat_450">Heidelberg catalogue</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-50/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Jordan of Quedlinburg, <span lang="la">Opus postillarum</span> (<span lang="la">Sermones de tempore</span>, <span lang="la">pars aestivalis</span>)</td></tr><tr><th>Persons</th><td>Author: Jordan of Quedlinburg</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 4, Bild 1</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Opus postillarum</span> (<span lang="la">Sermones de tempore</span>, <span lang="la">pars aestivalis</span>)</td></tr><tr><th>Persons</th><td>Jordan of Quedlinburg</td></tr><tr><th>Content description</th><td>First and second Sundays after Easter, on John 20:19 and 10:11–16. Christ stands surety for a debt and gives his life even for enemies. The sermon on the other sheep follows, with another match on the preceding Sunday’s Gospel.</td></tr><tr><th>Remarks</th><td>Both Eastertide sermons agree with Pal. lat. 450, including the reminder about the surety before John 10:16. The rubric on Bild 1 differs.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Jordan of Quedlinburg, Opus postillarum, pars aestivalis. Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 450 (1451), ff. 17ra, 21rb–va.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

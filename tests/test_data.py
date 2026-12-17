@@ -174,24 +174,47 @@ def test_mpo_reports_and_index():
         assert all(f'href="{escape(url)}"' in report for url in urls)
 
 
-def test_mpo_second_batch_readings():
-    rows = {r["mpo"]: r for r in MPO["matches"]}
-    seen = set()
-    for packet in (ROOT / "audits/mpo-second").glob("*.json"):
+def mpo_packet_records(batch):
+    records = {}
+    for packet in (ROOT / "audits" / batch).glob("*.json"):
         inputs = json.loads(packet.read_text())
         response = packet.with_suffix(".md").read_bytes()
         assert hashlib.sha256(response).hexdigest() == inputs["response_sha256"]
-        reading = response.decode()
+        headings = re.findall(r"^## ([0-9]+)$", response.decode(), re.M)
+        assert headings == [str(image["image"]) for image in inputs["images"]]
         for image in inputs["images"]:
             n = image["mpo"]
-            assert n not in seen
-            seen.add(n)
-            assert f'## {image["image"]}\n' in reading
-            if n in rows:
-                assert rows[n]["photograph"] == image["source"]
-                assert rows[n]["image"] == image["bild"]
-            else:
-                assert n in MPO["unresolved"]
-    assert len(seen) == 15
-    assert seen - rows.keys() == {2995, 5195}
+            key = (n, image["bild"])
+            assert key not in records
+            assert f'R1{n:06d}_{image["bild"]:05d}/' in image["source"]
+            records[key] = image["source"]
+    return records
+
+
+def test_mpo_batch_readings():
+    rows = {r["mpo"]: r for r in MPO["matches"]}
+    second = mpo_packet_records("mpo-second")
+    third = mpo_packet_records("mpo-50")
+    previous = {n for n, _ in second}
+    current = {n for n, _ in third}
+    assert len(previous) == len(second) == 15
+    assert previous - rows.keys() == {2995, 5195}
     assert len(rows[2118]["fragmentarium"]["content"]) == 2
+    assert len(current) == 50 and len(third) == 52
+    assert current.isdisjoint(previous)
+    # The initial attempts on Bild 3 of these records yielded no identification.
+    for n in (1532, 3603):
+        assert "Bild 3" in rows[n]["other_photographs"]
+        assert all("Bild 3" not in item["locus"] for item in rows[n]["fragmentarium"]["content"])
+    for images in (second, third):
+        for (n, bild), source in images.items():
+            if n not in rows:
+                assert n in MPO["unresolved"]
+                continue
+            row = rows[n]
+            if row["image"] == bild:
+                assert row["photograph"] == source
+            else:
+                assert row["other_photographs"][f"Bild {bild}"] == source
+            if row["reading"] == "Image packet before search":
+                assert (n, row["image"]) in images
