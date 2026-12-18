@@ -274,3 +274,53 @@ def test_mpo_random_draw():
                 assert row["reading"] == "Source-assisted"
                 assert row["other_photographs"][f"Bild {bild}"] == source
                 assert all(f"Bild {bild}" not in item["locus"] for item in row["fragmentarium"]["content"])
+
+
+def test_mpo_second_random_draw():
+    previous = json.loads((ROOT / "audits/mpo-random-draw.json").read_text())
+    current = json.loads((ROOT / "audits/mpo-random-2-draw.json").read_text())
+    frame = sorted(set(previous["frame"]) - set(previous["draw"]))
+    assert len(frame) == 258
+    assert current["frame"] == frame
+    assert current["seed"] == "768c5e2794de5a310d2aa8b195db9a81cea972c8"
+
+    def rank(n):
+        return hashlib.sha256(f"{current['seed']}:{n}".encode()).digest()
+
+    assert current["draw"] == sorted(frame, key=rank)[:50]
+    batch = set(current["draw"])
+    images = mpo_packet_records("mpo-random-2")
+    assert len(images) == 50
+    assert {n for n, _ in images} == batch
+    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == "Random 2"}
+    assert set(rows) <= batch
+    assert len(rows) == 31
+    assert batch - rows.keys() == batch.intersection(MPO["unresolved"])
+    for (n, bild), source in images.items():
+        if n not in rows:
+            continue
+        row = rows[n]
+        if row["image"] == bild:
+            assert row["photograph"] == source
+        else:
+            assert row["reading"] == "Source-assisted"
+            assert row["other_photographs"][f"Bild {bild}"] == source
+            # Some first readings cover another part of the same work.
+            loci = [item["locus"] for item in row["fragmentarium"]["content"]]
+            if n == 11632:
+                assert loci == ["Bild 1 (last line), Bild 2"]
+            elif n == 11548:
+                assert loci == ["Bild 2, Bild 1"]
+            else:
+                for locus in loci:
+                    assert not re.search(rf"\bBild\s+{bild}\b", locus)
+    for n in (83, 11412):
+        assert "persons" not in rows[n]["fragmentarium"]
+    assert rows[83]["thumbnail"] == rows[83]["photograph"]  # Only 341 pixels wide.
+    for n in (3349, 4444):
+        assert rows[n]["reading"] == "Source-assisted"
+    assert rows[7985]["fragmentarium"]["content"][0]["persons"] == "Gratian"
+    assert "persons" not in rows[7985]["fragmentarium"]
+    assert rows[28386]["institution"] == "Stockholm, Kungliga biblioteket"
+    for n, count in {11390: 3, 11392: 2, 11400: 3, 11403: 3, 11650: 3}.items():
+        assert len(rows[n]["fragmentarium"]["content"]) == count

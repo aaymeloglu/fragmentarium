@@ -1,0 +1,95 @@
+{
+  "packet": "ash",
+  "basis": "Image-only passages, before targeted searches. AI reader. Full photograph converted to PNG, rotated where indicated.",
+  "images": [
+    {
+      "image": 1,
+      "mpo": 11403,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1011403_00001/full/max/0/default.jpg",
+      "source_sha256": "8080cabd872f3d2412b4fa6dc3badfb7bbb4e026599f98fc58de5a29c14c3416",
+      "counterclockwise_degrees": 90,
+      "width": 1152,
+      "height": 1728,
+      "png_sha256": "9c6bffd5effdba9d04135bf8c67a94da59f82ca8379ef368f18417386aadba51"
+    },
+    {
+      "image": 2,
+      "mpo": 11412,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1011412_00001/full/max/0/default.jpg",
+      "source_sha256": "188c4a84b7bcd26d42a153eca73e2bcab6ccc1b7ca2e1dd559030f29315f594e",
+      "counterclockwise_degrees": 90,
+      "width": 1152,
+      "height": 1728,
+      "png_sha256": "133c13e3d22a828a16e62196c6acffccb4f4d08d882e403ebdc07fdb42f63d4c"
+    },
+    {
+      "image": 3,
+      "mpo": 8025,
+      "bild": 3,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1008025_00003/full/max/0/default.jpg",
+      "source_sha256": "0b54462027281085a11e5807a0fb709fe312bef31499676993dc191cf071477d",
+      "counterclockwise_degrees": 0,
+      "width": 1168,
+      "height": 1730,
+      "png_sha256": "99eb714e08c28a683b31d997e92d0fe1451945e52786603a8872720ba5731209"
+    },
+    {
+      "image": 4,
+      "mpo": 7881,
+      "bild": 3,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1007881_00003/full/max/0/default.jpg",
+      "source_sha256": "f2ca07c8de834f97219a04a035db663a5ad30ed1fe797327c64fc09cde21d3b9",
+      "counterclockwise_degrees": 0,
+      "width": 1197,
+      "height": 1710,
+      "png_sha256": "ea274559e1655cc3627983b5e1148a2eeb05c31bd27bc5310b6f0a8dbfc96813"
+    },
+    {
+      "image": 5,
+      "mpo": 4444,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1004444_00001/full/max/0/default.jpg",
+      "source_sha256": "7eb791ca272f0f1e76ecd8568df8a71e3366d5593fb1be6ee78d4cc18f385b9e",
+      "counterclockwise_degrees": 0,
+      "width": 1888,
+      "height": 1408,
+      "png_sha256": "d042f62a1f6ee7bb6f314dd62667940294926f49eb00dfdff249285f7e413cf3"
+    },
+    {
+      "image": 6,
+      "mpo": 83,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1000083_00001/full/max/0/default.jpg",
+      "source_sha256": "656159dab55dbc27354aebcf3050b9bd7fe9545eb3978cbfd746598d35371021",
+      "counterclockwise_degrees": 0,
+      "width": 341,
+      "height": 279,
+      "png_sha256": "dbfed46912eccc1aff884ed4ef19ce34e742abe84def3807be06f72c074c2b6f"
+    },
+    {
+      "image": 7,
+      "mpo": 7718,
+      "bild": 5,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1007718_00005/full/max/0/default.jpg",
+      "source_sha256": "b2e6b27bd292431a64b6b625cd2bf4ca2aa8e7419a08aa46913b653fdd0ad4ff",
+      "counterclockwise_degrees": 0,
+      "width": 491,
+      "height": 1301,
+      "png_sha256": "0e4bc4ef56e7de156d435ac97701d9f219a6e25a8eb33c04e64fc8a618a34bf8"
+    },
+    {
+      "image": 8,
+      "mpo": 11594,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1011594_00001/full/max/0/default.jpg",
+      "source_sha256": "bc3432317c8d304ee865efad43111fab9d4ddec9ca766b1bf868e232187a11dd",
+      "counterclockwise_degrees": 0,
+      "width": 1728,
+      "height": 1152,
+      "png_sha256": "c5cd669dae50f11da76a11d0332f470393353b7ac4246ed11b5411941abbe5a8"
+    }
+  ],
+  "response_sha256": "bf861e3c6042dde8c528f10d3e0c84083bd24c956126aa8c2959c26ae3cf92ea"
+}
