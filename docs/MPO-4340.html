@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.09 Västmanlands handlingar 1606:4B:4 · MPO-4340</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-4340">folder on GitHub</a></nav><main id="main"><h1>5121.09 Västmanlands handlingar 1606:4B:4 <span style='font-size:.6em;color:var(--muted)'>(MPO-4340)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Biblia cum Glossa ordinaria et additamentis, 13th century</p><p><b>Gloss on Leviticus also found in the commentary attributed to Stephen Langton, Leviticus 25:24</b></p><p>An added gloss treats the sale of land as a figure for sin. Cain sells without a right of redemption because he despairs, while Adam retains that right because he thinks of penance.</p><p><a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90665773/f133/900,2240,2500,1620/1500,/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1004340">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-18">2026-12-18</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1004340_00002/full/600,/0/default.jpg" alt="Fragment 5121.09 Västmanlands handlingar 1606:4B:4, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-4340 · Gloss on Leviticus also found in the commentary attributed to Stephen Langton, Leviticus 25:24</h2>
+<p><b>Identification.</b> An added gloss treats the sale of land as a figure for sin. Cain sells without a right of redemption because he despairs, while Adam retains that right because he thinks of penance.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1004340">Riksarkivet viewer</a> shows the parchment catalogued under 5121.09 Västmanlands handlingar 1606:4B:4. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 4340 as <i lang="la">Biblia cum Glossa ordinaria et additamentis</i> (13th century). Codex 917.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1004340_00002/full/max/0/default.jpg">Bild 2</a> · Far left, lowest five lines of small marginal writing, y 1690–1780. Line beginnings at far right of Bild 1, y 1680–1770.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/alder.md">first reading of Bild 1</a> is preserved separately. The following words on Bild 2 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre lang="la">… redemptio(n)is possessione(m) sua(m) uendidit
+… [d]esp(er)atio(n)e(m) subiecit. Adam lic(et) p(e)cc(an)s sub
+… suam possessio(n)e(m) uendidit. q(uia) de penit(en)…
+… hac uendicio(n)e Ys. xlii. quis cec(us) nisi
+… Ys. lii. Gratis uenundati estis</pre>
+<h3>Comparison</h3>
+<p>MPO identifies Leviticus 25:8–24 and the <i lang="la">Glossa ordinaria</i> on leaf 1 but leaves a second layer open. The first reading concerns the ordinary gloss at verse 14. A much smaller note starts at the far right of Bild 1 and continues line by line at the far left of Bild 2. The two edges give <i lang="la">Cay[n?] sine … redemptionis</i>, then <i lang="la">diabolo quando se ei … desperationem subiecit</i>. The fourth line joins <i lang="la">…cia cogitauit</i> to the transition <i>de hac uendicione</i>.</p>
+<p>On f. 132v of Paris, BnF, Latin 355, the gloss on <i>Cuncta regio</i> gives the same contrast between despair and penance. It proceeds from Adam’s sale to <i>De hac venditione</i> and the questions of sale and redemption in Isaiah 42:19 and 52:3. Stockholm puts <i lang="la">possessionem suam</i> before <i>vendidit diabolo</i> where Paris has <i lang="la">suam possessionem diabolo vendidit</i>. It repeats <i lang="la">possessionem</i> for Adam where Paris has <i lang="la">suam</i> alone. Stockholm gives chapter numbers for Isaiah where Paris gives the name alone. It passes directly between the citations, omitting the intervening <i lang="la">Item apostolus, venundati estis sub peccato</i> in Paris.</p>
+<p>A second check higher on the same edges, near y 580 on Bild 1 and y 560 on Bild 2, gives the fire, ears of grain and heaps of crops from Exodus 22. Paris cites the same law at Leviticus 25:17 near the top of f. 132v. That quotation alone cannot identify its surrounding gloss. The BnF description names Stephen Langton and places Leviticus in his <i lang="la">Glossa in Heptateuchum</i> beginning on f. 107.</p>
+<p>The five-line note on Leviticus 25:24 parallels the commentary attributed to Langton in Paris, BnF, Latin 355, f. 132v. The writer of the note and its immediate source remain unknown.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 4340. <a href="https://lbiiif.riksarkivet.se/arkis!R1004340_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1004340_00001/full/max/0/default.jpg">Bild 1</a></li><li>Paris, Bibliothèque nationale de France, Latin 355, thirteenth century, Stephanus Langton, <span lang="la">Glossa in Heptateuchum</span>, f. 132v, digital view 133. <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90665773/f133/900,2240,2500,1620/1500,/0/default.jpg">Cain and Adam, f. 132v</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90665773/f133/900,270,2500,1230/1500,/0/default.jpg">Exodus citation, f. 132v</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90665773/f133/full/2600,/0/default.jpg">Opening with f. 133r</a> · <a href="https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b90665773/manifest.json">BnF title and contents</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bilder 1 and 2, five-line marginal gloss</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Gloss on Leviticus also found in the commentary attributed to Stephen Langton</td></tr><tr><th>Content description</th><td>Leviticus 25:24, additional marginal gloss. An added gloss treats the sale of land as a figure for sin. Cain sells without a right of redemption because he despairs, while Adam retains that right because he thinks of penance.</td></tr><tr><th>Remarks</th><td>The five-line note on Leviticus 25:24 parallels the commentary attributed to Langton in Paris, BnF, Latin 355, f. 132v. The writer of the note and its immediate source remain unknown.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Paris, Bibliothèque nationale de France, Latin 355, thirteenth century, Stephanus Langton, Glossa in Heptateuchum, f. 132v, digital view 133.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

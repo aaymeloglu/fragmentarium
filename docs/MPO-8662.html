@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51308 Skeppsgårdshandlingar 36:5 1579 · MPO-8662</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-8662">folder on GitHub</a></nav><main id="main"><h1>51308 Skeppsgårdshandlingar 36:5 1579 <span style='font-size:.6em;color:var(--muted)'>(MPO-8662)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Philosophischer Kommentar?, 14th or 15th century</p><p><b>Sententia <span lang="la">cum quaestionibus</span> in De substantia orbis Averrois, Lectio VII, question 10 and the opening of lectio IX</b></p><p>The commentary explains animal locomotion as a combination of straight and circular motion, then illustrates the circular component with the heartbeat. The other leaf preserves the question about the mover of the heavens as agent and end.</p><p><a href="https://www.sbc.org.pl/Content/754447/4801_doktorat_Lukasz_Tomanek.pdf#page=386">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1008662">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-18">2026-12-18</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1008662_00004/full/600,/0/default.jpg" alt="Fragment 51308 Skeppsgårdshandlingar 36:5 1579, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-8662 · Sententia <span lang="la">cum quaestionibus</span> in De substantia orbis Averrois, Lectio VII, question 10 and the opening of lectio IX</h2>
+<p><b>Identification.</b> The commentary explains animal locomotion as a combination of straight and circular motion, then illustrates the circular component with the heartbeat. The other leaf preserves the question about the mover of the heavens as agent and end.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1008662">Riksarkivet viewer</a> shows the parchment catalogued under 51308 Skeppsgårdshandlingar 36:5 1579. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 8662 as <i>Philosophischer Kommentar?</i> (14th or 15th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1008662_00004/full/max/0/default.jpg">Bild 4</a> · right column, around the red paragraph mark, y 795–946.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/oak.md">first reading of Bild 4</a> is preserved separately. The following words on Bild 4 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre lang="la">[…] ex istis duob(us) motib(us) sic differe(n)tib(us) et
+q(uo)da(m)modo oppositis causat(ur) mot(us) medi(us) q(ui) e(st) mot(us) p(ro)cessiu(us)
+q(ue)m uocat hic declinatio(n)em […] mot(us) p(ro)cessiu(us) causat(ur) ex
+recto et circulari […] ut patet p(er) sistole(m) et diastole(m) cordis […]</pre>
+<h3>Comparison</h3>
+<p>MPO tentatively describes a philosophical commentary and quotes part of a question about the mover of the heavens. On Bild 1, upper right, that question distinguishes efficient and final causes in beings separate from matter. The objection that motion would be pointless (<i lang="la">motus esset otiosus</i>) leads to the claim that motion ceases when the relevant dispositions are present in matter (Tomanek, question 10, p. 160). At lower right on Bild 2 the reply distinguishes an end acquired through motion from one preserved through motion. The large E then opens <i lang="la">Et iam induxit nos amor</i>, followed by the explanation of the Commentator’s digression (pp. 169–170).</p>
+<p>At upper right on Bild 3 the opening of lecture VII compares the composition of the heavens to that of things that come into being and perish, then outlines the doubts and recapitulation (p. 121). On Bild 4, left column, the first reading’s <i lang="la">grauius et leuius</i> appears to stand for the nouns <i lang="la">gravitas</i> and <i lang="la">levitas</i>. The discussion of natural place leads to the sailor moving the ship directly and himself incidentally (pp. 124–125). On the right, the account of mixed motion continues into <i lang="la">sistolem et diastolem cordis</i> (p. 128). Stockholm appears to put <i lang="la">hic</i> before <i lang="la">declinationem</i>, where Tomanek prints it after. His apparatus records the same inversion in witness E, and the Venice printing also has that order. This sequence of explanations and the transition from question to lecture identify the commentary beyond the lemmata from Averroes.</p>
+<p>The Venice edition of 1552 puts the work under John of Jandun and prints the questions separately. Łukasz Tomanek attributes it to Fernand of Spain, citing a reference in Fernand’s own commentary on the <i>Metaphysics</i> and an attributed quotation in John Reading. The images establish the text independently of that attribution. The passages on Bild 3 and 4 come earlier in the edition than those on Bild 1 and 2. Their original physical arrangement remains uncertain.</p>
+<p>Tomanek assigns this commentary on Averroes to Fernand of Spain, while the 1552 edition names John of Jandun. The left columns of Bilder 1 and 3 remain unplaced.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 8662. <a href="https://lbiiif.riksarkivet.se/arkis!R1008662_00004/full/max/0/default.jpg">Bild 4</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008662_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008662_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008662_00003/full/max/0/default.jpg">Bild 3</a></li><li>Sententia <span lang="la">cum quaestionibus</span> in De substantia orbis Averrois, ed. Łukasz Tomanek under Fernand of Spain, doctoral dissertation (University of Silesia, Katowice, 2023), part III, pp. 121, 124–125, 128, 160, 168–170. Compare the edition under John of Jandun (Venice, 1552), ff. 39r–v, 56v–57r. <a href="https://www.sbc.org.pl/Content/754447/4801_doktorat_Lukasz_Tomanek.pdf#page=386">Locomotion and heartbeat, p. 128</a> · <a href="https://www.sbc.org.pl/Content/754447/4801_doktorat_Lukasz_Tomanek.pdf#page=379">Lecture VII, p. 121</a> · <a href="https://www.sbc.org.pl/Content/754447/4801_doktorat_Lukasz_Tomanek.pdf#page=382">Natural place and the sailor, pp. 124–125</a> · <a href="https://www.sbc.org.pl/Content/754447/4801_doktorat_Lukasz_Tomanek.pdf#page=418">Question 10, p. 160</a> · <a href="https://www.sbc.org.pl/Content/754447/4801_doktorat_Lukasz_Tomanek.pdf#page=426">Replies and lecture IX, pp. 168–170</a> · <a href="https://www.sbc.org.pl/Content/754447/4801_doktorat_Lukasz_Tomanek.pdf#page=259">Critical edition title</a> · <a href="https://www.bip.us.edu.pl/sites/default/files/2023-11/Streszczenie_eng.pdf">Tomanek on authorship, pp. 1–2</a> · <a href="https://archive.org/details/bub_gb_9_rEW3tu3CoC/page/n0/mode/1up">Venice title page</a> · <a href="https://archive.org/details/bub_gb_9_rEW3tu3CoC/page/n85/mode/1up">Venice, f. 39v</a> · <a href="https://archive.org/details/bub_gb_9_rEW3tu3CoC/page/n119/mode/1up">Venice, question 10</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Sententia <span lang="la">cum quaestionibus</span> in De substantia orbis Averrois</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bilder 1 and 3, right columns, Bild 2, lower right, and Bild 4, both columns</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Sententia <span lang="la">cum quaestionibus</span> in De substantia orbis Averrois</td></tr><tr><th>Content description</th><td>Lectio VII, question 10 and the opening of lectio IX. The commentary explains animal locomotion as a combination of straight and circular motion, then illustrates the circular component with the heartbeat. The other leaf preserves the question about the mover of the heavens as agent and end.</td></tr><tr><th>Remarks</th><td>Tomanek assigns this commentary on Averroes to Fernand of Spain, while the 1552 edition names John of Jandun. The left columns of Bilder 1 and 3 remain unplaced.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Sententia cum quaestionibus in De substantia orbis Averrois, ed. Łukasz Tomanek under Fernand of Spain, doctoral dissertation (University of Silesia, Katowice, 2023), part III, pp. 121, 124–125, 128, 160, 168–170. Compare the edition under John of Jandun (Venice, 1552), ff. 39r–v, 56v–57r.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
