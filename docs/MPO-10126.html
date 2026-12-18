@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5113 Frälse- och rusttjänstlängder t o m 1632 2:1:8 Västmanland och Uppland 1562 · MPO-10126</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-10126">folder on GitHub</a></nav><main id="main"><h1>5113 Frälse- och rusttjänstlängder t o m 1632 2:1:8 Västmanland och Uppland 1562 <span style='font-size:.6em;color:var(--muted)'>(MPO-10126)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Theologischer Traktat, 13th century</p><p><b>William of Auxerre, <span lang="la">Summa aurea</span>, Book III, justice and the gifts</b></p><p>The first leaf moves from the merits of the saints to justice in general. On the second, an objection about the guests at Job’s feast leads to an interpretation of the three loaves as faith, hope and charity.</p><p><a href="https://imagenes.patrimonionacional.es/iiif/2/I_00114%2FI_114_0185.jpg/full/full/0/default.jpg">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1010126">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-18">2026-12-18</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1010126_00004/full/600,/0/default.jpg" alt="Fragment 5113 Frälse- och rusttjänstlängder t o m 1632 2:1:8 Västmanland och Uppland 1562, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-10126 · William of Auxerre, <span lang="la">Summa aurea</span>, Book III, justice and the gifts</h2>
+<p><b>Identification.</b> The first leaf moves from the merits of the saints to justice in general. On the second, an objection about the guests at Job’s feast leads to an interpretation of the three loaves as faith, hope and charity.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1010126">Riksarkivet viewer</a> shows the parchment catalogued under 5113 Frälse- och rusttjänstlängder t o m 1632 2:1:8 Västmanland och Uppland 1562. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 10126 as <i>Theologischer Traktat</i> (13th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1010126_00004/full/max/0/default.jpg">Bild 4</a> · IIv, Bild 4, left column, large V beside the red rubric through the discussion of the three loaves, y 304–1075.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/yew.md">first reading of Bild 4</a> is preserved separately. The following words on Bild 4 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre lang="la">Viso qu(o)m(od)o differunt dona a virtutib(us) politicis … spe fide caritate … in p(ri)ncipio Iob d(icitu)r q(uod) .vij. filij Iob faciebant conuiuia … in sua domo … Regulare … q(uod) ditior et potentior inuitet minus diuitem et min(us) potentem … mag(is) potentes in diuitiis sp(irit)ualib(us) siue deliciis … P(re)terea in euang(elio) d(icitu)r Amice acomoda m(ich)i tres panes … V(er)ba sunt sinderesis siue intellect(us) superioris cui(us) est p(ro)uidere cibum in domo anime … fide(m) spe(m) caritatem … de laboriosa actione mundi</pre>
+<h3>Comparison</h3>
+<p>MPO records the Book III heading, justice and the virtues, and quotes two openings without naming the work. The title page of the Paris printing names William of Auxerre. On f. 176rb the answer on the saints’ merits distinguishes difficulty of condition from difficulty of action. Bild 1 (Ir, right column, blue A) gives the same examples of Christ, Adam and the angels in sequence. Bild 2 (Iv, left) has the Church militant patterned on the triumphant Church, then the new initial D of <i>De iusticia in generali</i> as on f. 176va. The question tests why Christ is called the sun of justice rather than of prudence or temperance, then turns to rejoicing in the Lord and hunger for justice.</p>
+<p>On Bild 3 (IIr, left), the contrast between enduring adversity and undertaking difficulties leads through Tullius and Gregory to the answer that the gifts and cardinal virtues are the same in essence. As on f. 182rb, the author compares higher and lower reason, then distinguishes motives drawn from natural law and from faith.</p>
+<p>On Bild 4 (IIv, left), comparison with f. 182vb gives seven sons of Job (<i>vij</i>), and <i lang="la">in sua domo</i> where the first reading put the day. The day comes later. The supposed reference to Christ and preachers resolves as <i lang="la">ditior et potentior</i>, the richer and more powerful host who should invite the poorer guest. Stockholm has <i lang="la">magis potentes</i> where the print has <i lang="la">magis abundantes</i>. Both then make the speaker asking for three loaves in Luke 11 the higher intellect providing food for the soul. The loaves are the three virtues and the journey is the toil of worldly activity. The succession of objections and their explanations ties the passage to the same work as the other three faces.</p>
+<p>Selected passages on both sides of each leaf match two separated sections of Book III, with minor differences in wording.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 10126. <a href="https://lbiiif.riksarkivet.se/arkis!R1010126_00004/full/max/0/default.jpg">Bild 4</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010126_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010126_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010126_00003/full/max/0/default.jpg">Bild 3</a></li><li>William of Auxerre, <span lang="la">Summa aurea in quattuor libros Sententiarum</span>, ed. Guillermus de Quercu (Paris, Philippe Pigouchet, 1500/01), III, ff. 176rb–va and 182rb–vb, Madrid, Real Biblioteca, I/114. <a href="https://imagenes.patrimonionacional.es/iiif/2/I_00114%2FI_114_0185.jpg/full/full/0/default.jpg">Gifts and the theological virtues, f. 182v</a> · <a href="https://imagenes.patrimonionacional.es/iiif/2/I_00114%2FI_114_0184.jpg/full/full/0/default.jpg">Gifts and the cardinal virtues, f. 182r</a> · <a href="https://imagenes.patrimonionacional.es/iiif/2/I_00114%2FI_114_0178.jpg/full/full/0/default.jpg">Prayer and merit, f. 176r</a> · <a href="https://imagenes.patrimonionacional.es/iiif/2/I_00114%2FI_114_0179.jpg/full/full/0/default.jpg">Justice in general, f. 176v</a> · <a href="https://imagenes.patrimonionacional.es/iiif/2/I_00114%2FI_114_0003.jpg/full/full/0/default.jpg">Paris title page</a> · <a href="https://rbdigital.realbiblioteca.es/s/realbiblioteca/item/1266">Real Biblioteca, I/114</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>William of Auxerre, <span lang="la">Summa aurea</span></td></tr><tr><th>Persons</th><td>Author: William of Auxerre</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 4, Bild 1, Bild 2, Bild 3</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Summa aurea</span></td></tr><tr><th>Persons</th><td>William of Auxerre</td></tr><tr><th>Content description</th><td>Book III, prayer to the saints, justice and the gifts in relation to the virtues. The first leaf moves from the merits of the saints to justice in general. On the second, an objection about the guests at Job’s feast leads to an interpretation of the three loaves as faith, hope and charity.</td></tr><tr><th>Remarks</th><td>Selected passages on both sides of each leaf match two separated sections of Book III, with minor differences in wording.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">William of Auxerre, Summa aurea in quattuor libros Sententiarum, ed. Guillermus de Quercu (Paris, Philippe Pigouchet, 1500/01), III, ff. 176rb–va and 182rb–vb, Madrid, Real Biblioteca, I/114.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

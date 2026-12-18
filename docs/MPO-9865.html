@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5112 Bergsbruk: Salbergets räkenskaper (vol 20 A-87) 39:16 1543 Sala · MPO-9865</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-9865">folder on GitHub</a></nav><main id="main"><h1>5112 Bergsbruk: Salbergets räkenskaper (vol 20 A-87) 39:16 1543 Sala <span style='font-size:.6em;color:var(--muted)'>(MPO-9865)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Antonius de Butrio? · Commentarius ad libros V Decretalium Gregorii IX., 15th century</p><p><b>Antonio da Butrio, <span lang="la">Lectura super quinto Decretalium</span>, De simonia, <span lang="la">Dilectus filius</span> and Licet Heli (X 5.3.30–31)</b></p><p>The commentary asks when convent officers can be punished and whether a whole community can be accused. The next case follows the monks of Pomposa as their complaint against the abbot gives way to an inquiry by the pope.</p><p><a href="https://digital.francke-halle.de/download/pdf/491425.pdf#page=14">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1009865">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-18">2026-12-18</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1009865_00005/full/600,/0/default.jpg" alt="Fragment 5112 Bergsbruk: Salbergets räkenskaper (vol 20 A-87) 39:16 1543 Sala, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-9865 · Antonio da Butrio, <span lang="la">Lectura super quinto Decretalium</span>, De simonia, <span lang="la">Dilectus filius</span> and Licet Heli (X 5.3.30–31)</h2>
+<p><b>Identification.</b> The commentary asks when convent officers can be punished and whether a whole community can be accused. The next case follows the monks of Pomposa as their complaint against the abbot gives way to an inquiry by the pope.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1009865">Riksarkivet viewer</a> shows the parchment catalogued under 5112 Bergsbruk: Salbergets räkenskaper (vol 20 A-87) 39:16 1543 Sala. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 9865 as <i lang="la">Antonius de Butrio? · Commentarius ad libros V Decretalium Gregorii IX.</i> (15th century). Codex 1355.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1009865_00005/full/max/0/default.jpg">Bild 5</a> · Right column above the horizontal break, beside the adhering paper, y 135–425.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/walnut.md">first reading of Bild 5</a> is preserved separately. The following words on Bild 5 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre lang="la">… nachi abbate(m) po(m)posianu(m) de crim(in)e symonie
+dilapidacio(n)is p(er)iurii …
+… pro parte abbatis …
+denunciacio(n)em …
+… caritatiua … fuit replicatu(m) …
+… monachis et ab
+bate contendentib(us) …
+… et clamore …
+missa instancia denunciacio(n)is …
+… ex officio …</pre>
+<h3>Comparison</h3>
+<p>MPO tentatively names Antonius de Butrio and locates X 5.3.36–39 on Ir. It leaves IIv and IIIr unidentified. On IIv, the exposed strip in Bild 3 follows <i lang="la">Dilectus</i> in the Lyon edition, f. 29rb, nos. 10–11. The majority (<i lang="la">maior pars</i>) and a Digest citation (<i lang="la">ff. ad muni.</i>) lead to <i lang="la">maiores puniuntur</i>, the liability of officials, and <i lang="la">dolus nec ius fingit</i>. The next question is whether a <i lang="la">collegium</i> can be accused. In Bild 4 the upper left fold preserves parts of the earlier discussion of ordinary punishment. Farther right, <i lang="la">cum corpus</i>, <i lang="la">non obstat quod universitas</i> and <i lang="la">dubium an universitas</i> follow the argument about corporate responsibility on f. 29va.</p>
+<p>On IIIr (Bild 5), the line ends below the break on the left match the discussion of penalties for a community on f. 29vb. With the print, the apparent Paul citation reads <i>preall. c. Graue</i>. The supposed moral point and instruction to act resolve into <i>punit innoce…</i> and <i lang="la">dicendum est</i>, following <i>expresse dis…</i>. The print asks when the law punishes the innocent for the guilty.</p>
+<p>At the top right of Bild 5, <i lang="la">abbatem Pomposianum</i> begins the surviving account of the case under <i>Licet hely</i> (ff. 29vb–30ra). Simony, waste and perjury occur in that order, with <i>symonie</i> for printed <i>simonie</i>. The decretal puts perjury before waste. The wording <i lang="la">monachis et abbate contendentibus</i> and the shift from denunciation to proceedings <i lang="la">ex officio</i> follow the printed case summary. Together these passages support MPO’s tentative attribution to the work printed under Butrio’s name. The readings are assisted by the edition and some lines are obscured by folds, staining or attached paper.</p>
+<p>IIv (Bilder 3–4) has commentary on X 5.3.30 and IIIr (Bild 5) has parts of the commentary on X 5.3.30–31, with no conclusions about the inaccessible faces or the original gathering.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 9865. <a href="https://lbiiif.riksarkivet.se/arkis!R1009865_00005/full/max/0/default.jpg">Bild 5</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009865_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009865_00004/full/max/0/default.jpg">Bild 4</a></li><li>Antonius de Butrio, <span lang="la">Lectura super quinto Decretalium</span>, with summaries by Florus de Sura, Lyon, 1532, De simonia, Dilectus, nos. 9–13, and Licet hely, Casus, ff. 29rb–30ra. <a href="https://digital.francke-halle.de/download/pdf/491425.pdf#page=14">Dilectus, f. 29r</a> · <a href="https://digital.francke-halle.de/download/pdf/491425.pdf#page=15">End of Dilectus and start of Licet hely, f. 29v</a> · <a href="https://digital.francke-halle.de/download/pdf/491425.pdf#page=16">Abbot of Pomposa, f. 30r</a> · <a href="https://digital.francke-halle.de/download/pdf/491416.pdf#page=2">Title and attribution</a> · <a href="https://www.hs-augsburg.de/~harsch/Chronologia/Lspost13/GregoriusIX/gre_5t03.html">Decretals, X 5.3.30–31, Bibliotheca Augustana</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Antonio da Butrio, <span lang="la">Lectura super quinto Decretalium</span></td></tr><tr><th>Persons</th><td>Author: Antonio da Butrio</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 5, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Lectura super quinto Decretalium</span></td></tr><tr><th>Persons</th><td>Antonio da Butrio</td></tr><tr><th>Content description</th><td>De simonia, <span lang="la">Dilectus filius</span> and Licet Heli (X 5.3.30–31). The commentary asks when convent officers can be punished and whether a whole community can be accused. The next case follows the monks of Pomposa as their complaint against the abbot gives way to an inquiry by the pope.</td></tr><tr><th>Remarks</th><td>IIv (Bilder 3–4) has commentary on X 5.3.30 and IIIr (Bild 5) has parts of the commentary on X 5.3.30–31, with no conclusions about the inaccessible faces or the original gathering.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Antonius de Butrio, Lectura super quinto Decretalium, with summaries by Florus de Sura, Lyon, 1532, De simonia, Dilectus, nos. 9–13, and Licet hely, Casus, ff. 29rb–30ra.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

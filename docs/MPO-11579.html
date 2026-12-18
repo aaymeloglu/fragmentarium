@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S 225b Kalmar 1587 · MPO-11579</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11579">folder on GitHub</a></nav><main id="main"><h1>S 225b Kalmar 1587 <span style='font-size:.6em;color:var(--muted)'>(MPO-11579)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Philosophischer Text?, 14th century</p><p><b>John of Jandun (attributed), <span lang="la">Utrum forma generis sit eadem</span> … <span lang="la">cum forma</span> speciei, Physics VII, question 8 in the print</b></p><p>Two replies in a question attributed to John of Jandun connect a comparison of degrees of whiteness with a discussion of whether one body can have several souls. The second reply challenges Albert the Great’s objections.</p><p><a href="https://archive.org/details/bub_gb_acTPTkmPaCsC/page/n203/mode/1up">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011579">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-18">2026-12-18</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011579_00002/full/600,/270/default.jpg" alt="Fragment S 225b Kalmar 1587, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11579 · John of Jandun (attributed), <span lang="la">Utrum forma generis sit eadem</span> … <span lang="la">cum forma</span> speciei, Physics VII, question 8 in the print</h2>
+<p><b>Identification.</b> Two replies in a question attributed to John of Jandun connect a comparison of degrees of whiteness with a discussion of whether one body can have several souls. The second reply challenges Albert the Great’s objections.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011579">Riksarkivet viewer</a> shows the parchment catalogued under S 225b Kalmar 1587. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11579 as <i>Philosophischer Text?</i> (14th century). Codex 840.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011579_00002/full/max/0/default.jpg">Bild 2</a> · Right column, red paragraph mark and following lines, y 650–865, after rotating 90° counterclockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/alder.md">first reading of Bild 3</a> is preserved separately. The following words on Bild 2 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre lang="la">[¶] … loco distinctis sunt diverse proportiones … nos vero non ponimus istas animas diversas … loco et subiecto distinctas … si bene inspiciatur. Scio … Albertus … de anima in sua ultima digressione multum indignanter … et dure reprehendit sustenta[tores] … rationes eius … non videntur in tantum substantial[es] … quid sit uniens istas …</pre>
+<h3>Comparison</h3>
+<p>MPO leaves both leaves unidentified and tentatively calls the text philosophical. On Bild 2, right column at the red paragraph mark, comparison with the Venice print (f. 98va) brings out <i lang="la">loco distinctis sunt diverse proportiones</i>, then <i lang="la">nos vero non ponimus istas animas diversas</i>. The writer turns from Aristotle to Albert’s angry criticism in his final digression on <i lang="la">De anima</i>, discounts his arguments and asks <i lang="la">quid sit uniens</i> the substances in a single body. Stockholm appears to put <i>dure reprehendit</i> before <i>sustentatores</i>, reversing their order in print.</p>
+<p>On Bild 1, right column between the red and blue paragraph marks (y 425–650), the earlier reply on f. 97vb compares two white things, then a human and a donkey. It returns to <i lang="la">albius … per albedinem</i> and closes with <i lang="la">gaudebit … cum laude</i>. A similar closing phrase recurs elsewhere in the question. The comparison of degrees of whiteness locates this reply. These two sequences identify the argument beyond the citations of Aristotle and Albert. Both readings on Bilder 1 and 2 are source-assisted. The first reading about a finger on Bild 3 remains unplaced.</p>
+<p>The print names John of Jandun and places this question at VII, 8, as the running head <i>Septimi VIII</i> confirms. Grabmann quotes the passage on Albert under VIII, 7. We follow the numbering visible in the 1506 edition. <a href="https://perspectivia.net/servlets/MCRFileNodeServlet/ploneimport_derivate_00011289/schmugge_johannes-von-jandun.pdf#page=134">Ludwig Schmugge, pp. 126–129</a> describes its independent circulation and distinguishes a longer related text. The evidence identifies passages of the question on forms, leaving the recension and the contents of the rest of the two leaves open.</p>
+<p>The two passages correspond to the question printed as VII, 8 under John of Jandun. The form of transmission and the text on Bilder 3 and 4 remain undetermined.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11579. <a href="https://lbiiif.riksarkivet.se/arkis!R1011579_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011579_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011579_00003/full/max/0/default.jpg">Bild 3</a></li><li>John of Jandun, <span lang="la">Questiones Ioannis</span> de Ianduno de physico auditu nouiter emendate (Venice, 1506), VII, q. 8, ff. 97vb and 98va. Ludwig Schmugge, Johannes von Jandun (Stuttgart, 1966), pp. 126–129, especially no. 8 and n. 32. Martin Grabmann, Die Aristoteleskommentare des Heinrich von Brüssel (1944), p. 52. <a href="https://archive.org/details/bub_gb_acTPTkmPaCsC/page/n203/mode/1up">Albert and the union of forms, f. 98v</a> · <a href="https://archive.org/details/bub_gb_acTPTkmPaCsC/page/n201/mode/1up">Whiteness, f. 97v</a> · <a href="https://archive.org/details/bub_gb_acTPTkmPaCsC/page/n195/mode/1up">Question 8, f. 94v</a> · <a href="https://archive.org/details/bub_gb_acTPTkmPaCsC/page/n308/mode/1up">Colophon</a> · <a href="https://perspectivia.net/servlets/MCRFileNodeServlet/ploneimport_derivate_00011289/schmugge_johannes-von-jandun.pdf#page=134">Independent transmission</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>John of Jandun (attributed), <span lang="la">Utrum forma generis sit eadem</span> … <span lang="la">cum forma</span> speciei</td></tr><tr><th>Persons</th><td>Author: John of Jandun (attributed)</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bilder 1 and 2, right columns</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Utrum forma generis sit eadem</span> … <span lang="la">cum forma</span> speciei</td></tr><tr><th>Persons</th><td>John of Jandun (attributed)</td></tr><tr><th>Content description</th><td>Question printed as Quaestiones de physico auditu VII, q. 8, replies on comparison and on the plurality of souls. Two replies in a question attributed to John of Jandun connect a comparison of degrees of whiteness with a discussion of whether one body can have several souls. The second reply challenges Albert the Great’s objections.</td></tr><tr><th>Remarks</th><td>The two passages correspond to the question printed as VII, 8 under John of Jandun. The form of transmission and the text on Bilder 3 and 4 remain undetermined.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">John of Jandun, Questiones Ioannis de Ianduno de physico auditu nouiter emendate (Venice, 1506), VII, q. 8, ff. 97vb and 98va. Ludwig Schmugge, Johannes von Jandun (Stuttgart, 1966), pp. 126–129, especially no. 8 and n. 32. Martin Grabmann, Die Aristoteleskommentare des Heinrich von Brüssel (1944), p. 52.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

@@ -455,3 +455,56 @@ def test_mpo_fifth_random_draw():
     assert items["content"][0]["persons"] == "Jacobus de Voragine"
     for n in (11382, 11384, 11385):
         assert rows[n]["fragmentarium"]["content"][0]["text_language"] == "Church Slavonic"
+
+
+def test_mpo_final_random_draw():
+    previous = json.loads((ROOT / "audits/mpo-random-5-draw.json").read_text())
+    current = json.loads((ROOT / "audits/mpo-random-6-draw.json").read_text())
+    frame = sorted(set(previous["frame"]) - set(previous["draw"]))
+    assert len(frame) == 50
+    assert current["frame"] == frame
+    assert current["seed"] == "c35744f1a4ac9c25d32cd982fe9fa2c91173f575"
+
+    def rank(n):
+        return hashlib.sha256(f"{current['seed']}:{n}".encode()).digest()
+
+    assert current["draw"] == sorted(frame, key=rank)[:50]
+    batch = set(current["draw"])
+    images = mpo_packet_records("mpo-random-6")
+    assert len(images) == 50
+    assert {n for n, _ in images} == batch
+    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == "Random 6"}
+    assert set(rows) <= batch
+    assert len(rows) == 26
+    assert batch - rows.keys() == batch.intersection(MPO["unresolved"])
+    for (n, bild), source in images.items():
+        if n not in rows:
+            continue
+        row = rows[n]
+        if row["image"] == bild:
+            assert row["photograph"] == source
+        else:
+            assert row["reading"] == "Source-assisted"
+            assert row["other_photographs"][f"Bild {bild}"] == source
+    assert batch == set(frame)
+
+    # All six draws partition the list left after the earlier catalogue checks.
+    remaining = set(json.loads((ROOT / "audits/mpo-random-draw.json").read_text())["frame"])
+    assert len(remaining) == 308
+    for suffix in ("", "-2", "-3", "-4", "-5", "-6"):
+        draw = json.loads((ROOT / f"audits/mpo-random{suffix}-draw.json").read_text())
+        assert set(draw["frame"]) == remaining
+        assert len(set(draw["draw"])) == len(draw["draw"])
+        assert set(draw["draw"]) <= remaining
+        remaining.difference_update(draw["draw"])
+    assert not remaining
+
+    # The catalogue work is known for 7723 but the passage is still uncertain.
+    assert 7723 not in rows
+    assert rows[3300]["photograph"] == rows[3300]["thumbnail"]
+    assert "title" not in rows[4340]["fragmentarium"]
+    assert "Innocen" in rows[9614]["catalogue"]
+    assert "Bernard of Parma" in rows[9614]["identification"]
+    for n in (11659, 11660):
+        assert rows[n]["codex"] == "Codex 1678"
+        assert "Nicholas of Lyra" in rows[n]["identification"]

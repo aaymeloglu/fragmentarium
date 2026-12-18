@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S 355a · MPO-11659</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11659">folder on GitHub</a></nav><main id="main"><h1>S 355a <span style='font-size:.6em;color:var(--muted)'>(MPO-11659)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Bibelkommentar?, 15th century</p><p><b>Nicholas of Lyra, <span lang="la">Postilla litteralis super</span> primam epistolam Petri, 1 Peter 1:20–22 and 2:4</b></p><p>Lyra distinguishes the glory of Christ’s body at the resurrection from the glory of his soul from conception. On the other face he explains how the living stone gives spiritual life to others.</p><p><a href="https://www.e-rara.ch/i3f/v20/17324512/full/full/0/default.jpg">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011659">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-18">2026-12-18</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011659_00001/full/600,/270/default.jpg" alt="Fragment S 355a, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11659 · Nicholas of Lyra, <span lang="la">Postilla litteralis super</span> primam epistolam Petri, 1 Peter 1:20–22 and 2:4</h2>
+<p><b>Identification.</b> Lyra distinguishes the glory of Christ’s body at the resurrection from the glory of his soul from conception. On the other face he explains how the living stone gives spiritual life to others.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011659">Riksarkivet viewer</a> shows the parchment catalogued under S 355a. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11659 as <i>Bibelkommentar?</i> (15th century). Codex 1678.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011659_00001/full/max/0/default.jpg">Bild 1</a> · Left column, from Precogniti to the paragraph at Animas vestras, y 666–1168, after rotating 90° counterclockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/walnut.md">first reading of Bild 1</a> is preserved separately. The following words on Bild 1 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre lang="la">nam ab eterno misteriu(m) / xp(ist)i fuit p(re)ordinatu(m) a deo … Suscitatio u(er)o xp(ist)i l(icet) f(ac)ta / fuit(?) a to(ta) trinitate attribuit(ur) / t(ame)n p(at)ri sic(ut) et pote(n)cia p(er) qua(m) fac/ta e(st) … na(m) ab instanti co(n)ceptionis ha/buit gl(or)iam a(n)i(m)e … de beatitudine co(n)sequenda … ab ip(s)o recipienda … t(er)cia r(ati)o / q(ue) accipit(ur) ex(?) fraternitatis amore … aliq(ui) vicijs se macu/lant</pre>
+<h3>Comparison</h3>
+<p>MPO places the upper half of the leaf at 1 Peter 1:10–2:4 and records its connection with MPO 11660. It leaves the commentator unnamed. In Bild 1, left column, the explanation of <i>Precogniti</i> leads from God’s eternal plan to the resurrection. Comparison with the Basel Bible, VI, f. 218r, corrects the first reading’s <i lang="la">a deo uirtute diuinitatis</i> to <i lang="la">a tota trinitate</i>. Lyra attributes the act of raising Christ to the Father although the whole Trinity performed it. The verb looks like <i lang="la">fuit</i> where Basel has <i>fuerit</i>.</p>
+<p>The uncertain <i lang="la">alia mensura</i> resolves as <i lang="la">ab instanti conceptionis</i>. The next two glosses read <i>consequenda</i> and <i>recipienda</i> in place of the proposed <i>adquirenda</i> and <i>expectanda</i>. At the red paragraph mark by <i>Animas vestras</i>, Lyra gives brotherly love as his third reason. The words <i lang="la">viciis se maculant</i> concern people defiling themselves, correcting the first reading’s <i>alios scandalizant</i>.</p>
+<p>On Bild 2, right column, the faithful adhere to the foundation through faith formed by love. Lyra reverses the order of the words at <i lang="la">Accedentes</i>, from <i lang="la">fidem caritate formatam</i> to <i lang="la">fide formata caritate</i>. He then distinguishes <i lang="la">formaliter</i> and <i>effective</i> at <i lang="la">Lapidem vivum</i> and explains <i lang="la">causat in aliis vitam spiritualem</i>. The Basel headings on ff. 218r–v place these comments under <i>Nico. de lyra</i> and the Ordinary Gloss in a separate column.</p>
+<p>Selected passages on both faces of S 355a agree with Lyra’s literal postil, with a possible variant in the verb for the resurrection.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11659. <a href="https://lbiiif.riksarkivet.se/arkis!R1011659_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011659_00002/full/max/0/default.jpg">Bild 2</a></li><li>Nicholas of Lyra, <span lang="la">Postilla litteralis</span>, in Biblia mit <span lang="la">Glossa ordinaria</span>, ed. Sebastian Brant (Basel, Johann Froben for Johann Petri and Johann Amerbach, [1498?]–1502), VI, Zentralbibliothek Zürich, Ru 6 | F, f. 218r, Precogniti through Animas vestras, and f. 218v, <span lang="la">Ad quem</span> through Lapidem vivum. <a href="https://www.e-rara.ch/i3f/v20/17324512/full/full/0/default.jpg">1 Peter 1, f. 218r, right column</a> · <a href="https://www.e-rara.ch/i3f/v20/17324513/full/full/0/default.jpg">1 Peter 2, f. 218v, right column</a> · <a href="https://www.e-rara.ch/download/webcache/1000/17324078">Part VI title page</a> · <a href="https://www.e-rara.ch/zuz/content/titleinfo/17320305">Zürich edition record</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Nicholas of Lyra, <span lang="la">Postilla litteralis super</span> primam epistolam Petri</td></tr><tr><th>Persons</th><td>Author: Nicholas of Lyra</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Postilla litteralis super</span> primam epistolam Petri</td></tr><tr><th>Persons</th><td>Nicholas of Lyra</td></tr><tr><th>Content description</th><td>1 Peter 1:20–22 and 2:4. Lyra distinguishes the glory of Christ’s body at the resurrection from the glory of his soul from conception. On the other face he explains how the living stone gives spiritual life to others.</td></tr><tr><th>Remarks</th><td>Selected passages on both faces of S 355a agree with Lyra’s literal postil, with a possible variant in the verb for the resurrection.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Nicholas of Lyra, Postilla litteralis, in Biblia mit Glossa ordinaria, ed. Sebastian Brant (Basel, Johann Froben for Johann Petri and Johann Amerbach, [1498?]–1502), VI, Zentralbibliothek Zürich, Ru 6 | F, f. 218r, Precogniti through Animas vestras, and f. 218v, Ad quem through Lapidem vivum.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51305 Provianträkenskaper 25:8 Stockholm 1555 · MPO-7975</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-7975">folder on GitHub</a></nav><main id="main"><h1>51305 Provianträkenskaper 25:8 Stockholm 1555 <span style='font-size:.6em;color:var(--muted)'>(MPO-7975)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Theologischer Kommentar, second half of the 13th to first half of the 14th century</p><p><b>John Pecham, Exposition of the Franciscan Rule in the <span lang="la">Tractatus pauperis</span>, Rule, chapters 1–2</b></p><p>Pecham asks whether holders of benefices would outrank Christ and the apostles in holiness because the latter ate other people’s food and slept under other people’s roofs. The discussion of admission to the order also matches his commentary.</p><p><a href="https://archive.org/details/fratrisjohannisp00peck/page/39/mode/1up">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1007975">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-18">2026-12-18</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1007975_00002/full/600,/0/default.jpg" alt="Fragment 51305 Provianträkenskaper 25:8 Stockholm 1555, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-7975 · John Pecham, Exposition of the Franciscan Rule in the <span lang="la">Tractatus pauperis</span>, Rule, chapters 1–2</h2>
+<p><b>Identification.</b> Pecham asks whether holders of benefices would outrank Christ and the apostles in holiness because the latter ate other people’s food and slept under other people’s roofs. The discussion of admission to the order also matches his commentary.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1007975">Riksarkivet viewer</a> shows the parchment catalogued under 51305 Provianträkenskaper 25:8 Stockholm 1555. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 7975 as <i>Theologischer Kommentar</i> (second half of the 13th to first half of the 14th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1007975_00002/full/max/0/default.jpg">Bild 2</a> · right column, red paragraph mark at Ad 3, y 524–795.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/yew.md">first reading of Bild 2</a> is preserved separately. The following words on Bild 2 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre lang="la">Ad 3 […] q(uod) s(an)c(t)itas taliu(m) re(rum) Deo c(on)secrata(rum) non sic intelligit(ur) […] pane(m) c(on)secratu(m) […] alias moderni p(re)benda-
+ti (Christu)m et ap(osto)los eius […] p(ri)uilegio s(an)c(t)itatis
+qui usi sunt cibis alienis in alienis et q(u)ieueru(n)t in alienis
+tectis ut sup(ra) uisum est […]</pre>
+<h3>Comparison</h3>
+<p>MPO identifies chapter 2 of Francis’s <i>Regula bullata</i> on the second leaf, quotes the promise of obedience and the opening of its gloss, and suggests Bonaventure for the commentary. A. G. Little prints the surrounding argument as chapter X of John Pecham’s <i lang="la">Tractatus pauperis</i> (pp. 13, 19, heading on p. 27). The surviving passages cannot tell us whether the volume included the rest of the treatise.</p>
+<p>On Bild 1, right column, the right to recover alienated property (<i lang="la">res alienatas repetere</i>) leads into a distinction between the church of stone and its people and then the church’s liability for tribute (<i>Cesari obnoxia</i>, p. 35). In the third reply on Bild 2 the consecrated bread argument leads to the comparison with Christ. The edition helps recover <i>prebendati</i> and <i lang="la">tectis</i> where the first reading lost the sense. The manuscript appears to repeat <i lang="la">in alienis</i> before <i lang="la">et quieverunt</i> and to read <i lang="la">investigatio […] invectio</i>, forms Little records in note 14 on p. 39. The first reader’s <i>mutabile</i> obscures the play on <i>mirabile</i> and <i>miserabile</i>.</p>
+<p>In the lower right column of Bild 3, <i lang="la">in hac castitate gradus non est</i> introduces the distinction between the act of chastity and preserving its purity before the promise to Honorius (p. 44). At upper right on Bild 4 the commentary derives <i>ministri</i> from the Gospel, then explains why admission once required the ministers’ presence (<i lang="la">nullum recipi nisi in presentia ministrorum</i>) and how their authority now suffices (p. 47). These explanations on either side of the chapter boundary identify the exposition.</p>
+<p>Selected passages on all four faces correspond to the exposition in chapter X, which could have circulated separately.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 7975. <a href="https://lbiiif.riksarkivet.se/arkis!R1007975_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1007975_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1007975_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1007975_00004/full/max/0/default.jpg">Bild 4</a></li><li>John Pecham, <span lang="la">Tractatus pauperis</span>, ed. A. G. Little, in C. L. Kingsford, A. G. Little and F. Tocco, eds., <span lang="la">Fratris Johannis</span> Pecham <span lang="la">Tractatus tres</span> de paupertate (Aberdeen, 1910), pp. 13, 19, 27, 35, 39, 44 and 47. <a href="https://archive.org/details/fratrisjohannisp00peck/page/39/mode/1up">Third reply, p. 39</a> · <a href="https://archive.org/details/fratrisjohannisp00peck/page/35/mode/1up">Church property, p. 35</a> · <a href="https://archive.org/details/fratrisjohannisp00peck/page/44/mode/1up">Chastity and obedience, p. 44</a> · <a href="https://archive.org/details/fratrisjohannisp00peck/page/47/mode/1up">Admission, p. 47</a> · <a href="https://archive.org/details/fratrisjohannisp00peck/page/13/mode/1up">Work and editor, p. 13</a> · <a href="https://archive.org/details/fratrisjohannisp00peck/page/19/mode/1up">Editor’s description, p. 19</a> · <a href="https://archive.org/details/fratrisjohannisp00peck/page/27/mode/1up">Chapter X, p. 27</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-6/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>John Pecham, Exposition of the Franciscan Rule in the <span lang="la">Tractatus pauperis</span></td></tr><tr><th>Persons</th><td>Author: John Pecham</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 2, Bild 1, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Exposition of the Franciscan Rule in the <span lang="la">Tractatus pauperis</span></td></tr><tr><th>Persons</th><td>John Pecham</td></tr><tr><th>Content description</th><td>Chapter X, exposition of chapters 1 and 2 of the Regula bullata. Pecham asks whether holders of benefices would outrank Christ and the apostles in holiness because the latter ate other people’s food and slept under other people’s roofs. The discussion of admission to the order also matches his commentary.</td></tr><tr><th>Remarks</th><td>Selected passages on all four faces correspond to the exposition in chapter X, which could have circulated separately.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">John Pecham, Tractatus pauperis, ed. A. G. Little, in C. L. Kingsford, A. G. Little and F. Tocco, eds., Fratris Johannis Pecham Tractatus tres de paupertate (Aberdeen, 1910), pp. 13, 19, 27, 35, 39, 44 and 47.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
