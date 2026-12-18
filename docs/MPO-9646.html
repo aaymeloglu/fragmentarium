@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5104.1 Strödda militiehandlingar före 1631 Del 1: Armén A:1 1556 · MPO-9646</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-9646">folder on GitHub</a></nav><main id="main"><h1>5104.1 Strödda militiehandlingar före 1631 Del 1: Armén A:1 1556 <span style='font-size:.6em;color:var(--muted)'>(MPO-9646)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Kommentar zu den Dekretalen Gregors IX, 15th century</p><p><b>Henri Bohic, <span lang="la">Distinctiones super Decretalibus</span>, Selected passages in Book IV on X 4.7.1, 4.7.7–8, 4.11.3–4, 4.11.8 and 4.12.1</b></p><p>Bohic asks what follows when a woman learns that her husband already has a wife. He extends the problem to several women who married him in ignorance. The narrow strips also preserve his discussion of godparents.</p><p><a href="https://www.digitale-sammlungen.de/en/view/bsb10144593?page=722">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1009646">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1009646_00004/full/600,/0/default.jpg" alt="Fragment 5104.1 Strödda militiehandlingar före 1631 Del 1: Armén A:1 1556, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-9646 · Henri Bohic, <span lang="la">Distinctiones super Decretalibus</span>, Selected passages in Book IV on X 4.7.1, 4.7.7–8, 4.11.3–4, 4.11.8 and 4.12.1</h2>
+<p><b>Identification.</b> Bohic asks what follows when a woman learns that her husband already has a wife. He extends the problem to several women who married him in ignorance. The narrow strips also preserve his discussion of godparents.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1009646">Riksarkivet viewer</a> shows the parchment catalogued under 5104.1 Strödda militiehandlingar före 1631 Del 1: Armén A:1 1556. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 9646 as <i lang="de">Kommentar zu den Dekretalen Gregors IX</i> (15th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1009646_00004/full/max/0/default.jpg">Bild 4</a> · Left column below the sewn strip, y 590–1134.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-2/cedar.md">first reading, cedar 5</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">[<span lang="en">illegible</span>] ex p(ro)posito ad hoc directe legata facta e(st) sua
+Duc? si uxor legata fuit missa · Si ex p(ro)posito
+sua facta e(st) · Cu(m) aut(em) a t(er)cio se [<span lang="en">illegible</span>] directe legata
+p(ro)pria e(st) alienabile se co(n)sequi? · et tunc si peccato? · no(n)
+erit ip(s)o sua ut p(rius) · l(ege) e(odem) p(ro) d(e) suo nu(m) · D(omi)n(u)s
+[<span lang="en">illegible</span>] q(uod) si aut(em) p(er) [<span lang="en">illegible</span>] et c(etera) si [<span lang="en">illegible</span>] d(e) [<span lang="en">illegible</span>]
+digesta? et c(etera) [<span lang="en">illegible</span>] si aut(em) et c(etera) [<span lang="en">illegible</span>] q(uia) casu erit
+modica [<span lang="en">illegible</span>] t(em)p(or)e e(st) m(ihi) q(uod) dicta sua uxor fac(it) [<span lang="en">illegible</span>]
+uxor(e)m ut hic · cu(m) q(uia) de q(ue)stione sua tunc e(st) q(uod) al(ia)s
+In aut(em) de fidei? [<span lang="en">illegible</span>] et si no(n) subsit [<span lang="en">illegible</span>] et
+[<span lang="en">illegible</span>] si legatu(m) cu(m) plurib(us) ab uno · [<span lang="en">illegible</span>] q(uod) ad [<span lang="en">illegible</span>]
+poterit siue passe? se uxor legata se co(n)sequi · Si</pre>
+<h3>Comparison</h3>
+<p>MPO identifies chapters in Books IV.6–7 and IV.11–12 of the <i>Decretals</i>, excludes the <i lang="la">Summa</i> of Hostiensis and leaves the fourth leaf unplaced. The 1576 edition names Henricus Boich on the title page and abbreviates the work’s title to <i>Distinct.</i> in its running heads. On Bild 3, low in the right column, the distinction between ignorance of civil or canon law and ignorance of divine law matches <i lang="la">Propositum</i> (X 4.7.1, p. 42a). On Bild 4, halfway down the left column, read <i>uiuente legitima</i>, <i>inscia</i> and <i>scia</i> in place of the apparent bequest language in the first reading. As on p. 42b, Bohic asks whether the woman permitted intercourse after learning of the first marriage, whose word to accept about her knowledge, and what happens if several women were initially unaware. The second <i lang="la">scia facta est</i> reverses the print’s <i lang="la">facta est scia</i>. The question about fresh consent follows.</p>
+<p>On the narrow strip in Bild 1 the left column considers competing claims to sue, with <i lang="la">prima sola</i> and <i lang="la">omnes habeant ius agendi</i> (p. 43a). The right opens <i>Veniens</i> with the question how long an unwitting wife may demand or render the marriage debt (p. 43b). This is X 4.7.7, despite the other <i>Veniens</i> at 4.6.5 in the catalogue. Bild 2 moves from <i lang="la">de publica honestate iustitia</i> to the case of intercourse during the lawful marriage in <i lang="la">Si quis uxore</i> (4.7.8, p. 44a–b).</p>
+<p>The other short strip gives the end of the argument about cathedral custom and, at right, spiritual brothers, the verse <i lang="la">Dirimit frater</i> and nine baptismal relationships (Bild 7, p. 51a–b, <i lang="la">Super eo</i> and <i lang="la">Martinus</i>). Bild 8 contrasts illegitimate and adopted sons at left and explains at right why spouses share <i lang="la">actiones</i> but not <i lang="la">passiones</i> (p. 52a–b). On the larger leaf Bild 5 asks whether an abbot or monk can be a godparent by lifting the child or by baptizing it (<i lang="la">Ex literis</i>, p. 53a). Bild 6 distinguishes kinship in the direct and collateral lines from affinity with an adopter’s spouse (p. 54a). These are sample comparisons across the eight views.</p>
+<p>Bilder 1–2 gloss X 4.7.1 and 4.7.7–8, Bilder 3–4 also have 4.7.1, Bilder 5–6 have 4.11.8 and 4.12.1 and Bilder 7–8 have 4.11.3–4. Only selected passages have been collated.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 9646. <a href="https://lbiiif.riksarkivet.se/arkis!R1009646_00004/full/max/0/default.jpg">Bild 4</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009646_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009646_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009646_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009646_00005/full/max/0/default.jpg">Bild 5</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009646_00006/full/max/0/default.jpg">Bild 6</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009646_00007/full/max/0/default.jpg">Bild 7</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009646_00008/full/max/0/default.jpg">Bild 8</a></li><li>Henri Bohic, <span lang="la">In quinque Decretalium libros commentaria</span> (Venice, heir of <span lang="la">Hieronymus Scotus</span>, 1576), Book IV, pp. 42–44, 51–54. <a href="https://www.digitale-sammlungen.de/en/view/bsb10144593?page=722">Propositum, p. 42</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb10144593?page=723">Competing claims and Veniens, p. 43</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb10144593?page=724">Si quis uxore, p. 44</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb10144593?page=731">Spiritual kinship, p. 51</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb10144593?page=732">Godparents and spouses, p. 52</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb10144593?page=733"><span lang="la">Ex literis</span>, p. 53</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb10144593?page=734">Adoption, p. 54</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb10144593?page=5">Title page</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-2/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Henri Bohic, <span lang="la">Distinctiones super Decretalibus</span></td></tr><tr><th>Persons</th><td>Author: Henri Bohic</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 4, Bild 1, Bild 2, Bild 3, Bild 5, Bild 6, Bild 7, Bild 8</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Distinctiones super Decretalibus</span></td></tr><tr><th>Persons</th><td>Henri Bohic</td></tr><tr><th>Content description</th><td>Selected passages in Book IV on X 4.7.1, 4.7.7–8, 4.11.3–4, 4.11.8 and 4.12.1. Bohic asks what follows when a woman learns that her husband already has a wife. He extends the problem to several women who married him in ignorance. The narrow strips also preserve his discussion of godparents.</td></tr><tr><th>Remarks</th><td>Bilder 1–2 gloss X 4.7.1 and 4.7.7–8, Bilder 3–4 also have 4.7.1, Bilder 5–6 have 4.11.8 and 4.12.1 and Bilder 7–8 have 4.11.3–4. Only selected passages have been collated.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Henri Bohic, In quinque Decretalium libros commentaria (Venice, heir of Hieronymus Scotus, 1576), Book IV, pp. 42–44, 51–54.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

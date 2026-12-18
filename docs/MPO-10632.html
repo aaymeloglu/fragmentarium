@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krigsarkivet, Militieräkenskaper 1566:26:2 · MPO-10632</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-10632">folder on GitHub</a></nav><main id="main"><h1>Krigsarkivet, Militieräkenskaper 1566:26:2 <span style='font-size:.6em;color:var(--muted)'>(MPO-10632)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Theologischer Traktat, 15th century</p><p><b>John of Ripa, <span lang="la">Lectura super primum Sententiarum</span>, Prologue, question I, articles 2 and 3</b></p><p>John asks how a cause can serve as a measure of its effect. The second leaf asks whether a form must inhere in the thing it shapes.</p><p><a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0045">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1010632">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1010632_00002/full/600,/0/default.jpg" alt="Fragment Krigsarkivet, Militieräkenskaper 1566:26:2, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-10632 · John of Ripa, <span lang="la">Lectura super primum Sententiarum</span>, Prologue, question I, articles 2 and 3</h2>
+<p><b>Identification.</b> John asks how a cause can serve as a measure of its effect. The second leaf asks whether a form must inhere in the thing it shapes.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1010632">Riksarkivet viewer</a> shows the parchment catalogued under Krigsarkivet, Militieräkenskaper 1566:26:2. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 10632 as <i>Theologischer Traktat</i> (15th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1010632_00002/full/max/0/default.jpg">Bild 2</a> · Left column, lower part, y 1040–1320, from the red paragraph sign through the blue one.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-2/larch.md">first reading, larch 3</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Et ad p(ri)mu(m) q(uod) [<span lang="en">illegible</span>] y(m)mo mag(is) est p(er)
+equale infinitu(m) [<span lang="en">illegible</span>] cu(m) sit mag(is) q(uam)
+[<span lang="en">illegible</span>] si(n)t y(m)mo c(on)tra? falsu(m) dico q(uod) loq(ui)t(ur) de mag(n)a
+q(uod) eo p(er) [<span lang="en">illegible</span>] motu(m) mag(n)itudo uel aliq(uid) [<span lang="en">illegible</span>]
+et no(n) de mag(n)itu(dine) quo ad nos que p(er) se p(ro)
+portio(n) infinitu(m) u(nde) mag(n)itudo talis no(n) e(st)
+p(re)cisa et ita? [<span lang="en">illegible</span>] infinitu(m) d(icitu)r sol(u)m c(on)tinere
+sic [<span lang="en">illegible</span>] si q(ui)s iuxta retu(m)? infinitu(m) intell(igat)
+infinitu(m) sic p(er) [<span lang="en">illegible</span>] material(iter)
+accipiendo esse(n)tiam finita(m). Si a(ute)m [<span lang="en">illegible</span>]
+mag(n)a om(n)ia et p(er) [<span lang="en">illegible</span>] tame(n) p(ro)portionis [<span lang="en">illegible</span>]</pre>
+<h3>Comparison</h3>
+<p>MPO describes a treatise on divine causality and quotes part of an article heading. In Bild 1, left column below the middle, the example of the stone (<i lang="la">lapis</i>, <i lang="la">vita</i>) leads to signs and traces in the discussion of Dionysius, as in Vatican City, Vat. lat. 1083, f. 17va. In Bild 2, lower left, the repeated words read as magnitude and infinity are <i>mensura</i> and <i lang="la">mensuratum</i>. The phrase taken for motion is <i lang="la">a priori notificat mensuratum</i>. A cause makes its effect known in advance, whereas a measure available to us (<i lang="la">mensura quoad nos</i>) may come later. Both copies go on to distinguish kinds of measure and give the example of a house in the mind of its maker, at the top right in Stockholm. Compare f. 18ra and the indexed text of Combes, p. 155.</p>
+<p>Bild 3, upper left, gives two differences in the same order as f. 22va. Created activity derives from divine activity, but created formal causality need not derive from divine formal causality. The second difference turns on <i lang="la">simpliciter illimitata ad extra</i>. Bild 4 crosses from the decorated T at the foot of the left column to the top right. The third article asks whether <i lang="la">intrinseca formatio</i> requires <i lang="la">inherentiam</i> and then introduces a series of propositions, the first concerning <i lang="la">forme educibilis</i>. The same transition and ensuing argument from what can be drawn from matter to what can be brought into being appear at f. 23va.</p>
+<p>The attribution follows the prologue edited by André Combes and the discussion of the Vatican witness in <i>Le Projet théologique de Jean de Ripa</i>. The article heading is clarified by the edition’s contents, p. 432. Its compressed wording in Stockholm is only partly legible. In the discussion of measure Stockholm appears to have <i lang="la">sive extrinseca</i> for the Vatican copy’s <i lang="la">et extrinseca</i>. The sustained verbal agreement gives little indication of shortening here, though a compilation or a copy excerpting the course cannot be ruled out. The two leaves are separated in the Vatican text.</p>
+<p>The two leaves preserve separate passages of article 2 and the opening of article 3, with the heading spanning both columns of Bild 4.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 10632. <a href="https://lbiiif.riksarkivet.se/arkis!R1010632_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010632_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010632_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010632_00004/full/max/0/default.jpg">Bild 4</a></li><li>Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 1083, ff. 17va, 18ra, 22va and 23va. Jean de Ripa, <span lang="la">Lectura super Primum Sententiarum</span>, Prologi quaestiones I &amp; II, ed. André Combes (Paris, 1961), pp. 155, 197 and 432, consulted in indexed excerpts. <a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0045">Vat. lat. 1083, f. 18r</a> · <a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0044">Folio 17v</a> · <a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0055">Folio 22v</a> · <a href="https://digi.vatlib.it/view/MSS_Vat.lat.1083/0057">Folio 23v</a> · <a href="https://www.cambridge.org/core/journals/traditio/article/abs/le-projet-theologique-de-jean-de-ripa-ofm-xiveme-siecle/A3876EDB3C0492652F735F2A4C7E2A1A">Attribution and Vatican witnesses</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-2/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>John of Ripa, <span lang="la">Lectura super primum Sententiarum</span></td></tr><tr><th>Persons</th><td>Author: John of Ripa</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 2, Bild 1, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Lectura super primum Sententiarum</span></td></tr><tr><th>Persons</th><td>John of Ripa</td></tr><tr><th>Content description</th><td>Prologue, question I, articles 2 and 3. John asks how a cause can serve as a measure of its effect. The second leaf asks whether a form must inhere in the thing it shapes.</td></tr><tr><th>Remarks</th><td>The two leaves preserve separate passages of article 2 and the opening of article 3, with the heading spanning both columns of Bild 4.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 1083, ff. 17va, 18ra, 22va and 23va. Jean de Ripa, Lectura super Primum Sententiarum, Prologi quaestiones I &amp; II, ed. André Combes (Paris, 1961), pp. 155, 197 and 432, consulted in indexed excerpts.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
