@@ -1,0 +1,106 @@
+{
+  "packet": "beech",
+  "basis": "Image-only passages, before targeted searches. AI reader. Full photograph converted to PNG, rotated where indicated.",
+  "images": [
+    {
+      "image": 1,
+      "mpo": 11036,
+      "bild": 4,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1011036_00004/full/max/0/default.jpg",
+      "source_sha256": "dfaaf8437f72c81e30119ac8fd290cc7f53cbbf6e8d85d566f355fd18862a21c",
+      "counterclockwise_degrees": 0,
+      "width": 371,
+      "height": 1496,
+      "png_sha256": "4d587d9c0ad0e83e07a54329a1dae7f482d589bdc5001e12bacd54c9598c10c5"
+    },
+    {
+      "image": 2,
+      "mpo": 7728,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1007728_00002/full/max/0/default.jpg",
+      "source_sha256": "15f62657b853c4de24ba48fa691bc7f4918617c733bad947aebd41798ce43cae",
+      "counterclockwise_degrees": 0,
+      "width": 483,
+      "height": 1487,
+      "png_sha256": "a10886dbed9968fe920b71f7cd33859c634fd6bb095ba26765f8a2062d09a0e3"
+    },
+    {
+      "image": 3,
+      "mpo": 11581,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1011581_00002/full/max/0/default.jpg",
+      "source_sha256": "f96dfba0b2c8ef61e2daa09cb2d8e9df93c69c42178d43dc1b754967a8e9815b",
+      "counterclockwise_degrees": 90,
+      "width": 1152,
+      "height": 1728,
+      "png_sha256": "bfa8510f3b28e0b5f3bf35fabc2e5368ac1726e820bb66f590a655544e849a6b"
+    },
+    {
+      "image": 4,
+      "mpo": 8168,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1008168_00002/full/max/0/default.jpg",
+      "source_sha256": "0bfe12c9bfa0ea2dff9dda2f932a0266129dc3415cef5a2d3a19225a71d0a954",
+      "counterclockwise_degrees": 0,
+      "width": 1353,
+      "height": 1839,
+      "png_sha256": "a9b7c4035d2fd61f9f89a3036b577448ef96fdde328a88b9d5760ddd3d2468de"
+    },
+    {
+      "image": 5,
+      "mpo": 25,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1000025_00002/full/max/0/default.jpg",
+      "source_sha256": "37b30795fe44a35fd4d9473b70fbe06887a706a4d338cf4d5d78dcd807ad4f9c",
+      "counterclockwise_degrees": 0,
+      "width": 1366,
+      "height": 1856,
+      "png_sha256": "28b7680cd2866c72ffe5abae3152b9ed8468716370c043bdd1321d5c3952d236"
+    },
+    {
+      "image": 6,
+      "mpo": 28385,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1028385_00001/full/max/0/default.jpg",
+      "source_sha256": "2f4686622a5bcbc6482e65c43ec2dd49a7e25645926b70107b1648fa23bd874f",
+      "counterclockwise_degrees": 0,
+      "width": 1572,
+      "height": 2348,
+      "png_sha256": "74b198ee3b3dd7c4e0757afc205f74f70274586f87f9bc7115bd53b2d9ce355e"
+    },
+    {
+      "image": 7,
+      "mpo": 10160,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1010160_00002/full/max/0/default.jpg",
+      "source_sha256": "864e733a098b349a6564779d32d289e8a856313447c652b1184d015968781d23",
+      "counterclockwise_degrees": 0,
+      "width": 1111,
+      "height": 1490,
+      "png_sha256": "f1cab1d5836abbf3a60c2f06c1579f212c725d025f724578b04ae9835667334b"
+    },
+    {
+      "image": 8,
+      "mpo": 8992,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1008992_00002/full/max/0/default.jpg",
+      "source_sha256": "e919f0df67853a663b1f708b1d9e76b3e112e3e2ffa706b14ce5b3adfbf20a08",
+      "counterclockwise_degrees": 0,
+      "width": 1183,
+      "height": 1730,
+      "png_sha256": "d0981107c014f02a281624ba3e6d9b662caf5ae31dfd38387c4c6c9a3ede06d4"
+    },
+    {
+      "image": 9,
+      "mpo": 3577,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1003577_00002/full/max/0/default.jpg",
+      "source_sha256": "3efd2530b677b47281fcc819f78dd84156f1c2b1740b33a49e18d025667060b7",
+      "counterclockwise_degrees": 0,
+      "width": 1412,
+      "height": 2132,
+      "png_sha256": "55e3f25b2f628c228ee3c08f8e5247de1d5f0ccedfd1d228da9e5de80a886aa0"
+    }
+  ],
+  "response_sha256": "9ae5480b410f4fd4ba7f6bf3bfb22dd43f15fac1c8aecd580eeef5d1dd184212"
+}
