@@ -413,3 +413,45 @@ def test_mpo_fourth_random_draw():
     assert rows[10783]["fragmentarium"]["content"][0]["text_language"] == "Church Slavonic"
     for n in (1458, 3514, 4864):
         assert rows[n]["reading"] == "Source-assisted"
+
+
+def test_mpo_fifth_random_draw():
+    previous = json.loads((ROOT / "audits/mpo-random-4-draw.json").read_text())
+    current = json.loads((ROOT / "audits/mpo-random-5-draw.json").read_text())
+    frame = sorted(set(previous["frame"]) - set(previous["draw"]))
+    assert len(frame) == 100
+    assert current["frame"] == frame
+    assert current["seed"] == "a520da1fb264fc93a9d459b395af4c450da0a66f"
+
+    def rank(n):
+        return hashlib.sha256(f"{current['seed']}:{n}".encode()).digest()
+
+    assert current["draw"] == sorted(frame, key=rank)[:50]
+    batch = set(current["draw"])
+    images = mpo_packet_records("mpo-random-5")
+    assert len(images) == 50
+    assert {n for n, _ in images} == batch
+    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == "Random 5"}
+    assert set(rows) <= batch
+    assert len(rows) == 29
+    assert batch - rows.keys() == batch.intersection(MPO["unresolved"])
+    for (n, bild), source in images.items():
+        if n not in rows:
+            continue
+        row = rows[n]
+        if row["image"] == bild:
+            assert row["photograph"] == source
+        else:
+            assert row["reading"] == "Source-assisted"
+            assert row["other_photographs"][f"Bild {bild}"] == source
+    assert len(frame) - len(batch) == 50
+    assert 11566 not in rows  # The archive images repeat the leaf marked S 210a.
+    assert rows[10465]["thumbnail"] == rows[10465]["photograph"]
+    assert rows[8138]["reading"] == "Source-assisted"
+    for n in (8138, 9866, 11606):
+        assert "title" not in rows[n]["fragmentarium"]
+    items = rows[10653]["fragmentarium"]
+    assert "persons" not in items and len(items["content"]) == 2
+    assert items["content"][0]["persons"] == "Jacobus de Voragine"
+    for n in (11382, 11384, 11385):
+        assert rows[n]["fragmentarium"]["content"][0]["text_language"] == "Church Slavonic"

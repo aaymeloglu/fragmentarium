@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51305 Provianträkenskaper 79:5 Västervik 1586 · MPO-8041</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-8041">folder on GitHub</a></nav><main id="main"><h1>51305 Provianträkenskaper 79:5 Västervik 1586 <span style='font-size:.6em;color:var(--muted)'>(MPO-8041)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Legendarium, 15th century</p><p><b><span lang="la">Vitae patrum</span>, <span lang="la">Verba seniorum</span>, Sayings in V.5, V.7, V.16 and VI.4</b></p><p>The question about discouragement, answered with the examples of Joseph and Job, leads straight into a woman’s wager that she can bring down a solitary. A Paris manuscript shares this transition and the sequence of five sayings on the other leaf.</p><p><a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10036038g/f89/full/2200,/0/default.jpg">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1008041">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-18">2026-12-18</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1008041_00002/full/600,/0/default.jpg" alt="Fragment 51305 Provianträkenskaper 79:5 Västervik 1586, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-8041 · <span lang="la">Vitae patrum</span>, <span lang="la">Verba seniorum</span>, Sayings in V.5, V.7, V.16 and VI.4</h2>
+<p><b>Identification.</b> The question about discouragement, answered with the examples of Joseph and Job, leads straight into a woman’s wager that she can bring down a solitary. A Paris manuscript shares this transition and the sequence of five sayings on the other leaf.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1008041">Riksarkivet viewer</a> shows the parchment catalogued under 51305 Provianträkenskaper 79:5 Västervik 1586. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 8041 as <i lang="la">Legendarium</i> (15th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1008041_00002/full/max/0/default.jpg">Bild 2</a> · left column, y 203–1623, and lower right column, y 1135–1621.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-5/alder.md">first reading, alder 3</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Solitaria(m) q(uo)da(m) erat in finib(us) egip
+ti p(ro)b(us)?. Hic erat adulesce(n)s. quia
+scell(us)? sedebat in cella in deserto loco.
+Et ecce nocte quadam sathan(e) mi(nis)
+tra quedam inhonesta audie(n)s de eo
+dicebat iuuenib(us). quid uultis mi(hi) da
+re? et ego decepo? illum solitariu(m) u(est)r(u)m?
+Illi aut(em) co(n)stitueru(n)t c(er)tu(m) q(uo)d daturi
+essent ei. Que egressa uesp(er)e uenit
+in cellam eius uelut errans. Et cum
+pulsasset cella(m) eius egressus est
+ille. et uide(n)s eam turbatus e(st) di
+cens. Quo huc uenisti? Illa aut(em)</pre>
+<h3>Comparison</h3>
+<p>MPO describes both leaves as <i lang="la">De sancto Antonio abbate</i> and quotes the sick elder’s speech without identifying the text. In Bild 1, right column, the elders judge two brothers’ penances equal just before the sick elder decides to leave for Egypt. These are consecutive stories in the <i lang="la">Verba seniorum</i> (V.5.34–35). The next story crosses from the foot of that column to the top left of Bild 2. One of two brothers who went to town does penance for the other (V.5.27).</p>
+<p>In Bild 2 the closing words about laying down one’s life for a brother lead into a question about losing heart (VI.4.29), then the solitary’s temptation (V.5.37). Paris, BnF, Latin 10841, f. 88vb, likewise puts Joseph and Job immediately before the solitary, but goes straight from the sick elder to the question. Comparison corrects the first reading’s <i>adulescens</i> to <i lang="la">nominatissimus</i> and <i lang="la">nocte quadam</i> to <i lang="la">iuxta operationem</i>. Stockholm’s <i lang="la">sedebat in cella</i> agrees with Paris against the print’s <i lang="la">in ecclesia sedebat</i>. The cut right column still shows the woman’s revival and the next story about a pagan priest’s daughter (V.5.38).</p>
+<p>Bild 3, main column, follows the devil’s second appearance as a supposed neighbour reporting an inheritance (V.7.24, Paris f. 98r). In Bild 4, main column, the philosophers who test two monks are followed by Paysius, Agatho, Besarion and Sara. Paris ff. 99rb–99va give those five in the same order, including the move from <i>in sepulchro</i> to Agatho’s difficult errand. Part of the philosophers’ questions is missing in Stockholm, possibly because the scribe skipped between similar phrases. The print separates and reorders the sayings (V.16.16, V.16.8, V.7.2, 4, 19). These agreements place the individual sayings. The selection and order leave the larger collection and its version open.</p>
+<p>The selection crosses the divisions of the printed <span lang="la">Verba seniorum</span>. The order on Bild 4 also occurs in BnF Latin 10841.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 8041. <a href="https://lbiiif.riksarkivet.se/arkis!R1008041_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008041_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008041_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008041_00004/full/max/0/default.jpg">Bild 4</a></li><li><span lang="la">Vitae patrum</span>, ed. Heribert Rosweyde, rev. J.-P. Migne, PL 73 (Paris, 1860), cols. 880, 883–884, 893, 896–899, 971–972, 1019. Paris, BnF, Latin 10841 (1411), ff. 88v–89r, 98r, 99rb–99va. <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10036038g/f89/full/2200,/0/default.jpg">Paris, ff. 88v–89r, Joseph, Job and the solitary</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10036038g/f98/full/2200,/0/default.jpg">Paris, f. 98r, the false inheritance</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10036038g/f99/full/2200,/0/default.jpg">Paris, f. 99rb, the philosophers</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10036038g/f100/full/2200,/0/default.jpg">Paris, f. 99va, Paysius through Sara</a> · <a href="https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b10036038g/manifest.json">BnF record and digitisation</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=446">PL 73, cols. 883–884, the two penitents through the priest’s daughter</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=444">Col. 880, the brothers in town</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=514">Col. 1019, Joseph and Job</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=454">Col. 899, the false heir story</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=490">Cols. 971–972, Paysius and the philosophers</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=451">Col. 893, Agatho and Besarion</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=452">Col. 896, Sara</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=453">Col. 897, Sara continued</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=432"><span lang="la">Verba seniorum</span> heading</a> · <a href="https://upload.wikimedia.org/wikipedia/commons/d/d0/Patrologia_Latina_Vol._73.pdf#page=3">Title page</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-5/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Vitae patrum</span>, <span lang="la">Verba seniorum</span></td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 2, Bild 1, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Vitae patrum</span>, <span lang="la">Verba seniorum</span></td></tr><tr><th>Content description</th><td>Sayings in V.5, V.7, V.16 and VI.4. The question about discouragement, answered with the examples of Joseph and Job, leads straight into a woman’s wager that she can bring down a solitary. A Paris manuscript shares this transition and the sequence of five sayings on the other leaf.</td></tr><tr><th>Remarks</th><td>The selection crosses the divisions of the printed <span lang="la">Verba seniorum</span>. The order on Bild 4 also occurs in BnF Latin 10841.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Vitae patrum, ed. Heribert Rosweyde, rev. J.-P. Migne, PL 73 (Paris, 1860), cols. 880, 883–884, 893, 896–899, 971–972, 1019. Paris, BnF, Latin 10841 (1411), ff. 88v–89r, 98r, 99rb–99va.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
