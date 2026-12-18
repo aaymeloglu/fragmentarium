@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51309 Lokala tullräkenskaper 295:III 1594 · MPO-7228</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-7228">folder on GitHub</a></nav><main id="main"><h1>51309 Lokala tullräkenskaper 295:III 1594 <span style='font-size:.6em;color:var(--muted)'>(MPO-7228)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Philosophischer Traktat, first half of the 14th century</p><p><b>John Duns Scotus, Passages matching the Ordinatio, I, d. 17, part 2, q. 2 (Vivès q. 5) and d. 19, q. 1</b></p><p>Scotus asks whether greater charity contains something absent from lesser charity. A second passage, on Bild 1, distinguishes physical size from the greatness ascribed to God.</p><p><a href="https://archive.org/download/operaomni10duns/page/n122.jpg">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1007228">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1007228_00004/full/600,/0/default.jpg" alt="Fragment 51309 Lokala tullräkenskaper 295:III 1594, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-7228 · John Duns Scotus, Passages matching the Ordinatio, I, d. 17, part 2, q. 2 (Vivès q. 5) and d. 19, q. 1</h2>
+<p><b>Identification.</b> Scotus asks whether greater charity contains something absent from lesser charity. A second passage, on Bild 1, distinguishes physical size from the greatness ascribed to God.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1007228">Riksarkivet viewer</a> shows the parchment catalogued under 51309 Lokala tullräkenskaper 295:III 1594. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 7228 as <i>Philosophischer Traktat</i> (first half of the 14th century). Codex 985.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1007228_00004/full/max/0/default.jpg">Bild 4</a> · central full column below the crease, y 750–948.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/cedar.md">first reading, cedar 7</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">[<span lang="en">illegible</span>] q(uod) i(n) salua(n)te? ad mo(tum) mai(us) ta(n)to [<span lang="en">illegible</span>] p(ri)me h(ic)
+[<span lang="en">illegible</span>] accipia(mus) [<span lang="en">illegible</span>] q(uod) m [<span lang="en">illegible</span>] e(st) m [<span lang="en">illegible</span>] mai(us) b
+q(uod) ad mai(us) atti(n)git uel mai(us) [<span lang="en">illegible</span>] in b uel minori
+e(r)go motu(m) dividi(mus) medietates [<span lang="en">illegible</span>] et [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] in istimo? p(un)cto [<span lang="en">illegible</span>] q(uod) in ta(n)to si(t) m p(ro)p(or)tio [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] p(er) minus [<span lang="en">illegible</span>] q(uod) q(ui)d(quid) diminuit(ur) [<span lang="en">illegible</span>] modo
+calor uel caloris intensio mo(tus) sic [<span lang="en">illegible</span>] q(uia) n(on)
+[<span lang="en">illegible</span>] ad a mi(n)ori inte(n)sio q(uo)d mo(tus) [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] et inte(n)sius q(uam) [<span lang="en">illegible</span>] mo(tus) et remissius [<span lang="en">illegible</span>]
+ad inte(n)sius p(er) hoc e(st) p(ri)mum [<span lang="en">illegible</span>] q(uod) [<span lang="en">illegible</span>] p(ro)po(r)tio
+mo(tus) et [<span lang="en">illegible</span>] ad [<span lang="en">illegible</span>] ad [<span lang="en">illegible</span>] p(lus) [<span lang="en">illegible</span>]</pre>
+<h3>Comparison</h3>
+<p>The catalogue calls this a philosophical treatise and quotes the discussion of heat. A reference to Aristotle and Avicenna under another member of Codex 985, MPO 3577, suggested Scotus. The evidence on MPO 7228 itself comes from the dense main columns, separate from the inverted text of the attached MPO 7229.</p>
+<p>On Bild 4, just above the first reading, comparison brings out the appeal to the <i lang="la">Sex principia</i>, then <i lang="la">caritas aucta</i> and the consequence for <i lang="la">caritas minor que non includit illum gradum</i>. The opening of the counterargument appears shorter too. It moves directly to <i lang="la">tunc caritas cuiuslibet beati</i>. The counterargument compares the charity of the blessed with Christ’s and invokes Augustine on <i lang="la">maius esse</i> and <i lang="la">melius esse</i>. The sequence matches the fourth and fifth objections and the <i>Contra</i> on p. 115a. The fifth objection is shorter here, with no clear counterpart to the print’s <i lang="la">aliquid accidentale naturae specificae</i>. The heat example below remains unplaced.</p>
+<p>In Bild 1 the central column goes from <i lang="la">quantitas molis</i> and <i lang="la">virtutis</i> to <i lang="la">magnitudo … sine quantitate</i>, then to the foundation of transcendent equality. Below the fold comes the objection from a property common to a whole genus and a specific difference (p. 171b, §6). These two runs of argument identify passages of the <i lang="la">Ordinatio</i>. The wording varies and the extent of abridgment or additions elsewhere remains open.</p>
+<p>Both passages match Scotus in a shorter form than Vivès. The recension and the passage about heat and motion quoted by MPO remain open.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 7228. <a href="https://lbiiif.riksarkivet.se/arkis!R1007228_00004/full/max/0/default.jpg">Bild 4</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1007228_00001/full/max/0/default.jpg">Bild 1</a></li><li>John Duns Scotus, Opera omnia, vol. X, <span lang="la">Quaestiones in primum librum Sententiarum</span>, revised by the Observant Franciscans after Luke Wadding (Paris, Louis Vivès, 1893), pp. 115a and 171b. <a href="https://archive.org/download/operaomni10duns/page/n122.jpg">Charity, p. 115</a> · <a href="https://archive.org/download/operaomni10duns/page/n178.jpg">Equality, p. 171</a> · <a href="https://archive.org/download/operaomni10duns/page/n6.jpg">Title page</a> · <a href="https://magistersententiarum.com/ouvrages/duns-scotus-ordinatio/liber-i/distinctio-xvii">Ordinatio I, d. 17</a> · <a href="https://magistersententiarum.com/ouvrages/duns-scotus-ordinatio/liber-i/distinctio-xix">Ordinatio I, d. 19</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>John Duns Scotus, Passages matching the Ordinatio</td></tr><tr><th>Persons</th><td>Author: John Duns Scotus</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 4, Bild 1</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Passages matching the Ordinatio</td></tr><tr><th>Persons</th><td>John Duns Scotus</td></tr><tr><th>Content description</th><td>I, d. 17, part 2, q. 2 (Vivès q. 5) and d. 19, q. 1. Scotus asks whether greater charity contains something absent from lesser charity. A second passage, on Bild 1, distinguishes physical size from the greatness ascribed to God.</td></tr><tr><th>Remarks</th><td>Both passages match Scotus in a shorter form than Vivès. The recension and the passage about heat and motion quoted by MPO remain open.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">John Duns Scotus, Opera omnia, vol. X, Quaestiones in primum librum Sententiarum, revised by the Observant Franciscans after Luke Wadding (Paris, Louis Vivès, 1893), pp. 115a and 171b.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

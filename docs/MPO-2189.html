@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>51310 Varuhus och handling 90:3 Älvsborg-Lödöse 1556 · MPO-2189</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-2189">folder on GitHub</a></nav><main id="main"><h1>51310 Varuhus och handling 90:3 Älvsborg-Lödöse 1556 <span style='font-size:.6em;color:var(--muted)'>(MPO-2189)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Kommentar zu Petrus Lombardus, Sententiae in IV libris distinctae?, first half of the 14th century</p><p><b>Thomas of Strasbourg, Commentaria in quatuor <span lang="la">libros Sententiarum</span>, IV, distinctions 12–13</b></p><p>Thomas tests whether a relation can exist without a subject, then considers a blind man miraculously cured. The second leaf asks whether one blackness perishes and another arises at the instant a crow dies.</p><p><a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00676/full/full/0/default.jpg">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1002189">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1002189_00001/full/600,/0/default.jpg" alt="Fragment 51310 Varuhus och handling 90:3 Älvsborg-Lödöse 1556, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-2189 · Thomas of Strasbourg, Commentaria in quatuor <span lang="la">libros Sententiarum</span>, IV, distinctions 12–13</h2>
+<p><b>Identification.</b> Thomas tests whether a relation can exist without a subject, then considers a blind man miraculously cured. The second leaf asks whether one blackness perishes and another arises at the instant a crow dies.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1002189">Riksarkivet viewer</a> shows the parchment catalogued under 51310 Varuhus och handling 90:3 Älvsborg-Lödöse 1556. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 2189 as <i>Kommentar zu <span lang="la">Petrus Lombardus</span>, <span lang="la">Sententiae in IV libris distinctae</span>?</i> (first half of the 14th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1002189_00001/full/max/0/default.jpg">Bild 1</a> · Right column, y 245–510, from the top through the large paragraph sign.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/cedar.md">first reading, cedar 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">[<span lang="en">illegible</span>] opi(n)io q(uod) potest q(ui)du(m)? [<span lang="en">illegible</span>] cu(m) no(n) p(otes)t p(er) [<span lang="en">illegible</span>]
+separari p(otes)t hoc mo(do) v(ide)l(icet) de i(n)herencia de isto p(rimo) p(un)cto
+sua intencio sic si sequit(ur) a libro i(n)pu(n)g(n)are et [<span lang="en">illegible</span>] vel hoc
+i(n)pu(n)g(n)at(ur) et ip(se) se [<span lang="en">illegible</span>] vel no(n) igit(ur) [<span lang="en">illegible</span>] q(ui) tu(n)c i(n)pu(n)g(n)at(ur)
+cu(m) [<span lang="en">illegible</span>] q(ui) o(mn)is p(ri)us sacri [<span lang="en">illegible</span>] diuine [<span lang="en">illegible</span>] ip(si) libro q(uia)
+tu(n)c p(er) se [<span lang="en">illegible</span>] i(n)pu(n)g(n)at et libro cui(us) opi(n)io p(er) [<span lang="en">illegible</span>] sic ve
+rissima est [<span lang="en">illegible</span>] et tu(n)c fuit p(er) se [<span lang="en">illegible</span>] aliu(m) sit [<span lang="en">illegible</span>]
+p(re)su(m)it(ur) v(el) p(ro) q(uo)lib(et) dicit(ur) e(ss)e [<span lang="en">illegible</span>] p(er) [<span lang="en">illegible</span>] ¶ Et p(ro) isto
+[<span lang="en">illegible</span>] p(ri)uilegiu(m) est p(ri)us p(ro)du(n)t(ur) p(er) scrip(tu)re iura [<span lang="en">illegible</span>]
+¶ Secu(n)da resp(on)sio est q(uod) liceat [<span lang="en">illegible</span>] libro [<span lang="en">illegible</span>] auctor(itate)
+[<span lang="en">illegible</span>] et si aliquis audeat [<span lang="en">illegible</span>] no(n) obstan(te) [<span lang="en">illegible</span>]</pre>
+<h3>Comparison</h3>
+<p>MPO tentatively assigns the first leaf to Book IV, distinction 11, though its own quotation names 12. Bild 1, upper left, begins <i lang="la">Si autem queritur</i>. The Genoa edition of Thomas of Strasbourg (Thomas ab Argentina), f. 102rb, gives <i lang="la">sine subiecto</i> where MPO breaks off at <i lang="la">sive</i>. After the four subdivisions the manuscript goes straight to the two conclusions. The print inserts a <i lang="la">Resolutio</i> and an article heading.</p>
+<p>In Bild 1, upper right, comparison with f. 102vb corrects <i>inherencia</i> to <i>relatione</i> and <i lang="la">a libro</i> to <i>a subiecto</i>. The verb is <i>repugnaret</i>. Is separation impossible for a relation because it is an accident or because it is a relation? Both texts move from the accidents of the sacrament to divine relations, then to paternity and the infinite person of the Son. In Bild 2, upper left, the proposed <i>supernaturalem virtutem</i> must be either substance or accident. The next objection introduces the blind man who receives sight miraculously but uses it naturally (f. 103ra).</p>
+<p>Distinction 13 asks what ‘body’ means in the Eucharist (f. 111ra). In Bild 3, lower left, the discussion of the vegetative and sensitive powers leads through <i lang="la">De ecclesiasticis dogmatibus</i> to Aristotle’s triangle in a quadrilateral, <i lang="la">trigonum in tetragono</i> (f. 112vb). In Bild 4, middle to lower right, two accidents differing only in number lead to <i>nigredo corvi</i>. At the crow’s death one blackness perishes as another arises in the corpse (f. 113va–b). The print helps resolve faded abbreviations.</p>
+<p>The first leaf begins distinction 12 and the second preserves part of distinction 13, with intervening text absent.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 2189. <a href="https://lbiiif.riksarkivet.se/arkis!R1002189_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1002189_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1002189_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1002189_00004/full/max/0/default.jpg">Bild 4</a></li><li>Thomas ab Argentina, <span lang="la">Commentaria in IIII libros Sententiarum</span> (Genoa, <span lang="la">apud Antonium Orerium</span>, 1585), second foliation, ff. 102rb–103ra, 110vb–111ra, 112vb and 113va–b. Bayerische Staatsbibliothek, bsb10148420. <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00676/full/full/0/default.jpg">Genoa, f. 102v, argument from relations</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00675/full/full/0/default.jpg">F. 102r, distinction 12</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00677/full/full/0/default.jpg">F. 103r, the blind man</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00692/full/full/0/default.jpg">F. 110v, distinction 13</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00693/full/full/0/default.jpg">F. 111r, meaning of corpus</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00696/full/full/0/default.jpg">F. 112v, powers of the soul</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00698/full/full/0/default.jpg">F. 113v, blackness of the crow</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00005/full/full/0/default.jpg">Genoa title page, 1585</a> · <a href="https://mensodebeckhusen.thesis-project.ro/texts.html">Comparative table of questions, Book IV</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Thomas of Strasbourg, Commentaria in quatuor <span lang="la">libros Sententiarum</span></td></tr><tr><th>Persons</th><td>Author: Thomas of Strasbourg</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Commentaria in quatuor <span lang="la">libros Sententiarum</span></td></tr><tr><th>Persons</th><td>Thomas of Strasbourg</td></tr><tr><th>Content description</th><td>Book IV, distinctions 12–13, especially ff. 102v–103r, 112v and 113v in the Genoa print. Thomas tests whether a relation can exist without a subject, then considers a blind man miraculously cured. The second leaf asks whether one blackness perishes and another arises at the instant a crow dies.</td></tr><tr><th>Remarks</th><td>The first leaf begins distinction 12 and the second preserves part of distinction 13, with intervening text absent.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Thomas ab Argentina, Commentaria in IIII libros Sententiarum (Genoa, apud Antonium Orerium, 1585), second foliation, ff. 102rb–103ra, 110vb–111ra, 112vb and 113va–b. Bayerische Staatsbibliothek, bsb10148420.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

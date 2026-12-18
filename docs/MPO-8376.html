@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5142 Baltiska fogderäkenskaper 172:1 F 418 Jama 1583 · MPO-8376</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-8376">folder on GitHub</a></nav><main id="main"><h1>5142 Baltiska fogderäkenskaper 172:1 F 418 Jama 1583 <span style='font-size:.6em;color:var(--muted)'>(MPO-8376)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Guilelmus Peraldus · Summa de vitiis, first half of the 14th century</p><p><b>William Peraldus, <span lang="la">Summa de virtutibus</span>, De donis, on fear, especially De poenis inferni, and on contemplation</b></p><p>The section on fear asks who would willingly stay twenty years in a comfortable bed, then turns to eternal fire and the conversion of Fulco. This passage and the other sampled leaves belong to the Summa de virtutibus.</p><p><a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f201/full/max/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1008376">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1008376_00001/full/600,/0/default.jpg" alt="Fragment 5142 Baltiska fogderäkenskaper 172:1 F 418 Jama 1583, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-8376 · William Peraldus, <span lang="la">Summa de virtutibus</span>, De donis, on fear, especially De poenis inferni, and on contemplation</h2>
+<p><b>Identification.</b> The section on fear asks who would willingly stay twenty years in a comfortable bed, then turns to eternal fire and the conversion of Fulco. This passage and the other sampled leaves belong to the <span lang="la">Summa de virtutibus</span>.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1008376">Riksarkivet viewer</a> shows the parchment catalogued under 5142 Baltiska fogderäkenskaper 172:1 F 418 Jama 1583. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 8376 as <i lang="la">Guilelmus Peraldus · Summa de vitiis</i> (first half of the 14th century). Codex 505.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1008376_00001/full/max/0/default.jpg">Bild 1</a> · Leaf Ir, left column from the red paragraph mark, y 534–862.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/ash.md">first reading, ash 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">¶ Et co(m)p(r)imunt hor
+ror i(n)flictio co(n)tra i(n)quisicio(n)es et i(n)sultatio
+dolor est sentim(en)to q(ui) i(n) dolor(e) angustia pulsata se(n)
+tim(en)ta retrahit et ad semet co(n)uertit et mi
+seru(m) q(uod) doluit di(ti)us? retinet et p(er)tractat.
+Quia co(n)temnenda erat pena et eius diuturnitas
+iob. xv. hec maled(ictio) in agone eius diuitias?
+pene multa(m) affligit ex hoc sicut facile ade
+furio leso? inquit quod et a(n)i(m)a autem p(ro)pter du
+ritiam ueluti dolore ar(c)ari et esse q(ue) operiebat et ia(m)
+ceteris de re diuitiis? q(uo)r(um) i(n)uid(ia) p(ro)uenit uellam?
+et misericors q(uod) de se et illo de eius saligena?</pre>
+<h3>Comparison</h3>
+<p>MPO lists Peraldus’s <i lang="la">Summa de vitiis</i>, gives several headings but leaves Ir and other passages unidentified. BnF catalogues Latin 18139 as his <i lang="la">Summa de virtutibus</i>. Under <i lang="la">De donis</i> its view 200 opens the account of hell’s punishments in the rightmost column. On Bild 1 (Ir, left column), comparison with view 201, f. 194vb, corrects the first reading after the Gregory quotation to <i lang="la">Tercium attendendum circa penas</i>, followed by Matthew 25 and the effect of endless punishment. Both texts move from twenty years in bed to preferring death and then to the conversion of Fulco, bishop of Toulouse. Stockholm has <i lang="la">suavi et mundo</i> for the bed where Paris has <i lang="la">pulcro et suavi</i>, and reverses <i lang="la">conversus fuisse</i>. The right column contrasts all the water in the world with one tear, as on f. 195ra.</p>
+<p>On Bild 7 (VIIr, right column), the six kinds of fear attributed to John Damascene lead to blushing and shame in youth (view 197, right page, first column). Stockholm includes a definition of <i>stupor</i> absent here in Paris. On Bild 3 (IIIr, left), the judge’s wisdom and zeal for justice precede the eleventh point, the Last Judgement (view 198, same position). Bild 6 (pencilled VIr, left) pairs the eternal kingdom with eternal death before the terror of the sentence (view 199, rightmost column).</p>
+<p>On contemplation, Bild 2 (IIv, right) moves from <i lang="la">admiratio maiestatis</i> to the scrutiny of judgements (view 205, rightmost column). Bild 5 (Vv, left) gives six kinds in pairs involving imagination, reason and understanding (view 206, rightmost column). Bild 4 (IVv, right) compares the eyes of understanding and reason before describing a veil darkened by sin (view 208, left page, second column). Bild 8 (VIIIv, left) takes Abraham at his tent and Elijah at the cave as models for the soul awaiting the beloved (view 209, same position). These are selected parallels across the eight photographs. The glued faces remain inaccessible.</p>
+<p>Comparison of one column per photograph places these passages in the section on the gifts in the <span lang="la">Summa de virtutibus</span>, including the duration of punishment on Ir.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 8376. <a href="https://lbiiif.riksarkivet.se/arkis!R1008376_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008376_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008376_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008376_00004/full/max/0/default.jpg">Bild 4</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008376_00005/full/max/0/default.jpg">Bild 5</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008376_00006/full/max/0/default.jpg">Bild 6</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008376_00007/full/max/0/default.jpg">Bild 7</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1008376_00008/full/max/0/default.jpg">Bild 8</a></li><li>William Peraldus, <span lang="la">Summa de virtutibus</span>, Paris, Bibliothèque nationale de France, Latin 18139, De donis, especially ff. 194rb–195ra, digital views 200–201. See also views 197–199, 205–206 and 208–209. <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f201/full/max/0/default.jpg">Latin 18139, punishment and the example of the bed</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f200/full/max/0/default.jpg">Heading De penis inferni</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f197/full/max/0/default.jpg">Six kinds of fear</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f198/full/max/0/default.jpg">Divine justice and the Last Judgement</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f199/full/max/0/default.jpg">The stakes and sentence of the trial</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f205/full/max/0/default.jpg">Four forms of contemplation</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f206/full/max/0/default.jpg">Six kinds of contemplation</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f208/full/max/0/default.jpg">The eye of understanding</a> · <a href="https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f209/full/max/0/default.jpg">Waiting for the beloved</a> · <a href="https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b10038231s/manifest.json">BnF manuscript description</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>William Peraldus, <span lang="la">Summa de virtutibus</span></td></tr><tr><th>Persons</th><td>Author: William Peraldus</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Selected columns on Bilder 1–8</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Summa de virtutibus</span></td></tr><tr><th>Persons</th><td>William Peraldus</td></tr><tr><th>Content description</th><td>De donis, on fear, especially De poenis inferni, and on contemplation. The section on fear asks who would willingly stay twenty years in a comfortable bed, then turns to eternal fire and the conversion of Fulco. This passage and the other sampled leaves belong to the <span lang="la">Summa de virtutibus</span>.</td></tr><tr><th>Remarks</th><td>Comparison of one column per photograph places these passages in the section on the gifts in the <span lang="la">Summa de virtutibus</span>, including the duration of punishment on Ir.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">William Peraldus, Summa de virtutibus, Paris, Bibliothèque nationale de France, Latin 18139, De donis, especially ff. 194rb–195ra, digital views 200–201. See also views 197–199, 205–206 and 208–209.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
