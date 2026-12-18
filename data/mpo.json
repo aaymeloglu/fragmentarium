@@ -10,6 +10,7 @@
     43,
     78,
     79,
+    168,
     191,
     544,
     575,
@@ -17,6 +18,7 @@
     998,
     1012,
     1019,
+    1070,
     1438,
     1655,
     1662,
@@ -27,6 +29,7 @@
     2865,
     2995,
     2998,
+    3146,
     3171,
     3209,
     3225,
@@ -38,6 +41,9 @@
     4068,
     4410,
     4647,
+    4880,
+    4889,
+    5002,
     5013,
     5072,
     5195,
@@ -58,8 +64,11 @@
     7905,
     7927,
     8027,
+    8089,
+    8137,
     8168,
     8519,
+    8636,
     8703,
     8923,
     8992,
@@ -68,6 +77,7 @@
     9654,
     9684,
     9794,
+    9800,
     9867,
     9868,
     9944,
@@ -80,15 +90,18 @@
     10809,
     10815,
     10838,
+    10974,
     11126,
     11251,
     11260,
     11377,
     11379,
     11389,
+    11396,
     11471,
     11479,
     11502,
+    11509,
     11510,
     11534,
     11547,
@@ -98,8 +111,13 @@
     11587,
     11593,
     11594,
+    11618,
+    11633,
     11634,
     11637,
+    11644,
+    11645,
+    11647,
     11674,
     11728
   ],
@@ -14050,6 +14068,2431 @@
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011609_00001/full/240,/270/default.jpg",
       "verify": "https://selene.bordeaux.fr/in/imageReader.xhtml?id=ark:/27705/330636101_MS_0163&ark=/ark:/27705/330636101_MS_0163&pageIndex=71",
       "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1518,
+      "codex": "Codex 220",
+      "host": "5121.06 Västergötlands handlingar 1588:9:4",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001518",
+      "source_links": [
+        [
+          "Ember Saturday, gradual and fourth lesson",
+          "https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/missale.pdf#page=36"
+        ],
+        [
+          "First Sunday of Advent, collect and gradual",
+          "https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/missale.pdf#page=26"
+        ],
+        [
+          "Cantus Index g00519",
+          "https://cantusindex.org/id/g00519"
+        ],
+        [
+          "Bellelay Gradual, p. 22, melody with text",
+          "https://cantusdatabase.org/chant/638374/"
+        ],
+        [
+          "Peter Lombard, PL 191, col. 828",
+          "https://archive.org/download/patrologiaecurs122unkngoog/page/n417_large.jpg"
+        ],
+        [
+          "Peter Lombard, PL 191, col. 831",
+          "https://archive.org/download/patrologiaecurs122unkngoog/page/n419_large.jpg"
+        ],
+        [
+          "Psalm 88, Gallican text and numbering",
+          "https://vulgate.org/ot/psalms_88.htm"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Peter Lombard, Glossae continuae in Psalmos, with notated missal strips",
+        "content": [
+          {
+            "locus": "Lower binding strip on Bild 2",
+            "text_language": "Latin",
+            "title": "Missale notatum",
+            "description": "Sabbato quatuor temporum Adventus, gradual Domine Deus virtutum and fourth lesson, Isaiah 45:1. The lower binding strip pairs a notated gradual with the lesson about Cyrus for Ember Saturday in Advent. The other strip appears to preserve the collect for the first Sunday of Advent.",
+            "remarks": "The lower strip contains part of the Mass of Ember Saturday in Advent, with the first Sunday of Advent a possibility for the upper strip."
+          }
+        ],
+        "bibliography": [
+          "Missale Nidrosiense (1519), ed. Ingrid Sperber, Oslo, National Library of Norway, 2019, pp. 35–36, cf. pp. 26–27. Melody compared with Cantus Database, Porrentruy, Bibliothèque cantonale jurassienne, 18, 022, item 2."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Petrus Lombardus · Glossae continuae in Ps. 1-150",
+      "location": "right edge, lower written strip at y 665–1195, music beside the red traces at the start of the lesson, after rotating 90° clockwise",
+      "cue": "Domine deus uirtu… / … Xpo meo ci | ro cuius apprehendi dex | teram ut subiciam …",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001518_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1001518_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-1518",
+      "order": 199,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missale notatum, Sabbato quatuor temporum Adventus, gradual Domine Deus virtutum and fourth lesson, Isaiah 45:1",
+      "note": "The lower binding strip pairs a notated gradual with the lesson about Cyrus for Ember Saturday in Advent. The other strip appears to preserve the collect for the first Sunday of Advent.",
+      "catalogue_date": "first half of the 13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001518/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001518_00002/full/240,/90/default.jpg",
+      "verify": "https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/missale.pdf#page=36",
+      "print": "dominus deus noster. Graduale Domine deus virtutum, conuerte nos … Hec dicit dominus: Christo meo Cyro, cuius apprehendi dexteram, vt subiciam ante faciem eius gentes",
+      "print_location": "Missale Nidrosiense, ed. Sperber, p. 36, end of Isaiah 40, gradual and beginning of Isaiah 45"
+    },
+    {
+      "mpo": 9656,
+      "codex": "Codex 1207",
+      "host": "5104.1 Strödda militiehandlingar före 1631 Del 1: Armén A:3 Finland 1571",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1009656",
+      "source_links": [
+        [
+          "Mainz f. 125v",
+          "https://digi.ub.uni-heidelberg.de/diglitData/image/mzstb_hs_i_53/3/mzstb_hs_i_53_125v.jpg"
+        ],
+        [
+          "Theme and introduction, f. 124v",
+          "https://digi.ub.uni-heidelberg.de/diglitData/image/mzstb_hs_i_53/3/mzstb_hs_i_53_124v.jpg"
+        ],
+        [
+          "Relatives and friends, f. 125r",
+          "https://digi.ub.uni-heidelberg.de/diglitData/image/mzstb_hs_i_53/3/mzstb_hs_i_53_125r.jpg"
+        ],
+        [
+          "Table, f. 1r",
+          "https://digi.ub.uni-heidelberg.de/diglitData/image/mzstb_hs_i_53/3/mzstb_hs_i_53_001r.jpg"
+        ],
+        [
+          "Continuation, f. 126r",
+          "https://digi.ub.uni-heidelberg.de/diglitData/image/mzstb_hs_i_53/3/mzstb_hs_i_53_126r.jpg"
+        ],
+        [
+          "Heidelberg catalogue and attribution",
+          "https://digi.ub.uni-heidelberg.de/diglit/iiif/mzstb_hs_i_53/manifest.json"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Jordan of Quedlinburg, Opus postillarum et sermonum de tempore",
+        "content": [
+          {
+            "locus": "Bild 4, Bild 3",
+            "text_language": "Latin",
+            "title": "Opus postillarum et sermonum de tempore",
+            "description": "Stockholm sermon 81 on Luke 5:11 (Mainz 344). The theme of sermon 81 is the disciples leaving everything to follow Jesus. Jordan explains what they leave, moving from possessions to family, life and self-love.",
+            "remarks": "The two sides preserve part of the discussion of relictis omnibus, with fuller quotations than in Mainz, and the sermon opening itself is supplied from the comparison copy.",
+            "persons": "Jordan of Quedlinburg"
+          }
+        ],
+        "bibliography": [
+          "Jordan of Quedlinburg, Opus postillarum et sermonum de tempore. Mainz, Wissenschaftliche Stadtbibliothek, Hs I 53 (1447), f. 1r and ff. 124va–126ra, no. 344."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Jordan of Quedlinburg"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Iordanus de Quedlinburgo · Sermones",
+      "location": "F. 2v, right column, y 223–684, under the red number 81",
+      "cue": "Et hic modus convenit primo discipulatui … Alio modo relinquitur amor naturalis",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1009656_00004/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1009656_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-9656",
+      "order": 200,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Jordan of Quedlinburg, Opus postillarum et sermonum de tempore, Stockholm sermon 81 on Luke 5:11 (Mainz 344)",
+      "note": "The theme of sermon 81 is the disciples leaving everything to follow Jesus. Jordan explains what they leave, moving from possessions to family, life and self-love.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1009656/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1009656_00004/full/240,/0/default.jpg",
+      "verify": "https://digi.ub.uni-heidelberg.de/diglitData/image/mzstb_hs_i_53/3/mzstb_hs_i_53_125v.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 9739,
+      "codex": "",
+      "host": "5111 Arv och eget 10:2 1550",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1009739",
+      "source_links": [
+        [
+          "Paris, ff. 63v–64r",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90765425/f65/full/max/0/default.jpg"
+        ],
+        [
+          "Paris, ff. 64v–65r",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90765425/f66/full/max/0/default.jpg"
+        ],
+        [
+          "Paris, f. 63r and marginal text",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90765425/f64/full/max/0/default.jpg"
+        ],
+        [
+          "BnF manuscript description and title",
+          "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b90765425/manifest.json"
+        ],
+        [
+          "Chapter and paragraph numbering",
+          "https://la.wikisource.org/wiki/Revelationes/VIII#:~:text=Post%20hec%20autem%20vidi%20illum%20alium%20regem"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Bridget of Sweden, Revelationes",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1, Bild 3, Bild 4",
+            "text_language": "Latin",
+            "title": "Revelationes",
+            "description": "VIII.48, especially §§182–201. The devil can touch the king’s soul but cannot see it for the light from its breast. The angel can see it but cannot touch it. The book in the pulpit calls for an explanation.",
+            "remarks": "The four photographs show parts of the vision of the three kings, including the dialogue about the king in purgatory.",
+            "persons": "Bridget of Sweden"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 3324, S. Birgitta Suecica, Revelationum liber VIII, ff. 63r–64v, especially f. 64r. Latin Wikisource, Revelationes VIII, cap. 48, §§169, 182–201."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Bridget of Sweden"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Theologischer Text",
+      "location": "right column, from the third full line through the question from the book, y 83–710",
+      "cue": "tenebrosi oculi mei ... propter fulgorem cuiusdam claritatis procedentis de pectore eius",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1009739_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1009739_00001/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1009739_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1009739_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-9739",
+      "order": 201,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Bridget of Sweden, Revelationes, VIII.48, especially §§182–201",
+      "note": "The devil can touch the king’s soul but cannot see it for the light from its breast. The angel can see it but cannot touch it. The book in the pulpit calls for an explanation.",
+      "catalogue_date": "14th or 15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1009739/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1009739_00002/full/240,/0/default.jpg",
+      "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90765425/f65/full/max/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 10506,
+      "codex": "Codex 1399",
+      "host": "522.23 Slott och gårdar 30:1 1593-1597 Vadastena slott",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1010506",
+      "source_links": [
+        [
+          "Rome, cols. 105–106",
+          "https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz001646j5/full/2150,/0/default.jpg"
+        ],
+        [
+          "Rome, cols. 103–104",
+          "https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0016449k/full/2300,/0/default.jpg"
+        ],
+        [
+          "Rome, cols. 107–108",
+          "https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz001646kp/full/2150,/0/default.jpg"
+        ],
+        [
+          "Roman title page",
+          "https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0014s016/full/2150,/0/default.jpg"
+        ],
+        [
+          "X 1.5.4 with additional matter",
+          "https://www.intratext.com/IXT/LAT0833/_P22.HTM"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Decretales Gregorii IX cum Glossa ordinaria",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2",
+            "text_language": "Latin",
+            "title": "Decretales Gregorii IX cum Glossa ordinaria",
+            "description": "X 1.5.4, Bonae memoriae, De postulatione praelatorum. The canons of Esztergom divide over two candidates for archbishop. One group renews its petition and the other summons the canons to chapter. The lower margins preserve parts of the ordinary gloss.",
+            "remarks": "The selected passages on both faces belong to X 1.5.4 and its gloss, leaving the smaller annotations and the separately catalogued Fr 21263 outside the identification."
+          }
+        ],
+        "bibliography": [
+          "Decretales D. Gregorii Papae IX, suae integritati una cum glossis restitutae (Rome, In aedibus Populi Romani, 1582), cols. 103–107, especially the glosses Certiores, Diffidere and Pallium."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Decretales Gregorii IX. cum Glossa ordinaria?",
+      "location": "Large script in the middle of the strip, y 616–1234, and lower gloss, y 1465–1680",
+      "cue": "recedere nolu… …ouarunt eand… … partem alteram … Ceteri uero qui … ad capitulum",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010506_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1010506_00002/full/max/0/default.jpg"
+      },
+      "id": "MPO-10506",
+      "order": 202,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Decretales Gregorii IX cum Glossa ordinaria, X 1.5.4, Bonae memoriae, De postulatione praelatorum",
+      "note": "The canons of Esztergom divide over two candidates for archbishop. One group renews its petition and the other summons the canons to chapter. The lower margins preserve parts of the ordinary gloss.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1010506/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1010506_00001/full/max/0/default.jpg",
+      "verify": "https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz001646j5/full/2150,/0/default.jpg",
+      "print": "Post haec mandato nostro recepto … conuenerant, ab eius postulatione recedere noluerunt, sed innouauerunt eandem … qui in partem alteram declinarant … Caeteri vero qui … conuenientes in vnum, caeteros canonicos ad capitulum conuocarunt … remansisse facultatem liberam eligendi",
+      "print_location": "Rome 1582, col. 105 from Post haec through col. 106, opening lines"
+    },
+    {
+      "mpo": 10092,
+      "codex": "",
+      "host": "5119 Boskaps m fl längder Norrland 10:1 1628",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1010092",
+      "source_links": [
+        [
+          "Testis III, oath and obligation to testify",
+          "https://archive.org/details/OEXV491RES/page/n636/mode/1up"
+        ],
+        [
+          "Testis III, when testimony is required",
+          "https://archive.org/details/OEXV491RES/page/n637/mode/1up"
+        ],
+        [
+          "Opening of Testis III",
+          "https://archive.org/details/OEXV491RES/page/n635/mode/1up"
+        ],
+        [
+          "Votum IV, preceding cases",
+          "https://archive.org/details/OEXV491RES/page/n663/mode/1up"
+        ],
+        [
+          "Votum IV, recall and coerced consent",
+          "https://archive.org/details/OEXV491RES/page/n664/mode/1up"
+        ],
+        [
+          "Transition to Votum V",
+          "https://archive.org/details/OEXV491RES/page/n665/mode/1up"
+        ],
+        [
+          "Edition and attribution",
+          "https://archive.org/details/OEXV491RES"
+        ],
+        [
+          "Aquinas, II-II, q. 70, a. 1",
+          "https://www.corpusthomisticum.org/sth3061.html#42030"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Bartholomew of San Concordio, Summa de casibus conscientiae (Summa Pisana)",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1, Bild 3, Bild 4",
+            "text_language": "Latin",
+            "title": "Summa de casibus conscientiae (Summa Pisana)",
+            "description": "Testis III and Votum IV–V. One leaf asks what witnesses swear and when they must testify. The other moves from spouses entering religious life to the commutation of vows.",
+            "remarks": "Selected passages on both faces of each leaf agree with the Albi print, with some differences in word order and an apparently shorter clause on testimony.",
+            "persons": "Bartholomew of San Concordio"
+          }
+        ],
+        "bibliography": [
+          "Bartholomaeus de Sancto Concordio, Summa de casibus conscientiae, Albi, Printer of Pius II, Epistola de remedio amoris, by 1475. Paris, Bibliothèque Sainte-Geneviève, OEXV 491 RES, Internet Archive scans n635–637 and n663–665."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Bartholomew of San Concordio"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Kanonistischer Traktat",
+      "location": "Left column, red paragraph mark at y 610 and following lines, y 450–1070",
+      "cue": "Utrum homo teneatur ad testimonium ferendum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010092_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1010092_00001/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1010092_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1010092_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-10092",
+      "order": 203,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Bartholomew of San Concordio, Summa de casibus conscientiae (Summa Pisana), Testis III and Votum IV–V",
+      "note": "One leaf asks what witnesses swear and when they must testify. The other moves from spouses entering religious life to the commutation of vows.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1010092/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1010092_00002/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/OEXV491RES/page/n636/mode/1up"
+    },
+    {
+      "mpo": 11561,
+      "codex": "",
+      "host": "S 207 Uppland 1551",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011561",
+      "source_links": [
+        [
+          "XI.3–4, 1061b",
+          "https://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics/l11#bk1061b5"
+        ],
+        [
+          "XI.2, 1060b",
+          "https://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics/l11#bk1060b5"
+        ],
+        [
+          "XI.12, 1068a",
+          "https://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics/l11#bk1068a30"
+        ],
+        [
+          "End of XI",
+          "https://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics/l11#bk1069a10"
+        ],
+        [
+          "XII.1",
+          "https://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics/l12#p246"
+        ],
+        [
+          "XII.2",
+          "https://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics/l12#bk1069b15"
+        ],
+        [
+          "Translation and edition",
+          "https://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics#William_of_Moerbeke"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Aristotle, Metaphysica",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1, Bild 3, Bild 4",
+            "text_language": "Latin",
+            "title": "Metaphysica",
+            "description": "XI.2–5, XI.12 and XII.1–2, in Latin. A question about one science of things differing in genus leads into the mathematician’s use of common principles. The second leaf preserves the turn from motion to substance at the opening of Book XII.",
+            "remarks": "The Logic Museum identifies its comparison text as Moerbeke’s translation. Page numbers follow its transcription. We did not collate the printed edition or distinguish between Latin versions.",
+            "persons": "Aristotle"
+          }
+        ],
+        "bibliography": [
+          "Aristotle, Metaphysica, trans. William of Moerbeke, ed. Gudrun Vuillemin-Diem, Aristoteles Latinus XXV.3.2 (1995), pp. 222–226, 243–248, Latin transcription in The Logic Museum."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Aristotle"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Philosophischer Traktat",
+      "location": "Iv, right column, two red paragraph marks at y 739–950, after rotating 90° counterclockwise",
+      "cue": "Quoniam autem et mathematicus utitur communibus proprie",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011561_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1011561_00001/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1011561_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1011561_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-11561",
+      "order": 204,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "arts",
+      "identification": "Aristotle, Metaphysica, XI.2–5, XI.12 and XII.1–2, in Latin",
+      "note": "A question about one science of things differing in genus leads into the mathematician’s use of common principles. The second leaf preserves the turn from motion to substance at the opening of Book XII.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011561/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011561_00002/full/240,/270/default.jpg",
+      "verify": "https://www.logicmuseum.com/wiki/Authors/Aristotle/metaphysics/l11#bk1061b5"
+    },
+    {
+      "mpo": 1458,
+      "codex": "Codex 208",
+      "host": "5121.06 Västergötlands handlingar 1586:20:1a",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001458",
+      "source_links": [
+        [
+          "Causam electionis and glosses, scan 18",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00094460_00018/full/2100,/0/default.jpg"
+        ],
+        [
+          "Edition and attribution",
+          "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00094460/manifest"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Giovanni d’Andrea, Glossa ordinaria in Constitutiones Clementinas",
+        "content": [
+          {
+            "locus": "Bild 1, larger writing to the left of the two marginal notes",
+            "text_language": "Latin",
+            "title": "Glossa ordinaria in Constitutiones Clementinas",
+            "description": "Clem. 1.3.3 Causam electionis, Communiter to Solemniter. The gloss explains how to give notice of an appeal when the house is distant or the benefice rural. It goes on to warn against exploiting someone’s absence to give notice.",
+            "remarks": "The larger writing preserves the ordinary gloss on the publication of appeals, with two further notes in smaller script whose compiler is unknown.",
+            "persons": "Giovanni d’Andrea"
+          }
+        ],
+        "bibliography": [
+          "Clement V, Constitutiones, with the apparatus of Johannes Andreae, Nuremberg, Anton Koberger, 15 January 1482, Bayerische Staatsbibliothek, 2 Inc.c.a. 1185, scan 18, right column of glosses, k–u."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Giovanni d’Andrea"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Constitutiones Clementinae cum Glossa ordinaria?",
+      "location": "line ends in the left text column of both parts of the reconstructed image, y 100–384 and 480–751",
+      "cue": "cathedrali propter domus distantiam … rurale et si non sit ibi notarius … captata opportunitate … Solemniter volumus publicari",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001458_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1458",
+      "order": 205,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Giovanni d’Andrea, Glossa ordinaria in Constitutiones Clementinas, Clem. 1.3.3 Causam electionis, Communiter to Solemniter",
+      "note": "The gloss explains how to give notice of an appeal when the house is distant or the benefice rural. It goes on to warn against exploiting someone’s absence to give notice.",
+      "catalogue_date": "1342",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001458/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001458_00001/full/240,/0/default.jpg",
+      "verify": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00094460_00018/full/2100,/0/default.jpg",
+      "print": "si equaliter habitaret in duobus locis … de sepul. cum quis … ex remotione loci statuitur ius diuersum … In utroque casu. s. cum publicatio fit ad domum vel in ecclesia cathedrali propter domus distantiam … campestre vel rurale. et si non sit ibi notarius … intimationem ad domum fieri oportebit … in pluribus locis fiat publicatio … captata opportunitate absentis illorum … insinuari faciunt tales intimationes … § omne. coll. viii … Solenniter. volumus publicari",
+      "print_location": "BSB bsb00094460, scan 18, right column below the main text, end of k through u"
+    },
+    {
+      "mpo": 11656,
+      "codex": "",
+      "host": "S 343",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011656",
+      "source_links": [
+        [
+          "Machometum through Multorum, right margin",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00094460_00093/full/2100,/0/default.jpg"
+        ],
+        [
+          "Diverse through Tacta at left and Secreto at upper right",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00094460_00095/full/2100,/0/default.jpg"
+        ],
+        [
+          "Edition and attribution",
+          "https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00094460/manifest"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Giovanni d’Andrea, Glossa ordinaria in Constitutiones Clementinas",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2",
+            "text_language": "Latin",
+            "title": "Glossa ordinaria in Constitutiones Clementinas",
+            "description": "Clem. 5.2, c. un. Cedit and 5.3.1 Multorum. A medieval polemical legend about Muhammad leads into the summary of the powers of bishops and inquisitors. The other face follows the same gloss on prison keys, delegation and the oath of the guards.",
+            "remarks": "Both faces preserve the ordinary gloss, including the transition to Multorum and the discussion of the guards’ oath.",
+            "persons": "Giovanni d’Andrea"
+          }
+        ],
+        "bibliography": [
+          "Clement V, Constitutiones, with the apparatus of Johannes Andreae, Nuremberg, Anton Koberger, 15 January 1482, Bayerische Staatsbibliothek, 2 Inc.c.a. 1185, scans 93 and 95."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Giovanni d’Andrea"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Kommentar zu Constitutiones Clementinae",
+      "location": "right edge of the strip, y 495–972, across the large red M, after rotating 90° counterclockwise",
+      "cue": "recipiebat grana … os ad aurem … instruebat … dedit legem",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011656_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1011656_00002/full/max/0/default.jpg"
+      },
+      "id": "MPO-11656",
+      "order": 206,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Giovanni d’Andrea, Glossa ordinaria in Constitutiones Clementinas, Clem. 5.2, c. un. Cedit and 5.3.1 Multorum",
+      "note": "A medieval polemical legend about Muhammad leads into the summary of the powers of bishops and inquisitors. The other face follows the same gloss on prison keys, delegation and the oath of the guards.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011656/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011656_00001/full/240,/270/default.jpg",
+      "verify": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00094460_00093/full/2100,/0/default.jpg"
+    },
+    {
+      "mpo": 8297,
+      "codex": "Codex 501",
+      "host": "5142 Baltiska fogderäkenskaper 129:3 F 399 Wittensten 1590",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1008297",
+      "source_links": [
+        [
+          "Passion homily, f. 157v",
+          "https://kp.rusneb.ru/attachments_new/attachment/618d7c71406465145bc3beec/middle-page-318.jpg"
+        ],
+        [
+          "Heading for 29 March, f. 157r",
+          "https://kp.rusneb.ru/attachments_new/attachment/618d7c71406465145bc3beec/middle-page-317.jpg"
+        ],
+        [
+          "Transition to John, f. 158r",
+          "https://kp.rusneb.ru/attachments_new/attachment/618d7c71406465145bc3beec/middle-page-319.jpg"
+        ],
+        [
+          "High resolution viewer, scan 318",
+          "https://kp.rusneb.ru/item/reader/prolog-pervaya-polovina-mart---avgust?page=318"
+        ],
+        [
+          "Volgograd copy, 1643",
+          "https://kp.rusneb.ru/item/material/prolog-pervaya-polovina-mart---avgust"
+        ],
+        [
+          "Cyrillica Suecana, A24",
+          "https://gupea.ub.gu.se/server/api/core/bitstreams/841951ef-d94a-4ae3-a730-fcf5f04e4338/content#page=7"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Prolog, Homily on the Passion of Christ",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Church Slavonic",
+            "title": "Prolog, Homily on the Passion of Christ",
+            "description": "29 March, conclusion before the commemoration of John Climacus on 30 March. The closing praise of Christ leads into the next day’s Life of John Climacus. The comparison text places the homily on 29 March.",
+            "remarks": "The March date and the homily title follow the printed parallel. The surviving manuscript lacks the start of the homily and has a shorter ending."
+          }
+        ],
+        "bibliography": [
+          "Пролог. Первая половина (март – август), Moscow, Печатный двор, 6 December 1643, variant A, Volgograd Regional Universal Scientific Library, 86.3П809, ff. 157r–158r, scans 317–319. A. Granberg et al., Cyrillica Suecana 1 (2010), p. 7, A24."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Prolog",
+      "location": "right column, lines 1–19 above the red М, y 211–973",
+      "cue": "ѿ льсти избавити родъ … и ѿ научения дьявола",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008297_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-8297",
+      "order": 207,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Prolog, Homily on the Passion of Christ, 29 March, conclusion before the commemoration of John Climacus on 30 March",
+      "note": "The closing praise of Christ leads into the next day’s Life of John Climacus. The comparison text places the homily on 29 March.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1008297/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1008297_00001/full/240,/0/default.jpg",
+      "verify": "https://kp.rusneb.ru/attachments_new/attachment/618d7c71406465145bc3beec/middle-page-318.jpg"
+    },
+    {
+      "mpo": 1044,
+      "codex": "",
+      "host": "5121.06 Västergötlands handlingar 1552:7:2",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001044",
+      "source_links": [
+        [
+          "Paris, Latin 518, f. 358v",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10029582g/f722/full/max/0/default.jpg"
+        ],
+        [
+          "Rouse and Rouse, list of witnesses, p. 29",
+          "https://heyjoe.fbk.eu/index.php/afp/article/download/12081/12082#page=29"
+        ],
+        [
+          "Distinguishing the concordances, pp. 17–20",
+          "https://heyjoe.fbk.eu/index.php/afp/article/download/12081/12082#page=17"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Concordantiae Bibliae (Cuilibet volenti)",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Concordantiae Bibliae (Cuilibet volenti)",
+            "description": "Third Dominican concordance, entries Tacens through Talentum. The short excerpts and order of the T entries match the third Dominican concordance. The passage distinguishes it from the earlier concordance associated with Hugh of Saint-Cher.",
+            "remarks": "The sequence and extent of excerpts on Bild 1 agree with the third Dominican concordance in Paris, Latin 518. Individual authorship is uncertain."
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 518, f. 358v (view 722), col. 1. Richard H. Rouse and Mary A. Rouse, “The Verbal Concordance to the Scriptures,” Archivum Fratrum Praedicatorum 44 (1974), 5–30, esp. 17–21, 25 and 29."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Conradus Halberstadensis / Hugo de S.Caro? · Concordantiae Bibliae",
+      "location": "First column, from the red T of Tacens to the plural Talenta near the foot, y 390–1430",
+      "cue": "Tacendi … Tacitus … Tacite … Taphnis … Thalamus … Talentum … Talenta",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001044_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-1044",
+      "order": 208,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Concordantiae Bibliae (Cuilibet volenti), Third Dominican concordance, entries Tacens through Talentum",
+      "note": "The short excerpts and order of the T entries match the third Dominican concordance. The passage distinguishes it from the earlier concordance associated with Hugh of Saint-Cher.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001044/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001044_00001/full/240,/0/default.jpg",
+      "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10029582g/f722/full/max/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 483,
+      "codex": "",
+      "host": "5121.04 Östergötlands handlingar 1592:7:2",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1000483",
+      "source_links": [
+        [
+          "Latin 16475, ff. 84v–85r",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100333463/f92/full/max/0/default.jpg"
+        ],
+        [
+          "Latin 16475, f. 85v on left",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100333463/f93/full/max/0/default.jpg"
+        ],
+        [
+          "Latin 16475, ff. 82v–83r",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100333463/f90/full/max/0/default.jpg"
+        ],
+        [
+          "Latin 16475, ff. 83v–84r",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100333463/f91/full/max/0/default.jpg"
+        ],
+        [
+          "Latin 3546C, ff. 84v–85r",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100346884/f88/full/max/0/default.jpg"
+        ],
+        [
+          "BnF description and concordance, no. 34",
+          "https://iiif.biblissima.fr/collections/manifest/ed8c3d9126d878b5a8ee91d7663dfb4a210152aa"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Dominica in ramis palmarum",
+        "content": [
+          {
+            "locus": "Bild 3, Bild 2, Bild 1",
+            "text_language": "Latin",
+            "title": "Dominica in ramis palmarum",
+            "description": "William of Mailly, Sermones de tempore, Schneyer II, no. 34, in a shorter form. The Palm Sunday sermon pairs seven honors paid to Christ with insults on Good Friday. In the seventh, the humble make room for their king by taking only a corner of their own house.",
+            "remarks": "The wording varies and some examples are shorter in Stockholm, so the identification concerns this sermon alone and leaves the compiler and provenance open."
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 16475, ff. 82v–85v, especially 83ra, 84va–85ra and 85rb–85va. Compare Latin 3546C, ff. 82v–85v, catalogued under Guillelmus de Malliaco, Schneyer II, no. 34."
+        ]
+      },
+      "image": 3,
+      "catalogue": "Sermones",
+      "location": "Right leaf, left column, from the red S of Septimo at y 355 to the lodging analogy near y 870",
+      "cue": "in hospicio cordis et ponunt se quasi in angulo domus",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1000483_00003/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1000483_00002/full/max/0/default.jpg",
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1000483_00001/full/max/0/default.jpg"
+      },
+      "id": "MPO-483",
+      "order": 209,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Dominica in ramis palmarum, William of Mailly, Sermones de tempore, Schneyer II, no. 34, in a shorter form",
+      "note": "The Palm Sunday sermon pairs seven honors paid to Christ with insults on Good Friday. In the seventh, the humble make room for their king by taking only a corner of their own house.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1000483/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1000483_00003/full/240,/0/default.jpg",
+      "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b100333463/f92/full/max/0/default.jpg",
+      "print": "Septimo honorauerunt eum … gloriam de bonis operibus … in hospitio cordis et ponunt se quasi in angulo domus ut dō faciant maiorem locum",
+      "print_location": "Paris, BnF, Latin 16475, f. 85rb and top of f. 85va",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 1401,
+      "codex": "Codex 840",
+      "host": "5121.06 Västergötlands handlingar 1585:5B (avt)",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1001401",
+      "source_links": [
+        [
+          "Ten virgins, Common of Virgins",
+          "https://media.musicasacra.com/pdf/romanmissal_classical.pdf#page=998"
+        ],
+        [
+          "Talents, Common of a Confessor Bishop",
+          "https://media.musicasacra.com/pdf/romanmissal_classical.pdf#page=987"
+        ],
+        [
+          "Missal title page",
+          "https://media.musicasacra.com/pdf/romanmissal_classical.pdf#page=1"
+        ],
+        [
+          "Clementine Vulgate, Matthew 25",
+          "https://vulgata.linguasacra.org/bible/matthew/25/"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Unidentified philosophical text with a strip of Gospel readings",
+        "content": [
+          {
+            "locus": "Sewn strip only, Bild 2 and Bild 3",
+            "text_language": "Latin",
+            "title": "Gospel readings on a sewn strip from an unidentified liturgical book",
+            "description": "Matthew 25, parts of verses 7–11 and 14–16. A strip sewn to the philosophical leaves preserves parts of two Gospel readings. The virgins ask for oil for their lamps on one face, and a man entrusts his property to his servants on the other.",
+            "remarks": "The two passages belong to the sewn strip alone. The identification leaves the main manuscript and the liturgical use open."
+          }
+        ],
+        "bibliography": [
+          "Missale Romanum, reprint of the 28th edition, Bonn, Aedibus Palmarum, 2004, Commune Virginum, p. [32], and Commune Confessoris Pontificis, p. [21]."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Philosophischer Text?",
+      "location": "Large black script at the right edge by the sewing, y 831–1241",
+      "cue": "Date nobis ... nostre exting... ... nobis et vob... ... emite vob... Du...",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1001401_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1001401_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-1401",
+      "order": 210,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Gospel readings on a sewn strip from an unidentified liturgical book, Matthew 25, parts of verses 7–11 and 14–16",
+      "note": "A strip sewn to the philosophical leaves preserves parts of two Gospel readings. The virgins ask for oil for their lamps on one face, and a man entrusts his property to his servants on the other.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1001401/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1001401_00002/full/240,/0/default.jpg",
+      "verify": "https://media.musicasacra.com/pdf/romanmissal_classical.pdf#page=998",
+      "print": "Lampades suas. Fatuae autem sapientibus dixerunt ... Date nobis ... nostrae exstinguuntur ... nobis et vobis ... et emite vobis. Dum autem ... ad nuptias ... Novissime",
+      "print_location": "Missale Romanum, Commune Virginum, p. [32], right column, Matthew 25, 7–11"
+    },
+    {
+      "mpo": 11426,
+      "codex": "Codex 1004",
+      "host": "Obestämd arkivalisk proveniens 318",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011426",
+      "source_links": [
+        [
+          "Bordeaux, ff. 99v–100r",
+          "https://selene.bordeaux.fr/in/imageReader.xhtml?id=ark:/27705/330636101_MS_0163&ark=/ark:/27705/330636101_MS_0163&pageIndex=100"
+        ],
+        [
+          "Bordeaux, ff. 97v–98r",
+          "https://selene.bordeaux.fr/in/imageReader.xhtml?id=ark:/27705/330636101_MS_0163&ark=/ark:/27705/330636101_MS_0163&pageIndex=98"
+        ],
+        [
+          "Bordeaux catalogue and attribution",
+          "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm%3AEADC%3AD28010562"
+        ],
+        [
+          "Oxford bibliography, William of Ware, II, question 9",
+          "https://www.theology.ox.ac.uk/boundsci/eternity-world"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "William of Ware (attributed), Quaestiones in IV libros Sententiarum",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2",
+            "text_language": "Latin",
+            "title": "Quaestiones in IV libros Sententiarum",
+            "description": "Book II, question 9, on whether a creature as such could have existed from eternity. The writer distinguishes having existed from eternity from having begotten offspring from eternity. The next reply explains why a creature cannot be compared with the Son of God.",
+            "remarks": "The two main columns correspond to replies and authorities in question 9, with losses at the breaks. The comparison does not establish a recension.",
+            "persons": "William of Ware (attributed)"
+          }
+        ],
+        "bibliography": [
+          "Bordeaux, Bibliothèque municipale, MS 163, fourteenth century, f. 97vb and ff. 99vb–100ra."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "William of Ware (attributed)"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Guilelmus de Wara · Commentarii ad libros IV Sententiarum Petri Lombardi",
+      "location": "Right column, y 743–988, across the red and blue paragraph signs, after rotating 90° counterclockwise",
+      "cue": "generasse ab eterno et tamen potuit fuisse ab eterno ... de coeternitate filii Dei",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011426_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1011426_00002/full/max/0/default.jpg"
+      },
+      "id": "MPO-11426",
+      "order": 211,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "William of Ware (attributed), Quaestiones in IV libros Sententiarum, II, question 9, on creation from eternity",
+      "note": "The writer distinguishes having existed from eternity from having begotten offspring from eternity. The next reply explains why a creature cannot be compared with the Son of God.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011426/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011426_00001/full/240,/270/default.jpg",
+      "verify": "https://selene.bordeaux.fr/in/imageReader.xhtml?id=ark:/27705/330636101_MS_0163&ark=/ark:/27705/330636101_MS_0163&pageIndex=100",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 2773,
+      "codex": "Codex 297",
+      "host": "5121.14 Ångermanlands handlingar 1569:6:1",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1002773",
+      "source_links": [
+        [
+          "Bruges f. 69v",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A71f3ffb8-2a88-11ec-8310-b503ea606812/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 70v",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A80730e75-2a88-11ec-8310-98c5cbcbad11/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 69r",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A72c8b38d-2a88-11ec-8310-cfd662c825e8/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 68r",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A779d951d-2a88-11ec-8310-ef64256dcf57/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 1r",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A83a11b1a-2a88-11ec-8310-a1d6e051b901/full/2450,/0/default.jpg"
+        ],
+        [
+          "Helsinki F.m.V.TH.AA.88, catalogue XML",
+          "https://fragmenta.kansalliskirjasto.fi/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:fragmenta.kansalliskirjasto.fi:10024/1193"
+        ],
+        [
+          "Attribution discussion, TM 1179",
+          "https://www.textmanuscripts.com/medieval/gregory-abbatibus-sermons-195882"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Postilla super evangelia dominicalia",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2 (left column)",
+            "title": "Postilla super evangelia dominicalia, Ascendit Moyses de campestribus (Deuteronomy 34,1)",
+            "text_language": "Latin",
+            "description": "David in flight and the death of Ahithophel, followed by the expulsion from the temple and trampling by horses.",
+            "remarks": "Bruges MS 013/142, ff. 68rb and 69ra–b. The attribution to Franciscus de Abbatibus is traditional."
+          },
+          {
+            "locus": "Bild 2 (opening according to MPO), Bild 3 and Bild 4 (continuation)",
+            "title": "Postilla super evangelia dominicalia, Ascendit iter pandens (Micah 2,13)",
+            "text_language": "Latin",
+            "description": "The continuation of the Ascension sermon. Jacob’s ladder, Ezekiel’s bread and the milk and honey of the promised land.",
+            "remarks": "Bruges MS 013/142, ff. 69rb, 69vb and 70va. MPO gives the opening on Iv."
+          }
+        ],
+        "bibliography": [
+          "Bruges, Grootseminarie Ten Duinen, MS 013/142, Postilla super evangelia dominicalia, 14th–15th century, ff. 1r, 68rb, 69ra–b, 69vb and 70va."
+        ]
+      },
+      "image": 3,
+      "catalogue": "Franciscus de Abbatibus · Sermones de tempore",
+      "location": "left column, from Job’s children to the ingredients of Ezekiel’s bread, y 252–1080",
+      "cue": "hec scala habet duo brachia … amor Dei … duas columpnas ereas … rigor discipline",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1002773_00003/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1002773_00001/full/max/0/default.jpg",
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1002773_00002/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1002773_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-2773",
+      "order": 212,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Postilla super evangelia dominicalia, Ascendit Moyses de campestribus (Deuteronomy 34,1) and Ascendit iter pandens (Micah 2,13)",
+      "note": "The passage before the catalogued Ascension opening belongs to the sermon on Moses climbing the mountain. The second leaf continues the Micah sermon through Jacob’s ladder and Joshua’s division of the promised land.",
+      "catalogue_date": "second half of the 14th to first half of the 15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1002773/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1002773_00003/full/240,/0/default.jpg",
+      "verify": "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A71f3ffb8-2a88-11ec-8310-b503ea606812/full/2450,/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 10888,
+      "codex": "Codex 1502",
+      "host": "710003 Kungliga arkiv K 339:1 1556 Finland",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1010888",
+      "source_links": [
+        [
+          "Bruges f. 86v",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A83e2047c-2a88-11ec-8310-f2f5e275e304/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 87r",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A7ebca6a1-2a88-11ec-8310-cc5acc70d220/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 85v",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A7a63e513-2a88-11ec-8310-870ce5e7815b/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 76r",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A78fa74ad-2a88-11ec-8310-a7dfc6cd412d/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 76v",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A86556424-2a88-11ec-8310-9c43a39bc6bb/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 75v",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A73310290-2a88-11ec-8310-d0829ecfbe83/full/2450,/0/default.jpg"
+        ],
+        [
+          "Bruges f. 1r",
+          "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A83a11b1a-2a88-11ec-8310-a1d6e051b901/full/2450,/0/default.jpg"
+        ],
+        [
+          "Helsinki F.m.V.TH.AA.87, catalogue XML",
+          "https://fragmenta.kansalliskirjasto.fi/oai/request?verb=GetRecord&metadataPrefix=oai_dc&identifier=oai:fragmenta.kansalliskirjasto.fi:10024/1192"
+        ],
+        [
+          "Attribution discussion, TM 1179",
+          "https://www.textmanuscripts.com/medieval/gregory-abbatibus-sermons-195882"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Postilla super evangelia dominicalia",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2",
+            "title": "Postilla super evangelia dominicalia, Cum turbe irruerent (Luke 5,1)",
+            "text_language": "Latin",
+            "description": "The four ways in Proverbs 30 and the two ships, followed by Jonah.",
+            "remarks": "Bruges MS 013/142, ff. 85vb, 86va and 87ra. The attribution to Franciscus de Abbatibus is traditional."
+          },
+          {
+            "locus": "Bild 3, Bild 4",
+            "title": "Postilla super evangelia dominicalia, Sic Deus dilexit mundum (John 3,16)",
+            "text_language": "Latin",
+            "description": "Pentecost Monday. The sending of the Spirit and the gift of languages lead into the section on divine light.",
+            "remarks": "Bruges MS 013/142, ff. 75vb–76va."
+          }
+        ],
+        "bibliography": [
+          "Bruges, Grootseminarie Ten Duinen, MS 013/142, Postilla super evangelia dominicalia, 14th–15th century, ff. 1r, 75vb–76va, 85vb, 86va and 87ra."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Franciscus de Abbatibus · Sermones de tempore",
+      "location": "left column, from the underlined Tria sunt to the ship and the way of youth, y 528–938",
+      "cue": "Aquila volans in altum … volare super vicinos … navis … avaros",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010888_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1010888_00002/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1010888_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1010888_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-10888",
+      "order": 213,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Postilla super evangelia dominicalia, Cum turbe irruerent (Luke 5,1) and Sic Deus dilexit mundum (John 3,16), Pentecost Monday",
+      "note": "The eagle flies above its neighbours like a proud man, and the ship at risk at sea stands for the greedy. The other leaf explains how listeners understood the apostles at Pentecost.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1010888/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1010888_00001/full/240,/0/default.jpg",
+      "verify": "https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A83e2047c-2a88-11ec-8310-f2f5e275e304/full/2450,/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 8463,
+      "codex": "",
+      "host": "55412 Östersjöprovinsernas tull- och licenträkenskaper 4:1 Reval 1612",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1008463",
+      "source_links": [
+        [
+          "F. 160r, Climia to De plumbo",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00061068_00323/full/full/0/default.jpg"
+        ],
+        [
+          "F. 159v, De pumice to De climia",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00061068_00322/full/full/0/default.jpg"
+        ],
+        [
+          "F. 168r, explicit",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00061068_00339/full/full/0/default.jpg"
+        ],
+        [
+          "Title page",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00061068_00005/full/full/0/default.jpg"
+        ],
+        [
+          "Ventura on the translation, note 37",
+          "https://cris.unibo.it/retrieve/e1dcb337-3261-7715-e053-1705fe0a6cc9/VENTURA%2C%20Ps.%20Serapion.pdf#page=23"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Liber aggregatus de simplicibus medicinis (Pseudo-Serapion)",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1",
+            "text_language": "Latin",
+            "title": "Liber aggregatus de simplicibus medicinis (Pseudo-Serapion)",
+            "description": "Mineral drugs, chapters 417–419 in the Venice 1497 edition. Two chapter breaks link the use of burnt horn to clean teeth, the preparation of climia from furnace deposits and the properties of lead. The Stockholm copy repeats the test of melting in fire.",
+            "remarks": "The two visible faces preserve parts of three successive chapters with variant headings and a repetition in the lead entry."
+          }
+        ],
+        "bibliography": [
+          "Pseudo-Serapion, Liber aggregatus de simplicibus medicinis, printed as Liber Serapionis de simplici medicina, Venice, Bonetus Locatellus for Octavianus Scotus, 1497, ff. 159vb–160ra, chapters 417–419, Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 3538, scans 322–323."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Naturwissenschaftlicher Text",
+      "location": "IIr, left column around the red initial, y 755–1330",
+      "cue": "loco tuthie … in sole et reponitur … plumbum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008463_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1008463_00001/full/max/0/default.jpg"
+      },
+      "id": "MPO-8463",
+      "order": 214,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "science",
+      "identification": "Liber aggregatus de simplicibus medicinis (Pseudo-Serapion), Mineral drugs, chapters 417–419 in the Venice 1497 edition",
+      "note": "Two chapter breaks link the use of burnt horn to clean teeth, the preparation of climia from furnace deposits and the properties of lead. The Stockholm copy repeats the test of melting in fire.",
+      "catalogue_date": "13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1008463/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1008463_00002/full/240,/0/default.jpg",
+      "verify": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00061068_00323/full/full/0/default.jpg"
+    },
+    {
+      "mpo": 5920,
+      "codex": "",
+      "host": "5121.05 Smålands handlingar 1572:2:2 (avt)",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1005920",
+      "source_links": [
+        [
+          "Psalm 7, f. 95v",
+          "https://www.e-rara.ch/i3f/v20/17321905/full/full/0/default.jpg"
+        ],
+        [
+          "Psalm 7, f. 96r",
+          "https://www.e-rara.ch/i3f/v20/17321906/full/full/0/default.jpg"
+        ],
+        [
+          "Part III title page",
+          "https://www.e-rara.ch/download/webcache/1000/17321716"
+        ],
+        [
+          "Zürich edition record",
+          "https://www.e-rara.ch/zuz/content/titleinfo/17320305"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Glossa ordinaria in Psalmos",
+        "content": [
+          {
+            "locus": "Bild 3, Bild 4",
+            "text_language": "Latin",
+            "title": "Glossa ordinaria in Psalmos",
+            "description": "Selected glosses on Psalm 7, especially verses 8–10 and 12. The gloss explains how both persecutors and believers surround Christ. On the reverse, it distinguishes visible actions from hidden motives and places the anger of punishment in the angels.",
+            "remarks": "The marginal glosses on leaf 2 agree in sequence with the Ordinary Gloss on Psalm 7, often in shorter form."
+          }
+        ],
+        "bibliography": [
+          "Biblia mit Glossa ordinaria, ed. Sebastian Brant (Basel, Johann Froben for Johann Petri and Johann Amerbach, [1498?]–1502), III, Psalmus VII, ff. 95v (g, k–l) and 96r (a–b), Zentralbibliothek Zürich, Ru 1–6 | F."
+        ]
+      },
+      "image": 3,
+      "catalogue": "Biblia cum Glossa ordinaria?",
+      "location": "Leaf 2, small script to the left of the psalm in Bild 3, beside the fold, y 612–1388, after rotating 180°",
+      "cue": "Regredere resurgendo ascendendo … quo fit congregatio",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1005920_00003/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1005920_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-5920",
+      "order": 215,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Glossa ordinaria in Psalmos, Selected glosses on Psalm 7, especially verses 8–10 and 12",
+      "note": "The gloss explains how both persecutors and believers surround Christ. On the reverse, it distinguishes visible actions from hidden motives and places the anger of punishment in the angels.",
+      "catalogue_date": "second half of the 12th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1005920/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1005920_00003/full/240,/180/default.jpg",
+      "verify": "https://www.e-rara.ch/i3f/v20/17321905/full/full/0/default.jpg"
+    },
+    {
+      "mpo": 8376,
+      "codex": "Codex 505",
+      "host": "5142 Baltiska fogderäkenskaper 172:1 F 418 Jama 1583",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1008376",
+      "source_links": [
+        [
+          "Latin 18139, punishment and the example of the bed",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f201/full/max/0/default.jpg"
+        ],
+        [
+          "Heading De penis inferni",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f200/full/max/0/default.jpg"
+        ],
+        [
+          "Six kinds of fear",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f197/full/max/0/default.jpg"
+        ],
+        [
+          "Divine justice and the Last Judgement",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f198/full/max/0/default.jpg"
+        ],
+        [
+          "The stakes and sentence of the trial",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f199/full/max/0/default.jpg"
+        ],
+        [
+          "Four forms of contemplation",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f205/full/max/0/default.jpg"
+        ],
+        [
+          "Six kinds of contemplation",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f206/full/max/0/default.jpg"
+        ],
+        [
+          "The eye of understanding",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f208/full/max/0/default.jpg"
+        ],
+        [
+          "Waiting for the beloved",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f209/full/max/0/default.jpg"
+        ],
+        [
+          "BnF manuscript description",
+          "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b10038231s/manifest.json"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "William Peraldus, Summa de virtutibus",
+        "content": [
+          {
+            "locus": "Selected columns on Bilder 1–8",
+            "text_language": "Latin",
+            "title": "Summa de virtutibus",
+            "description": "De donis, on fear, especially De poenis inferni, and on contemplation. The section on fear asks who would willingly stay twenty years in a comfortable bed, then turns to eternal fire and the conversion of Fulco. This passage and the other sampled leaves belong to the Summa de virtutibus.",
+            "remarks": "Comparison of one column per photograph places these passages in the section on the gifts in the Summa de virtutibus, including the duration of punishment on Ir.",
+            "persons": "William Peraldus"
+          }
+        ],
+        "bibliography": [
+          "William Peraldus, Summa de virtutibus, Paris, Bibliothèque nationale de France, Latin 18139, De donis, especially ff. 194rb–195ra, digital views 200–201. See also views 197–199, 205–206 and 208–209."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "William Peraldus"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Guilelmus Peraldus · Summa de vitiis",
+      "location": "Leaf Ir, left column from the red paragraph mark, y 534–862",
+      "cue": "Diuturnitas pene multum affligit reprobos … in uno lecto suavi et mundo",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1008376_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1008376_00002/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1008376_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1008376_00004/full/max/0/default.jpg",
+        "Bild 5": "https://lbiiif.riksarkivet.se/arkis!R1008376_00005/full/max/0/default.jpg",
+        "Bild 6": "https://lbiiif.riksarkivet.se/arkis!R1008376_00006/full/max/0/default.jpg",
+        "Bild 7": "https://lbiiif.riksarkivet.se/arkis!R1008376_00007/full/max/0/default.jpg",
+        "Bild 8": "https://lbiiif.riksarkivet.se/arkis!R1008376_00008/full/max/0/default.jpg"
+      },
+      "id": "MPO-8376",
+      "order": 216,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "William Peraldus, Summa de virtutibus, De donis, on fear, especially De poenis inferni, and on contemplation",
+      "note": "The section on fear asks who would willingly stay twenty years in a comfortable bed, then turns to eternal fire and the conversion of Fulco. This passage and the other sampled leaves belong to the Summa de virtutibus.",
+      "catalogue_date": "first half of the 14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1008376/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1008376_00001/full/240,/0/default.jpg",
+      "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b10038231s/f201/full/max/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 28384,
+      "codex": "",
+      "host": "A 103 f 8 /",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1028384",
+      "source_links": [
+        [
+          "Sermo 395 §2, col. 1717",
+          "https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Sermones_Ad_Populum._Classis_V._Sermones_Dubii%2C_MLT.pdf#page=40"
+        ],
+        [
+          "Appendix 176, col. 2081",
+          "https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Sermones_Suppositi._Classis_II._De_Tempore%2C_MLT.pdf#page=55"
+        ],
+        [
+          "Eusebius Gallicanus 28, item 37",
+          "https://www.bv.ipzs.it/bv-pdf/007/MOD-VP-20-01-004_4782_1.pdf#page=92"
+        ],
+        [
+          "Augustine 395, item 43",
+          "https://www.bv.ipzs.it/bv-pdf/007/MOD-VP-20-01-004_4782_1.pdf#page=94"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Sermones de ascensione Domini",
+        "content": [
+          {
+            "locus": "Bild 1, left column above the red rubric",
+            "title": "Sermo 395 de ascensione Domini",
+            "text_language": "Latin",
+            "description": "The conclusion of §2, with an added doxology.",
+            "remarks": "Attributed to Augustine. Migne includes the sermon among the dubia."
+          },
+          {
+            "locus": "Bild 1, blue O and right column",
+            "title": "Eusebius Gallicanus, Homilia 28",
+            "text_language": "Latin",
+            "description": "Opening of the second sermon for the Ascension, §§1–2 of Pseudo-Augustine, appendix 176.",
+            "remarks": "The rubric names Augustine. The collection name does not identify the preacher."
+          }
+        ],
+        "bibliography": [
+          "J.-P. Migne, ed., Patrologia Latina 39 (Paris, 1845), cols. 1716–1717 and 2081. Catalogo dei manoscritti della Biblioteca Vallicelliana II (Rome, 2021), pp. 91 and 93, items 37 and 43."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Sermones",
+      "location": "Left column above and below the blue O, continuing in the right column",
+      "cue": "Fecimus quod iussisti, redde quod promisisti",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1028384_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-28384",
+      "order": 217,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Sermones de ascensione Domini, Sermo 395 §2 (end) and Pseudo-Augustine, appendix 176 §§1–2",
+      "note": "The first preacher calls the Gospel a written guarantee and asks God to pay what he promised. After a doxology and a red rubric, a second Ascension sermon explains how Christ opened heaven to believers.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1028384/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1028384_00001/full/240,/0/default.jpg",
+      "verify": "https://www.documentacatholicaomnia.eu/02m/0354-0430%2C_Augustinus%2C_Sermones_Ad_Populum._Classis_V._Sermones_Dubii%2C_MLT.pdf#page=40",
+      "institution": "Stockholm, Kungliga biblioteket"
+    },
+    {
+      "mpo": 3925,
+      "codex": "",
+      "host": "5121.01 Upplands handlingar 1542:10:1",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1003925",
+      "source_links": [
+        [
+          "Frankfurt f. 62r",
+          "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083239/full/2050,/0/default.jpg"
+        ],
+        [
+          "Frankfurt f. 61v",
+          "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083238/full/2050,/0/default.jpg"
+        ],
+        [
+          "Powitz and Buck, p. 228, opening and closing titles",
+          "https://sammlungen.ub.uni-frankfurt.de/kataloge/download/webcache/1000/1552995"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Casus legum super Decretalibus",
+        "content": [
+          {
+            "locus": "Bild 2",
+            "text_language": "Latin",
+            "title": "Casus legum super Decretalibus",
+            "description": "Book IV, on X 4.1.32 and 4.2.7, into Duo pueri (4.2.12). An arbitrator chooses a place where one party can appear with dignity and the other cannot. The case follows a judgment against a minor and leads into Duo pueri.",
+            "remarks": "The cases on a pledged estate and an arbitrator’s choice of venue identify the collection on f. 1v. The other faces remain unplaced."
+          }
+        ],
+        "bibliography": [
+          "Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Barth. 100, ff. 61vb, 62ra–b. Gerhardt Powitz and Herbert Buck, Die Handschriften des Bartholomaeusstifts und des Karmeliterklosters in Frankfurt am Main (1974), p. 228."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Juristischer Kommentar",
+      "location": "Right column, immediately above and at the dark D, y 435–960",
+      "cue": "si arbiter assignavit locum minus ydoneum … honeste … inhoneste … Duo pueri",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003925_00002/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-3925",
+      "order": 218,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Casus legum super Decretalibus, Book IV, on X 4.1.32 and 4.2.7, into Duo pueri (4.2.12)",
+      "note": "An arbitrator chooses a place where one party can appear with dignity and the other cannot. The case follows a judgment against a minor and leads into Duo pueri.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1003925/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1003925_00002/full/240,/0/default.jpg",
+      "verify": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083239/full/2050,/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 3514,
+      "codex": "Codex 504",
+      "host": "5121.01 Upplands handlingar 1567:24:2",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1003514",
+      "source_links": [
+        [
+          "Paris, f. 230va, third conclusion",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f462/1140,3860,1510,1250/max/0/default.jpg"
+        ],
+        [
+          "Paris, f. 230vb, conclusions 9–10",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f462/2780,3250,1530,1860/max/0/default.jpg"
+        ],
+        [
+          "Paris, f. 234vb, first conclusion",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f470/2780,3660,1580,1450/max/0/default.jpg"
+        ],
+        [
+          "Paris, f. 234v, questions and first conclusion",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f470/full/2600,/0/default.jpg"
+        ],
+        [
+          "Paris, opening of the distinction",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f458/2920,2780,1330,1200/max/0/default.jpg"
+        ],
+        [
+          "Paris, third article",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f462/1160,2040,1560,1050/max/0/default.jpg"
+        ],
+        [
+          "Paris, question on created charity",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f470/1150,1080,1590,2090/max/0/default.jpg"
+        ],
+        [
+          "BnF catalogue data and foliation",
+          "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b52520011t/manifest.json"
+        ],
+        [
+          "Ruello on Latin 15369, note 34",
+          "https://www.cambridge.org/core/journals/traditio/article/abs/le-projet-theologique-de-jean-de-ripa-ofm-xiveme-siecle/A3876EDB3C0492652F735F2A4C7E2A1A"
+        ],
+        [
+          "New Catholic Encyclopedia on the date of the lectures",
+          "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/john-ripa"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Ripa, Lectura super primum Sententiarum",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2, Bild 3",
+            "text_language": "Latin",
+            "title": "Lectura super primum Sententiarum",
+            "description": "Distinction 17, part 1, question 1, article 3, and question 2, article 1. John asks how the Holy Spirit gives the will the capacity to act for its ultimate end. The second leaf discusses whether the Spirit can subsist in a created mind.",
+            "remarks": "The passages on images 1–3 belong to two questions on charity that postdate the proposed dating of the copy.",
+            "persons": "John of Ripa"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 15369, ff. 228vb, 230va–b and 234va–b. Francis Ruello, Le Projet théologique de Jean de Ripa O.F.M., Traditio 49 (1994), n. 34."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "John of Ripa"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Theologischer Traktat",
+      "location": "Right column, from the decorated T near y 440 to the third conclusion at y 1400–1630",
+      "cue": "per formalem illapsum voluntati create ... formale posse per modum habitus",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003514_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1003514_00002/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1003514_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-3514",
+      "order": 219,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "John of Ripa, Lectura super primum Sententiarum, Distinction 17, part 1, question 1, article 3, and question 2, article 1",
+      "note": "John asks how the Holy Spirit gives the will the capacity to act for its ultimate end. The second leaf discusses whether the Spirit can subsist in a created mind.",
+      "catalogue_date": "first half of the 14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1003514/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1003514_00001/full/240,/0/default.jpg",
+      "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f462/1140,3860,1510,1250/max/0/default.jpg",
+      "print": "s. s. per formalem illapsum voluntati create est sibi formale posse ... formale posse per modum habitus in omnia que voluntas potest referre in ultimum finem",
+      "print_location": "Paris, Latin 15369, f. 230va, conclusion 3",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 11386,
+      "codex": "Codex 995",
+      "host": "999 Stavsundssamlingen, pergamentsomslag IV:5",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011386",
+      "source_links": [
+        [
+          "Marcellus and the discourse, ff. 235v–236r",
+          "https://img.lib-fond.ru/%D0%A0%D0%93%D0%91/%D0%A4.98%20%D0%A1%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D1%83%D0%BA%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D1%8B%D1%85%20%D0%BA%D0%BD%D0%B8%D0%B3%20%D0%95.%20%D0%95.%20%D0%95%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B0/JPG/%D1%84.98%20%E2%84%960021/DSC_0243.JPG"
+        ],
+        [
+          "29 December heading, f. 235r",
+          "https://img.lib-fond.ru/%D0%A0%D0%93%D0%91/%D0%A4.98%20%D0%A1%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D1%83%D0%BA%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D1%8B%D1%85%20%D0%BA%D0%BD%D0%B8%D0%B3%20%D0%95.%20%D0%95.%20%D0%95%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B0/JPG/%D1%84.98%20%E2%84%960021/DSC_0242.JPG"
+        ],
+        [
+          "Prokopenko, p. 260, sequence and source",
+          "https://ruslang.ru/doc/lingistoch/2006-2009/07-prokopenko.pdf#page=103"
+        ],
+        [
+          "Granberg et al., Cyrillica Suecana 1, A20",
+          "https://gupea.ub.gu.se/server/api/core/bitstreams/841951ef-d94a-4ae3-a730-fcf5f04e4338/content#page=7"
+        ],
+        [
+          "Pereswetoff-Morath, p. 122, Stavs. 5",
+          "https://www.diva-portal.org/smash/get/diva2:1265372/FULLTEXT01.pdf#page=9"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Prolog",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2",
+            "text_language": "Church Slavonic",
+            "title": "Prolog",
+            "description": "Discourse on contradiction attributed to Antiochus, placed under 29 December by comparison. The discourse contrasts silence toward people with speaking often to God. Its opening on Bild 2 and continuation on Bild 1 follow the 29 December sequence in the Prolog.",
+            "remarks": "The attribution follows the Prolog heading. The comparison establishes the discourse and the order of the faces, leaving the recension open."
+          }
+        ],
+        "bibliography": [
+          "Russian State Library, Moscow, F. 98, E. E. Egorov collection, no. 21, Prolog for September to February, first quarter of the sixteenth century, ff. 235r–236r, modern foliation. L. V. Prokopenko, Состав и источники Пролога за сентябрьскую половину года по спискам XII – начала XV в., p. 260, 29 December, items 2–4."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Prolog",
+      "location": "right column, from the warning about Babylon through the priests’ question, lines 2–26, after rotating 90° counterclockwise",
+      "cue": "велико бо есть ороужие д(оу)ши къ ч(е)л(о)в(ѣ)комъ молчание",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011386_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1011386_00002/full/max/0/default.jpg"
+      },
+      "id": "MPO-11386",
+      "order": 220,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Prolog, Discourse on contradiction attributed to Antiochus, placed under 29 December by comparison",
+      "note": "The discourse contrasts silence toward people with speaking often to God. Its opening on Bild 2 and continuation on Bild 1 follow the 29 December sequence in the Prolog.",
+      "catalogue_date": "first half of the 14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011386/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011386_00001/full/240,/270/default.jpg",
+      "verify": "https://img.lib-fond.ru/%D0%A0%D0%93%D0%91/%D0%A4.98%20%D0%A1%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D0%B5%20%D1%80%D1%83%D0%BA%D0%BE%D0%BF%D0%B8%D1%81%D0%BD%D1%8B%D1%85%20%D0%BA%D0%BD%D0%B8%D0%B3%20%D0%95.%20%D0%95.%20%D0%95%D0%B3%D0%BE%D1%80%D0%BE%D0%B2%D0%B0/JPG/%D1%84.98%20%E2%84%960021/DSC_0243.JPG",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 2189,
+      "codex": "",
+      "host": "51310 Varuhus och handling 90:3 Älvsborg-Lödöse 1556",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1002189",
+      "source_links": [
+        [
+          "Genoa, f. 102v, argument from relations",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00676/full/full/0/default.jpg"
+        ],
+        [
+          "F. 102r, distinction 12",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00675/full/full/0/default.jpg"
+        ],
+        [
+          "F. 103r, the blind man",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00677/full/full/0/default.jpg"
+        ],
+        [
+          "F. 110v, distinction 13",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00692/full/full/0/default.jpg"
+        ],
+        [
+          "F. 111r, meaning of corpus",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00693/full/full/0/default.jpg"
+        ],
+        [
+          "F. 112v, powers of the soul",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00696/full/full/0/default.jpg"
+        ],
+        [
+          "F. 113v, blackness of the crow",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00698/full/full/0/default.jpg"
+        ],
+        [
+          "Genoa title page, 1585",
+          "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00005/full/full/0/default.jpg"
+        ],
+        [
+          "Comparative table of questions, Book IV",
+          "https://mensodebeckhusen.thesis-project.ro/texts.html"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Thomas of Strasbourg, Commentaria in quatuor libros Sententiarum",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2, Bild 3, Bild 4",
+            "text_language": "Latin",
+            "title": "Commentaria in quatuor libros Sententiarum",
+            "description": "Book IV, distinctions 12–13, especially ff. 102v–103r, 112v and 113v in the Genoa print. Thomas tests whether a relation can exist without a subject, then considers a blind man miraculously cured. The second leaf asks whether one blackness perishes and another arises at the instant a crow dies.",
+            "remarks": "The first leaf begins distinction 12 and the second preserves part of distinction 13, with intervening text absent.",
+            "persons": "Thomas of Strasbourg"
+          }
+        ],
+        "bibliography": [
+          "Thomas ab Argentina, Commentaria in IIII libros Sententiarum (Genoa, apud Antonium Orerium, 1585), second foliation, ff. 102rb–103ra, 110vb–111ra, 112vb and 113va–b. Bayerische Staatsbibliothek, bsb10148420."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Thomas of Strasbourg"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Kommentar zu Petrus Lombardus, Sententiae in IV libris distinctae?",
+      "location": "Right column, y 245–510, from the top through the large paragraph sign",
+      "cue": "si separari a subiecto repugnaret relationi ... in divinis ubi sunt verissime relationes",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1002189_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1002189_00002/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1002189_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1002189_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-2189",
+      "order": 221,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Thomas of Strasbourg, Commentaria in quatuor libros Sententiarum, IV, distinctions 12–13",
+      "note": "Thomas tests whether a relation can exist without a subject, then considers a blind man miraculously cured. The second leaf asks whether one blackness perishes and another arises at the instant a crow dies.",
+      "catalogue_date": "first half of the 14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1002189/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1002189_00001/full/240,/0/default.jpg",
+      "verify": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10148420_00676/full/full/0/default.jpg"
+    },
+    {
+      "mpo": 10783,
+      "codex": "",
+      "host": "Krigsarkivet, Militieräkenskaper 1593:14",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1010783",
+      "source_links": [
+        [
+          "Lazarus Saturday, readings",
+          "https://azbyka.ru/kliros/wp-content/uploads/2026/04/4-aprelya-2026.-subbota-6-sedmiczy-vp.-lazareva-subbota.-36-chas-liturgiya.pdf#page=16"
+        ],
+        [
+          "Lazarus Saturday, ode 9",
+          "https://azbyka.ru/kliros/wp-content/uploads/2026/04/4-aprelya-2026.-subbota-6-sedmiczy-vp.-lazareva-subbota.-utrenya-1-chas.pdf#page=26"
+        ],
+        [
+          "Palm Sunday, sticheron at Matins",
+          "https://azbyka.ru/kliros/wp-content/uploads/2026/04/5-aprelya-2026.-vhod-gospoden-v-ierusalim.-vsenoshhnaya.pdf#page=46"
+        ],
+        [
+          "Same at Vespers",
+          "https://azbyka.ru/kliros/wp-content/uploads/2026/04/5-aprelya-2026.-vhod-gospoden-v-ierusalim.-vsenoshhnaya.pdf#page=6"
+        ],
+        [
+          "Palm Sunday, ode 3",
+          "https://azbyka.ru/kliros/wp-content/uploads/2026/04/5-aprelya-2026.-vhod-gospoden-v-ierusalim.-vsenoshhnaya.pdf#page=34"
+        ],
+        [
+          "Lower part of the initial, MPO 11394",
+          "https://lbiiif.riksarkivet.se/arkis!R1011394_00002/full/max/0/default.jpg"
+        ],
+        [
+          "Cyrillica Suecana, A38",
+          "https://gupea.ub.gu.se/server/api/core/bitstreams/841951ef-d94a-4ae3-a730-fcf5f04e4338/content#page=8"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Triodion",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2",
+            "text_language": "Church Slavonic",
+            "title": "Triodion, Lazarus Saturday",
+            "description": "Ode 9 and the transition from Hebrews 13:3–8 to John 11:1.",
+            "remarks": "The Gospel initial continues onto MPO 11394, Bild 2."
+          },
+          {
+            "locus": "Bild 3, Bild 4",
+            "text_language": "Church Slavonic",
+            "title": "Triodion, Palm Sunday",
+            "description": "Sticheron on the six days before Passover and ode 3 of the canon.",
+            "remarks": "The sticheron recurs at Vespers and Matins in the comparison service."
+          }
+        ],
+        "bibliography": [
+          "Азбука певческая, 4 апреля 2026. Суббота 6 седмицы Вп. Лазарева суббота, Matins, p. 26, and Liturgy, pp. 16–17. 5 апреля 2026. Вход Господень в Иерусалим, Vigil, pp. 6, 34 and 46. A. Granberg et al., Cyrillica Suecana 1 (2010), p. 8, A38."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Biblia?",
+      "location": "Single column, especially the transition at the painted initial, y 461–647",
+      "cue": "на скончание житья … бѣ етеръ боляи лазорь",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1010783_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1010783_00001/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1010783_00003/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1010783_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-10783",
+      "order": 222,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Triodion, Lazarus Saturday, ode 9 and the readings at the Liturgy. Palm Sunday, sticheron and ode 3",
+      "note": "Lazarus Saturday hymns and readings lead into Palm Sunday. The decorated initial opening John 11 continues across the cut onto MPO 11394, along with the Gospel text.",
+      "catalogue_date": "possibly 14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1010783/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1010783_00002/full/240,/0/default.jpg",
+      "verify": "https://azbyka.ru/kliros/wp-content/uploads/2026/04/4-aprelya-2026.-subbota-6-sedmiczy-vp.-lazareva-subbota.-36-chas-liturgiya.pdf#page=16"
+    },
+    {
+      "mpo": 7228,
+      "codex": "Codex 985",
+      "host": "51309 Lokala tullräkenskaper 295:III 1594",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1007228",
+      "source_links": [
+        [
+          "Charity, p. 115",
+          "https://archive.org/download/operaomni10duns/page/n122.jpg"
+        ],
+        [
+          "Equality, p. 171",
+          "https://archive.org/download/operaomni10duns/page/n178.jpg"
+        ],
+        [
+          "Title page",
+          "https://archive.org/download/operaomni10duns/page/n6.jpg"
+        ],
+        [
+          "Ordinatio I, d. 17",
+          "https://magistersententiarum.com/ouvrages/duns-scotus-ordinatio/liber-i/distinctio-xvii"
+        ],
+        [
+          "Ordinatio I, d. 19",
+          "https://magistersententiarum.com/ouvrages/duns-scotus-ordinatio/liber-i/distinctio-xix"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John Duns Scotus, Passages matching the Ordinatio",
+        "content": [
+          {
+            "locus": "Bild 4, Bild 1",
+            "text_language": "Latin",
+            "title": "Passages matching the Ordinatio",
+            "description": "I, d. 17, part 2, q. 2 (Vivès q. 5) and d. 19, q. 1. Scotus asks whether greater charity contains something absent from lesser charity. A second passage, on Bild 1, distinguishes physical size from the greatness ascribed to God.",
+            "remarks": "Both passages match Scotus in a shorter form than Vivès. The recension and the passage about heat and motion quoted by MPO remain open.",
+            "persons": "John Duns Scotus"
+          }
+        ],
+        "bibliography": [
+          "John Duns Scotus, Opera omnia, vol. X, Quaestiones in primum librum Sententiarum, revised by the Observant Franciscans after Luke Wadding (Paris, Louis Vivès, 1893), pp. 115a and 171b."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "John Duns Scotus"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Philosophischer Traktat",
+      "location": "central full column below the crease, y 750–948",
+      "cue": "caritas aucta … caritas minor que non includit illum gradum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1007228_00004/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1007228_00001/full/max/0/default.jpg"
+      },
+      "id": "MPO-7228",
+      "order": 223,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "John Duns Scotus, Passages matching the Ordinatio, I, d. 17, part 2, q. 2 (Vivès q. 5) and d. 19, q. 1",
+      "note": "Scotus asks whether greater charity contains something absent from lesser charity. A second passage, on Bild 1, distinguishes physical size from the greatness ascribed to God.",
+      "catalogue_date": "first half of the 14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1007228/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1007228_00004/full/240,/0/default.jpg",
+      "verify": "https://archive.org/download/operaomni10duns/page/n122.jpg"
+    },
+    {
+      "mpo": 11458,
+      "codex": "Codex 717",
+      "host": "Obestämd arkivalisk proveniens 360",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011458",
+      "source_links": [
+        [
+          "Latin 3260, ff. 150v–151r",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90777907/f155/full/max/0/default.jpg"
+        ],
+        [
+          "Beginning of title 33, f. 149rb",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90777907/f153/full/max/0/default.jpg"
+        ],
+        [
+          "BnF manuscript description",
+          "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b90777907/manifest.json"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Freiburg, Summa confessorum",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1",
+            "text_language": "Latin",
+            "title": "Summa confessorum",
+            "description": "Book III, title 33, questions 12–13, 17–19 and 23. The question about a wife breaking a vow in obedience to her husband leads directly to a bishop who wants to appoint a monk against his abbot’s wishes. Both cases belong to book III, title 33.",
+            "remarks": "Selected passages on both faces place the sequence under III.33, with parts of the recto and the outer edge of the verso damaged.",
+            "persons": "John of Freiburg"
+          }
+        ],
+        "bibliography": [
+          "John of Freiburg, Summa confessorum, Paris, Bibliothèque nationale de France, Latin 3260, ff. 149rb and 150va–151rb, digital views 153 and 155."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "John of Freiburg"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Johannes de Friburgo · Summa confessorum",
+      "location": "Left column, red initials of questions 17–19, y 650–1324, after rotating 90° clockwise",
+      "cue": "Quid de uxore que obedit viro frangendo votum quod fecit Deo",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011458_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1011458_00001/full/max/0/default.jpg"
+      },
+      "id": "MPO-11458",
+      "order": 224,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "John of Freiburg, Summa confessorum, Book III, title 33, questions 12–13, 17–19 and 23",
+      "note": "The question about a wife breaking a vow in obedience to her husband leads directly to a bishop who wants to appoint a monk against his abbot’s wishes. Both cases belong to book III, title 33.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011458/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011458_00002/full/240,/90/default.jpg",
+      "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b90777907/f155/full/max/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 3515,
+      "codex": "Codex 504",
+      "host": "5121.01 Upplands handlingar 1567:24:3",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1003515",
+      "source_links": [
+        [
+          "Paris, f. 231vb, final conclusion",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f464/2770,1340,1560,1980/max/0/default.jpg"
+        ],
+        [
+          "Paris, f. 231rb, fourteenth conclusion",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f463/2530,3650,1550,1450/max/0/default.jpg"
+        ],
+        [
+          "Paris, f. 231va, continuation of conclusion 14",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f464/1190,1010,1490,630/max/0/default.jpg"
+        ],
+        [
+          "Paris, f. 234rb, Expedito tractatu",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f469/2500,4200,1610,870/max/0/default.jpg"
+        ],
+        [
+          "Paris, opening of the distinction",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f458/2920,2780,1330,1200/max/0/default.jpg"
+        ],
+        [
+          "Paris, third article",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f462/1160,2040,1560,1050/max/0/default.jpg"
+        ],
+        [
+          "Paris, question on created charity",
+          "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f470/1150,1080,1590,2090/max/0/default.jpg"
+        ],
+        [
+          "BnF catalogue data and foliation",
+          "https://openapi.bnf.fr/iiif/presentation/v3/ark:/12148/btv1b52520011t/manifest.json"
+        ],
+        [
+          "Ruello on Latin 15369, note 34",
+          "https://www.cambridge.org/core/journals/traditio/article/abs/le-projet-theologique-de-jean-de-ripa-ofm-xiveme-siecle/A3876EDB3C0492652F735F2A4C7E2A1A"
+        ],
+        [
+          "New Catholic Encyclopedia on the date of the lectures",
+          "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/john-ripa"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Ripa, Lectura super primum Sententiarum",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1, Bild 4",
+            "text_language": "Latin",
+            "title": "Lectura super primum Sententiarum",
+            "description": "Distinction 17, part 1, question 1, article 3, and the start of question 2. John distinguishes God's acceptance of a natural act from its power to merit eternal life. He then asks whether created charity alone can make a person worthy of beatitude.",
+            "remarks": "The passages on uncreated and created charity occur several folios apart in Paris and warrant reviewing the date of the Stockholm copy.",
+            "persons": "John of Ripa"
+          }
+        ],
+        "bibliography": [
+          "Paris, Bibliothèque nationale de France, Latin 15369, ff. 228vb, 230va, 231rb–vb and 234rb–va. Francis Ruello, Le Projet théologique de Jean de Ripa O.F.M., Traditio 49 (1994), n. 34."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "John of Ripa"
+          }
+        ]
+      },
+      "image": 2,
+      "catalogue": "Theologischer Traktat",
+      "location": "Right column, y 640–1450, across the red Ultima and the following blue paragraph sign",
+      "cue": "solus actus procedens ex caritate increata ... ex puris naturalibus",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1003515_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1003515_00001/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1003515_00004/full/max/0/default.jpg"
+      },
+      "id": "MPO-3515",
+      "order": 225,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "John of Ripa, Lectura super primum Sententiarum, Distinction 17, part 1, question 1, article 3, and the start of question 2",
+      "note": "John distinguishes God's acceptance of a natural act from its power to merit eternal life. He then asks whether created charity alone can make a person worthy of beatitude.",
+      "catalogue_date": "first half of the 14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1003515/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1003515_00002/full/240,/0/default.jpg",
+      "verify": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b52520011t/f464/2770,1340,1560,1980/max/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 9678,
+      "codex": "",
+      "host": "5104.1 Strödda militiehandlingar före 1631 Del 1: Armén D:1 1535-1545",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1009678",
+      "source_links": [
+        [
+          "Motion of angels, I.53",
+          "https://www.corpusthomisticum.org/sth1050.html#30650"
+        ],
+        [
+          "Will, I.82",
+          "https://www.corpusthomisticum.org/sth1077.html#31870"
+        ],
+        [
+          "Divine action, I.105",
+          "https://www.corpusthomisticum.org/sth1103.html#32791"
+        ],
+        [
+          "Illumination, I.106",
+          "https://www.corpusthomisticum.org/sth1103.html#32853"
+        ],
+        [
+          "Bodily motion, I.110",
+          "https://www.corpusthomisticum.org/sth1103.html#33023"
+        ],
+        [
+          "Separated soul, I.117",
+          "https://www.corpusthomisticum.org/sth1103.html#33317"
+        ],
+        [
+          "Names, I.13",
+          "https://www.corpusthomisticum.org/sth1003.html#28788"
+        ],
+        [
+          "Orders, I.108",
+          "https://www.corpusthomisticum.org/sth1103.html#32921"
+        ],
+        [
+          "Demons, I.109",
+          "https://www.corpusthomisticum.org/sth1103.html#32992"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Alphabetical table indexing articles of the Prima pars",
+        "content": [
+          {
+            "locus": "Bild 1, Bild 2, Bild 3",
+            "text_language": "Latin",
+            "title": "Alphabetical table indexing articles of the Prima pars",
+            "description": "Motus and Moveri, Nomen and Ordo, indexing I, qq. 53, 82, 105–106, 110, 117, 13 and 108–109. The numbers beside the questions count articles from the start of Thomas Aquinas’s Prima pars. Under Moveri the index jumps from article 410 to 512 as it changes from the human will to divine action.",
+            "remarks": "The sampled entries index the Prima pars. The compiler, other parts of the table and the relationship to other indexes remain unknown."
+          }
+        ],
+        "bibliography": [
+          "Thomas Aquinas, Summa theologiae, I, prologues to qq. 13, 53, 82, 105–106, 108–110 and 117. Leonine edition, Rome, 1888–1889, electronic text reviewed by Enrique Alarcón, Corpus Thomisticum."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Tabula",
+      "location": "Lower left column, Motus and Moveri, y 1220–1670",
+      "cue": "Utrum unus angelus moveat intellectum alterius illuminando",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1009678_00001/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1009678_00002/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1009678_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-9678",
+      "order": 226,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Alphabetical table indexing articles of the Prima pars, Motus, Moveri, Nomen and Ordo",
+      "note": "The numbers beside the questions count articles from the start of Thomas Aquinas’s Prima pars. Under Moveri the index jumps from article 410 to 512 as it changes from the human will to divine action.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1009678/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1009678_00001/full/240,/0/default.jpg",
+      "verify": "https://www.corpusthomisticum.org/sth1050.html#30650"
+    },
+    {
+      "mpo": 11205,
+      "codex": "",
+      "host": "56107.01 Hovstallet Kungl Maj:ts hovstall G I a 2:8 1569-1570",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011205",
+      "source_links": [
+        [
+          "Fol. 124v, ordination and suspension",
+          "https://stacks.stanford.edu/image/iiif/nb792gv7933%2F255_124_V_TC_46/full/1550,/0/default.jpg"
+        ],
+        [
+          "Fol. 115v, simony",
+          "https://stacks.stanford.edu/image/iiif/nb792gv7933%2F255_115_V_TC_46/full/1550,/0/default.jpg"
+        ],
+        [
+          "Fol. 116r, orders and their instruments",
+          "https://stacks.stanford.edu/image/iiif/nb792gv7933%2F255_116_R_TC_46/full/1550,/0/default.jpg"
+        ],
+        [
+          "Fol. 124r, performers and promotion by omission of an order",
+          "https://stacks.stanford.edu/image/iiif/nb792gv7933%2F255_124_R_TC_46/full/1550,/0/default.jpg"
+        ],
+        [
+          "Fol. 206r, title and author",
+          "https://stacks.stanford.edu/image/iiif/nb792gv7933%2F255_206_R_TC_46/full/1100,/0/default.jpg"
+        ],
+        [
+          "Parker Library manuscript description",
+          "https://dms-data.stanford.edu/data/manifests/Parker/nb792gv7933/manifest.json"
+        ],
+        [
+          "Biblissima catalogue and dating",
+          "https://iiif.biblissima.fr/collections/manifest/100d7e3596497b9a0fe9011fd78c5b48f08ed578"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Burgh, Pupilla oculi",
+        "content": [
+          {
+            "locus": "Bild 4, Bild 1, Bild 2, Bild 3",
+            "text_language": "Latin",
+            "title": "Pupilla oculi",
+            "description": "Part VII, chapters 2, 5 and 6. The cases of ordination by heretics, by a bishop who has resigned and without letters from one’s own bishop lead into the chapter on suspension. The Cambridge copy places these passages in part VII.",
+            "remarks": "Part VII in Cambridge fits the faint headings in Stockholm, where the numeral is uncertain. The wording of the chapter 6 rubric differs from Cambridge MS 255 and is partly obscured.",
+            "persons": "John of Burgh"
+          }
+        ],
+        "bibliography": [
+          "John de Burgo, Pupilla oculi, part VII, chapters 2, 5 and 6. Cambridge, Corpus Christi College, Parker Library, MS 255 (1375–1425 in Biblissima), fols. 115v, 116r, 124r–v and explicit on fol. 206r."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "John of Burgh"
+          }
+        ]
+      },
+      "image": 4,
+      "catalogue": "Juristischer Text",
+      "location": "Left column from the red paragraph mark at y 285 to the large red I near the foot, y 285–1175",
+      "cue": "Item ordinati ab hereticis vel scismaticis … ultimam manus impositionem",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011205_00004/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1011205_00001/full/max/0/default.jpg",
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1011205_00002/full/max/0/default.jpg",
+        "Bild 3": "https://lbiiif.riksarkivet.se/arkis!R1011205_00003/full/max/0/default.jpg"
+      },
+      "id": "MPO-11205",
+      "order": 227,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "John of Burgh, Pupilla oculi, Part VII, chapters 2, 5 and 6",
+      "note": "The cases of ordination by heretics, by a bishop who has resigned and without letters from one’s own bishop lead into the chapter on suspension. The Cambridge copy places these passages in part VII.",
+      "catalogue_date": "15th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011205/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011205_00004/full/240,/0/default.jpg",
+      "verify": "https://stacks.stanford.edu/image/iiif/nb792gv7933%2F255_124_V_TC_46/full/1550,/0/default.jpg",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 11642,
+      "codex": "",
+      "host": "S 317",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011642",
+      "source_links": [
+        [
+          "Trinity B.15.30, f. 41v",
+          "https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.15.30%2F088_B.15.30_f041v.jp2/full/1400,/0/default.jpg"
+        ],
+        [
+          "Trinity B.15.30, f. 65v",
+          "https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.15.30%2F136_B.15.30_f065v.jp2/full/1400,/0/default.jpg"
+        ],
+        [
+          "Trinity B.15.30, f. 41r",
+          "https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.15.30%2F087_B.15.30_f041r.jp2/full/1400,/0/default.jpg"
+        ],
+        [
+          "Trinity catalogue and attribution",
+          "https://mss-cat.trin.cam.ac.uk/Manuscript/B.15.30"
+        ],
+        [
+          "Broomfield edition at Internet Archive",
+          "https://archive.org/details/thomaedechomhams0025revd"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Thomas of Chobham, Summa confessorum",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Summa confessorum",
+            "description": "De bono pro defunctis faciendo, the case of the dependent chapel and the opening of De ordine. Chobham criticizes priests who impose Masses for the dead as a penance on laypeople. The other leaf discusses support for a chapel priest and defines holy orders.",
+            "remarks": "Selected passages on Bild 1 agree with Cambridge, Trinity B.15.30. The wording immediately before De ordine differs.",
+            "persons": "Thomas of Chobham"
+          }
+        ],
+        "bibliography": [
+          "Cambridge, Trinity College, MS B.15.30, ff. 41r (foot)–41v and 65v. Compare F. Broomfield, ed., Thomae de Chobham Summa confessorum, Analecta Mediaevalia Namurcensia 25 (1968), art. I, q. 4, the chapter on repeated celebration of Mass (vi) and De ordine (i)."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Thomas of Chobham"
+          }
+        ]
+      },
+      "image": 1,
+      "catalogue": "Theologischer Text?",
+      "location": "second column at y 536–834, third column at y 244–502 and fourth at the blue O, y 539–741, after rotating 180°",
+      "cue": "inveniant fundatores capelle necessaria sacerdoti ... careant capellano",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011642_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-11642",
+      "order": 228,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Thomas of Chobham, Summa confessorum, De bono pro defunctis faciendo, the case of the dependent chapel and the opening of De ordine",
+      "note": "Chobham criticizes priests who impose Masses for the dead as a penance on laypeople. The other leaf discusses support for a chapel priest and defines holy orders.",
+      "catalogue_date": "13th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011642/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011642_00001/full/240,/180/default.jpg",
+      "verify": "https://mss-cat.trin.cam.ac.uk:8183/iiif/2/B.15.30%2F088_B.15.30_f041v.jp2/full/1400,/0/default.jpg",
+      "print": "… iniungunt in penitentia laicis ut faciant missas celebrari pro defunctis cum non sit officium laicorum missas celebrare … ne nomina defunctorum pro quibus celebratur recitentur in orationibus misse … [f. 65v] Si autem non sufficiat inveniant fundatores capelle necessaria sacerdoti qui ibi ministret … et si nichil velint addere fundatores careant capellano … Ordo est caracter impressus in ordinatione …",
+      "print_location": "Cambridge, Trinity College, B.15.30, f. 41v, below the first rubric, and f. 65v, opening lines and blue O",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 4864,
+      "codex": "Codex 659",
+      "host": "5121.02 Södermanlands handlingar 1587:10:2",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1004864",
+      "source_links": [
+        [
+          "Frankfurt f. 65r",
+          "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083245/full/2050,/0/default.jpg"
+        ],
+        [
+          "Frankfurt f. 67v",
+          "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083250/full/2050,/0/default.jpg"
+        ],
+        [
+          "Frankfurt f. 68r",
+          "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083251/full/2050,/0/default.jpg"
+        ],
+        [
+          "Frankfurt f. 64r",
+          "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083243/full/2050,/0/default.jpg"
+        ],
+        [
+          "Frankfurt f. 69r",
+          "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083253/full/2050,/0/default.jpg"
+        ],
+        [
+          "Frankfurt f. 71r",
+          "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083257/full/2050,/0/default.jpg"
+        ],
+        [
+          "Powitz and Buck, p. 228, opening and closing titles",
+          "https://sammlungen.ub.uni-frankfurt.de/kataloge/download/webcache/1000/1552995"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Casus legum super Decretalibus",
+        "content": [
+          {
+            "locus": "Bild 2, Bild 1, Bild 4, Bild 5, Bild 6, Bild 7",
+            "text_language": "Latin",
+            "title": "Casus legum super Decretalibus",
+            "description": "Book IV, including X 4.12–13 and 4.20.3, with examples in Book V. A father adopts a daughter and then emancipates her. Can his son marry her? The same collection also supplies the unplaced continuation on f. 2v about a payment to an advocate and a promised dowry.",
+            "remarks": "The cases identify the collection and continue the discussion of X 4.20.3 on f. 2v. The order of the examples differs in places."
+          }
+        ],
+        "bibliography": [
+          "Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Barth. 100, ff. 64rb, 65ra–b, 67vb–68rb, 69rb and 71rb. Gerhardt Powitz and Herbert Buck, Die Handschriften des Bartholomaeusstifts und des Karmeliterklosters in Frankfurt am Main (1974), p. 228."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Kommentar zu den Dekretalen Gregors IX.?",
+      "location": "Left column, lower half at Si qua, y 813–1277, after rotating 90° counterclockwise",
+      "cue": "pater meus adoptavit … emancipavit … Si quis cum filiastra … Super eo",
+      "reading": "Source-assisted",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1004864_00002/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1004864_00001/full/max/0/default.jpg",
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1004864_00004/full/max/0/default.jpg",
+        "Bild 5": "https://lbiiif.riksarkivet.se/arkis!R1004864_00005/full/max/0/default.jpg",
+        "Bild 6": "https://lbiiif.riksarkivet.se/arkis!R1004864_00006/full/max/0/default.jpg",
+        "Bild 7": "https://lbiiif.riksarkivet.se/arkis!R1004864_00007/full/max/0/default.jpg"
+      },
+      "id": "MPO-4864",
+      "order": 229,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Casus legum super Decretalibus, Book IV, including X 4.12–13 and 4.20.3, with examples in Book V",
+      "note": "A father adopts a daughter and then emancipates her. Can his son marry her? The same collection also supplies the unplaced continuation on f. 2v about a payment to an advocate and a promised dowry.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1004864/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1004864_00002/full/240,/270/default.jpg",
+      "verify": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083245/full/2050,/0/default.jpg",
+      "print": "si pater meus adoptauit aliquam et postmodum eam emancipauit possum eam ducere in uxorem … Si quis cum filiastra … non cadunt leges … Super eo … si interrogatus respondit se esse heredem licet non sit [f. 65rb] Quia circa … falsa … si testator dixit x do lego Ticio in quibus michi tenetur … beneficium principis …",
+      "print_location": "Frankfurt, Ms. Barth. 100, f. 65ra, Si qua through Super eo and f. 65rb, lower column at Quia circa",
+      "verify_label": "Comparison manuscript"
+    },
+    {
+      "mpo": 11653,
+      "codex": "",
+      "host": "S 340",
+      "sample": "Random 4",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1011653",
+      "source_links": [
+        [
+          "Socrates, p. 179",
+          "https://www.ead.pucv.cl/app/uploads/2022/05/Aristoteles-Metafisica-trilingu%CC%88e-1998.pdf#page=228"
+        ],
+        [
+          "The well and torrent, p. 187",
+          "https://www.ead.pucv.cl/app/uploads/2022/05/Aristoteles-Metafisica-trilingu%CC%88e-1998.pdf#page=236"
+        ],
+        [
+          "Protagoras, p. 189",
+          "https://www.ead.pucv.cl/app/uploads/2022/05/Aristoteles-Metafisica-trilingu%CC%88e-1998.pdf#page=238"
+        ],
+        [
+          "Homer and Hector, p. 195",
+          "https://www.ead.pucv.cl/app/uploads/2022/05/Aristoteles-Metafisica-trilingu%CC%88e-1998.pdf#page=244"
+        ],
+        [
+          "Title page",
+          "https://www.ead.pucv.cl/app/uploads/2022/05/Aristoteles-Metafisica-trilingu%CC%88e-1998.pdf#page=1"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Aristotle, Metaphysica",
+        "content": [
+          {
+            "locus": "Bild 3, Bild 4, Bild 1, Bild 2",
+            "text_language": "Latin",
+            "title": "Metaphysica",
+            "description": "IV.4–5 (1007b, 1008b, 1009a and 1009b–1010a). The argument about what can be predicated of Socrates leads to Aristotle’s defense of the principle of noncontradiction. The cut leaf preserves the transition to Protagoras and a reference to Homer.",
+            "remarks": "The passages on the fuller leaf precede those on the trimmed leaf in Book IV. The marginalia and the Latin recension remain unassigned.",
+            "persons": "Aristotle"
+          }
+        ],
+        "bibliography": [
+          "Aristotle, Metafísica de Aristóteles, ed. Valentín García Yebra, 2nd ed., 3rd reprint (Madrid, Gredos, 1998), Latin text, IV.4–5, pp. 179, 187, 189 and 195."
+        ],
+        "persons": [
+          {
+            "role": "Author",
+            "name": "Aristotle"
+          }
+        ]
+      },
+      "image": 3,
+      "catalogue": "Aristoteles?",
+      "location": "First column of the full leaf, around the red paragraph mark, y 355–863, after rotating 90° clockwise",
+      "cue": "ut musicum Socrati … ut substantiam significans",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1011653_00003/full/max/0/default.jpg",
+      "other_photographs": {
+        "Bild 4": "https://lbiiif.riksarkivet.se/arkis!R1011653_00004/full/max/0/default.jpg",
+        "Bild 1": "https://lbiiif.riksarkivet.se/arkis!R1011653_00001/full/max/0/default.jpg",
+        "Bild 2": "https://lbiiif.riksarkivet.se/arkis!R1011653_00002/full/max/0/default.jpg"
+      },
+      "id": "MPO-11653",
+      "order": 230,
+      "identified_on": "2026-12-17",
+      "examined": "2026-12-17",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "arts",
+      "identification": "Aristotle, Metaphysica, IV.4–5 (1007b, 1008b, 1009a and 1009b–1010a)",
+      "note": "The argument about what can be predicated of Socrates leads to Aristotle’s defense of the principle of noncontradiction. The cut leaf preserves the transition to Protagoras and a reference to Homer.",
+      "catalogue_date": "14th century",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011653/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1011653_00003/full/240,/90/default.jpg",
+      "verify": "https://www.ead.pucv.cl/app/uploads/2022/05/Aristoteles-Metafisica-trilingu%CC%88e-1998.pdf#page=228"
     }
   ],
   "institution": "Stockholm, Riksarkivet"

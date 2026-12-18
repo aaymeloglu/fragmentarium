@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>522.23 Slott och gårdar 30:1 1593-1597 Vadastena slott · MPO-10506</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-10506">folder on GitHub</a></nav><main id="main"><h1>522.23 Slott och gårdar 30:1 1593-1597 Vadastena slott <span style='font-size:.6em;color:var(--muted)'>(MPO-10506)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Decretales Gregorii IX. cum Glossa ordinaria?, 14th century</p><p><b>Decretales <span lang="la">Gregorii IX cum Glossa ordinaria</span>, X 1.5.4, <span lang="la">Bonae memoriae</span>, De postulatione praelatorum</b></p><p>The canons of Esztergom divide over two candidates for archbishop. One group renews its petition and the other summons the canons to chapter. The lower margins preserve parts of the ordinary gloss.</p><p><a href="https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz001646j5/full/2150,/0/default.jpg">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1010506">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1010506_00001/full/max/0/default.jpg" alt="Fragment 522.23 Slott och gårdar 30:1 1593-1597 Vadastena slott, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-10506 · Decretales <span lang="la">Gregorii IX cum Glossa ordinaria</span>, X 1.5.4, <span lang="la">Bonae memoriae</span>, De postulatione praelatorum</h2>
+<p><b>Identification.</b> The canons of Esztergom divide over two candidates for archbishop. One group renews its petition and the other summons the canons to chapter. The lower margins preserve parts of the ordinary gloss.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1010506">Riksarkivet viewer</a> shows the parchment catalogued under 522.23 Slott och gårdar 30:1 1593-1597 Vadastena slott. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 10506 as <i lang="la">Decretales Gregorii IX. cum Glossa ordinaria?</i> (14th century). Codex 1399.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1010506_00001/full/max/0/default.jpg">Bild 1</a> · Large script in the middle of the strip, y 616–1234, and lower gloss, y 1465–1680.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/birch.md">first reading of Bild 1</a> is preserved separately. The following words on Bild 1 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre lang="la">… Post … n(ost)ro suscepto(?) hi … conuenerant ab … ione recedere nolu… …ouarunt eand(em) … quibusdam canon… … partem alteram decl… Ceteri u(er)o qui … postularant(?) … in unum ceteros … ad capitulum conuoca… … electionem canon… … intellig[en]… … remansisse … eligendi …</pre>
+<h3>Comparison</h3>
+<p>MPO suggests the Decretals with the ordinary gloss but leaves this strip unplaced. The other fragments listed under Codex 1399, MPO 9493 and 9713, have passages from Books IV and V. Here the Roman edition gives the address to the provost and chapter of Esztergom (<i>Strigonensi</i>) in col. 103. On Bild 2 the large script preserves parts of the instructions if the suffragans persist in opposition, then the alternative if they desist. The change from <i>per procuratores</i> to <i lang="la">mitteretis</i> and the subsequent <i>de iure vestro diffidere</i> follow cols. 104–105.</p>
+<p>Bild 1 continues later in the chapter. After <i>Post</i> the strip appears to have <i>suscepto</i> where col. 105 has <i>recepto</i>. The refusal to withdraw, renewal of the petition and return of some canons precede <i lang="la">Ceteri vero qui</i>. The other group calls a chapter and claims freedom to elect (cols. 105–106). The cuts on both sides of the column interrupt the lines, including the candidates’ names.</p>
+<p>The comparison resolves the first reader’s uncertain <i lang="la">pallium</i> in the lower gloss on Bild 1. Parts of <i lang="la">quod pallium respiciat</i>, <i lang="la">pallii</i>, <i lang="la">eo ipso quod</i> and <i>iniuriam faceret ei</i> occur in order under <i lang="la">Pallium</i> in col. 107. The blue and red paragraphs below the large script on Bild 2 give <i>Certiores</i> with <i lang="la">de modo postu…</i> and <i lang="la">…etate sit requir…</i>, then <i>Diffidere</i>, as in col. 105. These passages support the identification of the ordinary gloss without assigning the finer additions to the same author.</p>
+<p>The selected passages on both faces belong to X 1.5.4 and its gloss, leaving the smaller annotations and the separately catalogued Fr 21263 outside the identification.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 10506. <a href="https://lbiiif.riksarkivet.se/arkis!R1010506_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010506_00002/full/max/0/default.jpg">Bild 2</a></li><li>Decretales D. <span lang="la">Gregorii Papae</span> IX, suae integritati una <span lang="la">cum glossis restitutae</span> (Rome, <span lang="la">In aedibus Populi</span> Romani, 1582), cols. 103–107, especially the glosses Certiores, Diffidere and Pallium. <a href="https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz001646j5/full/2150,/0/default.jpg">Rome, cols. 105–106</a> · <a href="https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0016449k/full/2300,/0/default.jpg">Rome, cols. 103–104</a> · <a href="https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz001646kp/full/2150,/0/default.jpg">Rome, cols. 107–108</a> · <a href="https://iiif.library.ucla.edu/iiif/2/ark%3A%2F21198%2Fzz0014s016/full/2150,/0/default.jpg">Roman title page</a> · <a href="https://www.intratext.com/IXT/LAT0833/_P22.HTM">X 1.5.4 with additional matter</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Decretales <span lang="la">Gregorii IX cum Glossa ordinaria</span></td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Decretales <span lang="la">Gregorii IX cum Glossa ordinaria</span></td></tr><tr><th>Content description</th><td>X 1.5.4, <span lang="la">Bonae memoriae</span>, De postulatione praelatorum. The canons of Esztergom divide over two candidates for archbishop. One group renews its petition and the other summons the canons to chapter. The lower margins preserve parts of the ordinary gloss.</td></tr><tr><th>Remarks</th><td>The selected passages on both faces belong to X 1.5.4 and its gloss, leaving the smaller annotations and the separately catalogued Fr 21263 outside the identification.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Decretales D. Gregorii Papae IX, suae integritati una cum glossis restitutae (Rome, In aedibus Populi Romani, 1582), cols. 103–107, especially the glosses Certiores, Diffidere and Pallium.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

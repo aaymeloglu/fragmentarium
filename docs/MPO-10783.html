@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krigsarkivet, Militieräkenskaper 1593:14 · MPO-10783</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-10783">folder on GitHub</a></nav><main id="main"><h1>Krigsarkivet, Militieräkenskaper 1593:14 <span style='font-size:.6em;color:var(--muted)'>(MPO-10783)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Biblia?, possibly 14th century</p><p><b>Triodion, Lazarus Saturday, ode 9 and the readings at the Liturgy. Palm Sunday, sticheron and ode 3</b></p><p>Lazarus Saturday hymns and readings lead into Palm Sunday. The decorated initial opening John 11 continues across the cut onto MPO 11394, along with the Gospel text.</p><p><a href="https://azbyka.ru/kliros/wp-content/uploads/2026/04/4-aprelya-2026.-subbota-6-sedmiczy-vp.-lazareva-subbota.-36-chas-liturgiya.pdf#page=16">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1010783">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1010783_00002/full/600,/0/default.jpg" alt="Fragment Krigsarkivet, Militieräkenskaper 1593:14, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-10783 · Triodion, Lazarus Saturday, ode 9 and the readings at the Liturgy. Palm Sunday, sticheron and ode 3</h2>
+<p><b>Identification.</b> Lazarus Saturday hymns and readings lead into Palm Sunday. The decorated initial opening John 11 continues across the cut onto MPO 11394, along with the Gospel text.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1010783">Riksarkivet viewer</a> shows the parchment catalogued under Krigsarkivet, Militieräkenskaper 1593:14. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 10783 as <i lang="la">Biblia?</i> (possibly 14th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1010783_00002/full/max/0/default.jpg">Bild 2</a> · Single column, especially the transition at the painted initial, y 461–647.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/cedar.md">first reading, cedar 5</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre>[illegible]лени· тѣломъ іс(оу)с(о)въ тѣлѣ? оутѣшаже
+[illegible]ни тѣло всѣмъ· и ложе несквернено а
+[illegible]любодѣѥмъ· и прѣлюбодѣѥмъ соудитъ
+б(ог)ъ· несребролюбци соудьбою· доволни бо соу
+щими то· ибо не имамъ тебе ѡставити
+ти· тѣмь дерзающе намъ г(лаго)лати· г(оспод)ь мнѣ
+помощникъ· и не оубоюсѧ что створи
+ть мнѣ чл(овѣ)къ· помните игоумены ваша·
+иже гл(агол)аша вамъ слово б(ож)иѥ· имже възирающе
+на скончаниѥ житьѧ· подобитесѧ вѣро
+ю· іс(оу)съ х(ристо)съ въчера и д(ь)ньсь· тоиже и въ в(ѣкы)· Є(вангелие) цѣе?
+Въ оно· бѣ етеръ болѧ и лазорь· ѿ виѳа
+нъꙗ града марьина· и марѳы сестры</pre>
+<h3>Comparison</h3>
+<p>MPO suggests a Bible, possibly Isaiah. On Bild 2 the surviving end of Hebrews 13:3–8 gives way to John 11:1 at the painted В. These are the two readings for Lazarus Saturday. Stockholm has <i>игоумены</i> where the modern service has <i>наставники</i>, and <i>града</i> for <i>от веси</i>. The two assurances in Hebrews 13:5 appear in shorter form here, though the fold hides some letters. Comparison corrects the first reader’s apparent reference to Jesus in the top line to <i>и сами су[щ]е въ тѣлѣ</i>, the end of verse 3. The two parts of the initial share an interlace pattern and yellow dots. The continuous text gives stronger evidence for the join than the size of the letter. <a href="https://lbiiif.riksarkivet.se/arkis!R1011394_00002/full/max/0/default.jpg">MPO 11394, Bild 2</a> continues <i>сестры</i> with <i>еꙗ</i> and Mary’s anointing of Jesus. On the reverse, <a href="https://lbiiif.riksarkivet.se/arkis!R1011394_00001/full/max/0/default.jpg">11394, Bild 1</a> ends with <i>озло</i> at the beginning of Hebrews 13:3. The top line of 10783, Bild 2, continues the same word (<i>[б]лени</i>). The warning against avarice in verse 5 is followed by a shorter promise than in the modern service. MPO assigns that strip to the Triodion of Codex 1643, Löfstrand’s manuscript E.</p>
+<p>On Bild 1, below the red numeral for ode 9, the people marvel to see someone walking who had been dead four days. At the next red П, Christ frees Lazarus from Hades in anticipation of his own resurrection. Stockholm has <i>видивше тя ходяща</i> with a direct address and gives the first troparion once where the modern service prints it twice.</p>
+<p>On Bild 3 the large П below the rubric for Glory and Now begins the Palm Sunday sticheron. It combines the arrival in Bethany six days before Passover with the disciples’ question about the meal and the man carrying water. The question <i>гдѣ хощеши</i> leads to the instruction <i>идите в преднюю вѣсь</i> in normalized spelling. The same hymn appears at both Vespers and Matins in the comparison service. On Bild 4 the opening of ode 3 moves from the rock and the Church to Hades releasing Lazarus in fear, with <i>остави</i> for the service’s <i>испусти</i>. The modern order and wording differ in places from Stockholm’s.</p>
+<p>The text across the cut supports a join with MPO 11394. The photographs leave the exact fit of the painted strokes uncertain.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 10783. <a href="https://lbiiif.riksarkivet.se/arkis!R1010783_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010783_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010783_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010783_00004/full/max/0/default.jpg">Bild 4</a></li><li>Азбука певческая, 4 апреля 2026. Суббота 6 седмицы Вп. Лазарева суббота, Matins, p. 26, and Liturgy, pp. 16–17. 5 апреля 2026. Вход Господень в Иерусалим, Vigil, pp. 6, 34 and 46. A. Granberg et al., Cyrillica Suecana 1 (2010), p. 8, A38. <a href="https://azbyka.ru/kliros/wp-content/uploads/2026/04/4-aprelya-2026.-subbota-6-sedmiczy-vp.-lazareva-subbota.-36-chas-liturgiya.pdf#page=16">Lazarus Saturday, readings</a> · <a href="https://azbyka.ru/kliros/wp-content/uploads/2026/04/4-aprelya-2026.-subbota-6-sedmiczy-vp.-lazareva-subbota.-utrenya-1-chas.pdf#page=26">Lazarus Saturday, ode 9</a> · <a href="https://azbyka.ru/kliros/wp-content/uploads/2026/04/5-aprelya-2026.-vhod-gospoden-v-ierusalim.-vsenoshhnaya.pdf#page=46">Palm Sunday, sticheron at Matins</a> · <a href="https://azbyka.ru/kliros/wp-content/uploads/2026/04/5-aprelya-2026.-vhod-gospoden-v-ierusalim.-vsenoshhnaya.pdf#page=6">Same at Vespers</a> · <a href="https://azbyka.ru/kliros/wp-content/uploads/2026/04/5-aprelya-2026.-vhod-gospoden-v-ierusalim.-vsenoshhnaya.pdf#page=34">Palm Sunday, ode 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011394_00002/full/max/0/default.jpg">Lower part of the initial, MPO 11394</a> · <a href="https://gupea.ub.gu.se/server/api/core/bitstreams/841951ef-d94a-4ae3-a730-fcf5f04e4338/content#page=8">Cyrillica Suecana, A38</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Triodion</td></tr><tr class="item"><th colspan="2">Content item 1</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2</td></tr><tr><th>Text language</th><td>Church Slavonic</td></tr><tr><th>Title</th><td>Triodion, Lazarus Saturday</td></tr><tr><th>Content description</th><td>Ode 9 and the transition from Hebrews 13:3–8 to John 11:1.</td></tr><tr><th>Remarks</th><td>The Gospel initial continues onto MPO 11394, Bild 2.</td></tr><tr class="item"><th colspan="2">Content item 2</th></tr><tr><th>Locus</th><td>Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Church Slavonic</td></tr><tr><th>Title</th><td>Triodion, Palm Sunday</td></tr><tr><th>Content description</th><td>Sticheron on the six days before Passover and ode 3 of the canon.</td></tr><tr><th>Remarks</th><td>The sticheron recurs at Vespers and Matins in the comparison service.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Азбука певческая, 4 апреля 2026. Суббота 6 седмицы Вп. Лазарева суббота, Matins, p. 26, and Liturgy, pp. 16–17. 5 апреля 2026. Вход Господень в Иерусалим, Vigil, pp. 6, 34 and 46. A. Granberg et al., Cyrillica Suecana 1 (2010), p. 8, A38.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

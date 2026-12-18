@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.06 Västergötlands handlingar 1588:9:4 · MPO-1518</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-1518">folder on GitHub</a></nav><main id="main"><h1>5121.06 Västergötlands handlingar 1588:9:4 <span style='font-size:.6em;color:var(--muted)'>(MPO-1518)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Petrus Lombardus · Glossae continuae in Ps. 1-150, first half of the 13th century</p><p><b><span lang="la">Missale notatum</span>, Sabbato quatuor <span lang="la">temporum Adventus</span>, gradual <span lang="la">Domine Deus virtutum</span> and fourth lesson, Isaiah 45:1</b></p><p>The lower binding strip pairs a notated gradual with the lesson about Cyrus for Ember Saturday in Advent. The other strip appears to preserve the collect for the first Sunday of Advent.</p><p><a href="https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/missale.pdf#page=36">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1001518">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1001518_00002/full/600,/90/default.jpg" alt="Fragment 5121.06 Västergötlands handlingar 1588:9:4, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-1518 · <span lang="la">Missale notatum</span>, Sabbato quatuor <span lang="la">temporum Adventus</span>, gradual <span lang="la">Domine Deus virtutum</span> and fourth lesson, Isaiah 45:1</h2>
+<p><b>Identification.</b> The lower binding strip pairs a notated gradual with the lesson about Cyrus for Ember Saturday in Advent. The other strip appears to preserve the collect for the first Sunday of Advent.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1001518">Riksarkivet viewer</a> shows the parchment catalogued under 5121.06 Västergötlands handlingar 1588:9:4. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 1518 as <i lang="la">Petrus Lombardus · Glossae continuae in Ps. 1-150</i> (first half of the 13th century). Codex 220.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1001518_00002/full/max/0/default.jpg">Bild 2</a> · right edge, lower written strip at y 665–1195, music beside the red traces at the start of the lesson, after rotating 90° clockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/birch.md">first reading of Bild 3</a> is preserved separately. The following words on Bild 2 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre>[Lower strip, first column] … dominus deus n(oste)r(?) / Domine deus uirtu… [second column] …(inu)s. Xpo meo ci / ro cuius apprehendi dex / teram ut subiciam an… / faciem eius gentes … dor… [Upper strip, uncertain] … quesumus pot / entiam tuam et ueni ut / … imminentib(us) pecca… [second column] …ias tuas domine(?)</pre>
+<h3>Comparison</h3>
+<p>MPO identifies Peter Lombard’s commentary but leaves the two binding strips unidentified. The independent reading covers the commentary on Bild 3. The following readings of the right edge of Bild 2 are assisted by comparison with the edited Nidaros missal.</p>
+<p>On the lower strip in the original photograph, before rotation, the end of a prose line above the staff appears to read <i lang="la">dominus deus noster</i>. The notated <i lang="la">Domine deus uirtu…</i> follows. On p. 36 the same words close the third lesson and open the gradual (Cantus g00519). As in the Bellelay Gradual, five notes at one pitch over <i>mi-ne de-us uir-</i> lead into a long figure on <i>-tu-</i>. In the next column the initial H is inferred from the lesson. The text continues <i lang="la">… Xpo meo ci / ro cuius apprehendi dex / teram ut subiciam … / faciem eius gentes …</i>. The edition has <i lang="la">Christo meo Cyro</i> at the start of the fourth lesson. The intervening verse and prayer lie outside the visible bands. The sequence places this part of a notated missal at Ember Saturday in Advent.</p>
+<p>The fainter upper strip seems to have <i lang="la">quesumus pot / entiam tuam et ueni ut / … imminentib(us) pecca…</i> and, alongside, possibly <i lang="la">Vias tuas domine</i>. Compare the first Sunday of Advent on pp. 26–27, where the collect has <i lang="la">domine</i> after <i lang="la">quesumus</i>. Its position in the strip is unclear. This second placement is tentative. The comparison does not establish a local use or show that both strips came from one book. On the main leaf (Bild 1 and Bild 2), the large text from <i lang="la">Tu vero repulisti</i> to <i lang="la">Quis est homo</i> is Psalm 88:39–49, correcting MPO’s 83. PL 191, cols. 828 and 831, numbers these units 37 and 47. Bild 1 begins with the end of the gloss on the preceding verse.</p>
+<p>The lower strip contains part of the Mass of Ember Saturday in Advent, with the first Sunday of Advent a possibility for the upper strip.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 1518. <a href="https://lbiiif.riksarkivet.se/arkis!R1001518_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1001518_00003/full/max/0/default.jpg">Bild 3</a></li><li>Missale Nidrosiense (1519), ed. Ingrid Sperber, Oslo, National Library of Norway, 2019, pp. 35–36, cf. pp. 26–27. Melody compared with Cantus Database, Porrentruy, Bibliothèque cantonale jurassienne, 18, 022, item 2. <a href="https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/missale.pdf#page=36">Ember Saturday, gradual and fourth lesson</a> · <a href="https://www.bokselskap.no/wp-content/themes/bokselskap2/tekster/pdf/missale.pdf#page=26">First Sunday of Advent, collect and gradual</a> · <a href="https://cantusindex.org/id/g00519">Cantus Index g00519</a> · <a href="https://cantusdatabase.org/chant/638374/">Bellelay Gradual, p. 22, melody with text</a> · <a href="https://archive.org/download/patrologiaecurs122unkngoog/page/n417_large.jpg">Peter Lombard, PL 191, col. 828</a> · <a href="https://archive.org/download/patrologiaecurs122unkngoog/page/n419_large.jpg">Peter Lombard, PL 191, col. 831</a> · <a href="https://vulgate.org/ot/psalms_88.htm">Psalm 88, Gallican text and numbering</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-4/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Peter Lombard, <span lang="la">Glossae continuae</span> in Psalmos, with notated missal strips</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Lower binding strip on Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Missale notatum</span></td></tr><tr><th>Content description</th><td>Sabbato quatuor <span lang="la">temporum Adventus</span>, gradual <span lang="la">Domine Deus virtutum</span> and fourth lesson, Isaiah 45:1. The lower binding strip pairs a notated gradual with the lesson about Cyrus for Ember Saturday in Advent. The other strip appears to preserve the collect for the first Sunday of Advent.</td></tr><tr><th>Remarks</th><td>The lower strip contains part of the Mass of Ember Saturday in Advent, with the first Sunday of Advent a possibility for the upper strip.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Missale Nidrosiense (1519), ed. Ingrid Sperber, Oslo, National Library of Norway, 2019, pp. 35–36, cf. pp. 26–27. Melody compared with Cantus Database, Porrentruy, Bibliothèque cantonale jurassienne, 18, 022, item 2.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
