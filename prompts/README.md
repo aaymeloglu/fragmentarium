@@ -55,3 +55,6 @@ One batch, in order:
    `fragmentarium` block; the coordinator writes the block for each partial
    (CONVENTIONS.md, "Report and record format"); `tools/record.py` for every record;
    rebuild the site; write the batch note in `audits/`.
+8. Follow the [independent review instructions](../AGENTS.md#independent-review-of-findings).
+   If a model from another provider already reviewed the proposed findings
+   during the batch, use that review in the handoff.

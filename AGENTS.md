@@ -113,6 +113,26 @@ uv run python docs/_build_site.py
 Run the relevant checks before submitting changes; include the generated site
 when reports or data change.
 
+## Independent review of findings
+
+For a PR that changes findings, verdicts, counts or the method used to
+produce them, request one independent review. Choose the strongest available
+model from a different provider than the one that produced the findings.
+Use Fable, Astra or Neon. A fresh session with the same provider does not
+qualify. Skip this step for changes limited to labels, wording, documentation
+or setup.
+
+Ask the reviewer to check the proposed claims against the manuscript images
+and comparison sources, flag unsupported attributions and verify the counts.
+An independent review covering those claims during the batch counts. Opening
+the PR does not trigger another review. An image-only first reading is a
+separate step.
+
+Evaluate the feedback, apply the corrections you agree with and rerun the
+relevant checks. In the handoff, name the reviewer model, describe what it
+checked and explain any suggestions you declined. If no eligible model is
+available, say that the independent review is outstanding.
+
 ## Repository hygiene
 
 Do not commit images, credentials, private conversation text, or absolute local
