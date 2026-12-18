@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S 265a Östergötland 1564 · MPO-11608</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11608">folder on GitHub</a></nav><main id="main"><h1>S 265a Östergötland 1564 <span style='font-size:.6em;color:var(--muted)'>(MPO-11608)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Guilelmus de Wara · Commentarii ad libros IV Sententiarum Petri Lombardi, 14th century</p><p><b>William of Ware, <span lang="la">Commentarii in IV libros Sententiarum</span>, I, probably distinction 27, then distinction 28</b></p><p>God wills a stone into existence, yet the stone has no will. The objection about resemblance leads into questions on the mental word and on what it means for the Father to be unbegotten.</p><p><a href="https://selene.bordeaux.fr/in/imageReader.xhtml?id=ark:/27705/330636101_MS_0163&amp;ark=/ark:/27705/330636101_MS_0163&amp;pageIndex=68">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011608">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011608_00001/full/600,/90/default.jpg" alt="Fragment S 265a Östergötland 1564, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11608 · William of Ware, <span lang="la">Commentarii in IV libros Sententiarum</span>, I, probably distinction 27, then distinction 28</h2>
+<p><b>Identification.</b> God wills a stone into existence, yet the stone has no will. The objection about resemblance leads into questions on the mental word and on what it means for the Father to be unbegotten.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011608">Riksarkivet viewer</a> shows the parchment catalogued under S 265a Östergötland 1564. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11608 as <i>Guilelmus de Wara · <span lang="la">Commentarii ad libros IV Sententiarum Petri</span> Lombardi</i> (14th century). Codex 1004.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011608_00001/full/max/0/default.jpg">Bild 1</a> · Right column, middle, y 625–1007, across the red paragraph on the stone, after rotating 90° clockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/maple.md">first reading, maple 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Se(d) p(raeter)ea q(uod) est po
+tens g(ene)rare e(st) filiu(m) i(n) diui(n)is et cu(m) dicit(ur) q(uod) no(n) g(ene)rat
+filiu(m) p(ro)ponit(ur) g(ene)re? Et de aliis q(uae) hic loco dicu(n)t(ur)
+z no(n) creat lapide(m) uolente(m). Se(d) p(raeter)ea mag(is) e(st)
+de sibi assimilie? filiu(m) no(n) mag(is) p(at)r(e) q(uam) h(ic) mag(is) uia p(er)
+mag(is) de g(ene)ra(n)te q(uam) h(ic) p(er)sona maior p(at)re g(ene)r(ante) s(ed) co(n)t(ra) de(us)
+cu(m) assu(m)psit ad p(er)sona(m) in eo q(uod) tale. h(ic) h(abe)t f(iliu)m. p(raeter)ea mag(is)
+p(at)r(e) g(ene)rat. Ad p(ri)mu(m) d(icen)d(um) q(uod) p(er)tinacius? ut p(er)tinacius?
+assiste? no(n) ut ill(o). Ad s(ecundu)m dicit ab h(oc) q(uod) no(n) d(icitu)r p(er) se
+no(n) est ordo q(uia) mediu(m) siue simp(lex) id no(n) f(aci)t ord(in)em
+v(n)io(nem) et r(ati)ones sue si(n)t i(n) [<span lang="en">illegible</span>] i(n) diuinis no(n) est or(do)</pre>
+<h3>Comparison</h3>
+<p>MPO names William of Ware, quotes the question about paternity and tentatively gives distinctions 27 and 28. The Bordeaux catalogue also names Ware. We follow those attributions. The earlier distinction number is inferred from the catalogue and the sequence leading to the heading for distinction 28. In Bild 1 the red initial in the left column introduces the question numbered 83 at f. 67va. Stockholm adds several lines about <i>operari</i> and <i lang="la">esse</i> before the opposing case. Midway down the right column, the objections move from producing a creature that lacks omnipotence to begetting a Son who cannot beget and creating a stone that cannot will. At the foot of f. 67vb Bordeaux has <i lang="la">creat lapidem et tamen non creat lapidem volentem</i>. Stockholm omits <i lang="la">tamen</i>. Comparison suggests <i lang="la">paternitas</i> for the first reading’s <i lang="la">pertinacius</i>.</p>
+<p>At the blue Q high in the right column of Bild 2, the next question opens <i lang="la">utrum verbum mentis nostre sit aliquid inherens menti nostre</i>. As on f. 68rb, the divine Word subsisting in itself leads into the shepherds’ journey to Bethlehem in Luke 2, then Augustine on knowledge with love.</p>
+<p>Bild 3, upper right above the hole, distinguishes speaking by the Word from producing it. The test is whether speaking by the Word would also imply speaking by the Father, followed by Augustine on John, as on f. 74vb. In Bild 4 the blue C midway down the left column follows the question on begotten wisdom. Both copies open distinction 28 by asking whether <i lang="la">innascibilitas</i> is a property of the Father and testing whether negation contributes dignity, as on f. 75rb.</p>
+<p>The parallel questions locate these passages in Book I. The first distinction number is inferred. Bild 4 names distinction 28.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11608. <a href="https://lbiiif.riksarkivet.se/arkis!R1011608_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011608_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011608_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011608_00004/full/max/0/default.jpg">Bild 4</a></li><li>Bordeaux, Bibliothèque municipale, MS 163, fourteenth century, ff. 67va–68rb and 74vb–75rb. <a href="https://selene.bordeaux.fr/in/imageReader.xhtml?id=ark:/27705/330636101_MS_0163&amp;ark=/ark:/27705/330636101_MS_0163&amp;pageIndex=68">Bordeaux, ff. 67v–68r</a> · <a href="https://selene.bordeaux.fr/in/imageReader.xhtml?id=ark:/27705/330636101_MS_0163&amp;ark=/ark:/27705/330636101_MS_0163&amp;pageIndex=75">Bordeaux, ff. 74v–75r</a> · <a href="https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?record=eadcgm%3AEADC%3AD28010562">Bordeaux catalogue and attribution</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>William of Ware, <span lang="la">Commentarii in IV libros Sententiarum</span></td></tr><tr><th>Persons</th><td>Author: William of Ware</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Commentarii in IV libros Sententiarum</span></td></tr><tr><th>Persons</th><td>William of Ware</td></tr><tr><th>Content description</th><td>Book I, probably distinction 27, then distinction 28. God wills a stone into existence, yet the stone has no will. The objection about resemblance leads into questions on the mental word and on what it means for the Father to be unbegotten.</td></tr><tr><th>Remarks</th><td>The parallel questions locate these passages in Book I. The first distinction number is inferred. Bild 4 names distinction 28.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Bordeaux, Bibliothèque municipale, MS 163, fourteenth century, ff. 67va–68rb and 74vb–75rb.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

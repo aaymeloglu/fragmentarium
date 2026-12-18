@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>S 211 1567 · MPO-11567</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11567">folder on GitHub</a></nav><main id="main"><h1>S 211 1567 <span style='font-size:.6em;color:var(--muted)'>(MPO-11567)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Franciscus de Abbatibus · Sermones, 14th century</p><p><b><span lang="la">Postilla super evangelia</span> dominicalia, Septuagesima and the fourth Sunday after Epiphany</b></p><p>The vineyard of Septuagesima yields the wine of love for God and neighbour. In the sermon for the fourth Sunday after Epiphany, Noah steers the ark of charity.</p><p><a href="https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A6e37ae89-2a88-11ec-8310-f08e9ac31221/full/2450,/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011567">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011567_00001/full/600,/90/default.jpg" alt="Fragment S 211 1567, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11567 · <span lang="la">Postilla super evangelia</span> dominicalia, Septuagesima and the fourth Sunday after Epiphany</h2>
+<p><b>Identification.</b> The vineyard of Septuagesima yields the wine of love for God and neighbour. In the sermon for the fourth Sunday after Epiphany, Noah steers the ark of charity.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011567">Riksarkivet viewer</a> shows the parchment catalogued under S 211 1567. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11567 as <i lang="la">Franciscus de Abbatibus · Sermones</i> (14th century). Codex 1214.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011567_00001/full/max/0/default.jpg">Bild 1</a> · left column, the division of the sermon and the vine of penance, y 358–881, after rotating 90° clockwise.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/cedar.md">first reading, cedar 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">et ho(ra)ru(m). Vbi s(ecundum) diuersitatem vinea(m) significat vinea e(st) iust(us)
+q(uia) laborat(ur) in eo herbas malicia exstirpa(n)do
+de se. iudicium bonum facie(n)do. Vine(a) de p(ec)c(a)to age(n)da
+intelligit(ur). P(ro) q(uo) viget exsultat. Virtutes hec se
+uite(n) et colligu(n)t p(er) se. et ex vinea flores oriu(n)t(ur)
+vinea maturescu(n)t et uina corda ho(m)i(nu)m letifica(n)t
+cia exprimu(n)t(ur). Ita ex p(ri)ma s(an)c(t)itate p(ri)me flores
+sa(n)c(t)i cognit(i)o(nu)m nascu(n)t(ur) suo(rum) bono(rum) op(er)at(i)o
+mu(lt)i(p)lex. vina dilectio(n)is dei et dilectio(n)is
+p(ro)ximi qua consolacio(n)e mentis et pace pectoris indu
+cu(n)t(ur) exprimu(n)t(ur) et oriu(n)t(ur). Et io(hannes)? de vinea p(ri)me ho(ra)
+e(tern)o p(er)duce(n)do? [<span lang="en">illegible</span>] adole(sce)ntie ui-</pre>
+<h3>Comparison</h3>
+<p>MPO names <span lang="la">Franciscus de Abbatibus</span> and quotes <i lang="la">Multi sunt vocati</i> (Matthew 20,16) but identifies neither sermon. Bruges f. 1r names Franciscus de Abbate of Asti. The catalogue of TM 1179 reports an alternative attribution. MPO 10662 and 7649 locate other parts of the Septuagesima sermon in Codex 1214.</p>
+<p>Bruges f. 40va opens Septuagesima. On Bild 1, left column, the division into vineyard and hours, workers and pay, and salvation of the few leads to uprooting bad plants (f. 41vb). The comparison clarifies the first reading’s <i>de peccato</i> as <i>de penitentia</i>. Holy thoughts flower, good works ripen and charity becomes wine. On Bild 2, left column, the young follow the lamb. As on f. 42rb, the preacher links forgiveness in the first letter of John to the third hour, when the sun is higher and hotter.</p>
+<p>Bilder 3 and 4 belong earlier in the cycle. Bruges f. 32rb opens the fourth Sunday after Epiphany with the same boat passage and royal analogy recorded for MPO 10648. On Bild 3, left column, <i lang="la">patronus et gubernator caritatis</i> leads to Noah’s ark and the meaning of Noah’s name, <i>quies</i> (f. 33va). Stockholm repeats <i>Noe</i> before <i lang="la">qui interpretatur</i>, where Bruges has it once. On Bild 4, right column, the preacher describes quicklime, which water kindles and oil extinguishes. Both witnesses apply this paradox to adversity strengthening charity and then turn from love of the body to love of the soul (f. 34rb).</p>
+<p>Bilder 3 and 4 precede Bilder 1 and 2 in the sermon cycle traditionally attributed to <span lang="la">Franciscus de Abbatibus</span>.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11567. <a href="https://lbiiif.riksarkivet.se/arkis!R1011567_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011567_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011567_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011567_00004/full/max/0/default.jpg">Bild 4</a></li><li>Bruges, Grootseminarie Ten Duinen, MS 013/142, <span lang="la">Postilla super evangelia</span> dominicalia, 14th–15th century, ff. 1r, 32rb, 33va, 34rb, 40va, 41vb and 42rb. <a href="https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A6e37ae89-2a88-11ec-8310-f08e9ac31221/full/2450,/0/default.jpg">Bruges f. 41v</a> · <a href="https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A747234cf-2a88-11ec-8310-dbd60e3ca24d/full/2450,/0/default.jpg">Bruges f. 42r</a> · <a href="https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A7346625d-2a88-11ec-8310-eba788ea9872/full/2450,/0/default.jpg">Bruges f. 33v</a> · <a href="https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A753d2dde-2a88-11ec-8310-cc6ca72fde41/full/2450,/0/default.jpg">Bruges f. 34r</a> · <a href="https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A7cbb6b1f-2a88-11ec-8310-df47d91285e9/full/2450,/0/default.jpg">Bruges f. 32r</a> · <a href="https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A75298aea-2a88-11ec-8310-e05c543790ec/full/2450,/0/default.jpg">Bruges f. 40v</a> · <a href="https://sharedcanvas.be/IIIF/images/B_GS_MS013-142%3A83a11b1a-2a88-11ec-8310-a1d6e051b901/full/1500,/0/default.jpg">Bruges f. 1r</a> · <a href="https://www.textmanuscripts.com/medieval/gregory-abbatibus-sermons-195882">Attribution discussion, TM 1179</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Postilla super evangelia</span> dominicalia</td></tr><tr class="item"><th colspan="2">Content item 1</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Postilla super evangelia</span> dominicalia, Septuagesima</td></tr><tr><th>Content description</th><td>The vineyard, its workers and the hours of life.</td></tr><tr><th>Remarks</th><td>Compare Bruges MS 013/142, ff. 41v–42r.</td></tr><tr class="item"><th colspan="2">Content item 2</th></tr><tr><th>Locus</th><td>Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Postilla super evangelia</span> dominicalia, fourth Sunday after Epiphany</td></tr><tr><th>Content description</th><td>Noah’s ark and the effect of adversity on charity.</td></tr><tr><th>Remarks</th><td>Compare Bruges MS 013/142, ff. 33v–34r. The attribution to <span lang="la">Franciscus de Abbatibus</span> is traditional.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Bruges, Grootseminarie Ten Duinen, MS 013/142, Postilla super evangelia dominicalia, 14th–15th century, ff. 1r, 32rb, 33va, 34rb, 40va, 41vb and 42rb.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
