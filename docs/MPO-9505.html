@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5103 Strödda kamerala handlingar 27:9:2 1557 · MPO-9505</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-9505">folder on GitHub</a></nav><main id="main"><h1>5103 Strödda kamerala handlingar 27:9:2 1557 <span style='font-size:.6em;color:var(--muted)'>(MPO-9505)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Bibelkommentar, 13th century</p><p><b><span lang="la">Postilla in Matthaeum</span> transmitted under the name of Hugh of Saint-Cher, Matthew 21:1–2 and 23:13, 20–21</b></p><p>The chapter outline ends with the two sons and the vineyard tenants. The fortified village becomes a sinner’s heart defended by excuses. The discussion of the eight woes and the argument about oaths place the second leaf in Matthew 23.</p><p><a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10634916_00135/full/full/0/default.jpg">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1009505">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-18">2026-12-18</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1009505_00001/full/600,/0/default.jpg" alt="Fragment 5103 Strödda kamerala handlingar 27:9:2 1557, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-9505 · <span lang="la">Postilla in Matthaeum</span> transmitted under the name of Hugh of Saint-Cher, Matthew 21:1–2 and 23:13, 20–21</h2>
+<p><b>Identification.</b> The chapter outline ends with the two sons and the vineyard tenants. The fortified village becomes a sinner’s heart defended by excuses. The discussion of the eight woes and the argument about oaths place the second leaf in Matthew 23.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1009505">Riksarkivet viewer</a> shows the parchment catalogued under 5103 Strödda kamerala handlingar 27:9:2 1557. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 9505 as <i>Bibelkommentar</i> (13th century).</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1009505_00001/full/max/0/default.jpg">Bild 1</a> · left column, space for the initial at the start of chapter 21 and the lines below, y 345–858.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-5/alder.md">first reading of Bild 4</a> is preserved separately. The following words on Bild 1 were read with the comparison text. Ellipses mark gaps and parentheses indicate proposed expansions.</p>
+<pre>Bild 1, left. diuid(it) hoc capitulu(m) in .vi. p(ar)tes … de pullo et asina … in .v. de parabola duor(um) filior(um) … in .vi. de parabola cultor(is) uinee qui nu(n)cios pa/tris fam(ili)as tandem filiu(m) occideru(n)t … Betfage erat uicul(us) … ubi aleba(n)t / pecora sacerdotes … ex hebreo et greco. Bild 2, left. castellum … / cor peccator(is) est excusac(i)o(n)ib(us) q(ua)si mur(is) / et p(ro)pugnaculis munitum … asina est / caro lasciu[a] pigra stolida hon(er)ifera / pullus carnalis affectus. Bild 3, left. p(r)imu(m) / est exempli p(er)nicies. sec(un)d(u)m [c?]astrimargia / siue spoliatio subditor(um) … t(er)ciu(m) p(er)uersitas doctrine … assertio falsitatis … uiciu(m) cupiditatis … error eni(m) sapi/entis facile trahitur in exe(m)plu(m). Bild 4, upper right into wider block. qui iurat per creatu/ram iurat per / creature auc/tore(m) … ta(n)/to penalius est periuriu(m) … per oculos dei. solu/tio loquit(ur) aug(ustinus) p(ar)ib(us) aliis.</pre>
+<h3>Comparison</h3>
+<p>MPO calls the leaves a biblical commentary and cites Matthew 21:34 and 23:13–14. Bild 1, left column, opens chapter 21. The reference to the killing of the vineyard owner’s son belongs to the sixth part of an outline. The text goes back to verse 1 and explains Bethphage through Hebrew and Greek, then applies the name to Mary’s reply, complaint and plea. Bild 2, left column, makes excuses the walls of the sinner’s heart, the she-ass the flesh and the colt bodily desire. The same exposition of Matthew 21:1–2 appears in the postil edited under Hugh of Saint-Cher’s name.</p>
+<p>In Bild 3, left column, the eight woes answer the beatitudes. Harmful example comes first, then gluttony explained as robbing subjects under cover of lengthy prayer, followed by corrupt teaching, false assertion and greed. The last three concern feigned holiness and piety. The order and the explanations match the postil on 23:13.</p>
+<p>The fourth narrow column of Bild 4 continues into the wider block below. It moves from oaths by created things to an objection about swearing by God’s eyes and the reply <i lang="la">paribus aliis</i>, as in the postil on 23:20–21. The chapter outline, moral interpretation and argument about oaths together identify the commentary beyond its borrowed passages. The narrow columns and different arrangement on Bild 4 leave open the possibility of an abridgement.</p>
+<p>The order of the material differs in places from the edition. The attribution follows the edition and does not establish authorship of all the material in the narrow columns.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 9505. <a href="https://lbiiif.riksarkivet.se/arkis!R1009505_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009505_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009505_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1009505_00004/full/max/0/default.jpg">Bild 4</a></li><li>Hugo de Sancto Charo, <span lang="la">Tomus sextus</span>, In Evangelia, Venice, Nicolò Pezzana, 1703. Munich, Bayerische Staatsbibliothek, bsb10634916, ff. 67ra–b, 72vb, 73rb, on Matthew 21:1–2 and 23:13, 20–21. <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10634916_00135/full/full/0/default.jpg">Chapter outline and moral sense, f. 67r</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10634916_00146/full/full/0/default.jpg">Eight woes, f. 72v</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10634916_00147/full/full/0/default.jpg">Oaths, f. 73r</a> · <a href="https://api.digitale-sammlungen.de/iiif/image/v2/bsb10634916_00003/full/full/0/default.jpg">Title page</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-5/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Postilla in Matthaeum</span> transmitted under the name of Hugh of Saint-Cher</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Postilla in Matthaeum</span> transmitted under the name of Hugh of Saint-Cher</td></tr><tr><th>Content description</th><td>Matthew 21:1–2 and 23:13, 20–21. The chapter outline ends with the two sons and the vineyard tenants. The fortified village becomes a sinner’s heart defended by excuses. The discussion of the eight woes and the argument about oaths place the second leaf in Matthew 23.</td></tr><tr><th>Remarks</th><td>The order of the material differs in places from the edition. The attribution follows the edition and does not establish authorship of all the material in the narrow columns.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Hugo de Sancto Charo, Tomus sextus, In Evangelia, Venice, Nicolò Pezzana, 1703. Munich, Bayerische Staatsbibliothek, bsb10634916, ff. 67ra–b, 72vb, 73rb, on Matthew 21:1–2 and 23:13, 20–21.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
