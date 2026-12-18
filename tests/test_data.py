@@ -324,3 +324,54 @@ def test_mpo_second_random_draw():
     assert rows[28386]["institution"] == "Stockholm, Kungliga biblioteket"
     for n, count in {11390: 3, 11392: 2, 11400: 3, 11403: 3, 11650: 3}.items():
         assert len(rows[n]["fragmentarium"]["content"]) == count
+
+
+def test_mpo_third_random_draw():
+    previous = json.loads((ROOT / "audits/mpo-random-2-draw.json").read_text())
+    current = json.loads((ROOT / "audits/mpo-random-3-draw.json").read_text())
+    frame = sorted(set(previous["frame"]) - set(previous["draw"]))
+    assert len(frame) == 208
+    assert current["frame"] == frame
+    assert current["seed"] == "a05a3d888d10d631ca74e83074341ca466f83dc6"
+
+    def rank(n):
+        return hashlib.sha256(f"{current['seed']}:{n}".encode()).digest()
+
+    assert current["draw"] == sorted(frame, key=rank)[:58]
+    batch = set(current["draw"])
+    images = mpo_packet_records("mpo-random-3")
+    assert len(images) == 58
+    assert {n for n, _ in images} == batch
+    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == "Random 3"}
+    assert set(rows) <= batch
+    assert len(rows) == 29
+    assert batch - rows.keys() == batch.intersection(MPO["unresolved"])
+    for (n, bild), source in images.items():
+        if n not in rows:
+            continue
+        row = rows[n]
+        if row["image"] == bild:
+            assert row["photograph"] == source
+        else:
+            assert row["reading"] == "Source-assisted"
+            assert row["other_photographs"][f"Bild {bild}"] == source
+    # The readings of the sewn strip, the damaged Ware leaf and the
+    # sophism required comparison even on the original photograph.
+    for n in (975, 11425, 11578):
+        assert rows[n]["reading"] == "Source-assisted"
+    assert rows[28385]["institution"] == "Stockholm, Kungliga biblioteket"
+    assert "persons" not in rows[7714]["fragmentarium"]
+    assert "persons" not in rows[7930]["fragmentarium"]
+    assert rows[7930]["fragmentarium"]["content"][0]["locus"] == "Bild 1, leaf IIv"
+    assert len(rows[975]["fragmentarium"]["content"]) == 3
+    assert rows[11036]["thumbnail"] == rows[11036]["photograph"]
+    assert 11479 in MPO["unresolved"]  # Two passages already recorded in 1914.
+    audit = (ROOT / "audits/mpo-random-3/README.md").read_text()
+    documented = re.findall(r"^- \*\*\[MPO (\d+)\]", audit, re.M)
+    assert sorted(map(int, documented)) == sorted(batch - rows.keys())
+    assert {8168, 8992, 11260} <= set(MPO["unresolved"])
+    assert rows[10534]["reading"] == "Source-assisted"
+    assert rows[1515]["image"] == 1
+    assert rows[1515]["reading"] == "Source-assisted"
+    assert len(rows[7306]["fragmentarium"]["content"]) == 2
+    assert rows[3897]["thumbnail"] == rows[3897]["photograph"]

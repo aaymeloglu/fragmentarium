@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>56103 Skinnkammaren 16:1 1566 · MPO-11137</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11137">folder on GitHub</a></nav><main id="main"><h1>56103 Skinnkammaren 16:1 1566 <span style='font-size:.6em;color:var(--muted)'>(MPO-11137)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Johannes Militius · Gratiae dei, 15th century</p><p><b>Jan Milíč of Kroměříž, <span lang="la">Gratiae Dei</span>, St Thomas the Apostle and Ember Saturday in Advent</b></p><p>The fish that revives others with its scent belongs to the sermon for St Thomas. The other leaf compares John the Baptist to a royal collector sent to announce a remission of debts.</p><p><a href="https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__XIV_D_5_____3S5X87E-cs/ID0031V/full/full/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011137">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011137_00001/full/600,/0/default.jpg" alt="Fragment 56103 Skinnkammaren 16:1 1566, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11137 · Jan Milíč of Kroměříž, <span lang="la">Gratiae Dei</span>, St Thomas the Apostle and Ember Saturday in Advent</h2>
+<p><b>Identification.</b> The fish that revives others with its scent belongs to the sermon for St Thomas. The other leaf compares John the Baptist to a royal collector sent to announce a remission of debts.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011137">Riksarkivet viewer</a> shows the parchment catalogued under 56103 Skinnkammaren 16:1 1566. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11137 as <i lang="la">Johannes Militius · Gratiae dei</i> (15th century). Codex 616.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011137_00001/full/max/0/default.jpg">Bild 1</a> · left column c, from the temptation to the application below the red S, y 547–1049.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/larch.md">first reading, larch 6</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Da te(m)ptacio(nem)? Eu(m) apprehenderint. fugiat ad xp(istu)m
+et reddit? suum? q(ui) liberabit no(n) peccet. Nam s(ecundum)
+quosda(m) e(st) quidam piscis qui d(icitu)r cetus q(ui) h(abe)t
+suaue(m) odore(m) quo pisces diu(er)sificat? et appetit
+adiuu(e)? respirat. Tu(m) cu(m) concludit pisces p(er)
+perit(ur)? et ueneno q(uo) qui habitat intra et ita
+pessimus fetor e(st) sup(er) pisces. q(uo)s apprehendit n(on) p(er)
+mittit ut eos mortificet tu(n)c fugiunt odore(m)
+tuum et ille suauissimu(m) odore(m) emittigus? eos hi
+niscat a fetore cordis? p(ro)sunt Sic nos
+cu(m) dyabol(us) nos infestat. u(e)l. [<span lang="en">illegible</span>] i(n) sexta q(uestione)?</pre>
+<h3>Comparison</h3>
+<p>MPO names Milíč’s <i lang="la">Gratiae Dei</i> and quotes John 20,29 without assigning the sermons. Prague XIV D 5 labels the passage <i lang="la">Sermo de sancto Thoma</i> on f. 31r. Franz Lackner lists it between the fourth Sunday of Advent and Christmas Eve. A second Prague copy, III D 20, also has the Thomas heading on f. 48vb.</p>
+<p>On Bild 1, column c, Prague XIV D 5 f. 31v clarifies the first reading’s <i>concludit pisces</i>. The word is <i lang="la">cocodrillus</i>. Fish escape the crocodile’s stench by fleeing to the <i lang="la">cetus</i>. The preacher applies this to demons, sorcery and the sweet scent of Christ. On Bild 2, column b, the first article of the Creed gives way to the second. Both copies explain the name Jesus as saviour of those who cling to him, then quote Bernard on meekness (f. 32r).</p>
+<p>Bild 3, column d, follows the Baptist into the Jordan region. The contrast between consolation and threats leads to Isaiah’s voice in the desert, as on f. 25v. On Bild 4, column b, kings send harsh collectors when granting a remission at a son’s birth. God likewise sends John to demand fruits of penance (f. 26r). Prague labels the comparison with royal collectors as a quotation from Chrysostom on Matthew. It is the sequence on the two faces together that supports the placement. Stockholm has <i lang="la">Solent autem reges</i> against <i lang="la">Solent enim reges</i> in XIV D 5. The opening on f. 24v fixes the occasion as Ember Saturday.</p>
+<p>Bilder 1 and 2 belong to St Thomas and Bilder 3 and 4 to Ember Saturday in Advent. The spine reinforcement is unplaced.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11137. <a href="https://lbiiif.riksarkivet.se/arkis!R1011137_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011137_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011137_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011137_00004/full/max/0/default.jpg">Bild 4</a></li><li>Prague, National Library of the Czech Republic, MS XIV D 5, 14th century, ff. 24v–26r and 31r–32r. Compare MS III D 20, ff. 40rb, 41ra, 48vb, 49rb and 50va. <a href="https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__XIV_D_5_____3S5X87E-cs/ID0031V/full/full/0/default.jpg">Fish and crocodile, f. 31v</a> · <a href="https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__XIV_D_5_____3S5X87E-cs/ID0031R/full/full/0/default.jpg">St Thomas rubric, f. 31r</a> · <a href="https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__XIV_D_5_____3S5X87E-cs/ID0032R/full/full/0/default.jpg">Creed, f. 32r</a> · <a href="https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__XIV_D_5_____3S5X87E-cs/ID0025V/full/full/0/default.jpg">Jordan, f. 25v</a> · <a href="https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__XIV_D_5_____3S5X87E-cs/ID0026R/full/full/0/default.jpg">Collectors, f. 26r</a> · <a href="https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__XIV_D_5_____3S5X87E-cs/ID0024V/full/full/0/default.jpg">Saturday opening, f. 24v</a> · <a href="https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__III_D_20____1CYJUL1-cs/ID0048V/full/full/0/default.jpg">Prague III D 20, f. 48v</a> · <a href="https://imagines.manuscriptorium.com/loris/AIPDIG-NKCR__III_D_20____1CYJUL1-cs/ID0049R/full/full/0/default.jpg">Prague III D 20, f. 49r</a> · <a href="https://monasticlibraries.fhs.cuni.cz/manuscript/%7B15%7DXIV%20D%205">Třeboň catalogue, XIV D 5</a> · <a href="https://manuscripta.at/serm/ioh_mil.htm">Lackner, <span lang="la">Gratiae Dei</span>, T3/Sabb. and Thomas ap.</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Jan Milíč of Kroměříž, <span lang="la">Gratiae Dei</span></td></tr><tr><th>Persons</th><td>Author: Jan Milíč of Kroměříž</td></tr><tr class="item"><th colspan="2">Content item 1</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Gratiae Dei</span>, <span lang="la">Beati qui non viderunt</span></td></tr><tr><th>Persons</th><td>Jan Milíč of Kroměříž</td></tr><tr><th>Content description</th><td>The sermon for St Thomas the Apostle moves from the crocodile to the articles of the Creed.</td></tr><tr><th>Remarks</th><td>Compare Prague XIV D 5, ff. 31r–32r.</td></tr><tr class="item"><th colspan="2">Content item 2</th></tr><tr><th>Locus</th><td>Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Gratiae Dei</span>, Vox clamantis</td></tr><tr><th>Persons</th><td>Jan Milíč of Kroměříž</td></tr><tr><th>Content description</th><td>Ember Saturday in Advent. A passage attributed to Chrysostom compares John the Baptist to the collectors sent by a king.</td></tr><tr><th>Remarks</th><td>Compare Prague XIV D 5, ff. 24v–26r. The spine reinforcement remains unplaced.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Prague, National Library of the Czech Republic, MS XIV D 5, 14th century, ff. 24v–26r and 31r–32r. Compare MS III D 20, ff. 40rb, 41ra, 48vb, 49rb and 50va.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

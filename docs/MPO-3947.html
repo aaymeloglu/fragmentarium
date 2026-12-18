@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5121.09 Västmanlands handlingar 1547:6:6 · MPO-3947</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-3947">folder on GitHub</a></nav><main id="main"><h1>5121.09 Västmanlands handlingar 1547:6:6 <span style='font-size:.6em;color:var(--muted)'>(MPO-3947)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Kommentar zu den Dekretalen Gregors IX.?, 14th century</p><p><b>Astesanus of Asti, <span lang="la">Summa de casibus conscientiae</span>, Book IV, title 9, <span lang="la">De materia eucharistiae</span></b></p><p>Astesanus explains why bread and wine suit the Eucharist, then asks about dough, spelt, bread made with rose water and wine turning to vinegar. The same sequence runs across both faces of the leaf.</p><p><a href="https://www.digitale-sammlungen.de/en/view/bsb00095184?page=360">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1003947">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1003947_00001/full/600,/0/default.jpg" alt="Fragment 5121.09 Västmanlands handlingar 1547:6:6, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-3947 · Astesanus of Asti, <span lang="la">Summa de casibus conscientiae</span>, Book IV, title 9, <span lang="la">De materia eucharistiae</span></h2>
+<p><b>Identification.</b> Astesanus explains why bread and wine suit the Eucharist, then asks about dough, spelt, bread made with rose water and wine turning to vinegar. The same sequence runs across both faces of the leaf.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1003947">Riksarkivet viewer</a> shows the parchment catalogued under 5121.09 Västmanlands handlingar 1547:6:6. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 3947 as <i lang="de">Kommentar zu den Dekretalen Gregors IX.?</i> (14th century). Codex 1428.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1003947_00001/full/max/0/default.jpg">Bild 1</a> · upper left column at the blue D, y 336–878.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/cedar.md">first reading, cedar 5</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">[<span lang="en">illegible</span>] a c(o)ntr(ari)o. De materia euk(ari)stie. titul(us) xxxi?
+D(uo) co(n)sistunt ad de m(ateri)a h(uius) sac(ra)m(en)ti p(ro) i(n) co(n) de
+di(ui)n(o) corporis et sanguinis [<span lang="en">illegible</span>] in sp(eci)e de n(ost)ri
+c(or)p(or)is sanguinis. Circa p(ri)mu(m) sac(ra)m(en)to e(st) panis
+et vinu(m) sicut in h(oc) sac(ra)m(en)to causa e(st) institutio(n)is
+diuina q(ua) i(n)stituit. a(n)te co(n)secr(ationem) h(uius) p(ro) eo q(uod) i(n) aliis cib(is)
+ta(n)q(uam) p(er) eo(rum) aliu(m) refectio(n)is. q(uod) panis et vinu(m) e(st)
+refectio ho(m)i(n)is in duob(us) magis necessaria unu(m) scil(icet)
+cibusq(ue)? t(u)m et p(er) p(ro)p(ri)etates sig(n)ific(at)ion(is) et q(uia) ute(r)q(ue). q(uia)
+panis co(n)ficit(ur) ex plurib(us) granis et vinu(m) ex plurib(us)
+uuis. q(ue) q(ui)de(m) ad signific(ationem) c(or)p(or)is p(er)tine(n)t et mi-
+sticu(m) et a p(ar)te passio(n)is. q(uia) panis i(n) fornace et vinu(m)
+i(n) torculari patit(ur) q(uod) q(ui)de(m) ad p(ri)u(m) resp(e)c(tu)m</pre>
+<h3>Comparison</h3>
+<p>MPO suggests a commentary on Gregory IX’s Decretals and quotes the rubric and opening words. Its notes field records the running title as <i lang="la">Liber IV, titulus IX</i>. On Bild 1, upper left, the red heading <i>De materia eukaristie</i> and blue D begin the same three-part discussion as in the Strasbourg printing of Astesanus (scan 360b). Stockholm appears to omit <i lang="la">est</i> after <i lang="la">considerandum</i> and compresses the last two divisions to <i lang="la">secundo in speciali de materia corporis et sanguinis</i>. The print distinguishes <i lang="la">tercio de materia sanguinis</i>. The Bavarian State Library identifies the work and author.</p>
+<p>Comparison corrects the first reading’s <i lang="la">in duobus magis necessaria</i> to <i lang="la">non brutorum magis consueta</i>, followed across the line break by <i lang="la">minus fastidiosa</i>. After the many grains and grapes come preparation in oven and press and the effect on those <i>caritate inebriatos</i>. The word for grapes is indistinct in Stockholm where the print has <i lang="la">racemis</i>. In the right column the question about mixed grains leads into <i lang="la">Utrum possit consecrari in pane corrupto</i> (361a).</p>
+<p>The lower left column in Bild 2 asks about wheat dough, then <i>farre</i> and <i>spelta</i> (361a). On the other face, Bild 4 at left compares the choice of leavened or unleavened bread with the temperature of baptismal water, then asks about bread made <i lang="la">de aqua rosacea</i> (362a). Bild 3 at right opens the third division on wine from the vine, then distinguishes <i lang="la">acetum … perfectum</i> from wine just beginning to sour (362b). The sequence joins material attributed to different authorities into the same set of questions as the <i lang="la">Summa</i>.</p>
+<p>Both faces agree in question order with IV.9, with a shortened division of the subject at the opening.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 3947. <a href="https://lbiiif.riksarkivet.se/arkis!R1003947_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1003947_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1003947_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1003947_00004/full/max/0/default.jpg">Bild 4</a></li><li>Astesanus of Asti, <span lang="la">Summa de casibus conscientiae</span>, Strasbourg, Johann Mentelin, no later than 1473, GW 2750, Munich, Bayerische Staatsbibliothek, 2 Inc.s.a. 103 ab, scans 360b–362b. <a href="https://www.digitale-sammlungen.de/en/view/bsb00095184?page=360">Title IX and the choice of bread and wine</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb00095184?page=361">Dough, spelt and mixed grains</a> · <a href="https://www.digitale-sammlungen.de/en/view/bsb00095184?page=362">Rose water, wine and vinegar</a> · <a href="https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00095184/manifest">Bavarian State Library catalogue and attribution</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td>Astesanus of Asti, <span lang="la">Summa de casibus conscientiae</span></td></tr><tr><th>Persons</th><td>Author: Astesanus of Asti</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Summa de casibus conscientiae</span></td></tr><tr><th>Persons</th><td>Astesanus of Asti</td></tr><tr><th>Content description</th><td>Book IV, title 9, <span lang="la">De materia eucharistiae</span>. Astesanus explains why bread and wine suit the Eucharist, then asks about dough, spelt, bread made with rose water and wine turning to vinegar. The same sequence runs across both faces of the leaf.</td></tr><tr><th>Remarks</th><td>Both faces agree in question order with IV.9, with a shortened division of the subject at the opening.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Astesanus of Asti, Summa de casibus conscientiae, Strasbourg, Johann Mentelin, no later than 1473, GW 2750, Munich, Bayerische Staatsbibliothek, 2 Inc.s.a. 103 ab, scans 360b–362b.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

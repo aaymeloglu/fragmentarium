@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>56102 Klädkammaren A:31:1 1566 · MPO-11033</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-11033">folder on GitHub</a></nav><main id="main"><h1>56102 Klädkammaren A:31:1 1566 <span style='font-size:.6em;color:var(--muted)'>(MPO-11033)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Sermones?, second half of the 14th to first half of the 15th century</p><p><b><span lang="la">Opus imperfectum in Matthaeum</span>, PG 56, homilies 45–46 and 24–25 on Matthew 23 and 10</b></p><p>The open enemy and the false friend lead into a comparison of snakes and heretics. On the second leaf, Cain and Esau illustrate betrayal within a family.</p><p><a href="https://manipulus-project.wlu.ca/OpusImperfectum.pdf#page=276">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1011033">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1011033_00001/full/600,/0/default.jpg" alt="Fragment 56102 Klädkammaren A:31:1 1566, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-11033 · <span lang="la">Opus imperfectum in Matthaeum</span>, PG 56, homilies 45–46 and 24–25 on Matthew 23 and 10</h2>
+<p><b>Identification.</b> The open enemy and the false friend lead into a comparison of snakes and heretics. On the second leaf, Cain and Esau illustrate betrayal within a family.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1011033">Riksarkivet viewer</a> shows the parchment catalogued under 56102 Klädkammaren A:31:1 1566. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 11033 as <i lang="la">Sermones?</i> (second half of the 14th to first half of the 15th century). Codex 1087.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1011033_00001/full/max/0/default.jpg">Bild 1</a> · Left column, y 792–1240, around the blue paragraph marks and the red underline.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/willow.md">first reading, willow 1</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">Gradibus gemina(m) vituperat q(uo)d fugiens a
+iudicio ierosol(ime) Experientes in se et he(n)o?
+p(ro)dentes in malo et senatu in bono Et si
+p(ra)gnantes venia(n)t in corpore suo sicut he(n)tica?
+sunt vniu(er)si in errorib(us) suis et multiplicates in
+malignitate qui de posteri(o)r(e) p(ar)te dei q(uod) est
+in iustitia et caritate et dispute et consipientes? p(ro)
+quibus spiritus qui e(st) in malicia et in seruitu
+te diuina sunt cuius spiritus filii op(er)tis? i(ll)o
+ad q(uo)d dicit in p(er)sona dauid et eccl(es)ie dicit
+Erit ponam inimicicias int(er) te et muliere(m) et seme(n)
+tuum et semen illius Sup(er) uentre(m) tuu(m) et sup(er) pect(us)</pre>
+<h3>Comparison</h3>
+<p>MPO gives the endings and openings of homilies 42–45 without naming the collection. On Bild 1, lower left, the preference for an <i lang="la">inimicus apertus</i> over an <i lang="la">amicus falsus</i> precedes a repeated lemma from Matthew 23:33. Comparison with homily 45 in Migne corrects the first reading to <i lang="la">Serpentes, genimina viperarum</i> and <i lang="la">prudentes in malo et stulti in bono</i>. The variety of snakes’ bodies corresponds to the variety of errors. The leaf appears to omit <i lang="la">omnes</i> before <i>heretici</i> and gives <i lang="la">dyaboli et ecclesie</i> in the reverse order to the edition.</p>
+<p>At the large I in the right column, <i>Omelia 43</i> opens on Matthew 23:34, one verse earlier than MPO suggests. As in Migne’s homily 46 the apostles are successively prophets, wise men and scribes. The leaf shortens the lemma and goes straight to <i lang="la">apostolos dicit</i>. On Bild 2, lower left, the almsgiver meets a captive, a destitute widow or an orphan. The benefit received through them is eternal, the gift they receive temporal.</p>
+<p>Bild 3, right column, connects Cain’s envy of the sacrifice with Esau’s lost blessing in Migne’s homily 24. Bild 4, upper left, moves from perseverance to the future success of preaching in homily 25. The large T gives <i lang="la">Tunc</i> for the edition’s <i lang="la">Nunc</i>. The longer Gospel opening through <i lang="la">in tenebris dicite in lumine</i> agrees with van Banning’s family 4 heading. His table for the English witnesses puts his own homilies 23–24 at positions 44–45. The <a href="https://azbyka.ru/otechnik/assets/uploads/CCSL/CCSL_087B_Opus_imperfectum_in_Matthaeum.pdf#page=6">preface, p. vii</a> explains the difference. He omits Migne’s homily 23 as a work of Chromatius, so Migne’s 24–28 become 23–27. A new homily 28 then restores the earlier numbering.</p>
+<p>The numbering and openings parallel the English sequence of family 4, without establishing where this copy was written or who wrote the anonymous work transmitted under Chrysostom’s name.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 11033. <a href="https://lbiiif.riksarkivet.se/arkis!R1011033_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011033_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011033_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1011033_00004/full/max/0/default.jpg">Bild 4</a></li><li>Pseudo-Chrysostom, <span lang="la">Opus imperfectum in Matthaeum</span>, ed. J. P. Migne, PG 56 (Paris, 1862), cols. 890–892 and 759–760, Electronic <span lang="la">Manipulus florum</span> Project, PDF pp. 276–278 and 146–147. J. van Banning, <span lang="la">Opus imperfectum in Matthaeum</span>, Praefatio, CCSL 87B (Turnhout, 1988), pp. vii, clii, ccxv and ccxxxiv. <a href="https://manipulus-project.wlu.ca/OpusImperfectum.pdf#page=276">The two comparisons</a> · <a href="https://manipulus-project.wlu.ca/OpusImperfectum.pdf#page=277">The apostles</a> · <a href="https://manipulus-project.wlu.ca/OpusImperfectum.pdf#page=278">Almsgiving</a> · <a href="https://manipulus-project.wlu.ca/OpusImperfectum.pdf#page=146">Cain and Esau</a> · <a href="https://manipulus-project.wlu.ca/OpusImperfectum.pdf#page=147">Preaching</a> · <a href="https://azbyka.ru/otechnik/assets/uploads/CCSL/CCSL_087B_Opus_imperfectum_in_Matthaeum.pdf#page=151">Family 4 opening</a> · <a href="https://azbyka.ru/otechnik/assets/uploads/CCSL/CCSL_087B_Opus_imperfectum_in_Matthaeum.pdf#page=214">Division at homilies 42–43</a> · <a href="https://azbyka.ru/otechnik/assets/uploads/CCSL/CCSL_087B_Opus_imperfectum_in_Matthaeum.pdf#page=233">Van Banning on the English sequence</a> · <a href="https://azbyka.ru/otechnik/assets/uploads/CCSL/CCSL_087B_Opus_imperfectum_in_Matthaeum.pdf#page=6">Van Banning on numbering</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Opus imperfectum in Matthaeum</span></td></tr><tr class="item"><th colspan="2">Content item 1</th></tr><tr><th>Locus</th><td>Bild 1</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Opus imperfectum in Matthaeum</span></td></tr><tr><th>Content description</th><td>Homily 45 on Matthew 23. The false friend and the brood of vipers.</td></tr><tr><th>Remarks</th><td>The numbering follows Migne.</td></tr><tr class="item"><th colspan="2">Content item 2</th></tr><tr><th>Locus</th><td>Bild 1, Bild 2</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Opus imperfectum in Matthaeum</span></td></tr><tr><th>Content description</th><td>Homily 46 on Matthew 23. Christ’s messengers and the examples of almsgiving.</td></tr><tr><th>Remarks</th><td>The manuscript gives the number 43.</td></tr><tr class="item"><th colspan="2">Content item 3</th></tr><tr><th>Locus</th><td>Bild 3</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Opus imperfectum in Matthaeum</span></td></tr><tr><th>Content description</th><td>Homily 24 on Matthew 10. Cain and Esau.</td></tr><tr><th>Remarks</th><td>The sequence corresponds to the English copies of family 4.</td></tr><tr class="item"><th colspan="2">Content item 4</th></tr><tr><th>Locus</th><td>Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Opus imperfectum in Matthaeum</span></td></tr><tr><th>Content description</th><td>Homily 25 on Matthew 10. The future of preaching.</td></tr><tr><th>Remarks</th><td>Tunc appears in place of Nunc.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Pseudo-Chrysostom, Opus imperfectum in Matthaeum, ed. J. P. Migne, PG 56 (Paris, 1862), cols. 890–892 and 759–760, Electronic Manipulus florum Project, PDF pp. 276–278 and 146–147. J. van Banning, Opus imperfectum in Matthaeum, Praefatio, CCSL 87B (Turnhout, 1988), pp. vii, clii, ccxv and ccxxxiv.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

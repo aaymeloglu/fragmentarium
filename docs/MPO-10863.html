@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1114 Det odelade kansliet 3 1558-1560 · MPO-10863</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-10863">folder on GitHub</a></nav><main id="main"><h1>1114 Det odelade kansliet 3 1558-1560 <span style='font-size:.6em;color:var(--muted)'>(MPO-10863)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Kommentar zu den Dekretalen Gregors IX, 14th century</p><p><b><span lang="la">Casus legum super Decretalibus</span>, Book III, examples on deposits, sureties and gifts</b></p><p>The same collection of Roman-law examples follows the same decretals in Frankfurt. A replacement for a betrothal ring leads to a disputed legacy and a woman’s guarantee.</p><p><a href="https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083219/full/2050,/0/default.jpg">Comparison manuscript</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1010863">Manuscript images</a></p><p class="where">Identified <time datetime="2026-12-17">2026-12-17</time>.</p><p><img src="https://lbiiif.riksarkivet.se/arkis!R1010863_00005/full/600,/0/default.jpg" alt="Fragment 1114 Det odelade kansliet 3 1558-1560, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><details><summary>Readings and comparison details</summary><article><h2>MPO-10863 · <span lang="la">Casus legum super Decretalibus</span>, Book III, examples on deposits, sureties and gifts</h2>
+<p><b>Identification.</b> The same collection of Roman-law examples follows the same decretals in Frankfurt. A replacement for a betrothal ring leads to a disputed legacy and a woman’s guarantee.</p>
+<p>The <a href="https://sok.riksarkivet.se/bildvisning/R1010863">Riksarkivet viewer</a> shows the parchment catalogued under 1114 Det odelade kansliet 3 1558-1560. The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists it under 10863 as <i lang="de">Kommentar zu den Dekretalen Gregors IX</i> (14th century). Codex 1577.</p>
+<h3>Reading</h3>
+<p><a href="https://lbiiif.riksarkivet.se/arkis!R1010863_00005/full/max/0/default.jpg">Bild 5</a> · Right column, lower half, y 680–1173, above and including the large C.</p>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/ash.md">first reading, ash 4</a> was made from a numbered image before the targeted searches. The excerpt retains the reader’s proposed expansions, questions and gaps.</p>
+<pre lang="la">[<span lang="en">illegible</span>] l. vi. ne(m)ini? q(ue). ¶ Item dicit lex q(uod) si
+confessus fuit se tenere anulu(m) alienu(m) [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] mutua sit an subtrahatur si [<span lang="en">illegible</span>] noua [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] ut ff. de do. [<span lang="en">illegible</span>] iuris et iuris in [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] ¶ Item dicit lex q(uod) in testatore legante
+[<span lang="en">illegible</span>] filius suu(m) [<span lang="en">illegible</span>] primo suo [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] testator si ip(s)e eu(m) declarauit nomi(n)e q(uod)
+[<span lang="en">illegible</span>] dicit si [<span lang="en">illegible</span>] que declarat. ut ff. de testib(us)
+[<span lang="en">illegible</span>] palam. § i. ¶ Item dicit lex q(uod) nulli [<span lang="en">illegible</span>]
+[<span lang="en">illegible</span>] rex [<span lang="en">illegible</span>] poliza? post bienniu(m) p(ro)
+[<span lang="en">illegible</span>] in cautio(n)e [<span lang="en">illegible</span>] n(on) sibi p(re)iudicat q(uod)</pre>
+<h3>Comparison</h3>
+<p>MPO places the two leaves in book III of Gregory IX’s Decretals and excludes Innocent IV’s apparatus. Neither this entry nor MPO 5395 in Codex 1577 names the commentary. The Frankfurt catalogue calls the work on ff. 1ra–82rb of Ms. Barth. 100 <i lang="la">Casus legum super Decretalibus</i> and records its closing title. I leave the author open.</p>
+<p>On Bild 5, low in the right column under <i>Per tuas</i>, comparison with Frankfurt f. 52rb corrects the first reading’s <i lang="la">confessus fuit se tenere</i> to <i lang="la">sponsus donavit sponse</i>. When someone else’s ring is recovered from the recipient, giving her another counts as a renewal of the gift. The legacy to Titius appears to concern <i lang="la">filium suum</i> in Stockholm where Frankfurt gives <i lang="la">servum</i>. The next examples concern a woman giving security after two years and a minor seeking restitution after coming of age. Both copies then introduce the next chapter with <i lang="la">mens et intentio</i>. These are the compiler’s successive illustrations, beyond the wording of the decretal.</p>
+<p>On Bild 4 at upper right, a son’s guarantee for his father and a surety’s undue payment precede <i lang="la">De solutionibus</i> as on f. 51v. The other leaf goes from the loss of a bequeathed estate to <i lang="la">Gravis</i> at lower right on Bild 1 (f. 48rb). The left column of Bild 2 pairs gross negligence with fraud, then considers a depositary who volunteered and an enslaved man left at a mill for safekeeping (f. 48va). Stockholm adds a case beginning <i>si pecunia</i> before the creditor example here. The narrow strip on Bild 3 preserves ends of lines on half the just price, fraud and a pact in bad faith (f. 48vb). Abrasion and folds limit the comparison to selected passages.</p>
+<p>The title follows Powitz and Buck’s description of Frankfurt Ms. Barth. 100. Stockholm includes an additional example on deposit.</p>
+<h3>Sources and coverage</h3>
+<ul><li>Riksarkivet, MPO 10863. <a href="https://lbiiif.riksarkivet.se/arkis!R1010863_00005/full/max/0/default.jpg">Bild 5</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010863_00001/full/max/0/default.jpg">Bild 1</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010863_00002/full/max/0/default.jpg">Bild 2</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010863_00003/full/max/0/default.jpg">Bild 3</a> · <a href="https://lbiiif.riksarkivet.se/arkis!R1010863_00004/full/max/0/default.jpg">Bild 4</a></li><li>Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Barth. 100, ff. 48rb–48vb, 51va–b and 52rb. Gerhardt Powitz and Herbert Buck, Die Handschriften des Bartholomaeusstifts und des Karmeliterklosters in Frankfurt am Main, 1974, pp. 227–228. <a href="https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083219/full/2050,/0/default.jpg">Frankfurt f. 52r</a> · <a href="https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083218/full/2050,/0/default.jpg">Frankfurt f. 51v</a> · <a href="https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083211/full/2050,/0/default.jpg">Frankfurt f. 48r</a> · <a href="https://sammlungen.ub.uni-frankfurt.de/i3f/v20/2083212/full/2050,/0/default.jpg">Frankfurt f. 48v</a> · <a href="https://sammlungen.ub.uni-frankfurt.de/kataloge/download/webcache/1000/1552995">Powitz and Buck, p. 228, opening and closing titles</a></li><li><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-random-3/README.md">Image packets and reading provenance</a></li></ul>
+<p>AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.</p></article></details><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr><th>Title</th><td><span lang="la">Casus legum super Decretalibus</span></td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 5, Bild 1, Bild 2, Bild 3, Bild 4</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Casus legum super Decretalibus</span></td></tr><tr><th>Content description</th><td>Book III, especially X 3.24.5 Per tuas to 3.24.6 Cum dilecti, also at X 3.15–17 and 3.22–23. The same collection of Roman-law examples follows the same decretals in Frankfurt. A replacement for a betrothal ring leads to a disputed legacy and a woman’s guarantee.</td></tr><tr><th>Remarks</th><td>The title follows Powitz and Buck’s description of Frankfurt Ms. Barth. 100. Stockholm includes an additional example on deposit.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Frankfurt am Main, Universitätsbibliothek Johann Christian Senckenberg, Ms. Barth. 100, ff. 48rb–48vb, 51va–b and 52rb. Gerhardt Powitz and Herbert Buck, Die Handschriften des Bartholomaeusstifts und des Karmeliterklosters in Frankfurt am Main, 1974, pp. 227–228.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
