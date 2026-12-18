@@ -312,7 +312,8 @@ def test_mpo_second_random_draw():
             elif n == 11548:
                 assert loci == ["Bild 2, Bild 1"]
             else:
-                assert all(f"Bild {bild}" not in locus.split(", ") for locus in loci)
+                for locus in loci:
+                    assert not re.search(rf"\bBild\s+{bild}\b", locus)
     for n in (83, 11412):
         assert "persons" not in rows[n]["fragmentarium"]
     assert rows[83]["thumbnail"] == rows[83]["photograph"]  # Only 341 pixels wide.
