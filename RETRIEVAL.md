@@ -23,11 +23,16 @@ is a lead: read the page before relying on it.
 | Chant melody | `tools/cantus_melody.py 'VOLPIANO'`, with `--transpose` if needed; [instructions](tools/MELODY.md). | Searches inside tunes in both Cantus melody and manuscript indexes. Useful when music survives but words do not; requires readable pitched notation. |
 | Subject sources | Corpus Thomisticum, Gloss-e, Friedberg's canon law, Analecta Hymnica, and the like, directly. | Their own fields. |
 
-The search service is started once and shared:
+Start the shared service once. Use [the client](tools/search.py) to display hits
+from Google Books, Internet Archive or Corpus Corporum. An optional `--cache DIR`
+keeps successful responses for the batch. Omit it to bypass the disk cache.
 
 ```sh
 GOOGLE_BOOKS_API_KEY=... uv run python tools/searchd.py   # listens on 127.0.0.1:8790
-curl -s '127.0.0.1:8790/gb?q=%22phrase%20one%22%20%22phrase%20two%22'
+# In a second terminal
+uv run python tools/search.py gb '"phrase one" "phrase two"'
+uv run python tools/search.py ia '"phrase one"'
+uv run python tools/search.py cc '"phrase one"' --index s
 ```
 
 It holds the key, caches results and spaces Google Books calls, so sessions that

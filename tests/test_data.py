@@ -8,6 +8,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = json.loads((ROOT / "data" / "fragments.json").read_text())
 MPO = json.loads((ROOT / "data/mpo.json").read_text())
@@ -238,73 +240,74 @@ def test_mpo_batch_readings():
                 assert (n, row["image"]) in images
 
 
-def test_mpo_random_draw():
-    draw = json.loads((ROOT / "audits/mpo-random-draw.json").read_text())
-    frame = draw["frame"]
-    assert len(frame) == len(set(frame)) == 308
+# Historical samples and outcomes, including the larger third draw.
+DRAWS = [
+    ("", "ba7837de0a0ce0efbf24f161e177104af3336651", 50, 35),
+    ("-2", "768c5e2794de5a310d2aa8b195db9a81cea972c8", 50, 31),
+    ("-3", "a05a3d888d10d631ca74e83074341ca466f83dc6", 58, 29),
+    ("-4", "4fc7e80e6cea2110e5427e898fb27d3160f18b0c", 50, 32),
+    ("-5", "a520da1fb264fc93a9d459b395af4c450da0a66f", 50, 29),
+    ("-6", "c35744f1a4ac9c25d32cd982fe9fa2c91173f575", 50, 26),
+]
+
+
+def draw_data(suffix):
+    return json.loads((ROOT / f"audits/mpo-random{suffix}-draw.json").read_text())
+
+
+def test_mpo_draws_partition_the_remaining_pool():
+    remaining = set(draw_data("")["frame"])
+    assert len(remaining) == 308
     # The pilot predates the JSON packets. Include its eleven unpublished attempts.
     earlier = {33, 2527, 2840, 2865, 2998, 3225, 3614, 4068, 6153, 6157, 7281}
     earlier.update(r["mpo"] for r in MPO["matches"] if r["sample"] in {"Initial", "Follow-up"})
     for name in ("mpo-second", "mpo-50", "mpo-50b"):
         earlier.update(n for n, _ in mpo_packet_records(name))
     assert len(earlier) == 144  # 140 attempts and four catalogue checks
-    assert earlier.isdisjoint(frame)
+    assert earlier.isdisjoint(remaining)
+
+    for suffix, *_ in DRAWS:
+        draw = draw_data(suffix)
+        assert draw["frame"] == sorted(remaining)
+        remaining.difference_update(draw["draw"])
+    assert not remaining
+
+
+@pytest.mark.parametrize("suffix, seed, size, count", DRAWS)
+def test_mpo_random_draw(suffix, seed, size, count):
+    draw = draw_data(suffix)
+    assert draw["seed"] == seed
 
     def rank(n):
-        return hashlib.sha256(f"{draw['seed']}:{n}".encode()).digest()
+        return hashlib.sha256(f"{seed}:{n}".encode()).digest()
 
-    assert draw["draw"] == sorted(frame, key=rank)[:50]
+    assert draw["draw"] == sorted(draw["frame"], key=rank)[:size]
     batch = set(draw["draw"])
-    images = mpo_packet_records("mpo-random")
-    assert len(images) == 50
+    images = mpo_packet_records("mpo-random" + suffix)
+    assert len(images) == len(batch) == size
     assert {n for n, _ in images} == batch
-    rows = {r["mpo"]: r for r in MPO["matches"]}
-    assert len(batch & rows.keys()) == 35
-    assert len(batch & set(MPO["unresolved"])) == 15
-    for n in (295, 28383):
-        assert len(rows[n]["fragmentarium"]["content"]) == 2
-    assert "persons" not in rows[7660]["fragmentarium"]
-    assert rows[28383]["institution"] == "Stockholm, Kungliga biblioteket"
-    for (n, bild), source in images.items():
-        if n in rows:
-            row = rows[n]
-            if row["image"] == bild:
-                assert row["photograph"] == source
-            else:
-                assert row["reading"] == "Source-assisted"
-                assert row["other_photographs"][f"Bild {bild}"] == source
-                assert all(f"Bild {bild}" not in item["locus"] for item in row["fragmentarium"]["content"])
-
-
-def test_mpo_second_random_draw():
-    previous = json.loads((ROOT / "audits/mpo-random-draw.json").read_text())
-    current = json.loads((ROOT / "audits/mpo-random-2-draw.json").read_text())
-    frame = sorted(set(previous["frame"]) - set(previous["draw"]))
-    assert len(frame) == 258
-    assert current["frame"] == frame
-    assert current["seed"] == "768c5e2794de5a310d2aa8b195db9a81cea972c8"
-
-    def rank(n):
-        return hashlib.sha256(f"{current['seed']}:{n}".encode()).digest()
-
-    assert current["draw"] == sorted(frame, key=rank)[:50]
-    batch = set(current["draw"])
-    images = mpo_packet_records("mpo-random-2")
-    assert len(images) == 50
-    assert {n for n, _ in images} == batch
-    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == "Random 2"}
+    sample = "Random" + suffix.replace("-", " ")
+    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == sample}
     assert set(rows) <= batch
-    assert len(rows) == 31
-    assert batch - rows.keys() == batch.intersection(MPO["unresolved"])
+    assert len(rows) == count
+    documented = (ROOT / f"audits/mpo-random{suffix}/README.md").read_text()
+    missing = re.findall(r"^- \*\*\[MPO (\d+)\]", documented, re.M)
+    assert sorted(map(int, missing)) == sorted(batch - rows.keys())
+    # Future revisits may resolve a previously open record under a new sample.
+    attempted = set(MPO["unresolved"]) | {r["mpo"] for r in MPO["matches"]}
+    assert batch <= attempted
     for (n, bild), source in images.items():
         if n not in rows:
             continue
         row = rows[n]
         if row["image"] == bild:
             assert row["photograph"] == source
-        else:
-            assert row["reading"] == "Source-assisted"
-            assert row["other_photographs"][f"Bild {bild}"] == source
+            continue
+        assert row["reading"] == "Source-assisted"
+        assert row["other_photographs"][f"Bild {bild}"] == source
+        if suffix == "":
+            assert all(f"Bild {bild}" not in item["locus"] for item in row["fragmentarium"]["content"])
+        if suffix == "-2":
             # Some first readings cover another part of the same work.
             loci = [item["locus"] for item in row["fragmentarium"]["content"]]
             if n == 11632:
@@ -314,6 +317,15 @@ def test_mpo_second_random_draw():
             else:
                 for locus in loci:
                     assert not re.search(rf"\bBild\s+{bild}\b", locus)
+
+
+def test_mpo_random_report_details():
+    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"].startswith("Random")}
+    for n in (295, 28383):
+        assert len(rows[n]["fragmentarium"]["content"]) == 2
+    assert "persons" not in rows[7660]["fragmentarium"]
+    assert rows[28383]["institution"] == "Stockholm, Kungliga biblioteket"
+
     for n in (83, 11412):
         assert "persons" not in rows[n]["fragmentarium"]
     assert rows[83]["thumbnail"] == rows[83]["photograph"]  # Only 341 pixels wide.
@@ -325,36 +337,6 @@ def test_mpo_second_random_draw():
     for n, count in {11390: 3, 11392: 2, 11400: 3, 11403: 3, 11650: 3}.items():
         assert len(rows[n]["fragmentarium"]["content"]) == count
 
-
-def test_mpo_third_random_draw():
-    previous = json.loads((ROOT / "audits/mpo-random-2-draw.json").read_text())
-    current = json.loads((ROOT / "audits/mpo-random-3-draw.json").read_text())
-    frame = sorted(set(previous["frame"]) - set(previous["draw"]))
-    assert len(frame) == 208
-    assert current["frame"] == frame
-    assert current["seed"] == "a05a3d888d10d631ca74e83074341ca466f83dc6"
-
-    def rank(n):
-        return hashlib.sha256(f"{current['seed']}:{n}".encode()).digest()
-
-    assert current["draw"] == sorted(frame, key=rank)[:58]
-    batch = set(current["draw"])
-    images = mpo_packet_records("mpo-random-3")
-    assert len(images) == 58
-    assert {n for n, _ in images} == batch
-    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == "Random 3"}
-    assert set(rows) <= batch
-    assert len(rows) == 29
-    assert batch - rows.keys() == batch.intersection(MPO["unresolved"])
-    for (n, bild), source in images.items():
-        if n not in rows:
-            continue
-        row = rows[n]
-        if row["image"] == bild:
-            assert row["photograph"] == source
-        else:
-            assert row["reading"] == "Source-assisted"
-            assert row["other_photographs"][f"Bild {bild}"] == source
     # The readings of the sewn strip, the damaged Ware leaf and the
     # sophism required comparison even on the original photograph.
     for n in (975, 11425, 11578):
@@ -365,48 +347,14 @@ def test_mpo_third_random_draw():
     assert rows[7930]["fragmentarium"]["content"][0]["locus"] == "Bild 1, leaf IIv"
     assert len(rows[975]["fragmentarium"]["content"]) == 3
     assert rows[11036]["thumbnail"] == rows[11036]["photograph"]
-    assert 11479 in MPO["unresolved"]  # Two passages already recorded in 1914.
-    audit = (ROOT / "audits/mpo-random-3/README.md").read_text()
-    documented = re.findall(r"^- \*\*\[MPO (\d+)\]", audit, re.M)
-    assert sorted(map(int, documented)) == sorted(batch - rows.keys())
-    assert {8168, 8992, 11260} <= set(MPO["unresolved"])
+    assert 11479 not in rows  # Two passages already recorded in 1914.
+    assert {8168, 8992, 11260}.isdisjoint(rows)
     assert rows[10534]["reading"] == "Source-assisted"
     assert rows[1515]["image"] == 1
     assert rows[1515]["reading"] == "Source-assisted"
     assert len(rows[7306]["fragmentarium"]["content"]) == 2
     assert rows[3897]["thumbnail"] == rows[3897]["photograph"]
 
-
-def test_mpo_fourth_random_draw():
-    previous = json.loads((ROOT / "audits/mpo-random-3-draw.json").read_text())
-    current = json.loads((ROOT / "audits/mpo-random-4-draw.json").read_text())
-    frame = sorted(set(previous["frame"]) - set(previous["draw"]))
-    assert len(frame) == 150
-    assert current["frame"] == frame
-    assert current["seed"] == "4fc7e80e6cea2110e5427e898fb27d3160f18b0c"
-
-    def rank(n):
-        return hashlib.sha256(f"{current['seed']}:{n}".encode()).digest()
-
-    assert current["draw"] == sorted(frame, key=rank)[:50]
-    batch = set(current["draw"])
-    images = mpo_packet_records("mpo-random-4")
-    assert len(images) == 50
-    assert {n for n, _ in images} == batch
-    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == "Random 4"}
-    assert set(rows) <= batch
-    assert len(rows) == 32
-    assert batch - rows.keys() == batch.intersection(MPO["unresolved"])
-    for (n, bild), source in images.items():
-        if n not in rows:
-            continue
-        row = rows[n]
-        if row["image"] == bild:
-            assert row["photograph"] == source
-        else:
-            assert row["reading"] == "Source-assisted"
-            assert row["other_photographs"][f"Bild {bild}"] == source
-    assert len(frame) - len(batch) == 100
     assert 11633 not in rows  # The play is on pasted paper.
     assert rows[10506]["thumbnail"] == rows[10506]["photograph"]
     assert len(rows[28384]["fragmentarium"]["content"]) == 2
@@ -414,37 +362,6 @@ def test_mpo_fourth_random_draw():
     for n in (1458, 3514, 4864):
         assert rows[n]["reading"] == "Source-assisted"
 
-
-def test_mpo_fifth_random_draw():
-    previous = json.loads((ROOT / "audits/mpo-random-4-draw.json").read_text())
-    current = json.loads((ROOT / "audits/mpo-random-5-draw.json").read_text())
-    frame = sorted(set(previous["frame"]) - set(previous["draw"]))
-    assert len(frame) == 100
-    assert current["frame"] == frame
-    assert current["seed"] == "a520da1fb264fc93a9d459b395af4c450da0a66f"
-
-    def rank(n):
-        return hashlib.sha256(f"{current['seed']}:{n}".encode()).digest()
-
-    assert current["draw"] == sorted(frame, key=rank)[:50]
-    batch = set(current["draw"])
-    images = mpo_packet_records("mpo-random-5")
-    assert len(images) == 50
-    assert {n for n, _ in images} == batch
-    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == "Random 5"}
-    assert set(rows) <= batch
-    assert len(rows) == 29
-    assert batch - rows.keys() == batch.intersection(MPO["unresolved"])
-    for (n, bild), source in images.items():
-        if n not in rows:
-            continue
-        row = rows[n]
-        if row["image"] == bild:
-            assert row["photograph"] == source
-        else:
-            assert row["reading"] == "Source-assisted"
-            assert row["other_photographs"][f"Bild {bild}"] == source
-    assert len(frame) - len(batch) == 50
     assert 11566 not in rows  # The archive images repeat the leaf marked S 210a.
     assert rows[10465]["thumbnail"] == rows[10465]["photograph"]
     assert rows[8138]["reading"] == "Source-assisted"
@@ -455,49 +372,6 @@ def test_mpo_fifth_random_draw():
     assert items["content"][0]["persons"] == "Jacobus de Voragine"
     for n in (11382, 11384, 11385):
         assert rows[n]["fragmentarium"]["content"][0]["text_language"] == "Church Slavonic"
-
-
-def test_mpo_final_random_draw():
-    previous = json.loads((ROOT / "audits/mpo-random-5-draw.json").read_text())
-    current = json.loads((ROOT / "audits/mpo-random-6-draw.json").read_text())
-    frame = sorted(set(previous["frame"]) - set(previous["draw"]))
-    assert len(frame) == 50
-    assert current["frame"] == frame
-    assert current["seed"] == "c35744f1a4ac9c25d32cd982fe9fa2c91173f575"
-
-    def rank(n):
-        return hashlib.sha256(f"{current['seed']}:{n}".encode()).digest()
-
-    assert current["draw"] == sorted(frame, key=rank)[:50]
-    batch = set(current["draw"])
-    images = mpo_packet_records("mpo-random-6")
-    assert len(images) == 50
-    assert {n for n, _ in images} == batch
-    rows = {r["mpo"]: r for r in MPO["matches"] if r["sample"] == "Random 6"}
-    assert set(rows) <= batch
-    assert len(rows) == 26
-    assert batch - rows.keys() == batch.intersection(MPO["unresolved"])
-    for (n, bild), source in images.items():
-        if n not in rows:
-            continue
-        row = rows[n]
-        if row["image"] == bild:
-            assert row["photograph"] == source
-        else:
-            assert row["reading"] == "Source-assisted"
-            assert row["other_photographs"][f"Bild {bild}"] == source
-    assert batch == set(frame)
-
-    # All six draws partition the list left after the earlier catalogue checks.
-    remaining = set(json.loads((ROOT / "audits/mpo-random-draw.json").read_text())["frame"])
-    assert len(remaining) == 308
-    for suffix in ("", "-2", "-3", "-4", "-5", "-6"):
-        draw = json.loads((ROOT / f"audits/mpo-random{suffix}-draw.json").read_text())
-        assert set(draw["frame"]) == remaining
-        assert len(set(draw["draw"])) == len(draw["draw"])
-        assert set(draw["draw"]) <= remaining
-        remaining.difference_update(draw["draw"])
-    assert not remaining
 
     # The catalogue work is known for 7723 but the passage is still uncertain.
     assert 7723 not in rows
