@@ -4,6 +4,12 @@ The [original 450](../audits/mpo-random-6/README.md) have all been screened.
 Use a new selection or name the records and questions to revisit. Check the
 current [ledger](../data/mpo.json) and earlier audits first.
 
+Use [mpo_batch.py](mpo_batch.py) with a new plan for each batch. The plan
+replaces copying a previous batch’s generator and editing its row offsets.
+Use `tally` to check outcomes by MPO number. The six completed draws share
+[one parameterized test](../tests/test_data.py) with separate checks for
+exceptional records.
+
 ## Survey and prepare
 
 Give each batch a private work directory. Keep the catalogue, images, packet
