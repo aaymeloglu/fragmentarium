@@ -43,8 +43,8 @@ uv run python tools/comma.py search --fragment F-h8oz \
   --passage 'ad cuius instanciam sit datus auditor'
 ```
 
-Or a JSON file of one object or a list. `usable: false` records are skipped, and
-other fields such as `ref` and `basis` are carried along for your own records:
+Or supply a JSON file of one object or a list. The loader skips records marked
+`usable: false`. Keep the input file for passage references and reading basis.
 
 ```json
 [{"fragment": "F-h8oz",
@@ -53,8 +53,32 @@ other fields such as `ref` and `basis` are carried along for your own records:
 ```
 
 ```sh
+uv run python tools/comma.py search queries.json --preflight
 uv run python tools/comma.py search queries.json --json > result.json
 ```
+
+Use `--preflight` to inspect the normalized words that survive the length,
+stoplist and frequency filters. It reads the installed index without waiting
+for another search or scanning manuscripts. The minimum chain length
+(`--min-hits`, default 4) counts positions, so a repeated word counts each
+time. Four positions make a match possible. Short queries can still be weak.
+
+The search checks this automatically. If every query falls short it skips the
+scan. In a mixed batch it warns before scanning and keeps the original order.
+Check each query's `status` in JSON or with `tools/search.py comma result.json`.
+
+| Status | Meaning |
+|---|---|
+| `insufficient_input` | Too few searchable positions, including inputs with no Latin letters. Try another passage or source. |
+| `ready` | The query passes preflight. No search has run. |
+| `incomplete` | The search timed out. Any hits are leads and a miss is inconclusive. |
+| `no_hits` | The search finished over the installed parts and found no hits. |
+| `hits` | The search finished over the installed parts and found leads to check. |
+
+`searchable_positions` gives the count used for the minimum. The existing
+`searched_words` counts distinct eligible words. Preflight also lists
+`retained_words` in order. With no scan, `chunks` is `[0, 0]` and `complete`
+is false. With a scan, `complete` describes coverage of the installed parts.
 
 One pass reads the whole corpus however many queries it carries, so batch the
 queries. On an 18-core laptop a pass took 14 minutes for 36 queries and 17 for
