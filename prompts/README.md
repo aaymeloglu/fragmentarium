@@ -13,7 +13,9 @@ Words in angle brackets (`<checkout>`, `<cache>`, `<responses>`, `<evidence>`,
 reading-name prefix; fill them in when handing a brief out. Keep the briefs,
 the image cache and the tile mapping away from readers.
 
-One batch, in order:
+For Swedish MPO numbers use the [MPO batch tools](../tools/MPO.md).
+
+For Fragmentarium F-numbers, run a batch in this order.
 
 1. Choose records: `tools/survey.py` lists the records not yet attempted with
    their native image sizes and makes contact sheets. A record it flags SIB
