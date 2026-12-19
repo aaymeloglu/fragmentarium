@@ -52,7 +52,9 @@ date or locus rests on one and not on the leaf, say so wherever you use it.
 
 ## Searching
 
-- Local search service `http://127.0.0.1:8790`: `/gb?q=` Google Books (quote
+- Use `uv run python tools/search.py cc '"phrase"'` (or `gb`, `ia`) and pass
+  `--port` if the coordinator specified another port. The local service
+  defaults to `http://127.0.0.1:8790`. It provides `/gb?q=` Google Books (quote
   phrases, URL-encode), `/ia?q=` Internet Archive full text, `/cc?q=&index=p`
   Corpus Corporum (accepts `NEAR/N`). Google Books has a daily quota and fails
   intermittently; when it does, use the others.

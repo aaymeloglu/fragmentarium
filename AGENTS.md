@@ -26,11 +26,14 @@ takes well under a second when nothing has changed.
    `uv run python tools/<name>.py`, never with a system `python3`.
 3. **Check.** `uv run python -c "import PIL, numpy"`. On failure, show the
    person the error rather than working around it.
-4. **Search service**, only once research starts: run
-   `uv run python tools/searchd.py` in the background from this checkout and
-   confirm `curl -s 127.0.0.1:8790/health`. Internet Archive and Corpus
+4. **Search service.** Once research starts, run
+   `uv run python tools/start_searchd.py` from this checkout. It checks
+   health and reuses a matching service or starts one in the background.
+   If another service occupies the port, use the same alternate
+   `--port` for the launcher and `tools/search.py`. Internet Archive and Corpus
    Corporum search work without a key. Google Books search through the service
-   needs `GOOGLE_BOOKS_API_KEY` in its environment; if it is not set, say once
+   needs `GOOGLE_BOOKS_API_KEY` in its environment. If the launcher reports
+   `"google_books_key": false`, say once
    that Google Books phrase search is unavailable and how to add it (a free key
    from the Google Cloud console, exported before starting the session), then
    proceed with the other sources. Never ask the person to paste a key into

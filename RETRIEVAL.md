@@ -28,14 +28,20 @@ from Google Books, Internet Archive or Corpus Corporum. An optional `--cache DIR
 keeps successful responses for the batch. Omit it to bypass the disk cache.
 
 ```sh
-GOOGLE_BOOKS_API_KEY=... uv run python tools/searchd.py   # listens on 127.0.0.1:8790
-# In a second terminal
+uv run python tools/start_searchd.py   # uses GOOGLE_BOOKS_API_KEY if set
 uv run python tools/search.py gb '"phrase one" "phrase two"'
 uv run python tools/search.py ia '"phrase one"'
 uv run python tools/search.py cc '"phrase one"' --index s
 ```
 
-It holds the key, caches results and spaces Google Books calls, so sessions that
+The launcher checks `/health` on 127.0.0.1 port 8790. It reuses the same
+`searchd.py` version across checkouts and requires Google Books support if
+you supplied a key. `started` tells you whether it launched a new background
+process. It leaves existing listeners alone. For a port conflict, choose a
+free port and pass e.g. `--port 8791` to both the launcher and the client.
+To run in the foreground and stop with Ctrl-C, use `uv run python tools/searchd.py`.
+
+The service holds the key, caches results and spaces Google Books calls, so sessions that
 use it need no credential. Google Books has a daily quota and fails
 intermittently; when it does, use the other sources and say which searches were
 not run.
