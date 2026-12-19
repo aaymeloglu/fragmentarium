@@ -9,6 +9,7 @@ import threading
 import pytest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
 import comma
+import search
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -73,6 +74,82 @@ def test_chain_keeps_query_order():
     assert score == 3 and [h[1] for h in chain] == [0, 1, 3]
 
 
+def test_preflight_uses_search_filters_and_counts_positions(tmp_path, monkeypatch, capsys):
+    corpus(tmp_path, monkeypatch, [('A', WITNESS)])
+    comma.build_index(tmp_path, workers=1, log=lambda *a: None)
+    monkeypatch.setattr(comma, 'MAX_RATE', 5e-5)
+    (tmp_path / 'frequencies.json').write_text(json.dumps(
+        {'tokens': 100000, 'counts': {'secundum': 6, 'uirgo': 5}}))
+    monkeypatch.setattr(comma, 'search_lock', lambda *a: pytest.fail('preflight took the search lock'))
+    args = ['comma.py', '--dir', str(tmp_path), 'search', '--preflight', '--passage',
+            'quod virgo et lux secundum VIRGO diffiniat', '--passage', 'mandat']
+    monkeypatch.setattr(sys, 'argv', args + ['--json'])
+    comma.main()
+    result = json.loads(capsys.readouterr().out)
+    assert result['preflight'] and result['chunks'] == [0, 0] and not result['complete']
+    row, = result['queries']
+    assert row['retained_words'] == ['uirgo', 'uirgo', 'diffiniat', 'mandat']
+    assert row['searchable_positions'] == 4 and row['searched_words'] == 3
+    assert row['status'] == 'ready'
+    monkeypatch.setattr(sys, 'argv', args + ['--min-hits', '5'])
+    comma.main()
+    assert 'Insufficient input (minimum 5)' in capsys.readouterr().out
+
+
+def test_no_scan_for_insufficient_or_empty_input(tmp_path, monkeypatch, capsys):
+    corpus(tmp_path, monkeypatch, [('A', WITNESS)])
+    comma.build_index(tmp_path, workers=1, log=lambda *a: None)
+    monkeypatch.setattr(comma, 'search_lock', lambda *a: pytest.fail('nothing to scan'))
+    monkeypatch.setattr(sys, 'argv', ['comma.py', '--dir', str(tmp_path), 'search',
+                                      '--passage', 'слово', '--json'])
+    comma.main()
+    captured = capsys.readouterr()
+    assert 'No Latin letters' in captured.err
+    result = json.loads(captured.out)
+    assert not result['complete'] and result['documents'] == 0 and result['chunks'] == [0, 0]
+    row, = result['queries']
+    assert row['status'] == 'insufficient_input' and row['null_top_score'] is None
+    path = tmp_path / 'result.json'
+    path.write_text(captured.out)
+    search.leads(path, [], 1)
+    saved = capsys.readouterr()
+    assert 'Insufficient input' in saved.out and not saved.err
+    with pytest.raises(SystemExit, match='No usable queries'):
+        comma.search(tmp_path, [])
+
+
+def test_mixed_batch_warns_before_scan_and_distinguishes_no_hits(tmp_path, monkeypatch, capsys):
+    corpus(tmp_path, monkeypatch, [('Reims 708', WITNESS)])
+    comma.build_index(tmp_path, workers=1, log=lambda *a: None)
+    queries = (comma.load_queries(fragment='empty', passages=['слово'])
+               + comma.load_queries(fragment='short', passages=['quod auditorem principalem constat'])
+               + comma.load_queries(fragment='match', passages=[p['text'] for p in QUERY[0]['passages']])
+               + comma.load_queries(fragment='miss', passages=[UNRELATED]))
+    original_scan = comma.scan
+
+    def check_warning(*args):
+        warning = capsys.readouterr().err
+        assert 'short: 3 searchable positions' in warning and 'Try another passage' in warning
+        # Empty inputs used to disappear before the lookup. Keep the original
+        # query numbers and seeded controls even when reporting those inputs.
+        assert args[3]['words'] == [q['words'] for q in comma.with_nulls(queries[1:])]
+        return original_scan(*args)
+
+    monkeypatch.setattr(comma, 'scan', check_warning)
+    result = comma.search(tmp_path, queries, workers=1, chunks=1)
+    assert result['complete'] and result['documents'] == 1
+    empty, short, match, miss = result['queries']
+    assert empty['status'] == 'insufficient_input' and empty['words'] == 0
+    assert short['status'] == 'insufficient_input' and short['hits'] == []
+    assert match['status'] == 'hits' and match['hits'][0]['shelfmark'] == 'Reims 708'
+    assert miss['status'] == 'no_hits' and miss['hits'] == []
+    path = tmp_path / 'result.json'
+    path.write_text(json.dumps(result))
+    search.leads(path, [], 1)
+    output = capsys.readouterr().out
+    assert 'Insufficient input' in output and output.count('Completed with no hits') == 1
+
+
 def test_search_finds_abbreviated_witness_above_shuffled_null(tmp_path, monkeypatch):
     root = tmp_path / 'comma'
     corpus(root, monkeypatch, [('Reims 708', WITNESS), ('Scrambled', SCRAMBLED), ('Psalter', UNRELATED)])
@@ -103,6 +180,7 @@ def test_searches_take_turns_and_a_timed_out_search_says_it_is_incomplete(tmp_pa
         result = comma.search(root, queries, workers=1, chunks=2, log=log, timeout=0.3)
         comma.fcntl.flock(other, comma.fcntl.LOCK_UN)
     assert result['complete'] is False and result['chunks'] == [0, 2]
+    assert result['queries'][0]['status'] == 'incomplete'
     assert result['queries'][0]['hits'] == []
     assert any('another CoMMA search' in s for s in said) and any('INCOMPLETE' in s for s in said)
     result = comma.search(root, queries, workers=1, chunks=2, log=lambda *a, **k: None, timeout=60)

@@ -69,6 +69,7 @@ bracketed gaps. A record without usable indented text can have no query.
 
 ```sh
 uv run python tools/mpo_batch.py queries "$plan" "$audit" > "$work/queries.json"
+uv run python tools/comma.py search "$work/queries.json" --preflight
 uv run python tools/comma.py search "$work/queries.json" --json > "$work/results.json"
 uv run python tools/search.py comma "$work/results.json" MPO4340
 ```

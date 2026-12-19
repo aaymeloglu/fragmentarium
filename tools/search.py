@@ -16,6 +16,8 @@ from tempfile import TemporaryDirectory
 from urllib.parse import urlencode
 from urllib.request import urlopen
 
+from comma import query_summary
+
 
 def search(service, query, index="p", cache=None):
     params = {"q": query}
@@ -50,7 +52,7 @@ def show(result, limit):
 
 def leads(path, fragments, limit):
     data = json.loads(path.read_bytes())
-    if not data["complete"]:
+    if not data["complete"] and data.get("chunks") != [0, 0]:
         print("Incomplete search. Missing hits are inconclusive.", file=sys.stderr)
     missing = set(fragments) - {q["fragment"] for q in data["queries"]}
     if missing:
@@ -58,7 +60,10 @@ def leads(path, fragments, limit):
     for query in data["queries"]:
         if fragments and query["fragment"] not in fragments:
             continue
-        print(query["fragment"], query["searched_words"], "distinct words searched")
+        if "status" in query:
+            print(query_summary(query, data["settings"]["min_hits"]))
+        else:  # Older searches recorded distinct words only.
+            print(query["fragment"], query["searched_words"], "distinct words searched")
         for hit in query["hits"][:limit]:
             print(hit["shelfmark"], "margin", hit["margin"], "offset", hit["offset"])
             if fragments:

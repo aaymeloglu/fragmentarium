@@ -11,6 +11,7 @@ a 27 GB download kept outside the repository and installed only on request:
     comma.py fetch --yes            # download (resumable, sha256-checked) and index
     comma.py fetch --parts 6 --yes  # one 2 GB part, for a trial
     comma.py decline                # remember that this machine does not want it
+    comma.py search queries.json --preflight  # check searchable positions without scanning
     comma.py search queries.json    # see tools/COMMA.md for the query format
     comma.py search --passage 'sed pone quod apparet auditorem' --passage '...'
     comma.py context 'SHELFMARK' OFFSET
@@ -270,8 +271,7 @@ def load_queries(path=None, passages=(), fragment='query'):
         if q.get('usable') is False:
             continue
         words = [w for p in q.get('passages', []) for w in map(norm_word, p['text'].split()) if w]
-        if words:
-            queries.append({'fragment': q.get('fragment', 'query'), 'words': words})
+        queries.append({'fragment': q.get('fragment', 'query'), 'words': words})
     return queries
 
 
@@ -449,13 +449,74 @@ def search_lock(root, deadline, log=print, poll=10):
             fcntl.flock(handle, fcntl.LOCK_UN)
 
 
-def search(root, queries, workers=None, window=150, min_hits=4, keep=15, chunks=8, log=print, timeout=None):
+def query_summary(q, min_hits):
+    """Shared by the live search and the saved-results viewer."""
+    positions, distinct = q['searchable_positions'], q['searched_words']
+    label = (f'{q["fragment"]}: {positions} searchable position{"s" if positions != 1 else ""} '
+             f'({distinct} distinct word{"s" if distinct != 1 else ""})')
+    if q['status'] == 'insufficient_input':
+        if not q['words']:
+            return f'{label}. Insufficient input. No Latin letters survived normalization. Try a different source.'
+        return (f'{label}. Insufficient input (minimum {min_hits}). '
+                'Try another passage or a different source.')
+    if q['status'] == 'ready':
+        return f'{label}. Ready (minimum {min_hits}).'
+    outcome = {'incomplete': 'Incomplete search', 'no_hits': 'Completed with no hits',
+               'hits': 'Completed with hits'}[q['status']]
+    return f'{label}. {outcome}. Shuffled-order top {q["null_top_score"]}'
+
+
+def search(root, queries, workers=None, window=150, min_hits=4, keep=15, chunks=8, log=print,
+           timeout=None, preflight=False):
     info = status(root)
     if info['state'] not in ('installed', 'partial'):
         raise SystemExit(f'CoMMA is {info["state"]} in {root}; run tools/comma.py status')
-    frequencies = json.loads((root / 'frequencies.json').read_text())
-    queries = with_nulls(queries)
-    lookup = build_lookup(queries, frequencies)
+    if min_hits < 1:
+        raise SystemExit('--min-hits must be positive')
+    if not queries:
+        raise SystemExit('No usable queries. Try another passage or a different source.')
+    # Keep the original lookup numbering. Even an empty row can change how
+    # tied matches are ordered in the sets of (query, position) pairs.
+    indexed = [q for q in queries if q['words']]
+    lookup = build_lookup(with_nulls(indexed), json.loads((root / 'frequencies.json').read_text()))
+    out = []
+    for q in queries:
+        eligible = [word for word in q['words'] if word in lookup['weight']]
+        row = {'fragment': q['fragment'], 'words': len(q['words']),
+               'searched_words': len(set(eligible)), 'searchable_positions': len(eligible),
+               'status': 'ready' if len(eligible) >= min_hits else 'insufficient_input',
+               'null_top_score': None, 'hits': []}
+        if preflight:
+            row['retained_words'] = eligible
+        out.append(row)
+    result = {'revision': REVISION, 'parts': info['parts'], 'documents': 0,
+              'complete': False, 'chunks': [0, 0], 'preflight': preflight,
+              'settings': {'window': window, 'min_hits': min_hits}, 'queries': out}
+    if preflight or not any(row['status'] == 'ready' for row in out):
+        return result
+
+    for row in out:
+        if row['status'] == 'insufficient_input':
+            log(query_summary(row, min_hits), file=sys.stderr)
+    merged, documents, done, total = scan_parts(root, lookup, workers, window, min_hits, keep,
+                                               chunks, log, timeout)
+    result.update(documents=documents, complete=done == total, chunks=[done, total])
+    # Nonempty short queries still participate in the seeded shuffle and
+    # shared prefix cutoffs, but cannot pass scan's position check.
+    for i, row in enumerate(r for r in out if r['words']):
+        if row['status'] == 'insufficient_input':
+            continue
+        hits = sorted(merged.get(2 * i, []), key=lambda r: -r['score'])[:keep]
+        null_top = max((r['score'] for r in merged.get(2 * i + 1, [])), default=0.0)
+        for h in hits:
+            h['margin'] = round(h['score'] - null_top, 2)
+        status_after_scan = 'hits' if hits else 'no_hits'
+        row.update(hits=hits, null_top_score=null_top,
+                   status=status_after_scan if result['complete'] else 'incomplete')
+    return result
+
+
+def scan_parts(root, lookup, workers, window, min_hits, keep, chunks, log, timeout):
     tasks = []
     for path in part_paths(root):
         size = path.stat().st_size
@@ -499,20 +560,7 @@ def search(root, queries, workers=None, window=150, min_hits=4, keep=15, chunks=
     if done < len(tasks):
         log(f'INCOMPLETE: stopped at the time limit after {done} of {len(tasks)} chunks; '
             'a missing hit means nothing', file=sys.stderr)
-    out = []
-    for qi in range(0, len(queries), 2):
-        hits = sorted(merged.get(qi, []), key=lambda r: -r['score'])[:keep]
-        null = sorted(merged.get(qi + 1, []), key=lambda r: -r['score'])
-        null_top = null[0]['score'] if null else 0.0
-        for h in hits:
-            h['margin'] = round(h['score'] - null_top, 2)
-        q = queries[qi]
-        out.append({'fragment': q['fragment'], 'words': len(q['words']),
-                    'searched_words': sum(1 for w in set(q['words']) if w in lookup['weight']),
-                    'null_top_score': null_top, 'hits': hits})
-    return {'revision': REVISION, 'parts': info['parts'], 'documents': documents,
-            'complete': done == len(tasks), 'chunks': [done, len(tasks)],
-            'settings': {'window': window, 'min_hits': min_hits}, 'queries': out}
+    return merged, documents, done, len(tasks)
 
 
 def context(root, shelfmark, offset=None, find=None, before=1500, after=3000):
@@ -548,7 +596,9 @@ def main():
     s.add_argument('--passage', action='append', default=[], help='one passage in reading order; repeatable')
     s.add_argument('--fragment', default='query')
     s.add_argument('--window', type=int, default=150, help='tokens spanned by one hit')
-    s.add_argument('--min-hits', type=int, default=4)
+    s.add_argument('--min-hits', type=int, default=4, help='minimum chain length (default 4)')
+    s.add_argument('--preflight', action='store_true',
+                   help='show which words survive filtering without scanning the corpus')
     s.add_argument('--keep', type=int, default=15, help='hits kept per query')
     s.add_argument('--workers', type=int)
     s.add_argument('--limit', type=int, default=5, help='hits shown per query; JSON keeps all')
@@ -587,15 +637,21 @@ def main():
         if not args.queries and not args.passage:
             parser.error('give a query file or --passage')
         result = search(root, load_queries(args.queries, args.passage, args.fragment), args.workers,
-                        args.window, args.min_hits, args.keep, timeout=args.timeout * 60 or None)
+                        args.window, args.min_hits, args.keep, timeout=args.timeout * 60 or None,
+                        preflight=args.preflight)
         if args.json:
+            if not args.preflight and not result['chunks'][1]:
+                for q in result['queries']:
+                    print(query_summary(q, args.min_hits), file=sys.stderr)
             json.dump(result, sys.stdout, ensure_ascii=False, indent=1)
             return
-        if not result['complete']:
+        if not result['complete'] and result['chunks'][1]:
             print(f'INCOMPLETE: {result["chunks"][0]} of {result["chunks"][1]} chunks searched before the time limit;'
                   ' hits below are from that part only, and a missing hit means nothing')
         for q in result['queries']:
-            print(f'{q["fragment"]}: {q["searched_words"]} searchable words, shuffled-order top {q["null_top_score"]}')
+            print(query_summary(q, args.min_hits))
+            if args.preflight:
+                print('  Retained:', ' '.join(q['retained_words']) or '(none)')
             for h in q['hits'][:args.limit]:
                 print(f'  {h["margin"]:+6.2f}  score {h["score"]:5.2f}  chain {h["chain"]:2d}  {h["shelfmark"]}'
                       f'  offset {h["offset"]} (~{h["position"]:.0%} of {h["pages"]} pages)')
