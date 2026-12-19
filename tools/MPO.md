@@ -62,8 +62,15 @@ audit=audits/mpo-my-batch
 uv run python tools/mpo_batch.py freeze "$plan" "$work" "$audit" --attest-isolated
 ```
 
-Commit the frozen readings before searching. The following commands use the
-optional [CoMMA corpus](COMMA.md). Inspect the query text before searching.
+Commit the frozen readings before searching. Run
+`uv run python tools/readings.py check --base origin/main` to check preservation
+against the same base as a PR. It protects existing response and metadata pairs
+(`.md` and `.json` under `audits/mpo-*/`), the four pilot responses and
+`audits/mpo-*-draw.json`. Keep corrections in reports or the batch README.
+You can add new packets without changing the originals.
+
+The following commands use the optional [CoMMA corpus](COMMA.md).
+Inspect the query text before searching.
 The generator joins hyphenated lines, expands parentheses and splits at
 bracketed gaps. A record without usable indented text can have no query.
 
