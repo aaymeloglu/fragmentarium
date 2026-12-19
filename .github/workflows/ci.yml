@@ -26,3 +26,8 @@ jobs:
           fi
       - run: uv run python docs/_build_site.py
       - run: git diff --exit-code -- docs/
+      - name: Exercise the generated catalogue in Chrome
+        working-directory: tests/browser
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm test

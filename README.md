@@ -87,6 +87,21 @@ uv sync --frozen
 uv run pytest -q
 ```
 
+### Browser tests for site changes
+
+CI also runs the [catalogue tests](tests/browser/catalogue.test.cjs) in headless
+Chrome. To run them locally, use Node 20 or later and an existing Google Chrome
+installation. The first command installs only Playwright Core in the test
+directory. Skip it on subsequent runs unless the lockfile changes.
+
+```sh
+npm ci --prefix tests/browser --ignore-scripts --no-audit --no-fund
+npm test --prefix tests/browser
+```
+
+The tests read the generated pages in `docs/` and use local stand-ins for
+library images and external tabs. They require no running server or API keys.
+
 ## What a research session does
 
 1. Reads the catalogue record and any linked full description, and checks whether the fragment
