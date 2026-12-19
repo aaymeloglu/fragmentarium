@@ -17,24 +17,30 @@ Every result updates the fragment's ledger row and sets `examined`. An identifie
 `fragments/<id>/README.md`; `assisted` is saved as the source-assisted reading `<batch>-source-assisted`,
 linked to the first reading `<batch>-image-only`. An identified result whose identification the
 scholarship had already published for this fragment carries `known_from` (the citation): it is
-recorded like any other and kept off the site and out of its count. An archival document carries
+recorded like any other and kept off the site and out of its count. An update to an identified
+row retains its citation unless given a new one or an explicit JSON null to clear it. Supply
+`identified_on` when changing to a different work. A downgrade clears both fields. An archival document carries
 `"document": true` (its `verify` is a record of the act, labelled as such on the site). An identified or partial result carries a `fragmentarium` block (the fields for the
 Fragmentarium record, CONVENTIONS.md), or keeps the one already on the row; it is refused without one.
 The block's shapes are checked for every result before anything is written (`block_faults`): the site
 builder prints these fields as they stand, so a list where a string belongs breaks the build.
 `thumbnail_canvas`
 points the thumbnail at that canvas of the manifest (cached by `acquire_batch.py`, else fetched),
-for records whose first canvas is the back. A report already at `fragments/<id>/README.md` is left
-in place. Paths are relative to the results file. Reports
+for records whose first canvas is the back. A report supplied from its final path stays in place. All changes are
+prepared before installation. On a write error earlier replacements are rolled back. Reruns must
+supply the same assisted reading and provenance or use a new batch name. Paths are relative to the results file. Reports
 and readings are refused if they contain a local path. Rebuild the site afterwards
 (`docs/_build_site.py`). Standard library only.
 """
 import argparse
+from contextlib import ExitStack
 import datetime
 import json
+import os
 import re
 import shutil
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import readings
 import register
@@ -85,16 +91,67 @@ def manifest_of(fid, row, cache):
         return json.load(r)
 
 
+def install(root, outputs):
+    """Stage complete files on the same filesystem. Install the ledger last."""
+    with TemporaryDirectory(dir=root) as directory, ExitStack() as undo:
+        staged = {}
+        for i, (dest, content) in enumerate(outputs.items()):
+            src = Path(directory) / str(i)
+            src.write_bytes(content)
+            backup = None
+            if dest.exists():
+                if dest.read_bytes() == content:
+                    continue
+                if dest.parent.name == "readings":
+                    raise ValueError(f"Cannot replace a preserved reading: {dest}")
+                backup = src.with_suffix(".old")
+                shutil.copy2(dest, backup)
+            staged[dest] = src, backup
+        for dest, (src, backup) in staged.items():
+            for parent in reversed(dest.parents):
+                if not parent.exists():
+                    parent.mkdir()
+                    undo.callback(parent.rmdir)
+            if backup is None:
+                os.link(src, dest)  # Exclusive creation, including for preserved readings.
+                undo.callback(dest.unlink)
+            else:
+                src.replace(dest)
+                undo.callback(backup.replace, dest)
+        undo.pop_all()
+
+
+def plan_revision(root, fid, batch, reader, base, result, outputs):
+    args = argparse.Namespace(
+        fragment=fid, name=f"{batch}-source-assisted", first=f"{batch}-image-only",
+        text=base / result["assisted"], reader=reader,
+        source=result["sources"], reason=result["reason"])
+    target, proposed = readings.prepare(root, fid, args.name, readings.revision(root, args))
+    if LOCAL.search(proposed["text"]):
+        raise ValueError(f"{fid}: assisted reading contains a local path")
+    readings.validate(proposed, target)
+    if target.exists():
+        existing = json.loads(target.read_bytes())
+        readings.validate(existing, target)
+        proposed["captured_at"] = existing["captured_at"]
+        if existing != proposed:
+            raise ValueError(f"{fid}: assisted reading or provenance differs. Use a new batch name")
+    else:
+        outputs[target] = readings.encoded(proposed)
+
+
 def apply(root, results, base, batch, reader, today, cache=None):
     ledger_path = root / "data" / "fragments.json"
     ledger = json.loads(ledger_path.read_text(encoding="utf-8"))
     rows = {row["id"]: row for row in ledger}
-    for fid, result in results.items():  # before any report or reading is written
+    outputs = {}
+    for fid, result in results.items():
+        if not readings.FRAGMENT.fullmatch(fid) or fid not in rows:
+            raise ValueError(f"Unknown fragment: {fid}")
         block = result.get("fragmentarium") or rows[fid].get("fragmentarium")
         faults = block_faults(block) if block is not None else []
         if faults:
             raise ValueError(f"{fid}: `fragmentarium` block refused: " + "; ".join(faults))
-    for fid, result in results.items():
         row = rows[fid]
         status, confidence = result["status"], result["confidence"]
         if confidence not in STATUS[status]:
@@ -104,28 +161,24 @@ def apply(root, results, base, batch, reader, today, cache=None):
         kind = "document" if result.get("document") else result.get("kind")
         if status == "identified" and kind not in KINDS:
             raise ValueError(f"{fid}: an identification needs a kind, one of {sorted(KINDS)}")
-        block = result.get("fragmentarium") or row.get("fragmentarium")
         if status in ("identified", "partial") and not (block and block.get("content")):
             raise ValueError(f"{fid}: an identified or partial result needs a `fragmentarium` block "
                              "(fields for the Fragmentarium record; see CONVENTIONS.md)")
-        for key in ("report", "assisted"):
-            if result.get(key) and LOCAL.search((base / result[key]).read_text(encoding="utf-8")):
-                raise ValueError(f"{fid}: {key} contains a local path")
         if result.get("assisted"):
-            target = root / "fragments" / fid / "readings" / f"{batch}-source-assisted.json"
-            if not target.exists():
-                readings.revise(root, argparse.Namespace(
-                    fragment=fid, name=f"{batch}-source-assisted", first=f"{batch}-image-only",
-                    text=base / result["assisted"], reader=reader,
-                    source=result["sources"], reason=result["reason"]))
+            plan_revision(root, fid, batch, reader, base, result, outputs)
         if result.get("report"):
-            (root / "fragments" / fid).mkdir(parents=True, exist_ok=True)
-            target = root / "fragments" / fid / "README.md"
-            if not (target.exists() and target.resolve() == (base / result["report"]).resolve()):
-                shutil.copy(base / result["report"], target)
+            report = readings.text_file(base / result["report"])
+            if LOCAL.search(report):
+                raise ValueError(f"{fid}: report contains a local path")
+            outputs[root / "fragments" / fid / "README.md"] = report.encode()
+        identified_on = None
+        if status == "identified":
+            identified_on = result.get("identified_on", row.get("identified_on") or today)
+            if datetime.date.fromisoformat(identified_on) > datetime.date.fromisoformat(today):
+                raise ValueError(f"{fid}: identified_on is later than the examination")
         row.update(status=status, confidence=confidence, identification=result["identification"],
                    note=result["note"], verify=result.get("verify") or row["record"], examined=today,
-                   identified_on=(row.get("identified_on") or today) if status == "identified" else None)
+                   identified_on=identified_on)
         if status == "identified":
             row["kind"] = kind
         else:
@@ -138,12 +191,17 @@ def apply(root, results, base, batch, reader, today, cache=None):
             row.pop("document", None)
         if result.get("thumbnail_canvas") is not None:
             row["thumbnail"] = register.thumbnail(manifest_of(fid, row, cache), result["thumbnail_canvas"])
-        if status == "identified" and result.get("known_from"):
-            row["known_from"] = result["known_from"]
-        else:
+        citation = result.get("known_from", row.get("known_from"))
+        if status != "identified" or citation is None:
             row.pop("known_from", None)
-        print(fid, status, confidence)
-    ledger_path.write_text(json.dumps(ledger, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+        elif isinstance(citation, str) and citation.strip():
+            row["known_from"] = citation
+        else:
+            raise ValueError(f"{fid}: known_from needs a citation or explicit null")
+    outputs[ledger_path] = (json.dumps(ledger, indent=1, ensure_ascii=False) + "\n").encode()
+    install(root, outputs)
+    for fid in results:
+        print(fid, rows[fid]["status"], rows[fid]["confidence"])
 
 
 def main():

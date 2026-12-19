@@ -297,3 +297,94 @@ def test_record_marks_documents_moves_thumbnail_and_keeps_report_in_place(work):
     record.apply(root, {'F-test': dict(result, document=False, kind='law', thumbnail_canvas=None)}, root / 'data', 'b1', 'r',
                  '2026-01-03', cache)
     assert 'document' not in json.loads(ledger.read_text())[0]
+
+
+@pytest.fixture
+def recorded(work):
+    import record
+
+    root, args = work
+    args.name = 'b1-image-only'
+    readings.freeze(root, args)
+    ledger = root / 'data/fragments.json'
+    prior = dict(id='F-test', record='record', status='identified', confidence='high',
+                 known_from='Earlier edition', identified_on='2026-01-01')
+    ledger.write_text(json.dumps([prior, dict(id='F-next', record='next')]))
+    (root / 'fragments/F-test/README.md').write_text('original')
+    draft = root / 'draft.md'
+    draft.write_text('replacement')
+    result = dict(status='identified', confidence='high', identification='Work', kind='law',
+                  note='n', report=draft.name, assisted=args.text.name, sources=['Edition'],
+                  reason='checked', fragmentarium={'content': [{'title': 'Work'}]})
+
+    def apply(other=None, **changes):
+        results = {'F-test': dict(result, **changes)}
+        if other:
+            results['F-next'] = other
+        record.apply(root, results, root, 'b1', 'reader', '2026-01-03')
+        return json.loads(ledger.read_text())[0]
+
+    return root, args, apply
+
+
+def test_record_preserves_prior_citation_until_explicit_change(recorded):
+    root, _, apply = recorded
+    row = apply()
+    assert row['known_from'] == 'Earlier edition'
+    assert row['identified_on'] == '2026-01-01'
+    assert apply(known_from='Better citation')['known_from'] == 'Better citation'
+    with pytest.raises(ValueError, match='citation'):
+        apply(known_from=' ')
+    with pytest.raises(ValueError, match='identified_on'):
+        apply(identified_on='2026-01-04')
+    row = apply(known_from=None, identified_on='2026-01-02', identification='Replacement')
+    assert 'known_from' not in row and row['identified_on'] == '2026-01-02'
+    apply(known_from='New citation')
+    row = apply(status='partial', confidence='low')
+    assert 'known_from' not in row and row['identified_on'] is None
+
+
+def snapshot(root):
+    return {p.relative_to(root): p.read_bytes() if p.is_file() else None for p in root.rglob('*')}
+
+
+def test_record_retry_must_match_frozen_revision(recorded):
+    root, args, apply = recorded
+    apply()
+    before = snapshot(root)
+    apply()
+    assert snapshot(root) == before
+    with pytest.raises(ValueError, match='provenance'):
+        apply(sources=['Different edition'])
+    args.text.write_text('changed')
+    before = snapshot(root)
+    with pytest.raises(ValueError, match='reading'):
+        apply()
+    assert snapshot(root) == before
+
+
+def test_record_invalid_later_result_leaves_no_changes(recorded):
+    root, _, apply = recorded
+    before = snapshot(root)
+    with pytest.raises(ValueError, match='cannot have confidence'):
+        apply(dict(status='partial', confidence='high'))
+    assert snapshot(root) == before
+
+
+def test_record_install_failure_restores_reports_and_removes_new_files(recorded, monkeypatch):
+    root, _, apply = recorded
+    before = snapshot(root)
+    replace = Path.replace
+
+    def fail_ledger(src, dest):
+        if dest == root / 'data/fragments.json':
+            assert (root / 'fragments/F-test/README.md').read_text() == 'replacement'
+            assert (root / 'fragments/F-next/README.md').exists()
+            raise OSError('ledger write failed')
+        return replace(src, dest)
+
+    monkeypatch.setattr(Path, 'replace', fail_ledger)
+    with pytest.raises(OSError, match='ledger write failed'):
+        apply(dict(status='identified', confidence='high', identification='Other', kind='law',
+                   note='n', report='draft.md', fragmentarium={'content': [{'title': 'Other'}]}))
+    assert snapshot(root) == before
