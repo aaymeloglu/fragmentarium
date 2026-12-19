@@ -19,11 +19,11 @@ from urllib.request import urlopen
 from comma import query_summary
 
 
-def search(service, query, index="p", cache=None):
+def search(service, query, index="p", cache=None, port=8790):
     params = {"q": query}
     if service == "cc":
         params["index"] = index
-    url = f"http://127.0.0.1:8790/{service}?" + urlencode(params)
+    url = f"http://127.0.0.1:{port}/{service}?" + urlencode(params)
     if cache:
         path = cache / (hashlib.sha256(url.encode()).hexdigest() + ".json")
         if path.exists():
@@ -76,6 +76,7 @@ def main():
     parser.add_argument("service", choices=("cc", "gb", "ia", "comma"))
     parser.add_argument("queries", nargs="+", help="search terms, or a CoMMA JSON file and optional fragment IDs")
     parser.add_argument("--index", choices=("s", "p"), default="p")
+    parser.add_argument("--port", type=int, default=8790, help="local searchd port")
     parser.add_argument("--cache", type=Path, help="optional directory for successful searchd responses")
     parser.add_argument("--limit", type=int, default=3)
     args = parser.parse_args()
@@ -84,7 +85,7 @@ def main():
             leads(Path(args.queries[0]), args.queries[1:], args.limit)
         else:
             for query in args.queries:
-                show(search(args.service, query, args.index, args.cache), args.limit)
+                show(search(args.service, query, args.index, args.cache, args.port), args.limit)
     except (KeyError, OSError, ValueError) as exc:
         sys.exit(str(exc))
 

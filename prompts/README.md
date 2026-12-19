@@ -29,8 +29,8 @@ For Fragmentarium F-numbers, run a batch in this order.
    which measures each object's text lines and cuts a native-resolution
    sample to look at. Point it at a strip on a coloured or marbled cover
    with `--canvas N --box x0,y0,x1,y1`, and flip an offset with `--flip`.
-   Start `tools/searchd.py` from this checkout; one left running from an
-   earlier checkout runs that checkout's code.
+   Run `uv run python tools/start_searchd.py` from this checkout. Share
+   the selected port with the research sessions.
 2. `tools/acquire_batch.py`, then `tools/register.py`.
 3. `tools/tilepacket.py`, with null grids so it sizes the tiles; it refuses a
    packet of more than 45 images. Mask modern transcriptions, pencilled

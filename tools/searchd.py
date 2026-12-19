@@ -14,8 +14,10 @@ Pacing: Google Books calls are spaced 2.5 s apart process-wide; Corpus Corporum 
 a time, a second apart, with one retry; an Internet Archive call is retried once. Results are
 cached in memory for the life of the process. Binds to 127.0.0.1 only. Standard library only.
 """
+import hashlib
 import json
 import os
+from pathlib import Path
 import re
 import sys
 import threading
@@ -24,6 +26,7 @@ import urllib.parse
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
+VERSION = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
 KEY = os.environ.get("GOOGLE_BOOKS_API_KEY")
 UA = {"User-Agent": "Mozilla/5.0 (fragmentarium searchd)"}
 LOCK = threading.Lock()
@@ -95,6 +98,11 @@ def cc(q, index="p"):
     return {"query": q, "index": index, "total": int(total.group(1)) if total else None, "hits": hits}
 
 
+def health():
+    return {"ok": True, "service": "fragmentarium-searchd", "version": VERSION,
+            "pid": os.getpid(), "google_books_key": bool(KEY)}
+
+
 class H(BaseHTTPRequestHandler):
     def log_message(self, format, *args):  # noqa: A002
         sys.stderr.write("%s %s\n" % (time.strftime("%H:%M:%S"), format % args))
@@ -106,7 +114,7 @@ class H(BaseHTTPRequestHandler):
         key = (u.path, q, (qs.get("index") or ["p"])[0])
         try:
             if u.path == "/health":
-                body = {"ok": True, "google_books_key": bool(KEY)}
+                body = health()
             elif key in CACHE:
                 body = CACHE[key]
             elif u.path == "/gb":
