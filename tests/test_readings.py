@@ -115,16 +115,20 @@ def test_checksum_and_revision_reference_detect_edits(work):
         readings.check(root)
 
 
+def commit(root):
+    def git(*argv):
+        subprocess.run(['git', *argv], cwd=root, check=True, capture_output=True)
+    git('init')
+    git('add', '.')
+    git('-c', 'user.name=Test', '-c', 'user.email=test@example.org',
+        '-c', 'commit.gpgsign=false', 'commit', '-m', 'First reading')
+
+
 @pytest.mark.parametrize('change', ['edit_and_rehash', 'delete', 'rename'])
 def test_committed_readings_are_preserved_against_base(work, change):
     root, args = work
     first = readings.freeze(root, args)
-    def git(*argv):
-        subprocess.run(['git', *argv], cwd=root, check=True, capture_output=True)
-    git('init')
-    git('add', 'fragments')
-    git('-c', 'user.name=Test', '-c', 'user.email=test@example.org',
-        '-c', 'commit.gpgsign=false', 'commit', '-m', 'First reading')
+    commit(root)
     assert readings.check(root, 'HEAD') == 1
     if change == 'delete':
         first.unlink()
@@ -140,6 +144,66 @@ def test_committed_readings_are_preserved_against_base(work, change):
         first.write_bytes(readings.encoded(r))
     with pytest.raises(ValueError, match='modified or deleted'):
         readings.check(root, 'HEAD')
+
+
+@pytest.fixture
+def mpo(work):
+    root, args = work
+    readings.freeze(root, args)
+    audits = root / 'audits'
+    pilot = audits / 'mpo-pilot'
+    pilot.mkdir(parents=True)
+    (pilot / 'alpha.md').write_bytes(b'original\n')
+    (audits / 'mpo-random-draw.json').write_text('{"draw":[1]}')
+    batch = audits / 'mpo-random-5'
+    batch.mkdir()
+    (batch / 'README.md').write_text('Audit')
+    response = batch / 'holly.md'
+    response.write_bytes(b'## 1\n\n    [illegible]\n')
+    (batch / 'holly.json').write_text(json.dumps({'response_sha256': readings.sha(response.read_bytes())}))
+    commit(root)
+    return root, batch
+
+
+@pytest.mark.parametrize('change', ['rehash', 'metadata', 'delete_pair', 'rename', 'pilot', 'draw'])
+def test_preserve_mpo_evidence(mpo, change):
+    root, batch = mpo
+    response, metadata = batch / 'holly.md', batch / 'holly.json'
+    if change == 'rehash':
+        response.write_bytes(b'## 1\n\n    revised\n')
+        metadata.write_text(json.dumps({'response_sha256': readings.sha(response.read_bytes())}))
+    elif change == 'metadata':
+        metadata.write_bytes(metadata.read_bytes() + b'\n')
+    elif change == 'delete_pair':
+        response.unlink()
+        metadata.unlink()
+    elif change == 'rename':
+        response.rename(batch / 'other.md')
+        subprocess.run(['git', 'add', 'audits'], cwd=root, check=True)
+    elif change == 'pilot':
+        (batch.parent / 'mpo-pilot/alpha.md').write_bytes(b'original\r\n')
+    elif change == 'draw':
+        (batch.parent / 'mpo-random-draw.json').unlink()
+    with pytest.raises(ValueError, match='modified or deleted: audits/mpo-'):
+        readings.check(root, 'HEAD')
+
+
+def test_one_git_call_allows_new_packets_and_audit_edits(mpo, monkeypatch):
+    root, batch = mpo
+    (batch / 'README.md').write_text('Revised audit')
+    for suffix in ('.md', '.json'):
+        (batch / f'ash{suffix}').write_bytes((batch / f'holly{suffix}').read_bytes())
+    subprocess.run(['git', 'add', 'audits'], cwd=root, check=True)
+    calls = []
+    original = subprocess.check_output
+
+    def track(*args, **kwargs):
+        calls.append(args[0])
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(subprocess, 'check_output', track)
+    assert readings.check_preserved(root, 'HEAD') == 5
+    assert len(calls) == 1
 
 
 def test_invalid_base_fails_closed(work):

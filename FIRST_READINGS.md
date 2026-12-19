@@ -140,7 +140,8 @@ URLs so the site renderer makes them clickable.
 uv run python tools/readings.py check --base origin/main
 ```
 
-This validates record contents/references and byte-for-byte preservation against
-the base commit, including deletion and renaming. CI compares against the PR base
-or previous main commit. Review of the first record still needs to establish that
-the isolation and freeze-before-search procedure was followed.
+This validates F-record contents and references. With `--base` it also checks
+that every F-record reading and [Swedish MPO packet and draw](tools/MPO.md#preserve-and-search)
+already in the base commit remains at the same path with identical bytes.
+CI uses the PR base or previous main commit. Review of newly added readings
+still needs to establish isolation and the timing of the first search.

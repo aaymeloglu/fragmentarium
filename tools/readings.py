@@ -78,15 +78,19 @@ def read_packet(directory):
     return {'images': p['images'], 'prompt': prompt}
 
 
-def require_registered(root, fragment):
+def registered_ids(root):
     ledger = json.loads((root / 'data' / 'fragments.json').read_text())
-    require(fragment in {row['id'] for row in ledger}, 'Unknown fragment: register it in data/fragments.json')
+    return {row['id'] for row in ledger}
+
+
+def require_registered(ids, fragment):
+    require(fragment in ids, 'Unknown fragment: register it in data/fragments.json')
 
 
 def prepare(root, fragment, name, record):
     require(FRAGMENT.fullmatch(fragment), 'Invalid fragment ID')
     require(SLUG.fullmatch(name), 'Invalid reading name')
-    require_registered(root, fragment)
+    require_registered(registered_ids(root), fragment)
     record.update(schema_version=1, fragment=fragment, id=name,
                   captured_at=datetime.now(timezone.utc).isoformat())
     record['text_sha256'] = sha(record['text'].encode('utf-8'))
@@ -187,11 +191,52 @@ def validate(r, path):
         raise ValueError(f'{path}: unknown reading kind')
 
 
+def check_preserved(root, base):
+    """Compare raw files with one listing of the base tree, including paths since deleted."""
+    tree = subprocess.check_output(
+        ['git', 'ls-tree', '-r', '-z', base, '--', 'fragments', 'audits'], cwd=root)
+    blobs = {}
+    for entry in tree.split(b'\0'):
+        if entry:
+            header, name = entry.split(b'\t', 1)
+            blobs[name.decode('utf-8')] = header.split()[2].decode('ascii')
+
+    protected = set()
+    for name in blobs:
+        if re.fullmatch(r'fragments/F-[a-z0-9]{4}/readings/[^/]+\.json', name):
+            protected.add(name)
+        elif re.fullmatch(r'audits/mpo-[^/]+-draw\.json', name):
+            protected.add(name)
+        elif re.fullmatch(r'audits/mpo-pilot/(alpha|beta|gamma|delta)\.md', name):
+            protected.add(name)
+        elif re.fullmatch(r'audits/mpo-[^/]+/[^/]+\.json', name):
+            # Only paired files are packets. Leave audit narratives editable.
+            response = name.removesuffix('.json') + '.md'
+            if response in blobs:
+                protected.update((name, response))
+
+    for name in sorted(protected):
+        path = root / name
+        error = f'Preserved reading modified or deleted: {name}'
+        require(path.is_file() and not path.is_symlink(), error)
+        data = path.read_bytes()
+        # Git blob IDs include the type and byte length. Hash the literal bytes
+        # so line-ending conversion and other Git filters cannot mask an edit.
+        oid = blobs[name]
+        algorithm = {40: 'sha1', 64: 'sha256'}[len(oid)]
+        digest = hashlib.new(algorithm, f'blob {len(data)}\0'.encode(), usedforsecurity=False)
+        digest.update(data)
+        require(digest.hexdigest() == oid, error)
+    return len(protected)
+
+
 def check(root, base=None):
     count = 0
-    for path in sorted((root / 'fragments').glob('*/readings/*')):
+    paths = sorted((root / 'fragments').glob('*/readings/*'))
+    ids = registered_ids(root) if paths else set()
+    for path in paths:
         require(path.is_file() and path.suffix == '.json', f'{path}: expected a reading JSON file')
-        require_registered(root, path.parent.parent.name)
+        require_registered(ids, path.parent.parent.name)
         r = json.loads(path.read_text())
         validate(r, path)
         if r['kind'] == 'source-assisted':
@@ -203,15 +248,7 @@ def check(root, base=None):
                     f'{path}: revision predates first reading')
         count += 1
     if base:
-        # Compare bytes with the base commit, so rewriting both text and checksum fails too.
-        paths = subprocess.check_output(['git', 'ls-tree', '-r', '--name-only', '-z', base, '--', 'fragments'], cwd=root)
-        for raw in paths.split(b'\0'):
-            name = raw.decode('utf-8')
-            if not re.fullmatch(r'fragments/F-[a-z0-9]{4}/readings/[^/]+\.json', name):
-                continue
-            original = subprocess.check_output(['git', 'show', f'{base}:{name}'], cwd=root)
-            dest = root / name
-            require(dest.is_file() and dest.read_bytes() == original, f'Preserved reading modified or deleted: {name}')
+        check_preserved(root, base)
     return count
 
 
@@ -260,7 +297,9 @@ def main():
         elif args.command == 'revise':
             print(revise(ROOT, args))
         else:
-            print(f'{check(ROOT, args.base)} preserved readings checked')
+            print(f'{check(ROOT)} F-record readings validated')
+            if args.base:
+                print(f'{check_preserved(ROOT, args.base)} preserved F-record and MPO files checked against {args.base}')
     except (ValueError, KeyError, TypeError, OSError, ParseError, subprocess.CalledProcessError) as e:
         parser.exit(1, f'{e}\n')
 
