@@ -83,7 +83,7 @@ def require_registered(root, fragment):
     require(fragment in {row['id'] for row in ledger}, 'Unknown fragment: register it in data/fragments.json')
 
 
-def save(root, fragment, name, record):
+def prepare(root, fragment, name, record):
     require(FRAGMENT.fullmatch(fragment), 'Invalid fragment ID')
     require(SLUG.fullmatch(name), 'Invalid reading name')
     require_registered(root, fragment)
@@ -91,6 +91,11 @@ def save(root, fragment, name, record):
                   captured_at=datetime.now(timezone.utc).isoformat())
     record['text_sha256'] = sha(record['text'].encode('utf-8'))
     dest = root / 'fragments' / fragment / 'readings' / f'{name}.json'
+    return dest, record
+
+
+def save(root, fragment, name, record):
+    dest, record = prepare(root, fragment, name, record)
     dest.parent.mkdir(parents=True, exist_ok=True)
     # Exclusive creation prevents accidentally replacing an earlier reading.
     with dest.open('xb') as f:
@@ -129,6 +134,10 @@ def freeze_batch(root, args):
 
 
 def revise(root, args):
+    return save(root, args.fragment, args.name, revision(root, args))
+
+
+def revision(root, args):
     require(FRAGMENT.fullmatch(args.fragment), 'Invalid fragment ID')
     require(SLUG.fullmatch(args.first), 'Invalid first-reading name')
     base = root / 'fragments' / args.fragment / 'readings' / f'{args.first}.json'
@@ -137,11 +146,11 @@ def revise(root, args):
     require(first['kind'] in {'image-only', 'htr'}, 'Revisions must reference the first image-only or HTR reading')
     require(args.reader.strip() and args.reason.strip(), 'Reader and reason are required')
     require(args.source and all(s.strip() for s in args.source), 'Source citations are required')
-    return save(root, args.fragment, args.name, {
+    return {
         'kind': 'source-assisted', 'reader': args.reader,
         'first_reading': args.first, 'first_sha256': sha(base.read_bytes()),
         'sources': args.source, 'reason': args.reason, 'text': text_file(args.text),
-    })
+    }
 
 
 def validate(r, path):
