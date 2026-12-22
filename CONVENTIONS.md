@@ -159,20 +159,30 @@ independent evidence. Do not fabricate a base to satisfy the schema.
 identification confidence, links, order, identification date, and examination date. An identified row carries a `kind` (theology, law, science, arts, liturgy or document), which the site's filter uses. An archival document's row carries `"document": true` and kind `document`; its `verify` link is a record of the act, shown as "Outside record", and is the catalogue record itself when no outside record exists. `docs/_build_site.py` renders the
 site; CI checks record preservation, data consistency, and generated pages.
 
-An identified row may carry `passages`: one short passage shown at the top of its
-page, on the fragment and in the source side by side, so the match can be
-checked at a glance. The longer note then moves into the comparison details.
+Every identified row, in either ledger, carries `passages` when the source can be
+seen online as a photograph that can be cropped: one short passage shown at the
+top of its page, on the fragment and in the source side by side, so the match can
+be checked at a glance. Without such a photograph (a text-only edition, a Google
+Books page, a source seen only in print) the page keeps the plain layout.
 
-- `title`, `summary`: the identification and its main limits in a few plain
-  sentences, no stronger than the note. `*italics*` are allowed.
-- `language`: `la` or `de`, the language of the quoted words.
+- `title`, `summary`: optional. Give a title when the row's identification runs
+  past a line or two, and a summary when its note is longer than about 60 words:
+  the identification and its main limits in a few plain sentences, no stronger
+  than the note. The longer text then moves into the comparison details.
+  `*italics*` are allowed.
+- `language`: the language code of the quoted words (`la`, `de`, `cu`, ...). A
+  source in another language, such as the original of a translation, takes its
+  own `language`.
 - `leaf`, `source`: each with `image` (an IIIF region address on the holding
   library's or archive.org's server), `link` (the viewer page for that side or
   page), `caption` (where on the page to look) and `words` (the matching words).
-  The leaf's words repeat the report's reading exactly, with ` … ` for a gap.
+  The leaf's words repeat the report's reading exactly, with ` … ` for a gap. If
+  the report misreads the line, correct the report or choose another line.
 
-Look at both crops before recording them: the quoted words must be visible in
-each. `tools/record.py` drops `passages` when the identification changes unless
+`tools/passages.py` finds the images, draws them with a ruler for choosing a crop,
+shows each finished pair at page size, and checks and records it. Look at every
+pair before recording it: the quoted words must be readable in both crops.
+Choose the most distinctive legible passage, not a formula. `tools/record.py` drops `passages` when the identification changes unless
 the result supplies a new one.
 
 Every identified or partial row also carries a `fragmentarium` block: the

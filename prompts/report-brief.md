@@ -90,6 +90,7 @@ applies:
  "report": "<F-id>.README.md", "assisted": "<F-id>.assisted.txt",
  "sources": ["<citation with page or locus for each source used>"],
  "reason": "<one sentence: why the reading was revised with the source>",
+ "passages": "<the pair printed by tools/passages.py, or omit it when no source photograph can be cropped>",
  "fragmentarium": {"title": "<Author, Work>", "subtitle": "<locus>",
    "persons": [{"role": "Author", "name": "<Author>"}],
    "content": [{"locus": "<the record's canvas labels>", "text_language": "Latin",
@@ -104,6 +105,12 @@ form `CONVENTIONS.md` ("Report and record format") describes. Give only what
 the catalogue record should change or add; leave out fields that would repeat
 it, and leave out `dated`, `places` or `liturgica` unless the evidence
 supports them.
+
+`passages` puts one matching passage at the top of the page, on the fragment and
+in the source side by side. Write a draft and check it with
+`tools/passages.py`: `leaf` and `source` give the images, `view` helps choose
+the crops, `sheet` shows the pair at page size, and `pair` prints the value for this
+field. CONVENTIONS.md describes the fields and when to omit them.
 
 `kind` sorts the record on the site: theology (Bible, commentary, sermons,
 saints' lives, devotion), law, science (medicine, natural science, computus),

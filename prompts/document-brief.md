@@ -119,7 +119,9 @@ Write `<research>/<F-id>.md`:
    link) if any.
 2. What the catalogue said, and what it got right or wrong.
 3. Faces, documents, original or copy, back and labels, host volume.
-4. The passages you rely on, with canvas and native box.
+4. The passages you rely on, with canvas and native box. If a photographed
+   register, edition or duplicate has the same words, give its page and box too,
+   for the side-by-side passage on the report page (CONVENTIONS.md).
 5. Each dating clause and its conversion.
 6. Comparison with the external record.
 7. Searches that found nothing; sources not reachable.

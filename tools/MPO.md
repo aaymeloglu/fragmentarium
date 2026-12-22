@@ -97,5 +97,14 @@ the ledger, run the following check.
 uv run python tools/mpo_batch.py tally "$plan" "$work/findings"
 ```
 
-It checks IDs and outcomes against the ledger regardless of row order. It
+Then add the side-by-side passage to each identified record whose source has a
+photograph that can be cropped. Draft the pairs, look at them at page size and
+record them ([CONVENTIONS](../CONVENTIONS.md), "Report and record format").
+
+```sh
+uv run --group images python tools/passages.py sheet "$work/pairs.json" "$work/sheets"
+uv run --group images python tools/passages.py apply "$work/pairs.json"
+```
+
+The tally checks IDs and outcomes against the ledger regardless of row order. It
 doesn't publish findings or decide whether the evidence is sufficient.
