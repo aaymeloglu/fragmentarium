@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-12-22T00:39:54.559668+00:00",
+  "first_reading": "opus56-2026-12-21-image-only",
+  "first_sha256": "63db721aec86f3c3cc7db306c6f637b62b6bca33705c552ef79688e7e5b375d5",
+  "fragment": "F-2u3k",
+  "id": "opus56-2026-12-21-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Claude Opus 5.6, research reader with the source at hand",
+  "reason": "The passages quoted in the report were reread on the images beside the Munich and Paris manuscripts to settle covered and worn words.",
+  "schema_version": 1,
+  "sources": [
+    "Munich, Bayerische Staatsbibliothek, Clm 18117, ff. 88v-89r (page images)",
+    "Paris, Bibliotheque nationale de France, Latin 546, ff. 56v-57r (page images)",
+    "Reims, Bibliotheque municipale, Ms. 132, comment on Psalm 50 (CoMMA machine transcription)",
+    "P. W. Tax, Ein Psalmenkommentar Haimos von Auxerre, Mediaevistik 32 (2019), 227-236, doi 10.3726/med.2019.01.10"
+  ],
+  "text": "Source-assisted reading. All lines below were reread on the images with Munich, BSB, Clm 18117, ff. 88v-89r and Paris, BnF, Latin 546, ff. 56v-57r at hand. Lower text only. ( ) expansion, [ ] covered or worn, ... not read.\n\nCANVAS 2, \"Coperta posteriore\" (first in the text)\nLeft column, box 620,900,2500,2550\n[Ec]ce eni(m) in iniq(ui)tatib[us] co(n)ceptu(s)\nsu(m). Dauid ex legiptimo fuerat\nnatus coniugio. Dicit tam(en) in iniq(ui)\n[ta]tib(us) [se con]ceptu(m) p(ro)pt(er) noxam [o]riginal(is)\ndelicti si[cut] et om(ne)s homines. Est (er)g(o) sens(us)\nIn iniq(ui)tatib(us) o d(omi)ne sic(ut) et multi ali[i]\n... [concep]tus sum. [N]ec solus\n... [pec]caui sed multi alii. Ideoque\n... [p]arcis ita par\nce ... mich(i). Ecce enim ueritatem\nRight column, box 2560,1900,4460,3420\nera(m) pheniceus peccatis A...\nmeo dabis gaudiu(m). Letabun\n[dus] ia(m) pac[ta p]eni[t]enti[a et se] uen[iam]\nimpetrasse co(n)fidens loquit(ur). ...\nin[quit] de uenia (corrected above the line) p(re)sumpsero. et m[e]\nindulgentia(m) impetrasse cred[idero]\nRight column, box 2560,3380,4460,4980\nOssa humiliata .i. fortia [o]pera u[el]\nuirtutes. siue ... [ete]r[n]i[tas] ...\nseu fides generationis ... [N]a[m]\nhec omnia in eo dum pecca[ret]\nhumiliat[a] fu[erant] ...\n... A[uerte] ... [a p]ecca\ntis meis .i. dimitte m(ih)i peccata. ...\net q(uod) sup(er)ius ait Iniquitate(m) ...\n\nCANVAS 0, \"Coperta anteriore\"\nLeft column, box 300,340,1900,1360\n[pri]us cor mundu(m) habuit. Na(m) de\n[eo] d(omi)n(u)s ait. In[ueni] dauid. filium\n[iesse] uiru(m) s(e)c(un)d(u)m cor meu(m). qui fa\n[ci]et omnes uoluntates [m]eas. Crea\n[ergo] ait p(ro) innoua p(ro)[ph]etie sp(irit)um qui (faint letters above \"prophetie\")\n[in me] inueteratus fuit. cu(m) in pecca\nRight column, box 2140,330,4000,1780\n[intel]ligentes. Et ualet hic loc(us) contra ar\n[r]ianos ...\n... minore(m).\nsp(iritu)m s(an)c(tu)m minimu(m) asserentes. Que\nillor(um) dem(en)tia hic liq[ui]do confutat[ur]\nNam sp(iritu)m p(ri)ncipale(m) in quo d(eu)s pater\ndesignat(ur). hic ultimo loco posuit\net sp(iritu)m rectu(m) t(er)tia(m) t(ri)nitatis p(er)sonam\nRight column, box 2140,2380,4000,3080\nscilicet mea p(re)dicatione. meo exem\nplo. Q(u)is eni(m) desperat(us) ita obstinat[o]\net obdurat[o] cor[d]e e(ss)e potest. qui [ui]\ndens ... ex tanto fla[gitio]\nRight column, box 2140,4120,4000,5100\n... L[ibera] ...\n...\n[pecca]tis meis. De sangui[nib]us ... regu\nlam grammatic[e] ar[t]i[s] posuit ...\n[san]guines pluralit(er) dicere non ...\n... [S]ed [m]aluit regulam gram...\n",
+  "text_sha256": "d70d3ec2b451eaf65aad9ca1e77ca85fe07b739638d19b4ac13799f22154cd12"
+}

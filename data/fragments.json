@@ -696,22 +696,36 @@
   "catalogue_date": "14th century",
   "status": "partial",
   "confidence": "low",
-  "identification": "Anonymous questions on longevity, natural heat and moisture in the Parva naturalia tradition",
-  "note": "Questions concern natural heat, moisture and longevity. Related Buridan passages differ; exact base text and author remain unresolved.",
-  "verify": "https://fragmentarium.ms/overview/F-nxl7",
-  "examined": "2026-09-22",
+  "identification": "Two texts: a question on which complexion lives longest, on Galen's Tegni with Haly's commentary, and anonymous questions on natural philosophy; authors unidentified",
+  "note": "Canvas 2, column b, and canvas 3 carry the question 'que complexio diucius vivat'. The references 'haly hic' and 'haly dicebat supra' place it in questions on Galen's Tegni with Haly's commentary, not in the Parva naturalia. Taddeo Alderotti (Naples 1522) disputes the same question at the same place in other words, compared by the coordinator on page images. The other text has questions on heat from motion, the corruption of mixed bodies and the active qualities; Peter of England, Quodlibet II.5 (Vat. lat. 932, f. 191r) has a nearly identical title and a different text. To check first: the questions on the Tegni by Petrus Hispanus in Madrid, BNE, Ms. 1877, ff. 24rb-141vb, whose list includes 'que complexio sit longioris vite'. No online images of it were found.",
+  "verify": "https://archive.org/details/BIUSante_00049x02/page/n225/mode/1up",
+  "examined": "2026-12-21",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Questions on Galen, Tegni / Questions on natural philosophy",
    "tags": [
+    "Topic: medicine",
     "Topic: Philosophy"
    ],
    "content": [
     {
+     "locus": "[ii]r, column b; [ii]v",
      "text_language": "Latin",
-     "title": "Questions on natural heat, moisture and longevity",
-     "description": "Includes the question 'Dubitatur hic ... utrum scilicet magis vivant calida et humida quam temperata' and a reference to the 'liber de morte et vita'.",
-     "remarks": "In the Parva naturalia tradition. Related passages in Buridan's questions (Paris 1518) differ. Author and work not identified."
+     "title": "Question on Galen, Tegni, with Haly's commentary: que complexio diucius vivat",
+     "description": "Whether the temperate, the hot and moist or the hot and dry complexion lives longest.",
+     "remarks": "Author not identified. Taddeo Alderotti disputes the same question at the same place in other words."
+    },
+    {
+     "locus": "[i]r-v; [ii]r, column a",
+     "text_language": "Latin",
+     "title": "Questions on natural philosophy",
+     "description": "On motion as a cause of heat, the corruption of mixed bodies and the active and passive qualities.",
+     "remarks": "Author and work not identified."
     }
+   ],
+   "bibliography": [
+    "Taddeo Alderotti, In C. Gal. Micratechnen commentarii, Naples 1522.",
+    "Peter of England, Quodlibet II.5. Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 932, f. 191r-v."
    ]
   }
  },
@@ -1051,11 +1065,11 @@
   "catalogue_title": "Unidentified treatise on Roman law",
   "catalogue_date": "1401 – 1500 CE",
   "status": "partial",
-  "confidence": "low",
-  "identification": "Lectura on Codex 7.53, De executione rei iudicatae, ll. 4–9; author unidentified",
-  "note": "Runs through l. Stipendia, l. Etiam nomen, l. Executorem and l. 9; cites Jacobus de Ravanis and Raphael Fulgosius, so after about 1420. Printed Paulus de Castro has the same doctrine in different wording; Fulgosius, Salicetus and Baldus on the title not checked. Not ff. de rei vindicatione. Reader report from the 11 October recheck; not rechecked by the coordinator.",
+  "confidence": "medium",
+  "identification": "Lecture on Codex 7.53, De executione rei iudicatae, ll. 4-9, drawing on Baldus, Raphael Fulgosius and Bartholomaeus de Saliceto; author unidentified",
+  "note": "Compiled largely from Baldus (l. 5 nearly verbatim, checked by the coordinator on the leaf and in the 1615 print, f. 73r; summaries of ll. 4 and 9), Raphael Fulgosius (ll. 6, 8 and 9) and Bartholomaeus de Saliceto. Cites Fulgosius and Raphael Cumanus, so it is later than their teaching. The printed text of Paulus de Castro (1495, 1531) differs on the page. A full CoMMA search gave no lead. Manuscripta juridica was offline and the Munich full-text search was not available on 21 December 2026, so neither the shelfmark nor the containing work has been checked there.",
   "verify": "https://fragmentarium.ms/overview/F-zkhv",
-  "examined": "2026-10-11",
+  "examined": "2026-12-21",
   "identified_on": null,
   "fragmentarium": {
    "tags": [
@@ -1065,8 +1079,8 @@
     {
      "text_language": "Latin",
      "title": "Lectura on Codex 7.53, De executione rei iudicatae",
-     "description": "Commentary on ll. 4-9 of the title: l. Stipendia, l. Etiam nomen, l. Executorem and l. 9.",
-     "remarks": "Cites Jacobus de Ravanis and Raphael Fulgosius. Author not identified."
+     "description": "Commentary on ll. 4-9 of the title, compiled largely from Baldus, Raphael Fulgosius and Bartholomaeus de Saliceto.",
+     "remarks": "Comment on l. 5 nearly verbatim from Baldus. Cites Raphael Fulgosius and Raphael Cumanus, so later than their teaching. Author not identified; not the printed commentary of Paulus de Castro."
     }
    ]
   }
@@ -1103,10 +1117,10 @@
   "catalogue_date": "1401 – 1500 CE",
   "status": "partial",
   "confidence": "low",
-  "identification": "Scholastic question on consequentiae; unidentified",
-  "note": "Numbered conclusiones on formal consequence, the conditional si homo est chimera est, and a reference to the materia insolubilium; not matter and form. Legible only in patches; no five connected lines and no search match. Reader report from the 11 October recheck; not rechecked by the coordinator.",
-  "verify": "https://fragmentarium.ms/overview/F-3oab",
-  "examined": "2026-10-11",
+  "identification": "Question on whether something false can follow from something true, from scholastic Questions on consequences; author unidentified",
+  "note": "Both pages are clean and mostly legible, and the text runs on from the back pastedown (canvas 1) to the front one (canvas 0). The author twice cites his own Questions on insolubles. The nearest text found is question 'Utrum ex vero sequitur falsum' in Martin Le Maistre, Tractatus consequentiarum (Paris 1489, ff. 46r-49r): the fragment's arguments 7 to 10 are its arguments 5, 6, 7 and 9, in the same order. Some replies agree in substance, but the wording and conclusions differ (compared by the coordinator on page images). A shared older source or a debt either way is possible. An anonymous question in Erfurt, CA 4° 282, ff. 7v-8r also has the 'closed hand' argument. Not compared: Leipzig, Ms 1301, and a pastedown in Heidelberg, INC 470, catalogued as 'Utrum ex vero sequatur falsum'.",
+  "verify": "https://archive.org/details/4OEXVSUP2_P2",
+  "examined": "2026-12-21",
   "identified_on": null,
   "fragmentarium": {
    "tags": [
@@ -1115,9 +1129,10 @@
    "content": [
     {
      "text_language": "Latin",
-     "title": "Question on consequentiae",
-     "description": "Numbered conclusions on formal consequence, with the conditional 'si homo est chimera est' and a reference to the materia insolubilium.",
-     "remarks": "Not identified."
+     "title": "Question on consequences: whether something false can follow from something true",
+     "description": "Conclusions and replies to at least ten arguments. The title of the question is lost and is inferred from the conclusions.",
+     "remarks": "The author twice cites his own Questions on insolubles. The text runs on from the back pastedown to the front one. Not identified.",
+     "locus": "Back pastedown, then front pastedown"
     }
    ]
   }
@@ -1135,10 +1150,10 @@
   "catalogue_date": "1451 – 1500 CE",
   "status": "partial",
   "confidence": "low",
-  "identification": "Question-commentary on Peter of Spain, Tractatus; commentary unidentified",
-  "note": "Lemma Individuum est quod de uno solo predicatur is Peter of Spain tract II, not Porphyry; another leaf argues on contradiction, conversion and supposition. Cologne and Paris printed commentaries neither confirmed nor excluded. Pieces may derive from more than one manuscript. Reader report from the 11 October recheck; not rechecked by the coordinator.",
-  "verify": "https://fragmentarium.ms/overview/F-481s",
-  "examined": "2026-10-11",
+  "identification": "Disputed school commentary on Peter of Spain, Tractatus, with opening questions on logic and on tract II; commentary unidentified",
+  "note": "On canvas 1 the argument that there cannot be several suns runs close to the Copulata circa summulas (Cologne, about 1486, f. 14r), but the text is different (compared by the coordinator on page images). A research reader found the kinds of individual on canvas 1 close to the Copulata of 1490, and objections in the opening questions shared with Gerard Leeu's Antwerp commentary of 1486. The Compilatio ex Buridano, Dorp, Ockam (Lyon 1495) could be searched only in poor extracts, which leave it open for canvases 5-9. The pieces may not come from one manuscript.",
+  "verify": "https://sammlungen.ub.uni-frankfurt.de/i3f/v20/5436863/full/1200,/0/default.jpg",
+  "examined": "2026-12-21",
   "identified_on": null,
   "fragmentarium": {
    "tags": [
@@ -1148,7 +1163,7 @@
     {
      "text_language": "Latin",
      "title": "Question-commentary on Peter of Spain, Tractatus",
-     "remarks": "The lemma 'Individuum est quod de uno solo predicatur' is from tract II of the Tractatus; another leaf argues on contradiction, conversion and supposition. The commentary is not identified, and the pieces may come from more than one manuscript."
+     "remarks": "The lemma 'Individuum est quod de uno solo predicatur' is from tract II of the Tractatus. The arguments on the sun and on the kinds of individual run close to the Cologne Copulata, in a different text. The commentary is not identified, and the pieces may come from more than one manuscript."
     }
    ]
   }
@@ -1298,19 +1313,31 @@
   "catalogue_date": "1301 – 1350 CE",
   "status": "partial",
   "confidence": "low",
-  "identification": "Question-commentary on angels (Utrum angelus sit in loco; species universaliores); work unidentified",
-  "note": "Fol. [4]r reports the view that angels are in place per operationem as what aliqui say and seems to argue against it; fol. [1]r has Angeli superiores habent species universaliores quam inferiores. Wording matches no searched text; Aquinas is a doctrinal parallel only. Three canvases dark, two not zoomed. Reader report from the 11 October recheck; not rechecked by the coordinator.",
+  "identification": "Commentary on the Sentences in short questions, I d. 36-38 and II d. 1-5; work unidentified",
+  "note": "The questions follow the order of the Sentences. Fol. [3] and [1] are the upper and lower halves of one leaf (the text across the cut from [3]r to [1]r was checked by the coordinator on the images), and [4]v comes before [4]r. The text cites a condemned article on angels and place, probably of March 1277, and defends a real distinction of esse and essence in angels. John of Paris, John of Sterngassen, James of Metz and Humbert of Preuilly differ in question order or wording, checked from question lists, search extracts or machine text. The question order of William of Peter of Godin's Lectura Thomasina differs, but its text was not compared. A full CoMMA search gave no match.",
   "verify": "https://fragmentarium.ms/overview/F-opyx",
-  "examined": "2026-10-11",
+  "examined": "2026-12-21",
   "identified_on": null,
   "fragmentarium": {
+   "title": "Commentary on the Sentences in short questions",
+   "subtitle": "I d. 36-38; II d. 1-5",
+   "tags": [
+    "Topic: theology"
+   ],
    "content": [
     {
-     "locus": "fol. [1]r; fol. [4]r",
+     "locus": "fol. [4]v-[4]r",
      "text_language": "Latin",
-     "title": "Question-commentary on angels",
-     "description": "Includes the question whether an angel is in place (fol. [4]r), reporting the view that angels are in place per operationem, and the thesis 'Angeli superiores habent species universaliores quam inferiores' (fol. [1]r).",
-     "remarks": "The work is not identified; Thomas Aquinas is a doctrinal parallel only."
+     "title": "Questions on Sentences I d. 36-38",
+     "description": "Divine ideas; whether an angel is in place; whether God's knowledge is the cause of things.",
+     "remarks": "[4]v comes before [4]r."
+    },
+    {
+     "locus": "fol. [2]r-v; fol. [3]r with [1]r; fol. [3]v with [1]v",
+     "text_language": "Latin",
+     "title": "Questions on Sentences II d. 1-5",
+     "description": "Soul and body, succession in the aevum, composition and species of angels, their knowledge, beatitude and sin.",
+     "remarks": "Fol. [3] and [1] are the upper and lower halves of one leaf. The work is not identified."
     }
    ]
   }
@@ -1328,10 +1355,10 @@
   "catalogue_date": "1301 – 1350 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Commentary on Alexander de Villa Dei, Doctrinale, chapter 8, vv. c. 1262–1279; commentary unidentified",
-  "note": "Red-marked lemmata on one face follow the Doctrinale in order (Quae sine persona, Postulo posco, Hiis obliviscor, Hiis iungas, Adde per et; Reichling pp. 82–83), with glosses on verbs taking two accusatives. Grammatical, as catalogued; not a Psalm gloss. The commentary's prose was not read well enough to search. Reader report from the 11 October recheck; not rechecked by the coordinator.",
+  "identification": "Commentary on Alexander de Villa Dei, Doctrinale, chapter 8, vv. 1262-1279; commentary unidentified",
+  "note": "Lemmata run in verse order from 'Que sine persona' to 'Adde per et', and four passages of the commentary are partly legible. A research reader compared them on page images with the Glosa Admirantes in BnF, Latin 8422, ff. 37v-38r, which differs, and with the anonymous commentary in Philadelphia, LJS 451, f. 36r-v, the closest text found: the same three opinions on 'vive deum' in the same order, in other words. Whether that is another redaction or shared teaching is undecided. Two printed commentaries, compared in machine-read text, are different. A full CoMMA search gave no match. The coordinator has not rechecked the comparison.",
   "verify": "https://archive.org/details/dasdoctrinaledes00alex",
-  "examined": "2026-10-11",
+  "examined": "2026-12-21",
   "identified_on": null,
   "fragmentarium": {
    "content": [
@@ -1340,7 +1367,7 @@
      "title": "Commentary on Alexander de Villa Dei, Doctrinale, cap. 8",
      "persons": "Alexander de Villa Dei",
      "description": "Lemmata from about vv. 1262-1279 (Quae sine persona, Postulo posco, Hiis obliviscor, Hiis iungas, Adde per et), with glosses on verbs taking two accusatives.",
-     "remarks": "The commentary is not identified."
+     "remarks": "The commentary is not identified. It differs from the Glosa Admirantes (BnF, Latin 8422, ff. 37v-38r). The anonymous commentary in Philadelphia, LJS 451, f. 36r-v reports the same three opinions on 'vive deum' in the same order, in other words."
     }
    ],
    "bibliography": [
@@ -1359,23 +1386,44 @@
   "shelfmark": "MdS 38 Fa 32",
   "catalogue_title": "Unidentified commentary on the Psalms (?) / Credo",
   "catalogue_date": "1001 – 1100 CE; 1501 – 1600 CE",
-  "status": "partial",
-  "confidence": "medium",
-  "identification": "Upper musical text contains the Creed; lower text is a lemmatic commentary on Psalm 50:7–16, unidentified",
-  "note": "Lower text comments Ecce enim, Asperges me, Auditui meo, Cor mundum, Docebo iniquos, Libera me de sanguinibus in order, so Psalm 50 and not Psalm 118, against which the first pass compared it. Distinctive wording (valet hic locus contra Arrianos; spiritum principalem ... ultimo loco posuit) found in no searched corpus; Bruno the Carthusian and Remigius differ on Docebo iniquos. Reader report from the 11 October recheck; not rechecked by the coordinator.",
-  "verify": "https://fragmentarium.ms/overview/F-2u3k",
-  "examined": "2026-10-11",
-  "identified_on": null,
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Haimo or Remigius of Auxerre (attribution disputed), Commentary on the Psalms, version 2, on Psalm 50:7-16 (lower text)",
+  "note": "The lower text agrees in order and wording with the comment on Psalm 50 in Munich, BSB, Clm 18117, ff. 88v-89r and Paris, BnF, Latin 546, ff. 56v-57r, compared on page images by the coordinator. Shared passages include the Arians at Spiritu principali, 'ossa humiliata id est fortia opera vel virtutes' and the grammar note on sanguines. The text is version 2 of the Auxerre commentary, which Petrus Tax gives to Haimo and some manuscripts to Remigius; version 1 in Reims 132 words these verses differently. The front cover's left column is mostly unread below its eighth line. The upper text is the Creed with square notation.",
+  "verify": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00032653_00181/full/1700,/0/default.jpg",
+  "examined": "2026-12-21",
+  "identified_on": "2026-12-21",
   "fragmentarium": {
+   "title": "Haimo of Auxerre (?) or Remigius of Auxerre (?), Commentary on the Psalms, version 2 / Credo",
+   "subtitle": "Psalm 50:7-16",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Haimo of Auxerre (?)"
+    },
+    {
+     "role": "Author",
+     "name": "Remigius of Auxerre (?)"
+    }
+   ],
    "content": [
     {
+     "locus": "Coperta posteriore, Coperta anteriore (lower text)",
      "text_language": "Latin",
-     "title": "Commentary on Psalm 50:7-16",
-     "description": "Lower text: lemmatic commentary on Ecce enim, Asperges me, Auditui meo, Cor mundum, Docebo iniquos and Libera me de sanguinibus, in order.",
-     "remarks": "The commentary is not identified; Bruno the Carthusian and Remigius differ at Docebo iniquos."
+     "title": "Commentary on the Psalms, version 2, Psalm 50:7-16",
+     "persons": "Haimo of Auxerre (?); Remigius of Auxerre (?)",
+     "description": "Comment on Psalm 50 from Ecce enim in iniquitatibus to Libera me de sanguinibus. The back cover precedes the front cover in the text.",
+     "remarks": "Agrees with Munich, BSB, Clm 18117, ff. 88v-89r and Paris, BnF, Latin 546, ff. 56v-57r. Version 2 in the terms of Vaccari (1945); Tax (2019) argues for Haimo as author."
     }
+   ],
+   "bibliography": [
+    "Munich, Bayerische Staatsbibliothek, Clm 18117, ff. 88v-89r",
+    "Paris, Bibliotheque nationale de France, Latin 546, ff. 56v-57r",
+    "A. Vaccari, Il genuino commento ai Salmi di Remigio di Auxerre, Biblica 26 (1945), 52-99",
+    "P. W. Tax, Ein Psalmenkommentar Haimos von Auxerre: perierat, et inventus est, Mediaevistik 32 (2019), 227-236"
    ]
-  }
+  },
+  "kind": "theology"
  },
  {
   "id": "F-4t7o",
@@ -1956,23 +2004,48 @@
   "shelfmark": "Fragm. 102",
   "catalogue_title": "Ars dicendi (?)",
   "catalogue_date": "1301 – 1400 CE",
-  "status": "partial",
-  "confidence": "low",
-  "identification": "Letter formulary (wife to absent husband and his reply with Ulysses and Penelope; kin and student letters); not identified",
-  "note": "Too pale for five secure consecutive lines. Ruled out by OCR keyword search: Rockinger's Briefsteller und Formelbücher and Guido Faba's Dictamina and Epistole. Untested: Boncompagno, Bene, Laurentius of Aquileia, Thymo, Dybinus. A library stamp and shelfmark are visible in the images the first reader saw.",
-  "verify": "https://fragmentarium.ms/overview/F-jtck",
-  "examined": "2026-10-12",
-  "identified_on": null,
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Nicolaus Grecus de Messana (Nicolaus Siculus), Summa dictaminis: rhetorical colours (conduplicatio to pronominatio) and model letters of Book VI",
+  "note": "One leaf has the rhetorical colours, as in Paris, BnF, Latin 16716, f. 28r-v and Stuttgart, WLB, HB VIII 25, ff. 67r-68v; the other has model letters of Book VI, as in the Stuttgart manuscript, ff. 85r-86v, compared on page images. The author's name comes from the Stuttgart heading, f. 1r; the Paris copy is anonymous. The work is unprinted according to the repertories, which were seen only in extracts. The leaf was taken from Cod. 3664, whose remaining strips (F-psr5) carry the text that follows.",
+  "verify": "https://digital.wlb-stuttgart.de/content/urn:nbn:de:bsz:24-digibib-bsz3258007589/jpg/max/00000173.jpg",
+  "examined": "2026-12-21",
+  "identified_on": "2026-12-21",
   "fragmentarium": {
+   "title": "Nicolaus Grecus de Messana (Nicolaus Siculus), Summa dictaminis",
+   "subtitle": "Rhetorical colours; model letters of Book VI",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Nicolaus Grecus de Messana (Nicolaus Siculus)"
+    }
+   ],
    "content": [
     {
+     "locus": "Rueckseite, right page; Vorderseite, left page",
      "text_language": "Latin",
-     "title": "Letter formulary",
-     "description": "Model letters: a wife to her absent husband and his reply, with Ulysses and Penelope; letters between kin and of students.",
-     "remarks": "Not identified."
+     "title": "Summa dictaminis, rhetorical colours",
+     "persons": "Nicolaus Grecus de Messana (Nicolaus Siculus)",
+     "description": "From before conduplicatio to the opening of pronominatio, with invented examples.",
+     "remarks": "Agrees with Stuttgart, WLB, HB VIII 25, ff. 67r-68v and Paris, BnF, Latin 16716, f. 28r-v."
+    },
+    {
+     "locus": "Vorderseite, right page; Rueckseite, left page",
+     "text_language": "Latin",
+     "title": "Summa dictaminis, Book VI, model letters",
+     "persons": "Nicolaus Grecus de Messana (Nicolaus Siculus)",
+     "description": "Letters between husband and wife, a bishop's letter and the opening of a chancellor's letter on a degree.",
+     "remarks": "Agrees with Stuttgart, WLB, HB VIII 25, ff. 85r-86v. The strips in Cod. 3664 (F-psr5) carry the text that follows."
     }
+   ],
+   "bibliography": [
+    "Stuttgart, Wuerttembergische Landesbibliothek, HB VIII 25, ff. 67r-68v, 85r-86v",
+    "Paris, Bibliotheque nationale de France, Latin 16716, f. 28r-v",
+    "B. Grevin and A.-M. Turcan-Verkerk (eds), Le dictamen dans tous ses etats, Turnhout 2015, repertory no. 71, p. 478",
+    "E. J. Polak, Medieval and Renaissance Letter Treatises and Form Letters, vol. 3 (2015), pp. 276, 545, 680"
    ]
-  }
+  },
+  "kind": "arts"
  },
  {
   "id": "F-x8vo",
@@ -6566,10 +6639,10 @@
   "catalogue_date": "1276 – 1300 CE",
   "status": "partial",
   "confidence": "medium",
-  "identification": "Anonymous Latin commentary on Apocalypse 5:1–8 and 6:10–15, with parallels to Bede’s Explanatio Apocalypsis at 5:2 and 6:13. The containing work remains unidentified.",
-  "note": "Two passages parallel Bede’s Explanatio Apocalypsis in Paris, BnF lat. 2368, ff. 13r and 16v, linking Isaiah to Ezekiel and comparing the fallen to useless, perishable figs. Chicago places the present in the fifth age and adds a grammatical distinction between tree and fruit. Images of Gorran and Lyra differ at the relevant lemmata. The containing commentary and directness of borrowing remain open, and the textual order does not prove a common bifolium.",
+  "identification": "Anonymous Latin commentary on Apocalypse 5:1-8 and 6:10-15, with parallels to Bede's Explanatio Apocalypsis at 5:2, 5:6 and 6:13; containing work unidentified",
+  "note": "Three passages closely parallel Bede in Paris, BnF lat. 2368, ff. 13r-v and 16v: Isaiah and Ezekiel at 5:2, the seven spirits as horns and eyes at 5:6 (checked by the coordinator on both images) and the useless figs at 6:13. The commentary places the present in the fifth of seven states of the Church, a scheme shared with BnF lat. 17289, whose wording differs. Rupert of Deutz, who repeats two of the passages, is a possible intermediary. The commentaries of Stephen Langton and William of Middleton have not been compared.",
   "verify": "https://fragmentarium.ms/overview/F-1tv3",
-  "examined": "2026-12-12",
+  "examined": "2026-12-21",
   "identified_on": null,
   "fragmentarium": {
    "title": "Latin commentary on Apocalypse 5:1–8 and 6:10–15",
@@ -6582,15 +6655,16 @@
      "text_language": "Latin",
      "title": "Commentary on the Apocalypse",
      "description": "A running commentary interprets the seven seals as ages of the Church, placing the present in the fifth and the sixth between the coming and death of Antichrist.",
-     "remarks": "The sequence of Isaiah and Ezekiel at 5:2 and the explanation of falling figs at 6:13 parallel Bede, possibly through an intermediary. The questions on martyrdom and resurrection and the distinction between the declensions of ficus are absent from the corresponding passages in Bede. The author remains unidentified. The sequence of lemmata supports the pairing of upper and lower passages, but a single bifolium is uncertain."
+     "remarks": "The sequence of Isaiah and Ezekiel at 5:2, the seven spirits as horns and eyes at 5:6 and the falling figs at 6:13 parallel Bede, possibly through an intermediary such as Rupert of Deutz, who repeats two of the passages. The scheme of seven states of the Church is shared with the commentary in BnF, Latin 17289, whose wording differs. The author remains unidentified. A single bifolium is uncertain."
     }
    ],
    "bibliography": [
-    "Bede, Explanatio Apocalypsis I, chapters 5–6. Paris, Bibliothèque nationale de France, lat. 2368, ff. 13r, 16r–v.",
+    "Bede, Explanatio Apocalypsis I, chapters 5-6. Paris, Bibliothèque nationale de France, lat. 2368, ff. 13r-v, 16r-v.",
     "Nicholas of Gorran, commentary on the Apocalypse. Cambridge, Corpus Christi College, MS 73, ff. 338v, 341v–342r.",
     "Nicholas of Lyra, Postilla litteralis. Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 115, f. 13r–v.",
     "Paris, Bibliothèque nationale de France, lat. 393, f. 259r, lat. 682, ff. 59v, 62r–v, and lat. 713, ff. 79r, 82r.",
-    "Vatican City, Biblioteca Apostolica Vaticana, Ross. 470, ff. 27v–28r. Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 394 Helmst., f. 185r–v."
+    "Vatican City, Biblioteca Apostolica Vaticana, Ross. 470, ff. 27v–28r. Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 394 Helmst., f. 185r–v.",
+    "Paris, Bibliothèque nationale de France, lat. 17289 (anonymous commentary on the Apocalypse)."
    ]
   }
  },
@@ -6607,10 +6681,10 @@
   "catalogue_date": "1286 – 1315 CE",
   "status": "partial",
   "confidence": "low",
-  "identification": "Literal exposition (divisio and lemma glosses) of Aristotle, De anima II.5-III.1 (417b5 to the opening of Book III at 424b22); not Thomas Aquinas or Giles of Rome; commentator unidentified",
-  "note": "Literal exposition (divisio, \"id est\" glosses, \"legatur littera sic\", \"Sciendum\" notabilia, no quaestiones) of De anima II.5-6 (417b5-418a24) and II.11 to III.1 (423b29-424b22+). The catalogue's \"427b22\" is an error for 424b22, the opening of Book III. Compared with Aquinas's Sentencia (Corpus Thomisticum) at three loci and with Giles of Rome's Expositio (1500 print, page images, fol. 35r and 53v): neither matches. The question commentaries are excluded by genre, and the 1240s anonymous expositions (Bazán 1998, Gauthier 1985) were not accessible, so the commentator remains unidentified.",
+  "identification": "Literal exposition of Aristotle, De anima II.5-6 and II.11-III.1, on the Moerbeke translation; commentator unidentified",
+  "note": "Four places in the lemmata follow Moerbeke's translation and not James of Venice's (checked by the coordinator on the images), which points to a date after about 1267. One lemma, \"Sensitivum autem ipsarum quod tactivum\", is known only from the catalogue. The catalogue's \"427b22\" is an error for 424b22, the opening of Book III. Compared and different: Thomas Aquinas, Giles of Rome, Alexander of Alexandria, Adam of Buckfield, Richard Rufus and Walter Burley in Vat. lat. 2151. Simon of Faversham in Leipzig, Ms 1359 could not be compared because the image server was down on 21 December 2026.",
   "verify": "https://www.digitale-sammlungen.de/en/view/bsb00045192",
-  "examined": "2026-10-14",
+  "examined": "2026-12-21",
   "identified_on": null,
   "fragmentarium": {
    "tags": [
@@ -6621,7 +6695,7 @@
      "text_language": "Latin",
      "title": "Literal exposition of Aristotle, De anima II.5-III.1",
      "description": "Divisio and lemma glosses on De anima II.5-6 (417b5-418a24) and II.11 to the opening of III.1 (423b29-424b22).",
-     "remarks": "Not the commentary of Thomas Aquinas or of Giles of Rome; the commentator is not identified. The last lemma is at 424b22, not 427b22."
+     "remarks": "The lemmata checked follow the translation of William of Moerbeke, not that of James of Venice, which points to a date after about 1267. Not the commentary of Thomas Aquinas or Giles of Rome; the commentator is not identified. The last lemma is at 424b22, not 427b22."
     }
    ]
   }
@@ -7291,13 +7365,39 @@
   "shelfmark": "Cod. 3664",
   "catalogue_title": "Unidentified",
   "catalogue_date": "1301 – 1500 CE",
-  "status": "unidentified",
-  "confidence": "none",
-  "identification": "Chancery-style letter collection or formulary on six imaged guards ('marchioni montis ferrati', 'post labores studentibus conferuntur'); Petrus de Vinea, Thomas of Capua, Guido Faba, Rockinger's formularies tested without a match; 23 guards not imaged",
-  "note": "Cod. 3664 guards: about 2-3 lines per strip in a two-column hybrid hand. They mix a Montferrat salutation, a petition formula and a royal \"nostre maiestatis\" passage on students with penitential and theological wording. Petrus de Vinea (1566 vulgate), Thomas of Capua (MGH 2011) and three Austrian/German formularies were checked and gave no match. Still unidentified; possibly a dictamen or letter collection, as the catalogue already suggested.",
-  "verify": "https://fragmentarium.ms/overview/F-psr5",
-  "examined": "2026-10-17",
-  "identified_on": null
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Nicolaus Grecus de Messana (Nicolaus Siculus), Summa dictaminis: model letters of Book VI",
+  "note": "Eleven short passages in the third and fourth columns of the strips follow four model letters in Stuttgart, WLB, HB VIII 25, ff. 87r-88r, compared on page images, among them the student's letter naming the marquis of Montferrat. The two left columns belong to another leaf and have not been placed. Fragm. 102 (F-jtck), taken from the same book, ends just before this text and very probably comes from the same manuscript. Further strips have not been photographed.",
+  "verify": "https://digital.wlb-stuttgart.de/content/urn:nbn:de:bsz:24-digibib-bsz3258007589/jpg/max/00000178.jpg",
+  "examined": "2026-12-21",
+  "identified_on": "2026-12-21",
+  "kind": "arts",
+  "fragmentarium": {
+   "title": "Nicolaus Grecus de Messana (Nicolaus Siculus), Summa dictaminis",
+   "subtitle": "Model letters of Book VI",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Nicolaus Grecus de Messana (Nicolaus Siculus)"
+    }
+   ],
+   "content": [
+    {
+     "locus": "Strips at ff. 233/234, 349/350 and 361/362, third and fourth columns",
+     "text_language": "Latin",
+     "title": "Summa dictaminis, Book VI, model letters",
+     "persons": "Nicolaus Grecus de Messana (Nicolaus Siculus)",
+     "description": "A chancellor's grant of a master's degree, a student's plea to his father, the father's reply and a letter from the mother.",
+     "remarks": "Agrees with Stuttgart, WLB, HB VIII 25, ff. 87r-88r. Fragm. 102 (F-jtck) carries the text just before."
+    }
+   ],
+   "bibliography": [
+    "Stuttgart, Wuerttembergische Landesbibliothek, HB VIII 25, ff. 87r-88r",
+    "B. Grevin and A.-M. Turcan-Verkerk (eds), Le dictamen dans tous ses etats, Turnhout 2015, repertory no. 71, p. 478",
+    "E. J. Polak, Medieval and Renaissance Letter Treatises and Form Letters, vol. 3 (2015), pp. 276, 545, 680"
+   ]
+  }
  },
  {
   "id": "F-67mf",

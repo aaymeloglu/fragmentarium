@@ -1,0 +1,16 @@
+{
+  "captured_at": "2026-12-22T00:39:54.649551+00:00",
+  "first_reading": "batch-2026-10-17-image-only",
+  "first_sha256": "4d73ba38c7775f365db407a321d9b837f329fe859c4d89ea2036d8db4aad763d",
+  "fragment": "F-psr5",
+  "id": "batch-2026-10-17-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Claude Opus 5.6, coordinator with the source at hand",
+  "reason": "The first reading reached few secure words on the strips; the lines were read again on the images beside the Stuttgart manuscript.",
+  "schema_version": 1,
+  "sources": [
+    "Stuttgart, Wuerttembergische Landesbibliothek, HB VIII 25, ff. 1r, 87r-88r (page images)"
+  ],
+  "text": "Source-assisted reading, made on the images with Stuttgart, WLB, HB VIII 25, ff. 87r-88r at hand. Only the third and fourth columns of the strips are given; they belong to one leaf. Line ends are shown by /. [ ] lost letters, (?) uncertain, ... not read.\n\nCANVAS 10, \"Cod3664_Falz_233_234_r\"\nThird column, box 3940,340,4970,520: super hoc fungimur(?) magisterii honorem / [cut]\nFourth column, box 5150,340,6180,500: [in]vigatis(?) quid ulterius sim facturus(?)\n\nCANVAS 11, \"Cod3664_Falz_233_234_v\"\nThird column, box 3980,230,5000,370: [mo]rum(?) claritate suorum degustatione(?) / laudabili ... scientiarum obtentu diu[tino]\nFourth column, box 5210,230,6310,380: vite subsidiis ut vel michi dextram por/rigatis auxilii si placet me(?) ... studio\n\nCANVAS 13, \"Cod3664_Falz_349_350_r\"\nThird column, box 3900,250,4940,370: marchionem montis ferrati gratia\nFourth column, box 5160,230,6240,360: benedicto filio suo .S. mitis et benivola\n\nCANVAS 14, \"Cod3664_Falz_349_350_v\"\nThird column, box 3920,310,4950,400: quorum pater piissime sicut et omnes\nFourth column, box 5170,310,6220,400: semper mater ipsius ad ...\n\nCANVAS 16, \"Cod3664_Falz_361_362_r\"\nThird column, box 4180,240,5100,340: [M]etuendo et precunctis mortalibus (indented, the initial not supplied)\nFourth column, box 5250,230,6310,360: ... me tante pondera supportare fa/milie nisi ex solo fructu ...\n\nCANVAS 17, \"Cod3664_Falz_361_362_v\"\nThird column, box 4150,390,4990,500: diligendo patri et domino .l. tali\nFourth column, box 5200,440,6300,580: ... mee michi fructificant te societati te ...\n",
+  "text_sha256": "872fcbcb830e79cb3a8137d6e23d6fe2c020e7b96286090d943363abb0373147"
+}

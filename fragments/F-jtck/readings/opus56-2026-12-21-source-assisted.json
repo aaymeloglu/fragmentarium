@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-12-22T00:39:54.566243+00:00",
+  "first_reading": "opus56-2026-12-21-image-only",
+  "first_sha256": "cf57b9c8f20cda478ffa0c4e6dfe6b9a8e2b8e883b6efd35517028b5f0f9e89e",
+  "fragment": "F-jtck",
+  "id": "opus56-2026-12-21-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Claude Opus 5.6, research reader with the source at hand",
+  "reason": "The passages quoted in the report were reread on the images beside the Stuttgart and Paris manuscripts to settle worn words.",
+  "schema_version": 1,
+  "sources": [
+    "Stuttgart, Wuerttembergische Landesbibliothek, HB VIII 25, ff. 1r, 67r-68v, 85r-86v (page images)",
+    "Paris, Bibliotheque nationale de France, Latin 16716, f. 28r-v (page images)",
+    "B. Grevin and A.-M. Turcan-Verkerk (eds), Le dictamen dans tous ses etats, Turnhout 2015, repertory no. 71, p. 478",
+    "E. J. Polak, Medieval and Renaissance Letter Treatises and Form Letters, vol. 3 (2015), pp. 276, 545, 680"
+  ],
+  "text": "Source-assisted reading. The lines below were reread on enlarged images with Stuttgart, WLB, HB VIII 25, ff. 67r-68v and 85r-86v and Paris, BnF, Latin 16716, f. 28r-v at hand. An asterisk marks a word settled only with the source open. Line ends are shown by /. (?) uncertain, [ ] supplied, ... not read or omitted here. Columns A and D of canvas 1 were not reread.\n\nCANVAS 1, \"Rueckseite\", right page, first column (C), box 3740,2700,4900,3400\n... ut ipse recreemur non / recreandum semper ut ludamus Item patres / debent filios castigare non filii suos / patres Item res cupio michi subicere*\n\nCANVAS 2, \"Vorderseite\", left page, first column (E), box 800,1200,1920,3930\nformula confirmatis precunctis mortalibus / diligendo domino .p. tali dulcissimo / suo marito et domino .b. sua semper / et ubique uxor humilis et devota ... / et oscula figentes mollibus eorum nunc / genibus nunc labellis ... biennio iam transacto\n\nCANVAS 2, left page, second column (F), box 2000,2080,3180,3930\n[S]uperlatione utimur autem quociens / augendi minuendive causa / meminimus aliquorum veridicam suarum(?) / transcendentes virium* qualitatem ... / si civilis iuris scienciam / necnon famam assequi competenter / poteris quendam regem ... / Diminuendi vero ... famulus / vester ad vos redigit gressus / suos pigrior nempe ... velocior / poliphemo. / [P]ronominatione* autem utimur\n\nCANVAS 2, right page, first column (G), box 3740,1200,4900,2170\nmitte / [N]obiliori membro corporis / sui necnon* uxori sue karissime / domine* .f. suus iugiter et ubique magister* / ... talis maritalis amoris constanciam / cum salute Putabam ... Rege / nostro vel cum suis hostibus paciscente / ... in amplexus nostros super faum* ... / et super aurum et topazion\n\nCANVAS 2, right page, second column (H), box 4900,1200,6200,3930\nlituo bellicos indicante tumultus / pro milite miles et pro pedite pedes ... / [U]niversis Christi fidelibus / presentes litteras inspecturis .p. misera/cione divina episcopus talis loci\n\nCANVAS 1, left page, second column (B), box 2000,330,3180,2170\nhausi potus nam sciebam* post po/... restitutus ... nullius egens rei ... / nisi vestre persone ... dulcissima visione / ... Cancel/larius talis loci salutem et amorem / sincerum Si ... post labores / scolasticos ... / stipendia ... qui ... / studii legittime* peregerunt multorum / anhelancium ad studia* ... / voluntates\n",
+  "text_sha256": "ff1da00dd152624fe63ba8c7738ccd3681775c9f5cd1259d81329a268889268f"
+}
