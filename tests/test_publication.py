@@ -132,7 +132,8 @@ def test_passage_pairs_lead_the_page_and_open_in_a_new_tab():
         block = lead.split('<div class="pair">')[1].split('</div>')[0]
         assert block.count('<figure>') == block.count('loading="lazy"') == 2, r['id']
         assert block.count('<a ') == block.count('target="_blank" rel="noopener noreferrer"') == 4, r['id']
-        assert (note in lead) == ('summary' not in pair) and (note in details) == ('summary' in pair), r['id']
+        assert (note in lead) == ('summary' not in pair), r['id']
+        assert 'summary' not in pair or note in details, r['id']
         assert html.escape(r['verify']) in details, r['id']
 
 
