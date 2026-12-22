@@ -8240,7 +8240,7 @@
     "image": "https://fragmentarium.ms/loris/F-27io/Stams_STA_Frg_076_01v.jpg/2815,1515,890,150/1200,/0/default.jpg",
     "link": "https://fragmentarium.ms/view/page/F-27io/5962/53733",
     "caption": "Fragment, 076_01v, left column, first lines",
-    "words": "sup(er) parietes (et) id(e)m est q(ua)n(do) s(u)b yride"
+    "words": "[s]uper parietes et idem est quando sub yride"
    },
    "source": {
     "image": "https://iiif.archive.org/image/iiif/3/operaomniaexedit05albe%2Foperaomniaexedit05albe_jp2.zip%2Foperaomniaexedit05albe_jp2%2Foperaomniaexedit05albe_0271.jp2/880,250,790,275/max/0/default.jpg",
@@ -8316,7 +8316,7 @@
     "image": "https://fragmentarium.ms/loris/F-2py3/Stams_STA_Frg_159_01v_Adl_01v.jpg/2838,3376,1465,322/1200,/0/default.jpg",
     "link": "https://fragmentarium.ms/view/page/F-2py3/6134/54265",
     "caption": "Fragment, 159_01v, right page, first lines",
-    "words": "tres dim(en)siones (con)siderant(ur) valid(us) u(er)o"
+    "words": "tres dimensiones considerantur. Validus vero"
    },
    "source": {
     "image": "https://iiif.archive.org/image/iiif/3/articellanuperri00gaze%2Farticellanuperri00gaze_jp2.zip%2Farticellanuperri00gaze_jp2%2Farticellanuperri00gaze_0026.jp2/90,1268,1574,228/max/0/default.jpg",
@@ -8379,7 +8379,7 @@
     "image": "https://fragmentarium.ms/loris/F-zq8i/Stams_STA_Frg_074_01v.jpg/2400,3130,1080,420/1200,/0/default.jpg",
     "link": "https://fragmentarium.ms/view/page/F-zq8i/5978/53725",
     "caption": "Fragment, 074_01v, left column, lower half",
-    "words": "Non accuso q(u)ide(m) mundu(m) apud patre(m) s(ed) arguo de peccatis"
+    "words": "Non accuso quidem mundum apud patrem sed arguo de peccatis"
    },
    "source": {
     "image": "https://iiif.archive.org/image/iiif/3/patrologiaecursu186mign%2Fpatrologiaecursu186mign_jp2.zip%2Fpatrologiaecursu186mign_jp2%2Fpatrologiaecursu186mign_0168.jp2/190,1584,1122,256/max/0/default.jpg",
@@ -11054,16 +11054,16 @@
    "summary": "Two strips of one column. Five passages follow the Strasbourg 1512 edition, vol. 1, fols. 168v-170r. The stained band of face B and the margin notes are unread. Abbas antiquus and Vincentius Hispanus were not tested.",
    "language": "la",
    "leaf": {
-    "image": "https://fragmentarium.ms/loris/F-o7j1/Stams_STA_Frg_225_01r02r.jpg/1231,2630,1568,257/1200,/0/default.jpg",
+    "image": "https://fragmentarium.ms/loris/F-o7j1/Stams_STA_Frg_225_01r02r.jpg/1231,2630,900,257/1200,/0/default.jpg",
     "link": "https://fragmentarium.ms/view/page/F-o7j1/6297/54810",
-    "caption": "Fragment, 225_01r02r, middle band",
-    "words": "certu(m) e(st) tene(re) s(ente)n(t)iam u(e)l dubitatur utru(m) iusta sit u(e)l iniusta"
+    "caption": "Fragment, 225_01r02r, middle band, left strip",
+    "words": "certu(m) e(st) tene(re) s(ente)n(t)iam u(e)l … u(e)l iniusta ut hic"
    },
    "source": {
     "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00018039_00339/85,1054,1010,260/full/0/default.jpg",
     "link": "https://www.digitale-sammlungen.de/en/view/bsb00018039?page=339",
     "caption": "Strasbourg 1512, fol. 169r, scan 339, left column, upper part",
-    "words": "certum est tenere sententiam vel dubitatur utrum iusta sit vel iniusta"
+    "words": "certum est tenere sententiam vel … vel iniusta: ut hic"
    }
   }
  },
@@ -11120,16 +11120,16 @@
    "summary": "Two strips of one sheet. The second text follows the Nürnberg 1561 print from “Haußsorg das ist ein schwere last” to “Versamlet vnd bstetigt zur erd”, with sixty verses left out or replaced. Herman's authorship rests on Mathesius's preface of 1564.",
    "language": "de",
    "leaf": {
-    "image": "https://fragmentarium.ms/loris/F-w7wh/Stams_STA_Frg_054_01r.jpg/2571,2142,2333,398/1200,/0/default.jpg",
+    "image": "https://fragmentarium.ms/loris/F-w7wh/Stams_STA_Frg_054_01r.jpg/2590,2130,870,300/1200,/0/default.jpg",
     "link": "https://fragmentarium.ms/view/page/F-w7wh/5936/53635",
-    "caption": "Fragment, 054_01r, display line and the lines below it",
-    "words": "[..]t zwar ain schwere las[t] … Aufgefasst"
+    "caption": "Fragment, 054_01r, left strip, display line and the lines below it",
+    "words": "[..]t zwar ain schwere las[t]"
    },
    "source": {
     "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10203350_00011/182,558,944,255/full/0/default.jpg",
     "link": "https://www.digitale-sammlungen.de/en/view/bsb10203350?page=11",
     "caption": "Nürnberg 1561, scan 11, second stanza",
-    "words": "Haußsorg das ist ein schwere last / Doch hat sie Gott dir auffgefast"
+    "words": "Haußsorg das ist ein schwere last"
    }
   }
  },
@@ -13637,16 +13637,16 @@
    "summary": "Entries from Impedimentum to Interdictum follow the index in the Lyon 1518 edition, fol. xv, entry for entry. The side labelled 01v is the recto. Who compiled the index was not checked.",
    "language": "la",
    "leaf": {
-    "image": "https://fragmentarium.ms/loris/F-d7a7/Stams_STA_Frg_150_01r.jpg/3740,2740,950,236/1200,/0/default.jpg",
+    "image": "https://fragmentarium.ms/loris/F-d7a7/Stams_STA_Frg_150_01r.jpg/3740,2750,950,262/1200,/0/default.jpg",
     "link": "https://fragmentarium.ms/view/page/F-d7a7/6140/54224",
     "caption": "Fragment, 150_01r, middle band",
-    "words": "[u]tru(m) s(ente)n(t)ia int(er)d(i)c(t)i suspendi possit"
+    "words": "suspendi possit … in addicionibus e. q. De forma"
    },
    "source": {
     "image": "https://iiif.archive.org/image/iiif/3/bub_gb_pIDxHkKLkbkC%2Fbub_gb_pIDxHkKLkbkC_jp2.zip%2Fbub_gb_pIDxHkKLkbkC_jp2%2Fbub_gb_pIDxHkKLkbkC_0580.jp2/877,1403,655,140/max/0/default.jpg",
     "link": "https://archive.org/details/bub_gb_pIDxHkKLkbkC/page/n580/mode/1up",
     "caption": "Lyon 1518, index fol. xv recto, right column, middle",
-    "words": "Utrum sententia interdicti suspendi possit"
+    "words": "suspendi possit ibidem … in additionibus e. q. de forma"
    }
   }
  },

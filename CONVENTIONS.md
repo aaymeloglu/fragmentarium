@@ -168,8 +168,8 @@ checked at a glance. The longer note then moves into the comparison details.
 - `language`: `la` or `de`, the language of the quoted words.
 - `leaf`, `source`: each with `image` (an IIIF region address on the holding
   library's or archive.org's server), `link` (the viewer page for that side or
-  page), `caption` (where on the page to look) and `words` (the matching words,
-  a few lines at most, as each image has them).
+  page), `caption` (where on the page to look) and `words` (the matching words).
+  The leaf's words repeat the report's reading exactly, with ` … ` for a gap.
 
 Look at both crops before recording them: the quoted words must be visible in
 each. `tools/record.py` drops `passages` when the identification changes unless

@@ -126,6 +126,9 @@ def test_passage_pairs_lead_the_page_and_open_in_a_new_tab():
             assert region.fullmatch(side['image']), (r['id'], side['image'])
             assert side['link'].startswith('https://'), r['id']
         assert f'/{r["id"]}/' in pair['leaf']['image'] and f'/{r["id"]}/' in pair['leaf']['link'], r['id']
+        report = (ROOT / 'fragments' / r['id'] / 'README.md').read_text()
+        for words in pair['leaf']['words'].split(' … '):
+            assert words in report, (r['id'], words)
         text = (ROOT / 'docs' / f'{r["id"]}.html').read_text()
         lead, details = text.split('<details>', 1)
         block = lead.split('<div class="pair">')[1].split('</div>')[0]

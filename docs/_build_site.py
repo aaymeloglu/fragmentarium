@@ -1385,6 +1385,7 @@ def build():
         picture = f'<p><img src="{html.escape(r["thumbnail"].replace("/240,/", "/600,/"))}" alt="{alt}" style="max-width:100%;border:1px solid var(--rule)"></p>'
         pair = r.get("passages")
         if pair:
+            picture = picture.replace("<img ", '<img loading="lazy" ')
             head = (title + f'<p><b>{mark_lang(inline(pair["title"]))}</b></p><p>{mark_lang(inline(pair["summary"]))}</p>'
                     + passage_pair(pair) + dated)
             lead = full + note + picture
