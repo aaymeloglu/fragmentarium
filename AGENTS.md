@@ -75,6 +75,11 @@ field names so the finding can be passed back to the catalogue. Write it with
 the result, not later; CONVENTIONS.md ("Report and record format") gives the
 fields, `tools/record.py` refuses a result without one, and CI checks it.
 
+Every identified result also ships with `passages` when its source has a photograph
+that can be cropped: one matching passage, on the fragment and in the source, which
+the site shows side by side at the top of the page. Prepare and look at it with
+`tools/passages.py` ([CONVENTIONS.md](CONVENTIONS.md#report-and-record-format)).
+
 Where to begin, by request:
 
 - **One named fragment** (`F-xxxx` or a fragmentarium.ms link): check

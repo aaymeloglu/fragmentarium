@@ -1272,7 +1272,7 @@ def passage_pair(pair):
                 f'<img src="{html.escape(s["image"])}" alt="" loading="lazy"></a>'
                 f'<figcaption><a href="{link}" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" '
                 f'aria-label="{name} (opens in a new tab)">{inline(s["caption"])}</a><br>'
-                f'<q lang="{pair["language"]}">{html.escape(s["words"], quote=False)}</q></figcaption></figure>')
+                f'<q lang="{s.get("language", pair["language"])}">{html.escape(s["words"], quote=False)}</q></figcaption></figure>')
     return f'<div class="pair">{side(pair["leaf"])}{side(pair["source"])}</div>'
 
 
@@ -1373,12 +1373,12 @@ def build():
             f'<p class="lede">{html.escape(r["institution"])} · catalogued as {html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</p>'
         )
         full = f"<p><b>{prose_lang(html.escape(r['identification'], quote=False))}</b></p>"
-        note = (
-            f'<p>{html.escape(r["note"])}</p>'
-            # A document with no outside record keeps the catalogue record as `verify`; it has no edition link.
-            # An archival document's `verify` is a record of the act (edition, regest, register), not a passage.
-            + (f'<p><a href="{html.escape(r["verify"])}">{html.escape(verify_label)}</a> · '
-               if r["verify"] != r["record"] else "<p>")
+        note = f'<p>{html.escape(r["note"])}</p>'
+        # A document with no outside record keeps the catalogue record as `verify`; it has no edition link.
+        # An archival document's `verify` is a record of the act (edition, regest, register), not a passage.
+        links = (
+            (f'<p><a href="{html.escape(r["verify"])}">{html.escape(verify_label)}</a> · '
+             if r["verify"] != r["record"] else "<p>")
             + f'<a href="{html.escape(r["record"])}">Manuscript images</a></p>'
         )
         dated = f'<p class="where">Identified <time datetime="{r["identified_on"]}">{r["identified_on"]}</time>.</p>'
@@ -1386,11 +1386,13 @@ def build():
         pair = r.get("passages")
         if pair:
             picture = picture.replace("<img ", '<img loading="lazy" ')
-            head = (title + f'<p><b>{mark_lang(inline(pair["title"]))}</b></p><p>{mark_lang(inline(pair["summary"]))}</p>'
-                    + passage_pair(pair) + dated)
-            lead = full + note + picture
+            # A short title or summary leads only where the row's own is long; what it replaces opens the details.
+            short = f'<p><b>{mark_lang(inline(pair["title"]))}</b></p>' if "title" in pair else full
+            summary = f'<p>{mark_lang(inline(pair["summary"]))}</p>' if "summary" in pair else note
+            head = title + short + summary + passage_pair(pair) + dated
+            lead = (full if "title" in pair else "") + (note if "summary" in pair else "") + links + picture
         else:
-            head, lead = title + full + note + dated + picture, ""
+            head, lead = title + full + note + links + dated + picture, ""
         (DOCS / f"{r['id']}.html").write_text(page(f"{r['shelfmark']} · {r['id']}", head + "<details><summary>Readings and comparison details</summary>" + lead + "<article>" + md_to_html(md, f"fragments/{r['id']}") + "</article></details>" + record_fields(r, fields), crumbs, image_credit=credit, extra_style=PAIR_STYLE if pair else ""))
     page_languages()
     build_burndown({r["id"]: r for r in data})

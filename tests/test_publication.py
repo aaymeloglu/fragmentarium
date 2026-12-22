@@ -7,7 +7,11 @@ import json
 from pathlib import Path
 import re
 import shutil
+import sys
 from urllib.parse import urlsplit
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import passages
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("site_builder", ROOT / "docs/_build_site.py")
@@ -111,36 +115,25 @@ def test_compact_rows_keep_the_full_identification_and_original_catalogue_entry(
 
 
 def test_passage_pairs_lead_the_page_and_open_in_a_new_tab():
-    rows = [r for r in json.loads((ROOT / 'data/fragments.json').read_text()) if site.publishable(r)]
-    paired = [r for r in rows if 'passages' in r]
-    assert paired
-    region = re.compile(r'https://(?:fragmentarium\.ms/loris|api\.digitale-sammlungen\.de/iiif/image|iiif\.archive\.org/image/iiif)'
-                        r'/\S+/\d+,\d+,\d+,\d+/(?:1200,|full|max)/0/default\.jpg')
-    for r in paired:
-        pair = r['passages']
-        assert set(pair) == {'title', 'summary', 'language', 'leaf', 'source'}, r['id']
-        assert pair['language'] in {'la', 'de'}, r['id']
-        for side in (pair['leaf'], pair['source']):
-            assert set(side) == {'image', 'link', 'caption', 'words'}, r['id']
-            assert all(v.strip() for v in side.values()), r['id']
-            assert region.fullmatch(side['image']), (r['id'], side['image'])
-            assert side['link'].startswith('https://'), r['id']
-        assert f'/{r["id"]}/' in pair['leaf']['image'] and f'/{r["id"]}/' in pair['leaf']['link'], r['id']
-        report = (ROOT / 'fragments' / r['id'] / 'README.md').read_text()
-        for words in pair['leaf']['words'].split(' … '):
-            assert words in report, (r['id'], words)
+    ledgers = json.loads((ROOT / 'data/fragments.json').read_text())
+    ledgers.extend(site.mpo_rows(json.loads((ROOT / 'data/mpo.json').read_text())))
+    rows = [r for r in ledgers if site.publishable(r)]
+    assert not [r['id'] for r in ledgers if 'passages' in r and r not in rows]
+    assert [r for r in rows if 'passages' in r]
+    for r in rows:
         text = (ROOT / 'docs' / f'{r["id"]}.html').read_text()
         lead, details = text.split('<details>', 1)
+        note = html.escape(r['note'])
+        if 'passages' not in r:
+            assert 'class="pair"' not in text and note in lead, r['id']
+            continue
+        pair = r['passages']
+        assert not passages.faults(r, (ROOT / 'fragments' / r['id'] / 'README.md').read_text()), r['id']
         block = lead.split('<div class="pair">')[1].split('</div>')[0]
         assert block.count('<figure>') == block.count('loading="lazy"') == 2, r['id']
         assert block.count('<a ') == block.count('target="_blank" rel="noopener noreferrer"') == 4, r['id']
-        note = html.escape(r['note'])
-        assert note not in lead and note in details, r['id']
+        assert (note in lead) == ('summary' not in pair) and (note in details) == ('summary' in pair), r['id']
         assert html.escape(r['verify']) in details, r['id']
-    for r in rows:
-        if 'passages' not in r:
-            text = (ROOT / 'docs' / f'{r["id"]}.html').read_text()
-            assert 'class="pair"' not in text and html.escape(r['note']) in text.split('<details>')[0], r['id']
 
 
 def test_source_updates_are_evidence_based_and_separate_from_identification_dates():
