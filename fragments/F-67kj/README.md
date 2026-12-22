@@ -30,7 +30,7 @@ The [Fragmentarium record](https://fragmentarium.ms/overview/F-67kj) is Antwerpe
 - **Verification:** a research reader compared the readings with the Cantus Index standard texts and with the Cantus Database inventory of Utrecht, Universiteitsbibliotheek, Ms. 406, ff. 173r-173v, used as data and not as page images. The coordinator read Lauds antiphons 1 and 2 on the image of the recto (canvas 0, native box 300,880,1950,1640: "[C]ontigit ergo virum ... urbi vicinas extra secedere partes venit et ad villam que legia nomen[...] evovae. Quod cum perscirent [...] amici"), knowing the claim before looking; it holds. Two fresh readers transcribed 6 neutral crops of this record, and one control crop, without transcription or source.
   - **Words given by both fresh readers:** "Contigit ergo virum ... nere dignum"; "legia nome(n)" and "evovae"; "dei lamber[..] ... [.]tercede ad dominum pro"; "sit celebrat[..] ... tuo lamberte loco"; "Sanctus ... legionem sanctam premo"; and, as the control, "complicibus iunctis pergunt funera patris. evo", without "ad".
   - **Not given by both, and left open here:** the letters after "nome(n)" on recto 5 (both readers saw "ext" or "xt.." in the fold, so no word is printed there); the word in the fold before "nere dignum" on recto 3 (both saw a word with a tall s, so the standard text's word is not supplied); the name in the Maurice antiphon, which is rubbed. That antiphon is read by the research reader, with the source open, and by one of the two fresh readers, who gave "[..]aur[..]s" for the name among alternatives; the other could not read the name, and neither read *Mauritius* in full. Both read the words around it. Neither could read the red rubric before it.
-  - **Gaps:** no page image of an antiphoner with this Office was read. Whether "martyr" stood in the fold on verso 8 is open. "Ad" before "funera", "auxit" on recto 12 and the letters under the paper residue on the recto are not seen.
+  - **Gaps:** no page image of an antiphoner with this Office was read beyond the one line shown from Utrecht Ms. 406. Whether "martyr" stood in the fold on verso 8 is open. "Ad" before "funera", "auxit" on recto 12 and the letters under the paper residue on the recto are not seen.
 
 ## Textual evidence
 
@@ -52,7 +52,7 @@ Two passages from different faces were collated with the standard text by the re
 
 Sources:
 - Cantus Index, the IDs listed, for the standard texts and feast assignments.
-- The [Cantus Database inventory](https://cantusdatabase.org/source/123641) of Utrecht, Universiteitsbibliotheek, Ms. 406 (an antiphoner of St Mary's, Utrecht), where the Lambert chants stand on ff. 173r-173v and the Maurice antiphon on ff. 176v and 178v. The inventory was used as data; the manuscript's pages were not read.
+- The [Cantus Database inventory](https://cantusdatabase.org/source/123641) of Utrecht, Universiteitsbibliotheek, Ms. 406 (an antiphoner of St Mary's, Utrecht), where the Lambert chants stand on ff. 173r-173v and the Maurice antiphon on ff. 176v and 178v. The inventory was used as data; of the manuscript's pages, only the line shown from f. 173r was read.
 
 The texts are anonymous chants of the Office of St Lambert. Its Lauds antiphons are in hexameters; that description is not extended to the other chants on the leaf. Feast and service assignments are from Cantus Index and the inventories named.
 
