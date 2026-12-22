@@ -54,8 +54,8 @@ Added provisions, box `300,4300,4612,700` ([image](https://fragmentarium.ms/lori
 | [...] ze wort hierinn geschriben und begriffen wern | ze wortt hieinn geschriben vnd begriffen wern |
 | dawider kain unpillich newell noch beswerung | dawider kain vnpillich inuell noch beschwernuss |
 | niemand durch procuratores noch redner mit lon | nyemand durch procuratores, noch redner mit lon noch zerung |
-| kain phleger richter oder richters knecht kain(?) gerichtschreiber noder fronpotten | kain phleger richter oder richters knecht gerichtzschreiber noder oder fronpoten |
-| auslennder verpoten sein alsverre die tewrung machen und gemainen nutz verhindern | auslenndern verpoten sein alsuerre die tewrung machen vnd gemainen nucz verhinderen |
+| kain phleger richter oder richters knecht gerichtschreib(er) noder od(er) fronpot(e)n | kain phleger richter oder richters knecht gerichtzschreiber noder oder fronpoten |
+| aus[...]ndern verbotten sein alsverre die tewrung machen und gemainen nutz verhindern | auslenndern verpoten sein alsuerre die tewrung machen vnd gemainen nucz verhinderen |
 | under sechczehen jaren unverheyratt und nicht wittib | vnder sechzehen jarn vnuerheyrat |
 | ir vaterlich und muterlich erb damit verworcht hab | ir vetterlich vnd mûterlich erb damit verworcht hab |
 | [Ge]ben ist ze Insprugk an Eritag nach unnser lieben frawen tag Assumpcionis Nach Krists unnsers lieben herren gepurd [edge] | ze Insprugk an eritag nach vnserr lieben frawn tag assumpcionis. Nach Kristi vnsers lieben herren gepurde, tausent vierhundert vnd in dem ain vnd fünfczigisten jare |
@@ -66,7 +66,7 @@ Wording and sequence agree across the whole charter. Chmel's "inuell" is probabl
 
 - **Document 1.** Read: "Geben ze Wyenn an Sampstag vor dem Suntag", Vienna, Saturday before a Sunday whose name is lost at the edge. Supplied from Chmel's register text ("sabbato ante Judica anno etc. xlvj"): the feast and the year. Easter 1446 fell on 17 April (Julian), so Judica Sunday was 3 April and the Saturday before was **2 April 1446**, the date Schober gives for the original.
 - **Document 2.** Lost in the burn-hole. The outside records give Vienna, 2 April 1446 (Schober) or 3 April 1446 (RI XIV/4); the sheet cannot decide between them.
-- **Document 3.** Read: "ze Insprugk an Eritag nach unnser lieben frawen tag Assumpcionis", Innsbruck, Tuesday after the Assumption (15 August); the year is cut off. Tuesday after the Assumption fell on 16 August 1446, 22 August 1447 and 17 August 1451 (Julian). Sigmund issued a plain confirmation of the old liberties in 1447 and the confirmation with added provisions in 1451; the sheet carries the 1451 provisions word for word, so the year **1451** is supplied from Chmel, giving **17 August 1451**.
+- **Document 3.** Read: "ze Insprugk an Eritag nach unnser lieben frawen tag Assumpcionis", Innsbruck, Tuesday after the Assumption (15 August); the year is cut off. Tuesday after the Assumption fell on 16 August 1446, 22 August 1447 and 17 August 1451 (Julian). Sigmund issued a plain confirmation of the old liberties in 1447 and the confirmation with added provisions in 1451; the sheet carries the 1451 provisions, so the year **1451** is supplied from Chmel, giving **17 August 1451**.
 
 The modern pencil years on the face ("1446" under documents 1 and 2, "1451" under document 3) agree with these dates but were not used as evidence.
 

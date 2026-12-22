@@ -9,9 +9,9 @@ The catalogue record is at [fragmentarium.ms/overview/F-t6qr](https://fragmentar
 
 - **Identification:** identified, confidence high.
   - **Strip 254-1.** The line openings of the framed main text follow the *Habita* text in sequence over some twenty lines, from "[H]abita su[p(er)]" to "[...] iustissim[a]". The rubric names the Codex law after which the constitution stands, and the gloss block below the frame has the lemma "[E]x patroni." (on C. 4.13.5) before the gloss on *Habita*.
-  - **Strip 254-2.** The gloss lemmata, which are the quoted words a gloss comments on, run *Dolo*, a lemma read "Re?ictam" whose gloss matches the printed gloss on *subtili reuerentia*, *Ei*, *Per solitam*, *Sopita*, in the order of these words in C. 4.21.21. They are followed by the *Plus valere* rubric. The allegation chain of the *Sopita* gloss (its string of references to other laws) agrees with the Accursian gloss as printed: "fr(atr)is ... inst. de p[oe.] ... de ag[ri.] ... post s(ente)ntiam ... instru(m). l. i. ... iudex. ibi sic ... fuit d[...]". Below the rubric, line openings "[...]t(ra)nsact[io]", "[...]precio.", "arbi. tu. l. fi.", "[usu]f. legato" and "[non] constabat a[liud]" follow the allegation chain of the printed gloss on C. 4.22.1 *In contractibus* in its order.
+  - **Strip 254-2.** The gloss lemmata, which are the quoted words a gloss comments on, run *Dolo*, the lemma "Reu(er)enti[a]", whose gloss matches the printed gloss on *subtili reuerentia*, "Ei pr(est)amu[s](?)", *Per solitam*, *Sopita*, in the order of these words in C. 4.21.21. They are followed by the *Plus valere* rubric. The allegation chain of the *Sopita* gloss (its string of references to other laws) agrees with the Accursian gloss as printed: "fr(atr)is ... inst. de p[oe.] ... de ag[ri.] ... post s(ente)ntiam ... instru(m). l. i. ... iudex. ibi sic ... fuit d[...]". Below the rubric, line openings "[...]t(ra)nsact[io]", "[...]precio.", "arbi. tu. l. fi.", "[usu]f. legato" and "[non] constabat a[liud]" follow the allegation chain of the printed gloss on C. 4.22.1 *In contractibus* in its order.
   - **Alternatives.** I considered the *Libri feudorum* and the tenth *collatio* of the *Volumen*, where constitutions of Frederick also circulate. They are not the containing work: strip 254-2 glosses C. 4.21.21 of the Codex itself, and the gloss on strip 254-1 matches the Codex gloss on *Habita*. A canon-law gloss, suggested by a first impression of the strips, is not supported.
-  - **Differences from the 1574 print.** Lemmata differ in two places ("Sopita" against "Et sopita"; "Re?ictam", a word not in C. 4.21.21, where the print has "Subtili reuerentia"). The *Pagina* gloss appears to end after about five lines with "s. e(o). l. ii.", but only line openings could be compared. One *Optione* allegation cites the same Digest law by another incipit: "l. si q(ui)s a[...]" against "l. si quis intentione".
+  - **Differences from the 1574 print.** Lemmata are cut differently in two places, and probably a third ("Sopita" against "Et sopita"; "Reu(er)enti[a]" against "Subtili reuerentia"; "Ei pr(est)amu[s](?)" against "Ei", where the law itself has "ei praestamus"). The *Pagina* gloss appears to end after about five lines with "s. e(o). l. ii.", but only line openings could be compared. One *Optione* allegation cites the same Digest law by another incipit: "l. si q(ui)s a[...]" against "l. si quis intentione".
   - **Which version of the Accursian gloss** the manuscript carries is not established.
 - **Transcription:** I made the source-assisted reading, rereading the rotated recto of both strips in bands of 10 to 15 lines. The *Habita* main text, the *Speciali* and *Optione* glosses, and the left-strip glosses from *Pagina* to *Plus valere* were reread on the image. The first reading, made from the images alone, had taken the framed main text for gloss; it was corrected against the source. Accuracy has not been measured. Readings:
   - [image-only first reading](https://github.com/aaymeloglu/fragmentarium/blob/main/fragments/F-t6qr/readings/stams5-2026-11-01-image-only.json)
@@ -43,14 +43,14 @@ Strip 254-1 (right strip on canvas 0). The framed *Habita*, box 3230,4150-3880,6
 | display capitals (red, blue, red: Q or C, O, N) and a two-colour two-line H, then "[H]abita su[p(er)]" | Habita quidem sup[er] hoc diligenti inquisitione |
 | [pa]latij ex[aminatione] | sacri nostri palatij examinatione |
 | a[tque sacrar]u(m) legu(m) p(ro)fess[oribus] | atque sacrarum legum professoribus |
-| six lines, openings partly read ("[...] Q(ui)s e[nim]", "[...]os ex[...]", "ex[...] p(er)icla(?)"), not collated line by line | ... quorum scientia mundus illuminatur ... Quis enim eorum non misereatur ... semetipsos exinaniunt, vitam suam omnibus periculis exponunt |
+| six lines, openings partly read ("[...] Q(ui)s e[nim]", "[...]os ex[...]", "ex[...] p(er)icla(?)"), not collated line by line | ... quorum scientia totus illuminatur mundus ... Quis enim eorum non misereatur ... semetipsos exinaniunt, vitam suam omnibus periculis exponunt |
 | q(uod) g(ra)uit(er) ferend(um) e(st) c[orporales] | quod grauiter ferendum est corporales iniurias |
 | p(er)fer(un)t. ¶ Hac igit(ur) | perferunt? ¶ Hac igitur generali |
 | lege d(e)c(er)nim(us)(?) [...] (minims after the verb unclear) | lege decernimus, vt nullus |
 | scolarib(us) iniuria(m) inf[erre] | scholaribus iniuriam inferre |
 | [con]suetudi(n)e factu(m) | consuetudine factum audiuimus |
 | i(n)ferre. Scit(ur)is h[uius] | inferat: scituris huiusmodi |
-| [temera]torib(us) (et) illi(us) t(em)p(or)is s[i] | temeratoribus, & illius temporis, si |
+| [temera]torib(us) (et) illi(us) t(em)p(or)is [...] / rectorib(us) | temeratoribus, & etiam ipsis locorum rectoribus |
 | [in] q(ua)druplu(m) exig[...] | exigendam in quadruplum |
 | ip(s)o iur(e) irr(o)g[ata] | ipso iure irroganda |
 | [...]ca(re)a(n)t. Veru(m)ta(men) si | se carituros ... ¶ Veruntamen si |
@@ -70,18 +70,18 @@ Strip 254-2 (left strip on canvas 0), box 1590,4050-2400,6500:
 | Manuscript | 1574, col. 831 |
 |---|---|
 | [c] ¶ Dolo. ... tenet(ur). ut ... §. i. in fine | c Dolo.] de culpa enim in suis non tenetur, ut ff. sol. ma. l. etiam. §. 1. in fi. |
-| [d] ¶ Re?ictam. ... [con]dit(ione). circa p[rin.] | d Subtili reuerentia.] ut ff. de cond. in stitu. l. quae sub conditione, circa princip. |
+| [d] ¶ Reu(er)enti[a]. ... [con]dit(ione). circa p[rin.] | d Subtili reuerentia.] ut ff. de cond. in stitu. l. quae sub conditione, circa princip. |
 | [f] ¶ P(er) solita(m) / restitutio(n)e(m) / factam a p[...] | f Per solitam.] ut per in integrum restitutionem, uel supplicationem factam a praefecto praetorio. |
 | [a] ¶ Sopita. u[t] / fr(atr)is. (et) inst. de p[...] / p?n. [.]. de ag[ri.] / post s(ente)ntiam / instru(m). l. i. (et) / ... solu[...] / iudex. ibi sic / fuit d[...] | g Et sopita.] ut & s. de transa. l. fratris, & inst. de poe. te. li. circa prin. & j. de agri. & cen. l. litibus ... sed uidetur post sententiam audiri, ut j. si ex fal. instr. l. 1. & 2. quae sunt contra. Solu. hic non soli instrumento habuit fidem iudex: ibi sic. Vel hic quando ab initio fuit de hoc quaestio |
 | [b] [P]lus ual[ere] / agitur | PLVS VALERE QVOD AGITVR, quam quod simulate concipitur. |
 
 Differences:
 
-- The manuscript writes "i(n)ferre", "irrog[ata]" and "carea(n)t" where the 1574 text has "inferat", "irroganda" and "se carituros".
+- The manuscript writes "i(n)ferre", "irrog[ata]" and "carea(n)t" where the 1574 text has "inferat", "irroganda" and "se carituros". It has "(et) illi(us) t(em)p(or)is [...] rectorib(us)" where the print has "& etiam ipsis locorum rectoribus".
 - The frame closes at "iustissim[a]". Whether "a tali conamine cadat" followed outside the frame or is lost cannot be seen. The two words before "iustissim[a]" are not resolved.
 - The display capitals before the two-line H of *Habita* (Q or C, O, N) are not explained.
 - Gloss lemmata differ from the print, as noted above. Its gloss signes restart at "a" for *Sopita*, where 1574 has "g".
-- The *Pagina* gloss and an *Ei* gloss reading "p(re)sumit(?)" do not follow the printed wording. These lines are uncertain and were compared only by their openings.
+- The *Pagina* gloss does not follow the printed wording. Its lines are uncertain and were compared only by their openings.
 - The three lines directly below the *Plus valere* rubric do not follow the printed title summary "Quia per scripturam ...".
 
 Edition compared: *Codicis DN. Iustiniani ... repetitae praelectionis, libri 12. Accursii commentariis ... illustrati*, 1574. I read page images, not OCR:

@@ -13,7 +13,7 @@ meorum fraterna caritate semper proficere cupiens". The bifolium preserves four 
 
 The prologue agrees line by line with the text printed by J. Loserth in 1894 from Rome, Biblioteca
 Nazionale Centrale, Sessorianus 134 (BNC 1193). Loserth knew that copy only as "libellus ordinis", from
-its own rubric and explicit. The Stams text differs from it at one point: it names the Order's new
+its own rubric and explicit. The main difference in the Stams text is that it names the Order's new
 definitions of 1350 alongside those of 1316.
 
 The [catalogue record](https://fragmentarium.ms/overview/F-nf5f) is Stams, collection "Stams (Stealth Published)", Frg. 67:
@@ -61,7 +61,7 @@ shown on the two images (Stams_STA_Frg_067_01r and _01v).
     reprinted in PL 166, col. 1385, on the archive.org page image.
   - **Leaf structure.** The checker confirmed that the two leaves are conjugate: their worm holes
     match when one face is mirrored onto the other.
-  - The coordinator compared canvas 1, right page, lines 1-5 of the prologue ("post [prio]ra de ordine divini offi[cii compendia diversis et] variis novitatibus viciata, ea q[ue] ... ex libro [u]suum et libello diffinicionum ... et novellis [diffinicionibus] anno ... redactis") with Loserth 1894, p. 485, on the MDZ page image ([bsb11555259_00527](https://api.digitale-sammlungen.de/iiif/image/v2/bsb11555259_00527/full/full/0/default.jpg)): the wording agrees, with the manuscript's added clause on the *novellae diffinitiones*.
+  - The coordinator compared canvas 1, right page, lines 1-5 of the prologue ("post [prio]ra de ordine divini offi[cii ...] variis novitatibus viciata, ea q[ue] ... ex libro [u]suum et libello diffinicionum ... et novellis [diffinicionibus] anno ... redactis") with Loserth 1894, p. 485, on the MDZ page image ([bsb11555259_00527](https://api.digitale-sammlungen.de/iiif/image/v2/bsb11555259_00527/full/full/0/default.jpg)): the wording agrees, with the manuscript's added clause on the *novellae diffinitiones*.
   - **Gaps in coverage.** Only the prologue has an outside witness of this work; no edition of the
     body is known. The Advent chapter is compared only with its source. The second leaf is assigned
     to the work by conjugacy, hand and subject.
@@ -86,13 +86,14 @@ Native size is 7360 x 4912 pixels. Locations:
 
 | Stams Frg. 67 | Loserth 1894, p. 485 (Sessorianus 134) |
 |---|---|
-| post p(ri)ora de ordine diui(ni) officij (com)pendia diu(er)sis (et) varijs nouitatib(us) viciata ea q(ue) diuinu(m) respiciu(n)t offi(ciu)m ta(m) | post priora de ordine divini officii compendia diversis et variis novitatibus viciata, ea que divinum respiciunt officium, tam |
+| post p(ri)ora de ordine diui(ni) officij (com)pendia diu(er)sis ac(?) varijs nouitatib(us) viciata ea q(ue) diuinu(m) respiciu(n)t offi(ciu)m ta(m) | post priora de ordine divini officii compendia diversis et variis novitatibus viciata, ea que divinum respiciunt officium, tam |
 | ex libro [u?]suu(m) et libello diffinitionu(m) Anni m ccc xvj qu(am)? (et)? ex nouellis diffinitionib(us) anno m ccc l in vnu(m) libellu(m) redactis et an[n]alib(us) [hole] uno anno editis [mediu(m)? or inu(e)ni?] d(e) [a/c]r[...] | ex libro usuum et libello diffinicionum anno domini 1316 in unum libellum redactio decrevi |
 | collige(re) et locis p(ro)p(ri)is assig(na)re ne quis iure antiq(uo) p(ro) nouo vtens crimen falsi co(m)mittat et [..] illi q(ui) fore p(re)dictar(um) diffinitionu(m) [hole]tas? copiam no(n) h(ab)uerint vel ad tot sc(ri)pta t[ranscurrere hole] (non) v(a)cauerint | colligere et locis propriis assignare, ne quis iure antiquo pro novo utens crimen falsi committat, et ut illi qui forte predictarum diffinicionum singularum non habuerint vel ad tot scripta transcurrere non vacaverint |
 | h(ic) collecta sub co(m)pendio multa d(e) hijs inueniant que requirunt. Et q(ui)a que g(e)n(er)al(ite)r dicu(n)t(ur) n(isi) sp(eci)al(ite)r d(e)notent(ur) neglecta vi-/d(e)nt(ur) Regulas co(mmun)es et g(e)n(er)ales sp(eci)ficare et determinatis curaui materijs applicare. | hic collecta sub compendio multa de hiis inveniant que requirunt. Et quia que generaliter dicuntur, nisi specialiter denotentur, neglecta videantur, regulas communes et generales specificare et determinatis curavi materiis applicare. |
 
 The differences are listed below; the order is the same throughout.
 - The 1350 clause (above), read in part through a worm hole.
+- "diversis ac(?) variis" where Loserth has "diversis et variis".
 - "anni MCCCXVI quam" where Loserth has "anno domini 1316".
 - "[...]tas? copiam" where Loserth has "singularum".
 - "redactis et annalibus uno anno editis" followed by an unclear word and "de [a/c]r[...]" where

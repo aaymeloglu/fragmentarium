@@ -56,7 +56,7 @@ Box 2550,3300,4750,3950 ([image](https://fragmentarium.ms/loris/F-2py3/Stams_STA
 | Fragment | *Articella* 1519 |
 |---|---|
 | [cor]pore. Pulsus vero in operatione virtutis movetur et in arteriis solis | pulsus vero in operatione virtutis movetur et in solis arteriis |
-| [Quid differt] magnus pulsus a valitudo? quoniam magna quidem fit tres dimensiones considerantur. Validus vero fit motione. Tenorem vero virtutis significat | Pulsus magnus a valido differt: quoniam quidem secundum tres dimensiones magnus consideratur: validus vero secundum motionem: tenorem esse virtutis significat |
+| [Quid differt] magnus pulsus a valitudo? quoniam magna quidem(?) secundum tres dimensiones consideratur. Validus vero secundum monitionem. Tenorem enim virtutis significat | Pulsus magnus a valido differt: quoniam quidem secundum tres dimensiones magnus consideratur: validus vero secundum motionem: tenorem enim virtutis significat |
 | Velox vero discretum velut si curreret? aliquis velocius et stet | (preceded by "Pulsus spissus a veloci differt ... continuum dicimus") Velocem vero discretum veluti si curreret aliquis velocius et stet |
 | Quid differt rarus pulsus a tardo. Quoniam rarus ex infirmiori magis virtute fit. Rari vero pulsus difficiliores. | quoniam rarus ex infirmiore magis virtute fit. Rari enim pulsus difficiliores |
 | Octo differentie sunt in distole pulsuum. Octo: magnitudo parvitas. valitudo debilitas. velocitas tarditas. duritia mollities | Octo sunt pulsus differentie in diastole: scilicet magnitudo parvitas, validitas debilitas, velocitas tarditas, duritia et mollities |

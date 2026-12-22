@@ -29,7 +29,7 @@ Passages collated:
 | 1: d(omi)no reuelante reperta sunt. statutu(m) fuit ut [eorum] memoria | reperta sunt statutumque fuit (Maggioni: statutum fuit) |
 | 1: qui p(ost) duos annos a martirio p(re)dictor(um) martiriu(m) passi sunt | qui ... passi sunt |
 | 1: circa annos d(omi)ni cc.lxxvii. | CCLXXXVII (Maggioni the same) |
-| 1: statuit melchiades p(a)p(a) p(re)dictos quatuor honorari (et) iiii coronatos uocari. ante q[uam] | vocari, scilicet antequam (Maggioni: ante scilicet quam) |
+| 1: statuit melchyades p(re)d(i)c(t)os quatuor honorari (et) iiii coronatos uocari. ante q[uam] | vocari, scilicet antequam (Maggioni: ante scilicet quam) |
 | 2: T\|heodorus in urbe marmaritanor(um) sub dyocletiano (et) maximiano martiriu(m) [pa]ssus e(st) | Marmanitanorum (Maggioni: Marmaritanorum) |
 | 2: Cui p(re)ses. [interlinear: ergo] deus tuus filium hab[et?] | ergo Deus tuus filium habet |
 | 2: Possemus eum agnoscere. Et theodor(us). Cum utiq(ue) possetis cognoscere | cognoscere ... Eum utique potestis |
@@ -40,7 +40,7 @@ Passages collated:
 | 4: Miles enim quida(m) ut ait t(ur)pin(us) in bello karuli magni cum ma[uris] pugnaturus | Miles enim quidam in bello Caroli Magni (no Turpin) |
 | 4: cum equus nimis sibi placeret | equus sibi nimis placeret |
 | 4: ei tamq(uam) sol fulgens apparuit | sol refulgens |
-| 4: p(er) octo dies fecisti [pati] me penas in purgatorio p(ro)pt(er) cui(us) equi p(re)ciu(m) | me fecisti pati poenas ... propter equum, cujus pretium |
+| 4: p(er) octo dies fecisti [pati] me penas in purgatorio p(ro)pt(er) cui(us) equu(m) p(re)ciu(m) [strokes above mark the order "equu(m) cui(us)"] | me fecisti pati poenas ... propter equum, cujus pretium |
 | 4: ferent a(n)i(m)am tua(m) dya(bo)li in infernu(m) | in infernum dyaboli |
 | 5: ... ignis in suo calore. Vnde d(icit) Joh(annes) Cris(ostomus) sup(er) m(atheum). Misit xp(istu)s ap(osto)los quem(ad)modu(m) sol radios suos ... ¶ Quarto in efficacia ... de quor(um) efficacia d(icit) aug(ustinus) loquens de ap(osto)lis | Quarto in efficacia utilitatis; de quorum efficacia sic dicit Augustinus loquens de apostolis |
 
