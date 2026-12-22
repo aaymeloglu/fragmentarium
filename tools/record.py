@@ -176,6 +176,14 @@ def apply(root, results, base, batch, reader, today, cache=None):
             identified_on = result.get("identified_on", row.get("identified_on") or today)
             if datetime.date.fromisoformat(identified_on) > datetime.date.fromisoformat(today):
                 raise ValueError(f"{fid}: identified_on is later than the examination")
+        # The page leads with the pair's short title and summary, so a pair must not outlive the result it describes.
+        renamed = result["identification"] != row.get("identification")
+        if result.get("passages"):
+            row["passages"] = result["passages"]
+        elif renamed or "passages" in result:
+            row.pop("passages", None)
+        if status != "identified":
+            row.pop("passages", None)
         row.update(status=status, confidence=confidence, identification=result["identification"],
                    note=result["note"], verify=result.get("verify") or row["record"], examined=today,
                    identified_on=identified_on)

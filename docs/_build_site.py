@@ -86,6 +86,13 @@ th.filtered, th.filtered .filter > button { color:var(--accent); }
 """
 
 
+PAIR_STYLE = """
+.pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:20px; margin:20px 0; max-width:1000px; align-items:start; }
+.pair figure { margin:0; min-width:0; }
+.pair img { width:100%; max-height:340px; object-fit:contain; object-position:left top; display:block; }
+.pair figcaption { font-size:15px; line-height:1.45; margin-top:7px; }
+.pair q { font-style:italic; quotes:none; }
+"""
 INDEX_STYLE = """
 .wrap { padding-top:16px; }
 p.lede { max-width:104ch; margin-bottom:16px; }
@@ -1255,6 +1262,20 @@ def catalogue_change(update, record_url):
             f'<span>{html.escape(update["title"])}</span>{note}</div>')
 
 
+def passage_pair(pair):
+    """The same words on the fragment and in the source, side by side."""
+    def side(s):
+        link = html.escape(s["link"])
+        name = html.escape(s["caption"].replace("*", ""))
+        # The picture repeats the caption link. Keep it out of the tab order and accessibility tree.
+        return (f'<figure><a href="{link}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">'
+                f'<img src="{html.escape(s["image"])}" alt="" loading="lazy"></a>'
+                f'<figcaption><a href="{link}" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" '
+                f'aria-label="{name} (opens in a new tab)">{inline(s["caption"])}</a><br>'
+                f'<q lang="{pair["language"]}">{html.escape(s["words"], quote=False)}</q></figcaption></figure>')
+    return f'<div class="pair">{side(pair["leaf"])}{side(pair["source"])}</div>'
+
+
 def build():
     data = json.loads((ROOT / "data" / "fragments.json").read_text())
     mpo = json.loads((ROOT / "data" / "mpo.json").read_text())
@@ -1347,20 +1368,29 @@ def build():
         crumbs = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · '
                   f'<a href="{catalogue_url}">{catalogue_label}</a> · '
                   f'<a href="{REPO}/tree/main/fragments/{r["id"]}">folder on GitHub</a></nav>')
-        head = (
+        title = (
             f"<h1>{html.escape(r['shelfmark'])} <span style='font-size:.6em;color:var(--muted)'>({r['id']})</span></h1>"
             f'<p class="lede">{html.escape(r["institution"])} · catalogued as {html.escape(r["catalogue_title"])}, {html.escape(r["catalogue_date"])}</p>'
-            f"<p><b>{prose_lang(html.escape(r['identification'], quote=False))}</b></p>"
+        )
+        full = f"<p><b>{prose_lang(html.escape(r['identification'], quote=False))}</b></p>"
+        note = (
             f'<p>{html.escape(r["note"])}</p>'
             # A document with no outside record keeps the catalogue record as `verify`; it has no edition link.
             # An archival document's `verify` is a record of the act (edition, regest, register), not a passage.
             + (f'<p><a href="{html.escape(r["verify"])}">{html.escape(verify_label)}</a> · '
                if r["verify"] != r["record"] else "<p>")
             + f'<a href="{html.escape(r["record"])}">Manuscript images</a></p>'
-            f'<p class="where">Identified <time datetime="{r["identified_on"]}">{r["identified_on"]}</time>.</p>'
-            f'<p><img src="{html.escape(r["thumbnail"].replace("/240,/", "/600,/"))}" alt="{alt}" style="max-width:100%;border:1px solid var(--rule)"></p>'
         )
-        (DOCS / f"{r['id']}.html").write_text(page(f"{r['shelfmark']} · {r['id']}", head + "<details><summary>Readings and comparison details</summary><article>" + md_to_html(md, f"fragments/{r['id']}") + "</article></details>" + record_fields(r, fields), crumbs, image_credit=credit))
+        dated = f'<p class="where">Identified <time datetime="{r["identified_on"]}">{r["identified_on"]}</time>.</p>'
+        picture = f'<p><img src="{html.escape(r["thumbnail"].replace("/240,/", "/600,/"))}" alt="{alt}" style="max-width:100%;border:1px solid var(--rule)"></p>'
+        pair = r.get("passages")
+        if pair:
+            head = (title + f'<p><b>{mark_lang(inline(pair["title"]))}</b></p><p>{mark_lang(inline(pair["summary"]))}</p>'
+                    + passage_pair(pair) + dated)
+            lead = full + note + picture
+        else:
+            head, lead = title + full + note + dated + picture, ""
+        (DOCS / f"{r['id']}.html").write_text(page(f"{r['shelfmark']} · {r['id']}", head + "<details><summary>Readings and comparison details</summary>" + lead + "<article>" + md_to_html(md, f"fragments/{r['id']}") + "</article></details>" + record_fields(r, fields), crumbs, image_credit=credit, extra_style=PAIR_STYLE if pair else ""))
     page_languages()
     build_burndown({r["id"]: r for r in data})
     (DOCS / ".nojekyll").write_text("")

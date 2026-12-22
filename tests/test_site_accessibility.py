@@ -34,8 +34,11 @@ def test_fragment_pictures_are_named_and_index_thumbnails_are_decorative():
     assert 'tabindex="-1" aria-hidden="true"><img' in index
     for path in PAGES:
         if path.name.startswith(("F-", "MPO-")):
-            pictures = re.findall(r'<img\b[^>]* alt="([^"]*)"', path.read_text())
-            assert all(alt.startswith("Fragment ") for alt in pictures), path.name
+            text = path.read_text()
+            # A passage crop repeats its caption link, so it is decorative inside a hidden link.
+            text = re.sub(r'<a [^>]*tabindex="-1" aria-hidden="true"><img [^>]*alt=""[^>]*></a>', "", text)
+            pictures = re.findall(r'<img\b[^>]* alt="([^"]*)"', text)
+            assert pictures and all(alt.startswith("Fragment ") for alt in pictures), path.name
 
 
 def test_filters_announce_their_result():

@@ -159,6 +159,22 @@ independent evidence. Do not fabricate a base to satisfy the schema.
 identification confidence, links, order, identification date, and examination date. An identified row carries a `kind` (theology, law, science, arts, liturgy or document), which the site's filter uses. An archival document's row carries `"document": true` and kind `document`; its `verify` link is a record of the act, shown as "Outside record", and is the catalogue record itself when no outside record exists. `docs/_build_site.py` renders the
 site; CI checks record preservation, data consistency, and generated pages.
 
+An identified row may carry `passages`: one short passage shown at the top of its
+page, on the fragment and in the source side by side, so the match can be
+checked at a glance. The longer note then moves into the comparison details.
+
+- `title`, `summary`: the identification and its main limits in a few plain
+  sentences, no stronger than the note. `*italics*` are allowed.
+- `language`: `la` or `de`, the language of the quoted words.
+- `leaf`, `source`: each with `image` (an IIIF region address on the holding
+  library's or archive.org's server), `link` (the viewer page for that side or
+  page), `caption` (where on the page to look) and `words` (the matching words,
+  a few lines at most, as each image has them).
+
+Look at both crops before recording them: the quoted words must be visible in
+each. `tools/record.py` drops `passages` when the identification changes unless
+the result supplies a new one.
+
 Every identified or partial row also carries a `fragmentarium` block: the
 fields for the Fragmentarium record, in Fragmentarium's own field names and
 style, shown on the site as "Fields for the Fragmentarium record". It holds

@@ -408,6 +408,17 @@ def test_record_preserves_prior_citation_until_explicit_change(recorded):
     assert 'known_from' not in row and row['identified_on'] is None
 
 
+def test_record_keeps_a_passage_pair_only_with_the_result_it_describes(recorded):
+    _, _, apply = recorded
+    pair = {'title': 'Work'}
+    assert apply(passages=pair)['passages'] == pair
+    assert apply(note='reworded')['passages'] == pair
+    assert 'passages' not in apply(identification='Another work')
+    assert apply(identification='Third work', passages=pair)['passages'] == pair
+    assert 'passages' not in apply(identification='Third work', passages=None)
+    assert 'passages' not in apply(status='partial', confidence='low', passages=pair)
+
+
 def snapshot(root):
     return {p.relative_to(root): p.read_bytes() if p.is_file() else None for p in root.rglob('*')}
 
