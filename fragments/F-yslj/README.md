@@ -33,7 +33,7 @@ The [Fragmentarium record](https://fragmentarium.ms/overview/F-yslj) is Stams, S
   - A research reader compared the notes with page images of the 1631 Cologne edition of Henriquez (p. 100 for the tally, pp. 251-253 for Robert).
   - A second research reader compared the Robert lines with page images of the 1623 Brussels edition (pp. 210-211), of the 1631 edition, and of Surius 1572. That reader also confirmed the tally on the 1623 page image. Capgrave was read only in Horstman's 1901 edition text, not on a page image.
 
-  The coordinator read the heading and tally on canvas 0 (2300 x 750 at 2380,4230) on the image ("S. Bern. in peregrinatione Germaniae fecit miracula": Ceci sanati 173, Claudi 158, Contracti 15, Muti 53, Surdi 65, Paralytici 11, Manus aridae 55) and compared it with [Henriquez 1631, p. 100](https://api.digitale-sammlungen.de/iiif/image/v2/bsb10693602_00120/full/1400,/0/default.jpg); the seven numbers agree.
+  The coordinator read the heading and tally on canvas 0 (2300 x 750 at 2380,4230) on the image ("S. Bern. in peregrinatio(n)e germaniae(?) fecit miracula": Ceci sanati 173, Claudi 158, Contracti 15, Muti 53, Surdi 65, Paralytici 11, Manus aridae 55) and compared it with [Henriquez 1631, p. 100](https://api.digitale-sammlungen.de/iiif/image/v2/bsb10693602_00120/full/1400,/0/default.jpg); the seven numbers agree.
 
   Gaps in coverage:
   - Surius's margins were checked only in the 1572 edition; later Surius printings were not.
@@ -48,7 +48,7 @@ Images: [canvas 0, Stams_STA_Frg_174_01r02r](https://fragmentarium.ms/loris/F-ys
 
 | Stams Frg. 174, canvas 0, piece 174-2r | Henriquez, *Fasciculus* (1631) |
 |---|---|
-| 2300 x 750 at 2380,4230: "S. Bern. in peregrinatioe germaniae(?) fecit miracula" | p. 100: "ea quae in sola peregrinatione Germanica fecit" |
+| 2300 x 750 at 2380,4230: "S. Bern. in peregrinatio(n)e germaniae(?) fecit miracula" | p. 100: "ea quae in sola peregrinatione Germanica fecit" |
 | "Ceci sanati 173" | "Centum enim & septuaginta & tres lumine oculorum orbati, meritis sancti viri illuminati sunt" |
 | "Claudi 158" | "gressus item centum & quinquaginta & octo claudis ... restitutus fuit" |
 | "Contracti 15" | "Quindecim contractos ... erexit" |

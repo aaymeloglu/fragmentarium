@@ -4,7 +4,7 @@
 
 Each suspected error was cropped from the image without its expected reading and read by a fresh reader (Claude) who had seen neither the report nor the suspicion. The research reader then decided each case on the image. Readings still in doubt carry (?).
 
-The preserved readings under `fragments/<id>/readings/` are unchanged. Where a source-assisted reading there has the wording in the third column, the fourth column replaces it. No identification or confidence level changed.
+The preserved readings under `fragments/<id>/readings/` are unchanged. Where a source-assisted reading there has the wording under "Was", the wording under "Now" replaces it. No identification or confidence level changed.
 
 | Record | Side | Image box | Was | Now |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ The preserved readings under `fragments/<id>/readings/` are unchanged. Where a s
 | F-2py3 | leaf | [2838,3376,1465,322](https://fragmentarium.ms/loris/F-2py3/Stams_STA_Frg_159_01v_Adl_01v.jpg/2838,3376,1465,322/full/0/default.jpg) | considerantur | secundum tres dimensiones consideratur. Validus vero secundum monitionem. Tenorem enim virtutis significat |
 | F-2py3 | source | [90,1268,1574,228](https://iiif.archive.org/image/iiif/3/articellanuperri00gaze%2Farticellanuperri00gaze_jp2.zip%2Farticellanuperri00gaze_jp2%2Farticellanuperri00gaze_0026.jp2/90,1268,1574,228/full/0/default.jpg) | tenorem esse virtutis significat | tenorem enim virtutis significat |
 | F-3wa4 | leaf | [2680,1300,160,60](https://fragmentarium.ms/loris/F-3wa4/Stams_STA_Frg_085_01r02r.jpg/2680,1300,160,60/full/0/default.jpg) | habeat [short group, unresolved] | habeat ij(obus) r(ec)tis eq(uales) |
-| F-3wa4 | leaf | [4660,1265,150,45](https://fragmentarium.ms/loris/F-3wa4/Stams_STA_Frg_085_01r02r.jpg/4660,1265,150,45/full/0/default.jpg) | Dicat g(itur) | Dicit g(erg)o |
+| F-3wa4 | leaf | [4660,1265,150,45](https://fragmentarium.ms/loris/F-3wa4/Stams_STA_Frg_085_01r02r.jpg/4660,1265,150,45/full/0/default.jpg) | Dicat g(itur) | Dicit (er)go |
 | F-3wa4 | leaf | [4730,1980,340,50](https://fragmentarium.ms/loris/F-3wa4/Stams_STA_Frg_085_01r02r.jpg/4730,1980,340,50/full/0/default.jpg) | Circulo aut(em) q(uonia)m i(m)po(ssibi)le | [C]irculo quoq(ue) q(uonia)m inpo(ssibi)le; not a different lemma |
 | F-3wa4 | leaf | [5355,1595,120,45](https://fragmentarium.ms/loris/F-3wa4/Stams_STA_Frg_085_01r02r.jpg/5355,1595,120,45/full/0/default.jpg) | assumat(ur) | assuma(n)t(ur) |
 | F-5z6w | leaf | [1970,1755,160,70](https://fragmentarium.ms/loris/F-5z6w/Stams_STA_Frg_113_01r.jpg/1970,1755,160,70/full/0/default.jpg) | usque in fine | usque in fine(m) |
@@ -29,7 +29,7 @@ The preserved readings under `fragments/<id>/readings/` are unchanged. Where a s
 | F-aegc | leaf | [3950,940,420,100](https://fragmentarium.ms/loris/F-aegc/Stams_STA_Frg_075_01r02r.jpg/3950,940,420,100/full/0/default.jpg) | efficiat | efficia(n)t(?) |
 | F-aegc | leaf | [4590,840,350,90](https://fragmentarium.ms/loris/F-aegc/Stams_STA_Frg_075_01r02r.jpg/4590,840,350,90/full/0/default.jpg) | deleat? | delea(n)t(?) |
 | F-ag0c | leaf | [2190,660,95,60](https://fragmentarium.ms/loris/F-ag0c/Stams_STA_Frg_007_09v11v_Adl_01v_1_.jpg/2190,660,95,60/full/0/default.jpg) | Aristoteles uir doctissimus | u[b]i(?); the letters look like "voi", not "uir" |
-| F-bhjx | leaf | [2880,1770,410,90](https://fragmentarium.ms/loris/F-bhjx/Stams_STA_Frg_117_01r02r.jpg/2880,1770,410,90/full/0/default.jpg) | dew vrsach dez vnfrides vnder tän(?) sy | dew vrsach dez vnfrides wid(er) layt sy |
+| F-bhjx | leaf | [2880,1770,410,90](https://fragmentarium.ms/loris/F-bhjx/Stams_STA_Frg_117_01r02r.jpg/2880,1770,410,90/full/0/default.jpg) | dew vrsach dez vnfrides vnder tän(?) sy | dew vrsach dez vnfrides wid(er) layt(?) sy |
 | F-bhjx | source | [920,2880,3000,460](https://media.e-codices.ch/iip/ubb/ubb-G2-II-0058/ubb-G2-II-0058_0208r.jp2/920,2880,3000,460/full/0/default.jpg) | dz diu vrsach dez vnwirdez vnder laut(?) sig | dz diu vrsach dez vnwirdez wider lait sig |
 | F-bjvu | leaf | [1630,1460,220,80](https://fragmentarium.ms/loris/F-bjvu/Stams_STA_Frg_187_01v.jpg/1630,1460,220,80/full/0/default.jpg) | per quod uocabat, listed as a variant for "per quem" | p(er) que[m]; not a variant |
 | F-bjvu | leaf | [1750,2210,100,70](https://fragmentarium.ms/loris/F-bjvu/Stams_STA_Frg_187_01v.jpg/1750,2210,100,70/full/0/default.jpg) | Talis locutio est ut supra; "hic" said to be missing | Talis locutio e(st) h(ic) ut sup(ra); not a difference |
@@ -39,7 +39,7 @@ The preserved readings under `fragments/<id>/readings/` are unchanged. Where a s
 | F-cb2e | leaf | [1780,2040,870,170](https://fragmentarium.ms/loris/F-cb2e/Stams_STA_Frg_080_01v.jpg/1780,2040,870,170/full/0/default.jpg) | et edificauit t(ur)rim in me(di)o eius | et edificauit i(n) me(di)o eius t(ur)rim |
 | F-cb2e | leaf | [2320,2790,330,75](https://fragmentarium.ms/loris/F-cb2e/Stams_STA_Frg_080_01v.jpg/2320,2790,330,75/full/0/default.jpg) | t(ur)rim i(d est) in medio(?) | t(ur)rim i(n) medio |
 | F-cb2e | source | [285,955,540,50](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00114305_00413/285,955,540,50/full/0/default.jpg) | ne inimici id est dyaboli contra eam | nec inimici sui id est dyaboli contra eam |
-| F-cb2e | source | [445,375,210,45](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00114305_00413/445,375,210,45/full/0/default.jpg) | xxi (said to differ from "Mt 22" on the leaf) | Mt xxij, as on the leaf; not a difference |
+| F-cb2e | source | [445,375,210,45](https://api.digitale-sammlungen.de/iiif/image/v2/bsb00114305_00413/445,375,210,45/full/0/default.jpg) | xxi (said to differ from "Mt 22" on the leaf) | Mt xxij(?), which agrees with the leaf; not a difference |
 | F-cf1m | leaf | [4290,1985,280,60](https://fragmentarium.ms/loris/F-cf1m/Stams_STA_Frg_092_01v.jpg/4290,1985,280,60/full/0/default.jpg) | ut telum texat | ut telu(m) faciat |
 | F-cf1m | leaf | [4930,1460,130,60](https://fragmentarium.ms/loris/F-cf1m/Stams_STA_Frg_092_01v.jpg/4930,1460,130,60/full/0/default.jpg) | magn[a] et lata ubi | magn[a et] tuta(?) ubi (stained) |
 | F-cf1m | leaf | [5140,1865,310,55](https://fragmentarium.ms/loris/F-cf1m/Stams_STA_Frg_092_01v.jpg/5140,1865,310,55/full/0/default.jpg) | Saturitas autem divitis, with "autem" listed as an added word | Saturitas diuit(is), without "autem"; not an added word |
@@ -93,14 +93,14 @@ The preserved readings under `fragments/<id>/readings/` are unchanged. Where a s
 | F-rqfz | leaf | [4900,2280,320,110](https://fragmentarium.ms/loris/F-rqfz/Stams_STA_Frg_238_01v.jpg/4900,2280,320,110/full/0/default.jpg) | Neq(ue) e(ni)m ultra dispe(n)sabi(s) | Neq(ue) e(n)i(m) mea ultra dispe(n)sabi(s) |
 | F-rqfz | leaf | [5260,1215,300,110](https://fragmentarium.ms/loris/F-rqfz/Stams_STA_Frg_238_01v.jpg/5260,1215,300,110/full/0/default.jpg) | m(ur)m(ur)abat | m(ur)m(ur)aba(n)t |
 | F-ssa8 | leaf | [2540,800,420,80](https://fragmentarium.ms/loris/F-ssa8/Stams_STA_Frg_047_06r09r.jpg/2540,800,420,80/full/0/default.jpg) | pas/cet famelicos | pas/cit famelicu(m)(?) |
-| F-t6qr | leaf | [1705,4855,200,50](https://fragmentarium.ms/loris/F-t6qr/Stams_STA_Frg_254_01r02r.jpg/1705,4855,200,50/full/0/default.jpg) | p(re)sumit(?) | p(re)stamu[s](?) |
+| F-t6qr | leaf | [1705,4855,200,50](https://fragmentarium.ms/loris/F-t6qr/Stams_STA_Frg_254_01r02r.jpg/1705,4855,200,50/full/0/default.jpg) | p(re)sumit(?) | pr(est)amu[s], part of a longer lemma "Ei prestamus" from the text of the law |
 | F-t6qr | leaf | [1705,4950,200,60](https://fragmentarium.ms/loris/F-t6qr/Stams_STA_Frg_254_01r02r.jpg/1705,4950,200,60/full/0/default.jpg) | Re?ictam | Reu(er)enti[a] |
 | F-t6qr | source | [515,1235,375,105](https://iiif.archive.org/image/iiif/3/bub_gb_4tFKnx1BKAYC%2Fbub_gb_4tFKnx1BKAYC_jp2.zip%2Fbub_gb_4tFKnx1BKAYC_jp2%2Fbub_gb_4tFKnx1BKAYC_0497.jp2/515,1235,375,105/full/0/default.jpg) | quorum scientia mundus illuminatur | quorum scientia totus illuminatur mundus |
 | F-t6qr | source | [935,995,375,85](https://iiif.archive.org/image/iiif/3/bub_gb_4tFKnx1BKAYC%2Fbub_gb_4tFKnx1BKAYC_jp2.zip%2Fbub_gb_4tFKnx1BKAYC_jp2%2Fbub_gb_4tFKnx1BKAYC_0497.jp2/935,995,375,85/full/0/default.jpg) | temeratoribus, & illius temporis, si | temeratoribus, & etiam ipsis locorum rectoribus; the leaf has (et) illi(us) t(em)p(or)is [...] / rectorib(us) |
 | F-t8sd | leaf | [2960,640,350,100](https://fragmentarium.ms/loris/F-t8sd/Stams_STA_Frg_039_01r04r.jpg/2960,640,350,100/full/0/default.jpg) | Ut malis gaudeat | what looks like one more letter, not read, stands before "gaudeat" |
 | F-t8sd | leaf | [2230,1890,240,90](https://fragmentarium.ms/loris/F-t8sd/Stams_STA_Frg_039_01v04v.jpg/2230,1890,240,90/full/0/default.jpg) | P. Falsus es. C. non | P. Falsus es? C. no(n)ne |
-| F-v7op | leaf | [2400,1885,1380,130](https://fragmentarium.ms/loris/F-v7op/Stams_STA_Frg_091_01v_1_.jpg/2400,1885,1380,130/full/0/default.jpg) | in es et ac(cusativu)s in em v(e)l en et alii? cas(us) ... de q(ui)b(us)? ... m(enci)o fiant in e sicut n(omi)n(ativu)s | in es et ac(cusativu)s in em s(ecundu)m latina(m) declinac(i)onem et s(ecundu)m grecam / in en et alii casus ab istis ia(m)(?) dictis t(er)i(n)ant(ur) in e |
-| F-v7op | leaf | [2400,3070,1400,150](https://fragmentarium.ms/loris/F-v7op/Stams_STA_Frg_091_01v_1_.jpg/2400,3070,1400,150/full/0/default.jpg) | Hic (con)seq(ue)nt(er) autor ponit [reg]ulam? de defectivo ... Dicit ergo sic | Hic (con)seque(n)t(er) autor ponit [...] de defectivis et cu(m) hoc ostendit / [cuius generis(?)] sint nec non q[ua]l(ite)r declinari habeant. Dicit ergo sic |
+| F-v7op | leaf | [2400,1885,1380,130](https://fragmentarium.ms/loris/F-v7op/Stams_STA_Frg_091_01v_1_.jpg/2400,1885,1380,130/full/0/default.jpg) | in es et ac(cusativu)s in em v(e)l en et alii? cas(us) ... de q(ui)b(us)? ... m(enci)o fiant in e sicut n(omi)n(ativu)s | in es et ac(cusativu)s in em s(ecundu)m latina(m) declinac(i)onem et s(ecundu)m grecam / in en et alii casus ab istis ia(m)(?) dictis t(er)mi(n)ant(ur) in e |
+| F-v7op | leaf | [2400,3070,1400,150](https://fragmentarium.ms/loris/F-v7op/Stams_STA_Frg_091_01v_1_.jpg/2400,3070,1400,150/full/0/default.jpg) | Hic (con)seq(ue)nt(er) autor ponit [reg]ulam? de defectivo ... Dicit ergo sic | Hic (con)seque(n)t(er) autor ponit [...] de defecti(vi)s et cu(m) hoc ostendit / [cuius generis(?)] sint nec no(n) q[ua]l(ite)r declinari habea(n)t. Dicit ergo sic |
 | F-vjii | leaf | [5380,2350,700,170](https://fragmentarium.ms/loris/F-vjii/Stams_STA_Frg_142_01r.jpg/5380,2350,700,170/full/0/default.jpg) | .iiii. uigilias n(ost)re, i(d est) uite n(ost)re; and under Differences: ".iiii. uigilias nostre" without "noctis" | .iiii. uigilias n[...] / n(ost)re; the loss at the edge may be "noctis" |
 | F-wbkk | leaf | [4420,2140,360,115](https://fragmentarium.ms/loris/F-wbkk/Stams_STA_Frg_260_01v04v.jpg/4420,2140,360,115/full/0/default.jpg) | su[a]/uitate, with "suavitate" for "suavitatem" listed as a difference | uitate(m); not a difference |
 | F-wbkk | leaf | [6220,2435,430,110](https://fragmentarium.ms/loris/F-wbkk/Stams_STA_Frg_260_01v04v.jpg/6220,2435,430,110/full/0/default.jpg) | colloquiis? sp(er)/nendo | colloqui sp(er)/nendo |
@@ -121,6 +121,15 @@ The preserved readings under `fragments/<id>/readings/` are unchanged. Where a s
 | F-yslj | leaf | [3600,4220,330,80](https://fragmentarium.ms/loris/F-yslj/Stams_STA_Frg_174_01r02r.jpg/3600,4220,330,80/full/0/default.jpg) | germania | germaniae(?) |
 
 Image boxes are x, y, width, height on the full image.
+
+## Other words corrected in the same passages
+
+These are not counted in the 111.
+
+- F-e8dj: the same red "ag", not "ac", stands at [two more places](https://fragmentarium.ms/loris/F-e8dj/Stams_STA_Frg_146_01v02v.jpg/4680,2320,110,240/full/0/default.jpg) below the first.
+- F-t6qr: the leaf has "(et) illi(us) t(em)p(or)is [...] / rectorib(us)", where the report had "(et) illi(us) t(em)p(or)is s[i]".
+- F-xnhr: the Paris copy also has "Sup(er)sedeatis" and "a nob(is) a(liu)d recep(er)itis", and both copies have "O(mn)ib(us) p(re)termissis inf(ra) tale" in the next formula.
+- F-xnhr: the six [opening formulas on 35_1v](https://fragmentarium.ms/loris/F-xnhr/Stams_STA_Frg_035_01v04v.jpg/4080,1380,570,440/full/0/default.jpg) are now quoted in full; "affectu quo possum" is "O(mn)i affect(i)o(n)e qua possu[m]", and "qua decet" is "q(uan)ta decet".
 
 ## Not changed
 

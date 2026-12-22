@@ -2,7 +2,7 @@
 
 The thirteen paper leaves of this record come from a breviary. A breviary is the book holding the daily Office: psalms, chants, readings and prayers. These leaves are from its sanctorale, the section of saints' days, for September and October, with Matins in the nine-lesson form of secular (non-monastic) use. The twelve single leaves follow the calendar from St Magnus of Füssen (6 September) to St Gallus (16 October), with at least one leaf lost between leaves 2 and 3. Leaf 13 is a bifolium, probably the centre of a gathering, from a spring section: it has May saints (3-25 May) together with temporale texts, the part of the breviary following the church year, here a common of Eastertide and the Vigil and feast of the Ascension. Its layout and script match leaves 1-12, so it probably comes from the same book; how that book's spring section was arranged is not established.
 
-Three of the readings (lessons) were identified and collated:
+Lessons (readings) for four feasts were identified and collated:
 
 - the lessons for **St Magnus** abridge the anonymous *Vita S. Magni* (BHL 5162d);
 - the lesson on **St Lambert** is from Stephen of Liège's *Vita S. Lamberti*;

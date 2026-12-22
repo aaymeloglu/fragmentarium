@@ -1,6 +1,6 @@
 # F-ssa8: Jacobus de Voragine, *Sermones quadragesimales*, Lent weeks 2-4 and Easter Sunday-Monday
 
-Most of the fifteen paper pieces at Stams catalogued as Frg. 47 come from a copy of the *Sermones quadragesimales* (Lenten sermons) of Jacobus de Voragine, OP (d. 1298). The pieces are strips cut from two-column leaves, and two-column leaves in their own right. On eight pieces the text was read and compared with the Venice 1582 edition on its page images. Those pieces carry these sermons:
+Most of the fifteen paper pieces at Stams catalogued as Frg. 47 come from a copy of the *Sermones quadragesimales* (Lenten sermons) of Jacobus de Voragine, OP (d. 1298). The pieces are strips cut from two-column leaves, and two-column leaves in their own right. On seven pieces the text was read and compared with the Venice 1582 edition on its page images. Those pieces carry these sermons:
 
 - the 2nd week of Lent: Wednesday
 - the 3rd week of Lent: Wednesday, Sermo II; Saturday, Sermo I
@@ -21,7 +21,7 @@ The [Fragmentarium record](https://fragmentarium.ms/overview/F-ssa8) is Stams, S
 The record does not name any text. Its physical description fits the images.
 
 - **Identification:** identified, high, for the sermon pieces.
-  - **Basis.** Sustained agreement in wording and sequence with Voragine's *Sermones quadragesimales* on eight pieces: 47_4r/4v, 47_5v, 47_7r, 47_8r, 47_10r, 47_14r, 47_15r and 47_15v. Each was compared with the 1582 edition on page images.
+  - **Basis.** Sustained agreement in wording and sequence with Voragine's *Sermones quadragesimales* on seven pieces: 47_4r/4v, 47_5v, 47_7r, 47_8r, 47_10r, 47_14r and 47_15r/15v. Each was compared with the 1582 edition on page images.
   - **Vincent Ferrer.** His printed Easter Monday sermon reuses Voragine's passage on Christ as pilgrim, which also stands on 47_5r. Ferrer is not the containing work: the copy follows Voragine's sequence across sermon boundaries (the end of the Easter Sunday sermon on 47_5v, the end of Lazarus Sermo I and the opening of Sermo II on 47_4).
   - **Wording.** The differences from the print are of wording, omission and order (listed under Textual evidence).
   - **Provisional pieces.** The text of 47_6, 47_9, 47_11, 47_12, 47_13 and the faces 47_10v and 47_14v was matched only by machine against the edition's OCR, and they are likely from the same work. Their loci are not given here: tested loci of this kind proved wrong twice in three.

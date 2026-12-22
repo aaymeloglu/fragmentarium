@@ -57,7 +57,7 @@ Rudolf II was elected King of the Romans on 27 October 1575, and his chancery co
 | Place | Prag | illegible | Schloss zu Prag |
 | Date | 18. VI. 1601 | \[1601\](?), Roman year 26 | [day illegible] June, Roman year 26 |
 
-The two sheets agree in the blazon wording but differ in spelling ("Gotzhaus"/"Gotshaus"), and their deletions fall in different places. Neither is a copy of the other.
+The two sheets agree in the blazon wording but differ in spelling ("Gotzhaus"/"Gotshaus"), and their deletions fall in different places. Whether either was copied from the other is uncertain.
 
 ## Physical notes and catalogue
 

@@ -24,7 +24,7 @@ The [Fragmentarium record](https://fragmentarium.ms/overview/F-ibi1) describes S
   - An independent reader collated canvas 1 lines 9-18 with the page image of Vat. lat. 1361, fol. 245va-b.
   - A research reader compared canvas 0 lines 8-18 and canvas 1 lines 1-10 with Paxton's printed text of the shared part of the letter. That comparison used Google Books snippets.
   - The independent reader compared canvas 0 lines 1-6 with Pfurtscheller's text of Stams Cod. 17. That comparison also used Google Books snippets, with no page image.
-  - The coordinator read canvas 0 lines 5-7, "...[dis]plicet." / "...in hec credite" / "[Siriciu]s ... ad theodor(um) cordubense(m) ep(iscopu)[m]", on the image.
+  - The coordinator read canvas 0 lines 5-7 on the image, from "[dis]plicet" to the inscription to Theodorus of Cordoba.
   - COORDINATOR CHECK: canvas 1 (Stams_STA_Frg_147_01v), lines 16-18, "decernim(us) inconuulsa. (et) si q(ui)d / eis p(ro)fuerit oblatu(m). n(on) estimet / [re]ligio tua da(m)pnosu(m). ubi ni[chil]", at native box 3420,2950,4200,3300. These are against Vat. lat. 1361, fol. 245v, [page image](https://digi.vatlib.it/iiifimage/MSS_Vat.lat.1361/Vat.lat.1361_0503_fa_0245v.jp2/full/2000,/0/default.jpg).
   - Gaps: Stams Cod. 17, Leipzig 276, Escorial a.II.10 and Kuttner's manuscript were not seen as page images. The upper part of the letter was not collated line by line against Vat. lat. 1361. Nobody outside this research has reviewed the reading.
 
