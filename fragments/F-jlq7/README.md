@@ -54,8 +54,8 @@ Added provisions, box `300,4300,4612,700` ([image](https://fragmentarium.ms/lori
 | [...] ze wort hierinn geschriben und begriffen wern | ze wortt hieinn geschriben vnd begriffen wern |
 | dawider kain unpillich newell noch beswerung | dawider kain vnpillich inuell noch beschwernuss |
 | niemand durch procuratores noch redner mit lon | nyemand durch procuratores, noch redner mit lon noch zerung |
-| kain phleger richter oder richters knecht kain(?) gerichtschreiber noder fronpotten | kain phleger richter oder richters knecht gerichtzschreiber noder oder fronpoten |
-| auslennder verpoten sein alsverre die tewrung machen und gemainen nutz verhindern | auslenndern verpoten sein alsuerre die tewrung machen vnd gemainen nucz verhinderen |
+| kain phleger richter oder richters knecht gerichtschreib(er) noder od(er) fronpot(e)n | kain phleger richter oder richters knecht gerichtzschreiber noder oder fronpoten |
+| aus[...]ndern verbotten sein alsverre die tewrung machen und gemainen nutz verhindern | auslenndern verpoten sein alsuerre die tewrung machen vnd gemainen nucz verhinderen |
 | under sechczehen jaren unverheyratt und nicht wittib | vnder sechzehen jarn vnuerheyrat |
 | ir vaterlich und muterlich erb damit verworcht hab | ir vetterlich vnd mûterlich erb damit verworcht hab |
 | [Ge]ben ist ze Insprugk an Eritag nach unnser lieben frawen tag Assumpcionis Nach Krists unnsers lieben herren gepurd [edge] | ze Insprugk an eritag nach vnserr lieben frawn tag assumpcionis. Nach Kristi vnsers lieben herren gepurde, tausent vierhundert vnd in dem ain vnd fünfczigisten jare |

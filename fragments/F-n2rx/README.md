@@ -48,7 +48,7 @@ Passages collated:
 | 2: Secundo ad illuminandu(m) [marg. intellectu(m) ad] cognicione(m) | ad illuminandum intellectum ad cognitionem |
 | 2: angelus deportauit helye pane(m) subcinericiu(m) et uas aque. et comedit et bibit et ambulauit | portavit ... et comedit et ambulavit |
 | 3: fluxeru(n)t anni circit(er) .xl. et imp(er)atores .vii. fuerunt | imperatores septem |
-| 3: Eo temp(or)e phylippus imp(er)ator ... eccl(es)iam sublimare plurimu(m) intendebant | Eodem tempore ... intebantur |
+| 3: Eo temp(or)e phylippus imp(er)ator ... eccl(es)iam sublimare plurimu(m) intendebant | Eodem tempore ... nitebantur |
 | 3: Nec te moueat quod thesauri quos laurencius dispensauit no(n) dicuntur thesauri imperatoris sed ecclesie. quia potuit esse quod cum ip(s)is thesauris phylippi imperatoris aliquem etiam thesaurum eccl(es)ie dispensauit. | this sentence stands later, after "erogarent" (Maggioni the same) |
 | 3: ¶ Iste phylippus primus imperator fuit qui fidem xp(ist)i recepit. Que(m) origenes ut dicit(ur) ad fidem xp(ist)i conuertit. lic(et) alibi legatur quod b(ea)t(u)s ponci(us) eu(m) conuerterit. | the same |
 | 3: Regnauit aut(em) M° anno ab urbe condita. ut millesimus rome annus xp(ist)o potius qua(m) ydolis dicaretur | Regnavit autem anno M ab urbe condita ... dedicaretur |

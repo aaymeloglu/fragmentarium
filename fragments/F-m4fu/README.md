@@ -75,8 +75,8 @@ Source text from M. Coens, *Analecta Bollandiana* 81 (1963), as shown in Google 
 | Frg. 84, leaf 3r | Stephen of Liège, *Vita S. Lamberti* §5, PL 132, col. 645 |
 |---|---|
 | [H]uius itaque consilii dispensatione reperta immo eam dei disponente clementia · | Hujus itaque consilii dispositione reperta, imo eam Dei disponente clementia, |
-| puer forma conspicuus · sensu docibilissimus · | puer forma conspicuus, sensu docilissimus, |
-| peritissimis uiris [traditur e]ducandus(?) · | peritissimis viris traditur educandus. |
+| puer forma conspicuus · sensu docibillim(us) · | puer forma conspicuus, sensu docilissimus, |
+| p(er)itissi(mi)s uiris t(ra)d(itu)r erud[i]endus · | peritissimis viris traditur educandus. |
 | Ecclesiastica religione admodum insignitur et celestium mysteriorum igneo amore | Ecclesiastica religione admodum insignitur, et coelestium mysteriorum igneo amore |
 
 **Differences.** The lessons shorten and adjust their sources, as an Office book commonly does. Material differences against the texts compared:
@@ -84,9 +84,9 @@ Source text from M. Coens, *Analecta Bollandiana* 81 (1963), as shown in Google 
 - **Eucherius:** word order "et fide nobiliores". The gospel clause ("Euangelici ... reddebant") is replaced by "queque". Krusch's apparatus reports no manuscript with either reading.
 - **Magnus against Coens:** suum/sanctum; a possible added "sublimare"; "cuiuscunque" for "si cuiquam"; "sectatur in pigro(?)" for "calcavit vel impigro"; "sicque" for "factus"; huius/his; paruit/paret; itaque/ergo; "accersiuitque illum ut" for "et accersivit eum, ut acceleraret atque".
 - **Magnus against the *Acta Sanctorum*:** the bishop Tozzo is unnamed; "per dies sedecim laborans" is left out; "conspicis" for "perspicis"; "non desinas auxiliari" for "non desinas opem tuae intercessionis adhibere"; "domino et uenerabili" for "Deo & venerando". At "fidissimum" the manuscript agrees with Coens against the *Acta Sanctorum*'s "fidelissimum".
-- **Lambert:** dispensatione/dispositione; docibilissimus/docilissimus. "Docibilissimus" is also the reading of the *Acta Sanctorum* text of the vita, seen in OCR.
+- **Lambert:** dispensatione/dispositione; docibillimus/docilissimus; erudiendus/educandus. "Docibilissimus" is the reading of the *Acta Sanctorum* text of the vita, seen in OCR.
 
-The Lambert lesson is preceded by a responsory (a chant sung after a lesson) built from §8 of the same vita: "[...] Estimans pro nichilo omnia preter quod erat eterne salutis gracia. V. Celestibus animo inhiabat sese in holocaustum ... mactabat". Cantus Index lists this text as 602157. Leaf 3r col. a has the Lambert heading "Lamperti epi et mris" and the collect, the prayer of the day: "Deus qui ... in ueneratione beati lamperti martiris tui atque pontificis tribuisti".
+The Lambert lesson is preceded by a responsory (a chant sung after a lesson) built from §8 of the same vita: "[...] Estimans pro nichilo omnia preter quod erat eterne salutis gracia. V. Celestibus animo inhere(n)s(?) sese in holocaustum ... mactabat". Cantus Index lists this text as 602157. Leaf 3r col. a has the Lambert heading "Lamperti epi et mris" and the collect, the prayer of the day: "Deus qui ... in ueneratione beati lamperti martiris tui atque pontificis tribuisti".
 
 **Leaves 1v-2v, Nativity of the Virgin.** These hold the Matins lessons from the Song of Songs (Canticles 4-5) and chants whose standard texts are in Cantus Index. Among them are Regali ex progenie (004591), Dignare me laudare te virgo sacrata (002217), Solem justitiae (007677) and the responsory Beatissimae virginis Mariae ... devotissime celebremus. The leaves also have the oration "Supplicationem servorum tuorum" and the Gospel "Liber generationis" (Matthew 1).
 

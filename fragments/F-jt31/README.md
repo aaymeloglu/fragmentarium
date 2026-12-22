@@ -40,6 +40,6 @@ Edition: Thomas Aquinas, *Opera omnia* iussu Leonis XIII, vol. I (Rome 1882), *I
 
 ## The strip and what is not claimed
 
-The strip is cut from a single column, with ruling across the full width and a blank margin on one side. On the recto the line-ends survive and on the verso the line-beginnings, so both faces show the same outer edge of the leaf. Both faces show a top margin. The hand is a small, heavily abbreviated Gothic book hand. A single word stands in the outer margin of the recto beside line 18; it may be a correction ("Sim(pliciter)?") and is not read with certainty.
+The strip is cut from a single column, with ruling across the full width and a blank margin on one side. On the recto the line-ends survive and on the verso the line-beginnings, so both faces show the same outer edge of the leaf. Both faces show a top margin. The hand is a small, heavily abbreviated Gothic book hand. A single word stands in the outer margin of the recto beside line 18; it may be a correction, and it has not been read.
 
 No date or origin is claimed for the fragment. Nothing is claimed about its place among the manuscripts of Thomas's commentary: the two "et ex" readings are shared with different groups of the edition's witnesses and decide nothing.

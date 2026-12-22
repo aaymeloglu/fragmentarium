@@ -10,7 +10,7 @@ The other face of the wrapper carries a German administrative entry made before 
 The [Fragmentarium record](https://fragmentarium.ms/overview/F-yslj) is Stams, Stiftsarchiv, Frg. 174: paper, two fragment items, 318 x 215 mm (measured on Frg. 174_1 as 310/318 x 172/215 mm by Claudia Sojer, Innsbruck), dated 1600-1699, online since 18 September 2021. It has the title "x", no linked description, and two images (174_01r02r and 174_01v02v). The record does not name any text, and its date range fits. Modern pencil notes on the leaves say the sheet was taken from the binding of Stams Cod. XIII n. 1, and give the date "1621 Aug. 29". That date belongs to the German entry and is wrong on the month (see below).
 
 - **Identification:** identified, high, for the notes on the right panel of piece 174-2r. The two parts rest on different evidence.
-  - **The tally.** The heading "S. Bern. in peregrinatio(n)e germania fecit miracula" is followed by seven categories with numbers. These agree in order and in every number with Henriquez's summary of the German journey: "Centum enim & septuaginta & tres lumine oculorum orbati ... illuminati sunt", and so on. The note's "Aliaque innumerabilia" answers Henriquez's "innumerabilia pene miracula".
+  - **The tally.** The heading "S. Bern. in peregrinatio(n)e germaniae(?) fecit miracula" is followed by seven categories with numbers. These agree in order and in every number with Henriquez's summary of the German journey: "Centum enim & septuaginta & tres lumine oculorum orbati ... illuminati sunt", and so on. The note's "Aliaque innumerabilia" answers Henriquez's "innumerabilia pene miracula".
   - **The Robert notes.** They follow Henriquez's life of Robert of Newminster (lib. I, distinctio 11) in sequence and key words, not in continuous wording:
     - his abstinence
     - all his monks predestined except two lay brothers
@@ -48,7 +48,7 @@ Images: [canvas 0, Stams_STA_Frg_174_01r02r](https://fragmentarium.ms/loris/F-ys
 
 | Stams Frg. 174, canvas 0, piece 174-2r | Henriquez, *Fasciculus* (1631) |
 |---|---|
-| 2300 x 750 at 2380,4230: "S. Bern. in peregrinatioe germania fecit miracula" | p. 100: "ea quae in sola peregrinatione Germanica fecit" |
+| 2300 x 750 at 2380,4230: "S. Bern. in peregrinatioe germaniae(?) fecit miracula" | p. 100: "ea quae in sola peregrinatione Germanica fecit" |
 | "Ceci sanati 173" | "Centum enim & septuaginta & tres lumine oculorum orbati, meritis sancti viri illuminati sunt" |
 | "Claudi 158" | "gressus item centum & quinquaginta & octo claudis ... restitutus fuit" |
 | "Contracti 15" | "Quindecim contractos ... erexit" |

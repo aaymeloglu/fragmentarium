@@ -18,7 +18,7 @@ The two images are [0, Stams_STA_Frg_104_01r06r](https://fragmentarium.ms:443/lo
 | --- | --- |
 | 104_2, 0, 4240,290,4880,900 · *sic corp(us) (Christ)i ad sole(m) gr(ati)e … ad igne(m) … i(n)durat(ur) … mirabilia q(ue) erant i(n) manna* | [Borgh. 180, f. 102vb](https://digi.vatlib.it/view/MSS_Borgh.180/0208), *Sic Deus dilexit mundum*. *Sic et corpus Christi ad solem gratie liquescit … ad ignem concupiscentie induratur … mirabilia que … erant in manna.* |
 | 104_2, 0, 4870,290,5600,900 · *Sacietas erit … [in]satiabil(is) null[um] / fastidiu(m) … Rami … i(n) q(ui)b(us) volucres … Pensa ho(mo) ex p(re)dictis* | [F. 103ra](https://digi.vatlib.it/view/MSS_Borgh.180/0209), *Sacietas erit insaciabilis nullum fastidium … Huius ligni rami … in quibus volucres … Pensa homo ex predictis*. |
-| 104_2, 1, 3690,170,4420,1450 · *Nubes iste(?) ap(osto)li (et) docto- / res … aq(ui)s salutarib(us) / repleti s(un)t q(uasi) tot stillas sup(er) terr(am) / cord(is) h(uman)i pluu(n)t* | [F. 103rb](https://digi.vatlib.it/view/MSS_Borgh.180/0209), *Repleti sunt omnes*. *Nubes sunt apostoli et doctores … aquis sapientie salutaribus repleti sunt quasi tot stillas super terram cordis humani pluunt.* |
+| 104_2, 1, 3690,170,4420,1450 · *Nubes s(un)t(?) ap(osto)li (et) docto- / res … aq(ui)s salutarib(us) / repleti s(un)t q(uasi) tot stillas sup(er) terr(am) / cord(is) h(uman)i pluu(n)t* | [F. 103rb](https://digi.vatlib.it/view/MSS_Borgh.180/0209), *Repleti sunt omnes*. *Nubes sunt apostoli et doctores … aqua sapientie salutaris repleti sunt quasi tot stillas super terram cordis humani pluunt.* |
 | 104_2, 1, 4380,170,5080,1450 · *Zach … O si ego hodie(?) … Cu(m) … mu(n)d(us) … bona volu(n)tas* | [Peltier, p. 310a](https://archive.org/details/operaomniasixtiv13bonauoft/page/310/mode/1up), same sermon. *O si ego hodie diabolum … Cum ergo mundus ita incenderetur … thesauri isti sunt bona voluntas.* |
 | 104_2, 1, 5430,160,5790,1360 · *[ve]nenata ar[mata] … ad vulnera(n)[dum] … gladi[us] vulne[rans] / Sagitta … / … Sagitta …* | [F. 107vb](https://digi.vatlib.it/view/MSS_Borgh.180/0218), *Mitte Lazarum*. *Ignita, venenata, armata … armata est ad vulnerandum … gladius vulnerans presentes. Sagitta … absentes … Sagitta vulnerans lingua eorum.* |
 | Same column, lines 10–13 · *li(n)gua(?) … facit … / … q(ui) nu(m)q(uam) … / … dat ysid[orus] / [g]ladiu(m) patie(n)tie(?) …* | F. 107vb, *lingua quandoque facit vulnus … qui numquam sanabitur … consilium dat Ysidorus … gladium patientie*. |
@@ -28,7 +28,7 @@ The two images are [0, Stams_STA_Frg_104_01r06r](https://fragmentarium.ms:443/lo
 
 The sword wounds those present and the arrow reaches the absent. The second *Sagitta* introduces Jeremiah 9. Both copies then cite Acts 2. The abbreviated words after the citation in Stams fit the divided tongues of fire and the transition to preaching in Borgh. 180. The citation is clearer than the damaged words *lingua* and *patientie* above it.
 
-In the Pentecost sermon Stams appears to lack *sapientie* after *aquis*. In the supper sermon it has *obedie(n)[tie]* where the Vatican copy moves directly from the Church to the supper at Bethany. These differences leave the precise version open.
+In the Pentecost sermon Stams has *aq(ui)s salutarib(us)* where Borgh. 180 has *aqua sapientie salutaris*. In the supper sermon it has *obedie(n)[tie]* where the Vatican copy moves directly from the Church to the supper at Bethany. These differences leave the precise version open.
 
 ### Attribution and numbering
 

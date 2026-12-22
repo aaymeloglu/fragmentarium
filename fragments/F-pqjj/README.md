@@ -30,7 +30,7 @@ The display line (about `1700,750,2200,500`) is faded almost to nothing; only ou
 
 Box `1550,1840,5100,700` ([image](https://fragmentarium.ms/loris/F-pqjj/Stams_STA_Frg_201_01v.jpg/1550,1840,5100,700/full/0/default.jpg)).
 
-> [...] derselben Erbens Erben für vnnd für in ewig zeit, diß hernachgeschriben Wappen vnnd Clainot. Mit namen [...] ain schmale Strassen, in weisse vnnd Rotte Rauten Sachsweis außgesetzt, ob vnnd vnnder derselben aber erscheinen[d ...] ain Steechhelm, die Linckhen mit blaw, Rechten Rott vnnd [...] [baiders]eits weissen Helmdeckhen, vnnd darob ainer [...] außwerts kerent, vnnd oben das Linckh in [...] vnnd weisse, das Recht [Horn] aber in Rott [...] tail ainer weissen Windspils mit übergultem Halßbanndt zum Sprung geschickht, Als [in mitte dis]es Briefs gemahlet vnnd mit farben aigentlicher außgestrichen ist, von Newem gnedig[clich ...] der obgenannt Georg Jäger, seine Eheliche Leibs Erben vnnd derselben Erbens Erben [...]
+> [...] derselben Erbens Erben für vnnd für in ewig zeit, diß hernachgeschriben Wappen vnnd Clainot. Mit namen [...] ain schmale Strassen, in weisse vnnd Rotte Rauten Sachsweis außgesetzt, ob vnnd vnnder derselben aber erscheinen[d ...] ain Stechhelm, zur Linckhen mit blaw, Rechten Rott vnnd [...] [baiders]eits weissen Helmdeckhen, vnnd darob ainer [...] außwerts kerent, vnnd deren das Linckh in [...] vnnd weisse, das Recht [Horn] aber in Rott [...] thail aines weissen Windspils mit übergultem Halßbanndt zum Sprung geschickht, Als [in mitte dis]es Briefs gemahlet vnnd mit farben aigentlicher außgestrichen ist, von Newem gnedig[clich ...] der obgenannt Georg Jäger, seine Eheliche Leibs Erben vnnd derselben Erbens Erben [...]
 
 A blank field on the left (about `1600,2050,850,1650`) is left for the painted arms that the blazon refers to; it was never painted, and the lines beside it are indented. The Lehenartikel follows in its usual form ("in Insiglen, Petschafften, Clainoten, Begräbnussen [...] Wappen vnnd Lechens[genossen ...]"), read in outline.
 
@@ -57,7 +57,7 @@ Rudolf II was elected King of the Romans on 27 October 1575, and his chancery co
 | Place | Prag | illegible | Schloss zu Prag |
 | Date | 18. VI. 1601 | \[1601\](?), Roman year 26 | [day illegible] June, Roman year 26 |
 
-The two sheets agree in the blazon wording but differ in spelling and phrasing throughout ("Gotzhaus"/"Gotshaus", "Steechhelm, die Linckhen mit blaw"/"auf dem Schildt ain Stechhelm, zur Linckhen mit blaw"), and their deletions fall in different places. Neither is a copy of the other.
+The two sheets agree in the blazon wording but differ in spelling ("Gotzhaus"/"Gotshaus"), and their deletions fall in different places. Neither is a copy of the other.
 
 ## Physical notes and catalogue
 
