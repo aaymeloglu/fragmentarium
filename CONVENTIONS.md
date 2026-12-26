@@ -80,6 +80,36 @@ without one. A sheet carrying several documents is reported per document, and
 counts say how many distinct acts they represent. A transcription attached to
 the catalogue record is the same object, not an independent record.
 
+## Work titles and attributions
+
+For each public ID in either ledger, add one entry in
+[data/scholarship.json](data/scholarship.json). The page shows it beside the
+proposed catalogue fields. Search the current specialist literature separately
+from the passage comparison. Prefer a work record or critical edition to a
+general author page. Check incipit, text layer, version and numbering before
+reusing an entry. Cite the record or page directly, including its identifier
+where available. Say which source uses which title or attribution when they
+differ. Qualify disputed names in the proposed fields too.
+
+- `ids` lists the exact published records covered. Share an entry across
+  collections only when its title, evidence and qualifications apply to each.
+  Split it for distinct recensions, tables, excerpts or local caveats.
+- Give the `title`, an optional `author`, and `checked` (ISO date of the
+  bibliographic check). In `sources` give each source a `label` and, when
+  available, a direct `url`. Cite print-only sources by page or entry number.
+- Use `status` **reference** for a supporting scholarly or catalogue reference,
+  **qualified** for a specific limitation or disagreement, **open** when the
+  work or attribution lacks a secure modern reference, and **document** for
+  archival descriptions. Write a concise `note` for qualified and open entries.
+  These values concern the name or scope of the work. Identification and
+  confidence remain in the ledgers.
+- For an Office or Mass, identify the chant or lesson and distinguish it from
+  the liturgical use of the book. For an archival act give a descriptive title,
+  linking the regest where available or the holding record otherwise.
+- Revisit the entry whenever the proposed identification changes. Remove an ID
+  on withdrawal, including when a prior publication is found. The site build
+  requires coverage and the tests check the ID sets against both ledgers.
+
 ## Publication
 
 Publish only entries with `status: identified` and `confidence: high`. The site

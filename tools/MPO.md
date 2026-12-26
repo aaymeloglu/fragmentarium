@@ -100,6 +100,10 @@ the ledger, run the following check.
 uv run python tools/mpo_batch.py tally "$plan" "$work/findings"
 ```
 
+For every published MPO ID, check the work title and attribution against a
+specialist reference. Add the ID and evidence to [the work entries](../CONVENTIONS.md#work-titles-and-attributions).
+For a binding strip, distinguish its text from the catalogue title of the host.
+
 Then add the side-by-side passage to each identified record whose source has a
 photograph that can be cropped. Draft the pairs, look at them at page size and
 record them ([CONVENTIONS](../CONVENTIONS.md), "Report and record format").

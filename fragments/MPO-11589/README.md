@@ -1,4 +1,4 @@
-# MPO-11589 · Peter the Chanter, Glose super Unum ex quatuor, The women at the cross, the pierced side and the empty tomb, Matthew 27:55–56, John 19:34 and 20:7–10
+# MPO-11589 · Peter the Chanter (attributed), Glose super Unum ex quatuor, The women at the cross, the pierced side and the empty tomb, Matthew 27:55–56, John 19:34 and 20:7–10
 
 **Identification.** The gloss moves from Mary Magdalene’s position at the cross to the blood and water from Christ’s side. A question about artificially separating water from wine after mixing leads to an objection about transubstantiation.
 

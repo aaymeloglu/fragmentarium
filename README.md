@@ -12,6 +12,11 @@ with a report linking the manuscript passage to the matching edition, and the
 [research progress page](https://aaymeloglu.github.io/fragmentarium/burndown.html) covering every
 Fragmentarium record examined so far.
 
+Each report gives the [work title and sources](data/scholarship.json) above
+the proposed catalogue fields. A title in a printed edition can differ from
+the current catalogue heading. Where authorities disagree, the report gives
+the alternatives and the evidence for each.
+
 Choose a subject to filter the table. Its counts reflect the search, holding and catalogue status.
 **Copy link to view** saves the filters and sort order in a shareable link.
 For example, browse [medicine and science in Stockholm](https://aaymeloglu.github.io/fragmentarium/?holding=Stockholm%2C+Riksarkivet&kind=science#catalogue).

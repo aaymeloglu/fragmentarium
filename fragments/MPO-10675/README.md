@@ -1,4 +1,4 @@
-# MPO-10675 · Antonio Rampegolo, Biblia aurea, Chapters 40–41 and 57 in the Strasbourg edition, on detraction, discord and homicide
+# MPO-10675 · Biblia aurea, Chapters 40–41 and 57 in the Strasbourg edition, on detraction, discord and homicide
 
 **Identification.** The entry on discord links Cain’s envy to Saul’s jealousy, division over Jesus and the dispute over Cornelius’s baptism. The entry on homicide repeats another distinctive outline and sequence of examples in the Biblia aurea.
 
@@ -37,14 +37,14 @@ Normalized assisted reading of the discord outline and selected lines on Bild 1,
 
 The second cause appears to begin *habundantia* where the print on f. 32v has *adiacentia*. The fifth ends in *carnalitatis* against the print’s *cupiditatis*. Stockholm passes directly to the prose without *Corrigitur ex prudentia prelati*. Both accounts move from Cain and Abel to the singing about Saul and David, then to the divided crowd. The print gives the reply as *quia malus est et seducit turbam*. After Cornelius both turn to disputes over property.
 
-On Bild 6 at right, *Homicidia committuntur* heads a second outline ending *sed delinquentium penas pensate*. As on f. 45r, *tanta erat affectio* introduces Saul’s pursuit of David and the killing of the priests. Stockholm shortens the examples, passing to David and Goliath without the print’s Moses, then to Abner and Asahel and to Abimelech’s seventy brothers. Zürich catalogues the print under Antonius de Rampegollis. The two outlines and their accompanying prose strongly support identification of these entries with the *Biblia aurea*. The author’s name follows the print catalogue. The fragment alone cannot establish the title of the entire compilation, its recension or its fourteenth-century dating.
+On Bild 6 at right, *Homicidia committuntur* heads a second outline ending *sed delinquentium penas pensate*. As on f. 45r, *tanta erat affectio* introduces Saul’s pursuit of David and the killing of the priests. Stockholm shortens the examples, passing to David and Goliath without the print’s Moses, then to Abner and Asahel and to Abimelech’s seventy brothers. Zürich catalogues the print under Antonius de Rampegollis. The two outlines and their accompanying prose strongly support identification of these entries with the *Biblia aurea*. The [BnF, CIBN R-16](https://catalogue.bnf.fr/ark:/12148/cb31175509t) assigns the same Strasbourg edition to Bindo de Senis (ISTC ir00020000). The authorship remains open. The fragment alone cannot establish the title of the entire compilation, its recension or its fourteenth-century dating.
 
-The discord and homicide entries on Bilder 1 and 6 closely match chapters 41 and 57 of the Biblia aurea attributed to Antonio Rampegolo. The detraction passage gives a looser parallel to chapter 40.
+The discord and homicide entries on Bilder 1 and 6 closely match chapters 41 and 57 of the Biblia aurea. The detraction passage gives a looser parallel to chapter 40.
 
 ## Sources and coverage
 
 - Riksarkivet, MPO 10675. [Bild 1](https://lbiiif.riksarkivet.se/arkis!R1010675_00001/full/max/0/default.jpg) · [Bild 6](https://lbiiif.riksarkivet.se/arkis!R1010675_00006/full/max/0/default.jpg)
-- Antonius de Rampegollis, Biblia aurea, Strasbourg, Johann Grüninger, 6 December 1496, Zürich, Zentralbibliothek, Raa 63, ff. 32r–v and 45r. [Detraction, chapter 40](https://www.e-rara.ch/i3f/v20/14075324/full/full/0/default.jpg) · [Discord, chapter 41](https://www.e-rara.ch/i3f/v20/14075325/full/full/0/default.jpg) · [Homicide, chapter 57](https://www.e-rara.ch/i3f/v20/14075350/full/full/0/default.jpg) · [Zürich catalogue](https://www.e-rara.ch/zuz/content/titleinfo/14075251) · [Rampegolo, Dizionario Biografico degli Italiani](https://www.treccani.it/enciclopedia/antonio-rampegolo_%28Dizionario-Biografico%29/)
+- Biblia aurea, Strasbourg, Johann Grüninger, 6 December 1496, Zürich, Zentralbibliothek, Raa 63, ff. 32r–v and 45r. [Detraction, chapter 40](https://www.e-rara.ch/i3f/v20/14075324/full/full/0/default.jpg) · [Discord, chapter 41](https://www.e-rara.ch/i3f/v20/14075325/full/full/0/default.jpg) · [Homicide, chapter 57](https://www.e-rara.ch/i3f/v20/14075350/full/full/0/default.jpg) · [Zürich catalogue](https://www.e-rara.ch/zuz/content/titleinfo/14075251) · [Rampegolo, Dizionario Biografico degli Italiani](https://www.treccani.it/enciclopedia/antonio-rampegolo_%28Dizionario-Biografico%29/)
 - [Image packets and reading provenance](../../audits/mpo-random/README.md)
 
 AI readers compared selected passages. The high-confidence identification applies to those passages. Readings recovered during comparison are source-assisted. No human palaeographic review or full transcription has been made. Priority is unverified.

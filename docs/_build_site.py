@@ -16,6 +16,7 @@ import posixpath
 import re
 from collections import Counter
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -1152,6 +1153,55 @@ def build_burndown(done):
     return len(rows), n_done
 
 
+SCHOLARSHIP_STYLE = """
+.scholarship { margin-top:22px; border-top:1px solid var(--rule); max-width:84ch; overflow-wrap:anywhere; }
+.scholarship h2 { font-size:20px; margin:14px 0 4px; }
+.scholarship p { margin:4px 0; }
+.scholarship p:last-child { font-size:16px; }
+.scholarship .entry { display:block; }
+"""
+
+SCHOLARSHIP_HEADINGS = {
+    "reference": "Work and sources",
+    "qualified": "Attribution and scope",
+    "open": "Open question",
+    "document": "Archival record",
+}
+
+
+def scholarship_by_id(entries):
+    """A work may recur in either collection. Never guess from a title or shelfmark."""
+    by_id = {}
+    for entry in entries:
+        for key in entry["ids"]:
+            if key in by_id:
+                raise ValueError(f"Duplicate scholarship entry for {key}")
+            by_id[key] = entry
+    return by_id
+
+
+def scholarship(entry):
+    heading = SCHOLARSHIP_HEADINGS[entry["status"]]
+    title = prose_lang(html.escape(entry["title"], quote=False))
+    author = html.escape(entry.get("author", ""), quote=False)
+    name = f"{author}, " if author else ""
+    note = " " + prose_lang(html.escape(entry["note"], quote=False)) if entry.get("note") else ""
+    refs = []
+    for source in entry["sources"]:
+        ref = html.escape(source["label"], quote=False)
+        if "url" in source:
+            target = urlsplit(source["url"])
+            if target.scheme not in {"https", "http"} or not target.hostname or target.username:
+                raise ValueError(f"Invalid scholarship URL for {entry['title']}")
+            url = html.escape(source["url"])
+            ref = (f'<a href="{url}" target="_blank" rel="noopener noreferrer" '
+                   f'aria-label="{html.escape(source["label"])} (opens in a new tab)">{ref}</a>')
+        refs.append(ref)
+    return (f'<section class="scholarship" aria-labelledby="work-sources">'
+            f'<h2 id="work-sources">{heading}</h2>'
+            f'<p><span class="entry">{name}<i>{title}</i></span>{note}</p><p>{" · ".join(refs)}</p></section>')
+
+
 def record_fields(r, summary="Fields for the Fragmentarium record"):
     """The row's `fragmentarium` block (fields for the Fragmentarium record and description), collapsed at the foot of the page."""
     f = r.get("fragmentarium")
@@ -1283,7 +1333,11 @@ def build():
     published.extend(r for r in mpo_rows(mpo) if publishable(r))
     ordered = sorted(published, key=lambda r: (r["identified_on"], -r["order"]), reverse=True)
     published_ids = {r["id"] for r in published}
+    scholarship_entries = scholarship_by_id(json.loads((ROOT / "data" / "scholarship.json").read_text()))
     updates = json.loads((ROOT / "data/catalogue-updates.json").read_text())
+    missing = published_ids - scholarship_entries.keys()
+    if missing:
+        raise ValueError("Missing entries in data/scholarship.json for " + ", ".join(sorted(missing)))
     updated_count = len(published_ids.intersection(updates))
     # Remove obsolete current reports, including results later withdrawn. Historical runs stay intact.
     for path in (*DOCS.glob("F-*.html"), *DOCS.glob("MPO-*.html")):
@@ -1393,7 +1447,12 @@ def build():
             lead = (full if "title" in pair else "") + (note if "summary" in pair else "") + links + picture
         else:
             head, lead = title + full + note + links + dated + picture, ""
-        (DOCS / f"{r['id']}.html").write_text(page(f"{r['shelfmark']} · {r['id']}", head + "<details><summary>Readings and comparison details</summary>" + lead + "<article>" + md_to_html(md, f"fragments/{r['id']}") + "</article></details>" + record_fields(r, fields), crumbs, image_credit=credit, extra_style=PAIR_STYLE if pair else ""))
+        comparison = ("<details><summary>Readings and comparison details</summary>" + lead
+                      + "<article>" + md_to_html(md, f"fragments/{r['id']}") + "</article></details>")
+        body = head + comparison + scholarship(scholarship_entries[r["id"]]) + record_fields(r, fields)
+        (DOCS / f"{r['id']}.html").write_text(page(
+            f"{r['shelfmark']} · {r['id']}", body, crumbs, image_credit=credit,
+            extra_style=SCHOLARSHIP_STYLE + (PAIR_STYLE if pair else "")))
     page_languages()
     build_burndown({r["id"]: r for r in data})
     (DOCS / ".nojekyll").write_text("")

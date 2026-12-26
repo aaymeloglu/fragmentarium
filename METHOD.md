@@ -90,6 +90,11 @@ are claimed, and explain the differences.
 - **Check the attribution** of the edition or manuscript compared, separately
   from the passage match: title page, colophon, catalogue or scholarship. Keep
   "printed as X" where that is all the source supports.
+- **Check the current work name separately.** Look for a specialist repertory,
+  critical edition or recent study under the incipit and variant titles. Confirm
+  the work, version and passage covered. A print catalogue can preserve a
+  superseded attribution. Record any disagreement and its source in
+  [the work entry](CONVENTIONS.md#work-titles-and-attributions).
 - **Seek a second passage** that could confirm or challenge the identification,
   preferably one not used in discovery. There is no fixed number; choose it for
   its power to separate plausible alternatives. A further match supports the
