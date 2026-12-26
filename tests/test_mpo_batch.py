@@ -137,3 +137,30 @@ def test_saved_leads_distinguish_missing_queries_and_incomplete_search(tmp_path,
     assert "Incomplete" in capsys.readouterr().err
     with pytest.raises(ValueError, match="No query"):
         search.leads(path, ["MPO1"], 1)
+
+
+def test_separate_archive_number(selection):
+    _, work, _ = selection
+    manifest = json.loads((work / "9.json").read_text().replace("R1000009", "R1032104"))
+    manifest["label"] = {"sv": ["Medeltida pergamentomslag, SE/RA/80001/Nr 28001-29000/28037 (1000-tal-1500-tal)"]}
+    row = dict(signatur="28037", iiif_manifest=manifest["id"],
+               bildbetrachter="https://sok.riksarkivet.se/bildvisning/R1032104")
+    assert len(batch.sources(28037, manifest, row)) == 2
+    with pytest.raises(ValueError, match="viewer"):
+        batch.sources(28037, manifest, dict(row, bildbetrachter=row["bildbetrachter"][:-1] + "5"))
+    with pytest.raises(ValueError, match="label"):
+        batch.sources(28037, dict(manifest, label={"sv": ["Nr 1-1000/280370 (1000-tal-1500-tal)"]}), row)
+    with pytest.raises(ValueError, match="photograph"):
+        batch.sources(28037, dict(manifest, items=batch.load(work / "9.json")["items"]), row)
+    with pytest.raises(ValueError, match="label"):
+        batch.sources(32104, manifest, dict(row, signatur="32104"))
+
+
+def test_repeated_archive_number(selection, tmp_path):
+    _, work, _ = selection
+    csv = tmp_path / "duplicate.csv"
+    viewer = "https://sok.riksarkivet.se/bildvisning/R1032104"
+    url = "https://lbiiif.riksarkivet.se/arkis!R1032104/manifest"
+    csv.write_text(f"signatur,iiif_manifest,bildbetrachter\n28037,{url},{viewer}\n32104,{url},{viewer}\n")
+    with pytest.raises(ValueError, match="Repeated archive number"):
+        batch.fetch({"draw": [28037, 32104]}, work, csv)

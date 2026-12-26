@@ -59,8 +59,29 @@ def immutable(path, data):
         path.hardlink_to(staged)
 
 
-def sources(n, manifest):
-    base = f"https://lbiiif.riksarkivet.se/arkis!R1{n:06d}"
+def archive_id(n, row):
+    """Some v1.1 additions use a separate Riksarkivet image series."""
+    nominal = f"R1{n:06d}"
+    if row is None:
+        return nominal
+    match = re.fullmatch(r"https://lbiiif\.riksarkivet\.se/arkis!(R1[0-9]{6})/manifest", row["iiif_manifest"])
+    require(match and int(row["signatur"]) == n, f"Check manifest for MPO {n}")
+    ident = match[1]
+    if ident != nominal or row.get("bildbetrachter"):
+        require(row.get("bildbetrachter") == f"https://sok.riksarkivet.se/bildvisning/{ident}",
+                f"Check viewer for MPO {n}")
+    return ident
+
+
+def sources(n, manifest, row=None):
+    ident = archive_id(n, row)
+    base = f"https://lbiiif.riksarkivet.se/arkis!{ident}"
+    # A separate series may look like the nominal ID of an unrelated record.
+    # Reject conflicting numbers even when the URL follows the usual pattern.
+    numbers = {int(m[1]) for label in manifest.get("label", {}).get("sv", [])
+               if (m := re.search(r"/([0-9]+)(?: |$)", label))}
+    if numbers or ident != f"R1{n:06d}":
+        require(numbers == {n}, f"Check label for MPO {n}")
     require(manifest["id"] == base + "/manifest" and manifest["items"], f"Wrong or empty manifest for MPO {n}")
     views = []
     for bild, canvas in enumerate(manifest["items"], 1):
@@ -84,14 +105,15 @@ def fetch(plan, work, catalogue):
         rows = {int(row["signatur"]): row for row in csv.DictReader(f)
                 if row["signatur"].isdigit() and int(row["signatur"]) in wanted}
     require(rows.keys() == wanted, f"Missing catalogue rows: {sorted(wanted - rows.keys())}")
+    require(len({archive_id(n, row) for n, row in rows.items()}) == len(rows),
+            "Repeated archive number in draw")
     files = []
     immutable(work / "catalogue.json", json.dumps(rows, ensure_ascii=False, indent=2).encode())
     for n in plan["draw"]:
         url = rows[n]["iiif_manifest"]
-        require(url == f"https://lbiiif.riksarkivet.se/arkis!R1{n:06d}/manifest", f"Check manifest for MPO {n}")
         path = work / f"{n}.json"
         raw = path.read_bytes() if path.exists() else fetch_mpo.get(url)
-        views = sources(n, json.loads(raw))
+        views = sources(n, json.loads(raw), rows[n])
         immutable(path, raw)
         for bild, body in enumerate(views, 1):
             path = work / f"{n}-{bild}.jpg"
@@ -113,6 +135,7 @@ def fetch(plan, work, catalogue):
 def prepare(plan, work, verify=False):
     """Reconstruct from the original on freeze to verify both the mapping and the exact PNG."""
     groups = packets(plan)
+    rows = load(work / "catalogue.json")
     immutable_plan = work / "packet-plan.json"
     encoded = json.dumps(plan, indent=2).encode()
     if verify:
@@ -123,7 +146,7 @@ def prepare(plan, work, verify=False):
         directory = work / "readers" / name
         images = []
         for i, (n, bild, rotation) in enumerate(views, 1):
-            bodies = sources(n, load(work / f"{n}.json"))
+            bodies = sources(n, load(work / f"{n}.json"), rows[str(n)])
             require(bild <= len(bodies), f"Missing Bild {bild} for MPO {n}")
             body = bodies[bild - 1]
             raw = (work / f"{n}-{bild}.jpg").read_bytes()
