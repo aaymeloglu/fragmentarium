@@ -1,0 +1,40 @@
+{
+  "packet": "elm",
+  "basis": "Image-only AI reading of the full photograph converted to PNG. The coordinator had preliminary leads from scoping, including a Bible lookup for MPO 26240. The reader saw only the numbered images. Preserved before the batch comparisons.",
+  "images": [
+    {
+      "image": 1,
+      "mpo": 26240,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1026240_00001/full/max/0/default.jpg",
+      "source_sha256": "cfc109a5b895600e651e988db4da5988e6397cdef68ddf8d391a5e6ad06d12a0",
+      "counterclockwise_degrees": 0,
+      "width": 1339,
+      "height": 1739,
+      "png_sha256": "715ba38ba1bb12de6712747e0d56f5306cb75adc94984813b2c1e502b0075729"
+    },
+    {
+      "image": 2,
+      "mpo": 26243,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1026243_00001/full/max/0/default.jpg",
+      "source_sha256": "fd8f2c2851b9c150963211a00fa9501b6a2528fd2a7b1d83d8a6675db052a742",
+      "counterclockwise_degrees": 0,
+      "width": 1323,
+      "height": 1737,
+      "png_sha256": "ceaa39f8d985bbbd0399575c103816beb0372178d75fa24a2875fe0498d9c2da"
+    },
+    {
+      "image": 3,
+      "mpo": 26246,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1026246_00001/full/max/0/default.jpg",
+      "source_sha256": "58099d2c7d19442e67214f36f5bd0085eae8bc7398e6eb0be2a81c33ec0cfc98",
+      "counterclockwise_degrees": 0,
+      "width": 1308,
+      "height": 1728,
+      "png_sha256": "96fceb94d0530de64cc64bf2e1eec7cd3a1e40951684403ec428ea7bfcffb9ba"
+    }
+  ],
+  "response_sha256": "90b61a912641274488bb063758a4a801863fd8afd7ff716b4e151c33db3fe827"
+}
