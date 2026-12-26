@@ -12,11 +12,11 @@ Foot of the right column, first lines of the Isaiah lesson ([detail](https://lbi
 | --- | --- |
 | Propter hoc sciet p(o)p(u)l(u)s meus nome(n) meu(m) in die illa … Qua(m) pulchri | Propter hoc sciet populus meus nomen meum in die illa … Quam pulchri |
 
-The left column includes the commemoration of Anastasia before the communion. A direction for a procession intervenes before the large initial on the right. The introit of the day Mass, the psalm about singing a new song and the collect lead to Isaiah 52:6–7. The edition places the same opening of Isaiah after this collect. Its column 58 carries the sentence across the point where the Stockholm photograph ends. The ordinal or abbreviation in the red Mass heading is not needed to identify the text.
+The left column includes the commemoration of Anastasia before the communion. After the prayers following communion, a rubric for when Christmas falls on a Sunday mentions a procession. The collect Omnipotens sempiterne Deus qui hunc diem runs from the foot of the left column to the top right. The introit of the day Mass, the psalm about singing a new song and the collect lead to Isaiah 52:6–7. The edition places the same opening of Isaiah after this collect. Its column 58 carries the sentence across the point where the Stockholm photograph ends. The red heading appears to read Ad su(m)ma(m) missa(m), for the principal Mass. Dickinson gives ad tertiam Missam, for the third Mass.
 
 The last words on [MPO 26243](../MPO-26243/README.md), *Qua(m) pulchri*, continue with *sup(er) montes pedes* at the top of [MPO 26244](../MPO-26244/README.md). [Column 58](https://archive.org/details/dusumins00cath/page/n144/mode/1up) prints them together. The words establish the sequence of the text. The photographs alone do not establish how the leaves were bound.
 
-A second passage on the same face reads *Puer natus est nobis et filius datus est nobis*. The decorated P supplies the first letter of the Christmas introit. The copy has a further instruction between the two Masses.
+A second passage on the same face reads *Puer natus est nobis et filius datus est nobis*. The decorated P supplies the first letter of the Christmas introit. The red mark b vi above the left column matches the old foliation listed in MPO 26238.
 
 ## Sources and scope
 

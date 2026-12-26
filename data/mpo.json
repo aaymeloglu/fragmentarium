@@ -24006,13 +24006,13 @@
         ]
       ],
       "fragmentarium": {
-        "title": "Missal, Advent readings for John the Baptist",
+        "title": "Missal, Advent readings from Malachi, Matthew and Isaiah",
         "content": [
           {
             "locus": "Bild 1",
             "text_language": "Latin",
-            "title": "Advent readings for John the Baptist",
-            "description": "Malachi on Elijah gives way to Matthew 11:11–15 on John the Baptist. A red heading for Friday then introduces Isaiah 28:16.",
+            "title": "Advent readings from Malachi, Matthew and Isaiah",
+            "description": "Malachi on Elijah gives way to Matthew 11:11–15 on John the Baptist. The red heading before Isaiah 28:16 appears to read Feria vi (Friday). MPO 26238 does not list Friday.",
             "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
           }
         ],
@@ -24034,8 +24034,8 @@
       "status": "identified",
       "confidence": "high",
       "kind": "liturgy",
-      "identification": "Missal, Advent readings for John the Baptist",
-      "note": "Malachi on Elijah gives way to Matthew 11:11–15 on John the Baptist. A red heading for Friday then introduces Isaiah 28:16.",
+      "identification": "Missal, Advent readings from Malachi, Matthew and Isaiah",
+      "note": "Malachi on Elijah gives way to Matthew 11:11–15 on John the Baptist. The red heading before Isaiah 28:16 appears to read Feria vi (Friday). MPO 26238 does not list Friday.",
       "catalogue_date": "15th century (group record MPO 26238)",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026239/manifest",
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026239_00001/full/240,/0/default.jpg",
@@ -24139,18 +24139,22 @@
           "https://archive.org/details/dusumins00cath/page/n125/mode/1up"
         ],
         [
+          "Isaiah 30:28–30, Vulgate",
+          "https://www.biblegateway.com/passage/?search=Isaias+30&version=VULGATE"
+        ],
+        [
           "Dickinson, title page",
           "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
         ]
       ],
       "fragmentarium": {
-        "title": "Missal, Mark 1 and the Christmas Vigil",
+        "title": "Missal, Isaiah 30 and Mark 1 before the Christmas Vigil",
         "content": [
           {
             "locus": "Bild 1",
             "text_language": "Latin",
-            "title": "Mark 1 and the Christmas Vigil",
-            "description": "The end of Mark 1:2–8 runs over the column break. The Christmas Vigil opens immediately below with Hodie scietis, a collect and Isaiah 62:1–4.",
+            "title": "Isaiah 30 and Mark 1 before the Christmas Vigil",
+            "description": "The left column closes a reading from Isaiah 30 and begins Mark 1:2–8. Only the last words of the Gospel run over the column break. The Christmas Vigil opens immediately below with Hodie scietis, a collect and Isaiah 62:1–4.",
             "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
           }
         ],
@@ -24172,8 +24176,8 @@
       "status": "identified",
       "confidence": "high",
       "kind": "liturgy",
-      "identification": "Missal, Mark 1 and the Christmas Vigil",
-      "note": "The end of Mark 1:2–8 runs over the column break. The Christmas Vigil opens immediately below with Hodie scietis, a collect and Isaiah 62:1–4.",
+      "identification": "Missal, Isaiah 30 and Mark 1 before the Christmas Vigil",
+      "note": "The left column closes a reading from Isaiah 30 and begins Mark 1:2–8. Only the last words of the Gospel run over the column break. The Christmas Vigil opens immediately below with Hodie scietis, a collect and Isaiah 62:1–4.",
       "catalogue_date": "15th century (group record MPO 26238)",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026241/manifest",
       "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026241_00001/full/240,/0/default.jpg",
@@ -24228,7 +24232,7 @@
       "image": 1,
       "catalogue": "Missale",
       "location": "Right column, large red L and the first two lines of the genealogy",
-      "cue": "Liber generationis ihesu xp(ist)i filij dauid filij abraham",
+      "cue": "Liber generacionis ihesu xp(ist)i filij dauid filij abraham",
       "reading": "Image packet after a lead",
       "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026242_00001/full/max/0/default.jpg",
       "other_photographs": {},
@@ -24251,7 +24255,7 @@
           "image": "https://lbiiif.riksarkivet.se/arkis!R1026242_00001/558,326,505,280/max/0/default.jpg",
           "link": "https://sok.riksarkivet.se/bildvisning/R1026242_00001",
           "caption": "Bild 1, right column",
-          "words": "Liber generationis ihesu xp(ist)i filij dauid filij abraham"
+          "words": "Liber generacionis ihesu xp(ist)i filij dauid filij abraham"
         },
         "source": {
           "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0140.jp2/183,2584,1105,256/max/0/default.jpg",

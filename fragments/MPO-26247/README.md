@@ -12,7 +12,7 @@ Left column, first staves below the prayer over the offerings ([detail](https://
 | --- | --- |
 | Video celos apertos et ih(esu)m stantem a dextris uirtutis dei | Video cœlos apertos, et Jesum stantem a dextris virtutis Dei |
 
-The prayer after communion names Stephen. The next introit begins at the bottom left and continues at the top right. John is named as apostle and evangelist in the collect below. Despite a red heading that appears to refer to the Apocalypse, the lesson proceeds from the fear of the Lord to wisdom meeting the just man like a mother, then to the bread of life and the water of wisdom. This is Sirach 15:1–5. The print gives the same reading for John. The heading remains uncertain.
+The prayer over the offerings speaks of several saints (illos, gloriosos) where Sarum names Stephen alone. The prayer after communion names Stephen. The next introit begins at the bottom left and continues at the top right. Its psalm begins Bonum est in Mi 66 and Jocunditatem et exsultationem in Sarum. John is named as apostle and evangelist in the collect below. Despite a red heading that appears to refer to the Apocalypse, the lesson proceeds from the fear of the Lord to wisdom meeting the just man like a mother, then to the bread of life and the water of wisdom. This is Sirach 15:1–5. The print gives the same reading for John under Lectio libri Sapientiæ. The manuscript heading remains uncertain.
 
 A second passage on the same face reads *Qui timet d(omi)n(u)m faciet bona*. The right column reads the Lord where the print reads God. The text continues with the same image of the mother.
 

@@ -1,6 +1,6 @@
-# MPO-26239 · Advent readings for John the Baptist
+# MPO-26239 · Advent readings from Malachi, Matthew and Isaiah
 
-Malachi on Elijah gives way to Matthew 11:11–15 on John the Baptist. A red heading for Friday then introduces Isaiah 28:16.
+Malachi on Elijah gives way to Matthew 11:11–15 on John the Baptist. The red heading before Isaiah 28:16 appears to read Feria vi (Friday). MPO 26238 does not list Friday.
 
 The passage on [Bild 1](https://lbiiif.riksarkivet.se/arkis!R1026239_00001/full/max/0/default.jpg) is identified with high confidence. The [MPO catalogue, version 1.1](https://zenodo.org/records/24537476) lists [this leaf](https://sok.riksarkivet.se/bildvisning/R1026239) under A 103 b 54, CCM Mi 66, as *Missale*. MPO 26238 gives the fifteenth-century date and occasions for the group. The individual record has no contents entry.
 
@@ -12,9 +12,9 @@ Right column, Gospel after the red Matthew heading ([detail](https://lbiiif.riks
 | --- | --- |
 | non surrexit int(er) natos mulieru(m) maior ioha(n)ne baptista | inter natos mulierum non surrexit major Johanne Baptista |
 
-The reading in the left column skips from the swift witness in Malachi 3:5 to the furnace in 4:1. At the top right the promise to send Elijah leads into the Gospel about John. The same Gospel closes with the appeal to those with ears to hear in both witnesses. The Friday rubric below it is particularly useful. Both books turn to Isaiah, but Mi 66 opens with the foundation stone in Zion and Sarum with watchmen on the walls of Jerusalem (Isaiah 62:6). The Gospel can be placed without assuming identical weekday readings.
+The reading in the left column skips from the swift witness in Malachi 3:5 to the furnace in 4:1. At the top right the promise to send Elijah leads into the Gospel about John. Sarum assigns this Gospel to Wednesday of the second week of Advent, preceded there by Zechariah 8:3–8. The photograph names neither the day of the Gospel nor the week. Only the Gospel matches among the three readings. Under the Friday rubric Mi 66 opens with the foundation stone in Zion, while Sarum has watchmen on the walls of Jerusalem (Isaiah 62:6).
 
-A second passage on the same face reads *Feria vi … Ecce ego mittam in fundamentis syon*. The lower red heading and the opening beneath it give the day and the start of a second lesson. The ellipsis skips the title and introductory formula.
+A second passage on the same face reads *Feria vi … Ecce ego mittam in fundame(n)tis syon*. The small numeral in the [red heading](https://lbiiif.riksarkivet.se/arkis!R1026239_00001/570,1130,560,280/max/0/default.jpg) appears to be vi. The weekday rests on this reading of the rubric. The ellipsis skips the title and introductory formula.
 
 ## Sources and scope
 

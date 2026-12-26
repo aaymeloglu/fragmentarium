@@ -12,9 +12,9 @@ Right column, the answer to John’s disciples below the staves ([detail](https:
 | --- | --- |
 | Ceci uident claudi ambulant leprosi mundant(ur) surdi audiunt | Cæci vident, claudi ambulant, leprosi mundantur, surdi audiunt |
 
-The large red F opens Paul’s account of the stewards of the mysteries of God. The music crosses the column boundary. After the petition for God to stir up his power, John sends his disciples to ask Jesus whether he is the one to come. The printed Mass for the third Sunday of Advent has the same readings and intervening chants, but inserts a sequence before the Gospel. Here Matthew begins directly under the Alleluia verse. The lower edge interrupts the Gospel.
+The top line closes the Sunday collect with a request for light at the Lord’s coming (col. 27). The large red F opens Paul’s account of the stewards of the mysteries of God. The music crosses the column boundary. After the petition for God to stir up his power, John sends his disciples to ask Jesus whether he is the one to come. The printed Mass for the third Sunday of Advent has the same readings and intervening chants, but inserts a sequence before the Gospel. Here Matthew begins directly under the Alleluia verse. The photographed side ends during the Gospel.
 
-A second passage on the same face reads *inter dispensatores ut fidelis q(ui)s inueniat(ur)*. The requirement to be found faithful locates the left column at 1 Corinthians 4:2. The passage opposite is Matthew 11:5.
+A second passage on the same face reads *inter dispensatores ut fidel(is) q(ui)s inueniat(ur)*. The requirement to be found faithful locates the left column at 1 Corinthians 4:2. The passage opposite is Matthew 11:5.
 
 ## Sources and scope
 

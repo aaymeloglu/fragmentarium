@@ -12,7 +12,7 @@ Left column, first two staves under the feast heading ([detail](https://lbiiif.r
 | --- | --- |
 | Etenim sederunt principes et aduersum me loquebantur | Etenim sederunt principes et adversum me loquebantur |
 
-The prayer above the red heading asks that the Saviour grant immortality. Under the green E the princes speak against the singer. The collect asks for the grace to love enemies. The lesson follows Stephen from the debate with the synagogue to the stoning, passing directly from Acts 6:10 to 7:54. The print makes the same jump. The fragment breaks off during Stephen’s prayer for his persecutors.
+The prayer above the red heading asks that the Saviour grant immortality. Under the green E the princes speak against the singer. The collect asks for the grace to love enemies. The lesson follows Stephen from the debate with the synagogue to the stoning, passing directly from Acts 6:10 to 7:54. The print makes the same jump. The photographed side ends during Stephen’s prayer for his persecutors. The red mark b viii at the head matches the old foliation in MPO 26238.
 
 A second passage on the same face reads *et spiritui qui loquebatur. Audientes aut(em) hec*. The abrupt change in the right column joins two separate chapters in a single liturgical reading.
 

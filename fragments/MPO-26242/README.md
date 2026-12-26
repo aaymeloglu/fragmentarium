@@ -10,9 +10,11 @@ Right column, large red L and the first two lines of the genealogy ([detail](htt
 
 | [Mi 66, Bild 1](https://lbiiif.riksarkivet.se/arkis!R1026242_00001/full/max/0/default.jpg) | [Sarum Missal, col. 47](https://archive.org/details/dusumins00cath/page/n139/mode/1up) |
 | --- | --- |
-| Liber generationis ihesu xp(ist)i filij dauid filij abraham | Liber generationis Jesu Christi filii David, filii Abraham |
+| Liber generacionis ihesu xp(ist)i filij dauid filij abraham | Liber generationis Jesu Christi filii David, filii Abraham |
 
-The communion announces that all flesh will see salvation. The prayer that follows ends with the mystery by which the congregation is fed. Below it the red instruction names the genealogy and refers to a subdeacon carrying the Gospel book. The greeting crosses the columns, followed by Matthew’s title and the succession from Abraham through Isaac and Jacob to Judah and his brothers. Sarum also sets the genealogy after the Vigil prayers under Christmas night. Its direction for the deacon is shorter. The exact wording of the procession rubric on the leaf remains uncertain.
+The left column opens with the end of the offertory Tollite portas and the prayer Da nobis (col. 48). The communion announces that all flesh will see salvation. The prayer that follows ends with the mystery by which the congregation is fed. The red instruction appears to place the procession after the ninth responsory. It mentions candles, a censer and a subdeacon carrying the Gospel book. The greeting crosses the columns. The genealogy runs from Abraham down to Boaz and Obed, where later writing crosses the last line.
+
+Sarum also places the genealogy under Christmas night after the Vigil prayers. The closest parallel to the procession is the Gradual rubric in Dickinson’s footnote across cols. 47–48. It directs the deacon and his attendants to proceed during the ninth responsory and gives the greeting and Gospel introduction. Some abbreviations in the manuscript rubric remain uncertain.
 
 A second passage on the same face reads *mysterio pascimur et potam(ur)*. The closing words of the left-column prayer also appear in the postcommunion of the Vigil in the print.
 

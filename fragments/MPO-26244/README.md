@@ -16,7 +16,7 @@ The mountains and the messenger’s feet continue Isaiah 52:7. The watchmen rais
 
 The last words on [MPO 26243](../MPO-26243/README.md), *Qua(m) pulchri*, continue with *sup(er) montes pedes* at the top of [MPO 26244](../MPO-26244/README.md). [Column 58](https://archive.org/details/dusumins00cath/page/n144/mode/1up) prints them together. The words establish the sequence of the text. The photographs alone do not establish how the leaves were bound.
 
-A second passage on the same face reads *Multifariam multisq(ue) modis olim d(eu)s*. The start of Hebrews in the lower left column has Multifariam where Dickinson prints Multifarie. The two texts continue with the prophets and the Son.
+A second passage on the same face reads *multisq(ue) modis olim d(eu)s*. The [opening word of Hebrews](https://lbiiif.riksarkivet.se/arkis!R1026244_00001/130,700,490,235/max/0/default.jpg) appears to be Multipharie. A crease obscures the ending. Dickinson prints Multifarie in column 59. Both texts continue with the prophets and the Son.
 
 ## Sources and scope
 
