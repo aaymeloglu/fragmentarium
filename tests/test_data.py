@@ -206,6 +206,19 @@ def mpo_packet_records(batch):
     return records
 
 
+def test_ps45_readings_cover_the_published_photographs():
+    packets = mpo_packet_records("mpo-ps45")
+    rows = {r["mpo"]: r for r in MPO["matches"]}
+    expected = {}
+    for n in (28037, 28038, 28039, 28040, 28042, 28043):
+        row = rows[n]
+        photos = {f'Bild {row["image"]}': row["photograph"], **row["other_photographs"]}
+        # Bild 1 repeats Bild 2 with a colour target.
+        for bild in range(2, 5 if n == 28042 else 6):
+            expected[n, bild] = photos[f"Bild {bild}"]
+    assert packets == expected
+
+
 def test_mpo_batch_readings():
     rows = {r["mpo"]: r for r in MPO["matches"]}
     second = mpo_packet_records("mpo-second")
