@@ -136,6 +136,14 @@ def test_fragmentarium_block_on_identified_and_partial_rows():
             assert item.get("title"), (r["id"], "content items need a title")
 
 
+# In MPO v1.1 the recently digitised Ps 45 wrappers have separate image
+# numbers. Keep the catalogue crosswalk independent of the report URLs.
+def mpo_archive_id(n):
+    separate = {28037: "R1032104", 28038: "R1032105", 28039: "R1032106",
+                28040: "R1032107", 28042: "R1032108", 28043: "R1032109"}
+    return separate.get(n, f"R1{n:06d}")
+
+
 def test_mpo_reports_and_index():
     from html import escape
     index = (ROOT / "docs/index.html").read_text()
@@ -162,8 +170,9 @@ def test_mpo_reports_and_index():
         assert r["reading"] in {"Image packet before search", "Image packet after a lead", "Source-assisted"}
         if r["reading"] == "Source-assisted":
             assert r["print"] and r["print_location"]
-        assert r["viewer"].endswith(f'/R1{r["mpo"]:06d}')
-        assert f'R1{r["mpo"]:06d}_{r["image"]:05d}/' in r["photograph"]
+        archive_id = mpo_archive_id(r["mpo"])
+        assert r["viewer"].endswith(f'/{archive_id}')
+        assert f'{archive_id}_{r["image"]:05d}/' in r["photograph"]
         assert r["kind"] in KINDS
         row, = (tr for tr in table.split("<tr") if f'href="{r["id"]}.html"' in tr)
         assert f'data-id="{r["id"]}"' in row
@@ -192,7 +201,7 @@ def mpo_packet_records(batch):
             n = image["mpo"]
             key = (n, image["bild"])
             assert key not in records
-            assert f'R1{n:06d}_{image["bild"]:05d}/' in image["source"]
+            assert f'{mpo_archive_id(n)}_{image["bild"]:05d}/' in image["source"]
             records[key] = image["source"]
     return records
 

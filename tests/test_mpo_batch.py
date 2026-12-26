@@ -137,3 +137,18 @@ def test_saved_leads_distinguish_missing_queries_and_incomplete_search(tmp_path,
     assert "Incomplete" in capsys.readouterr().err
     with pytest.raises(ValueError, match="No query"):
         search.leads(path, ["MPO1"], 1)
+
+
+def test_separate_archive_number(selection):
+    _, work, _ = selection
+    manifest = json.loads((work / "9.json").read_text().replace("R1000009", "R1032104"))
+    manifest["label"] = {"sv": ["Medeltida pergamentomslag, Nr 1-1000/9 (1000-tal-1500-tal)"]}
+    row = dict(signatur="9", iiif_manifest=manifest["id"],
+               bildbetrachter="https://sok.riksarkivet.se/bildvisning/R1032104")
+    assert len(batch.sources(9, manifest, row)) == 2
+    with pytest.raises(ValueError, match="viewer"):
+        batch.sources(9, manifest, dict(row, bildbetrachter=row["bildbetrachter"][:-1] + "5"))
+    with pytest.raises(ValueError, match="label"):
+        batch.sources(9, dict(manifest, label={"sv": ["Nr 1-1000/90 (1000-tal-1500-tal)"]}), row)
+    with pytest.raises(ValueError, match="photograph"):
+        batch.sources(9, dict(manifest, items=batch.load(work / "9.json")["items"]), row)
