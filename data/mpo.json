@@ -23980,6 +23980,633 @@
       "verify": "https://digital.francke-halle.de/download/pdf/491425.pdf#page=14",
       "print": "Quidam monachi abbatem pomposianum de crimine simonie dilapidationis periurii … monachis et abbate contendentibus … obmissa instantia denuntiationis … per viam inquisitionis ex officio",
       "print_location": "Lyon 1532, Licet hely, Casus, last line of f. 29vb and first seven lines of f. 30ra"
+    },
+    {
+      "mpo": 26239,
+      "codex": "CCM Mi 66",
+      "host": "A 103 b 54",
+      "sample": "Mi 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1026239",
+      "source_links": [
+        [
+          "Sarum Missal, cols. 25–26",
+          "https://archive.org/details/dusumins00cath/page/n128/mode/1up"
+        ],
+        [
+          "Malachi 3–4, Vulgate",
+          "https://www.biblegateway.com/passage/?search=Malachias+3-4&version=VULGATE"
+        ],
+        [
+          "Isaiah 28:16, Vulgate",
+          "https://www.biblegateway.com/passage/?search=Isaias+28%3A16&version=VULGATE"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Advent readings for John the Baptist",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Advent readings for John the Baptist",
+            "description": "Malachi on Elijah gives way to Matthew 11:11–15 on John the Baptist. A red heading for Friday then introduces Isaiah 28:16.",
+            "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), cols. 25–26."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Missale",
+      "location": "Right column, Gospel after the red Matthew heading",
+      "cue": "non surrexit int(er) natos mulieru(m) maior ioha(n)ne baptista",
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026239_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-26239",
+      "order": 286,
+      "identified_on": "2026-12-26",
+      "examined": "2026-12-26",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Advent readings for John the Baptist",
+      "note": "Malachi on Elijah gives way to Matthew 11:11–15 on John the Baptist. A red heading for Friday then introduces Isaiah 28:16.",
+      "catalogue_date": "15th century (group record MPO 26238)",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026239/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026239_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n128/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1026239_00001/564,612,502,228/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1026239_00001",
+          "caption": "Bild 1, right column",
+          "words": "non surrexit int(er) natos mulieru(m) maior ioha(n)ne baptista"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0129.jp2/205,2899,1095,231/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n128/mode/1up",
+          "caption": "Sarum Missal, ed. Dickinson, col. 25",
+          "words": "inter natos mulierum non surrexit major Johanne Baptista"
+        }
+      }
+    },
+    {
+      "mpo": 26240,
+      "codex": "CCM Mi 66",
+      "host": "A 103 b 55",
+      "sample": "Mi 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1026240",
+      "source_links": [
+        [
+          "Sarum Missal, cols. 27–28",
+          "https://archive.org/details/dusumins00cath/page/n129/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Third Sunday of Advent",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Third Sunday of Advent",
+            "description": "The lesson from 1 Corinthians 4:1–5 and the Gospel from Matthew 11:2 onward enclose the gradual Qui sedes and the Alleluia verse Excita Domine.",
+            "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), cols. 27–28."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Missale",
+      "location": "Right column, the answer to John’s disciples below the staves",
+      "cue": "Ceci uident claudi ambulant leprosi mundant(ur) surdi audiunt",
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026240_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-26240",
+      "order": 287,
+      "identified_on": "2026-12-26",
+      "examined": "2026-12-26",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Third Sunday of Advent",
+      "note": "The lesson from 1 Corinthians 4:1–5 and the Gospel from Matthew 11:2 onward enclose the gradual Qui sedes and the Alleluia verse Excita Domine.",
+      "catalogue_date": "15th century (group record MPO 26238)",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026240/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026240_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n129/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1026240_00001/573,778,501,223/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1026240_00001",
+          "caption": "Bild 1, right column",
+          "words": "Ceci uident claudi ambulant leprosi mundant(ur) surdi audiunt"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0130.jp2/1318,1260,1102,325/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n129/mode/1up",
+          "caption": "Sarum Missal, ed. Dickinson, col. 28",
+          "words": "Cæci vident, claudi ambulant, leprosi mundantur, surdi audiunt"
+        }
+      }
+    },
+    {
+      "mpo": 26241,
+      "codex": "CCM Mi 66",
+      "host": "A 103 b 57",
+      "sample": "Mi 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1026241",
+      "source_links": [
+        [
+          "Sarum Missal, cols. 45–46",
+          "https://archive.org/details/dusumins00cath/page/n138/mode/1up"
+        ],
+        [
+          "Sarum Missal, cols. 19–20",
+          "https://archive.org/details/dusumins00cath/page/n125/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Mark 1 and the Christmas Vigil",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Mark 1 and the Christmas Vigil",
+            "description": "The end of Mark 1:2–8 runs over the column break. The Christmas Vigil opens immediately below with Hodie scietis, a collect and Isaiah 62:1–4.",
+            "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), cols. 45–46, 19–20."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Missale",
+      "location": "Right column, first music below the Vigil rubric",
+      "cue": "Hodie scietis quia ueniet dominus",
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026241_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-26241",
+      "order": 288,
+      "identified_on": "2026-12-26",
+      "examined": "2026-12-26",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Mark 1 and the Christmas Vigil",
+      "note": "The end of Mark 1:2–8 runs over the column break. The Christmas Vigil opens immediately below with Hodie scietis, a collect and Isaiah 62:1–4.",
+      "catalogue_date": "15th century (group record MPO 26238)",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026241/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026241_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n138/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1026241_00001/615,211,534,235/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1026241_00001",
+          "caption": "Bild 1, right column",
+          "words": "Hodie scietis quia ueniet dominus"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0139.jp2/187,1291,1095,249/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n138/mode/1up",
+          "caption": "Sarum Missal, ed. Dickinson, col. 45",
+          "words": "Hodie scietis quia veniet Dominus"
+        }
+      }
+    },
+    {
+      "mpo": 26242,
+      "codex": "CCM Mi 66",
+      "host": "A 103 b 58",
+      "sample": "Mi 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1026242",
+      "source_links": [
+        [
+          "Sarum Missal, cols. 47–48",
+          "https://archive.org/details/dusumins00cath/page/n139/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Christmas Vigil and the sung genealogy",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Christmas Vigil and the sung genealogy",
+            "description": "After the Vigil communion and prayer, a red instruction introduces the sung genealogy of Christ from Matthew 1. The names carry the music down the right column.",
+            "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), cols. 47–48."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Missale",
+      "location": "Right column, large red L and the first two lines of the genealogy",
+      "cue": "Liber generationis ihesu xp(ist)i filij dauid filij abraham",
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026242_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-26242",
+      "order": 289,
+      "identified_on": "2026-12-26",
+      "examined": "2026-12-26",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Christmas Vigil and the sung genealogy",
+      "note": "After the Vigil communion and prayer, a red instruction introduces the sung genealogy of Christ from Matthew 1. The names carry the music down the right column.",
+      "catalogue_date": "15th century (group record MPO 26238)",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026242/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026242_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n139/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1026242_00001/558,326,505,280/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1026242_00001",
+          "caption": "Bild 1, right column",
+          "words": "Liber generationis ihesu xp(ist)i filij dauid filij abraham"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0140.jp2/183,2584,1105,256/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n139/mode/1up",
+          "caption": "Sarum Missal, ed. Dickinson, col. 47",
+          "words": "Liber generationis Jesu Christi filii David, filii Abraham"
+        }
+      }
+    },
+    {
+      "mpo": 26243,
+      "codex": "CCM Mi 66",
+      "host": "A 103 b 59",
+      "sample": "Mi 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1026243",
+      "source_links": [
+        [
+          "Sarum Missal, cols. 57–58",
+          "https://archive.org/details/dusumins00cath/page/n144/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Christmas Day, from the dawn Mass to the day Mass",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Christmas Day, from the dawn Mass to the day Mass",
+            "description": "The communion Exulta filia Syon and a prayer mentioning Anastasia belong to the earlier Mass. The large decorated P begins Puer natus est. The Isaiah lesson at the foot continues on MPO 26244.",
+            "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), cols. 57–58."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Missale",
+      "location": "Foot of the right column, first lines of the Isaiah lesson",
+      "cue": "Propter hoc sciet p(o)p(u)l(u)s meus nome(n) meu(m) in die illa … Qua(m) pulchri",
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026243_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-26243",
+      "order": 290,
+      "identified_on": "2026-12-26",
+      "examined": "2026-12-26",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Christmas Day, from the dawn Mass to the day Mass",
+      "note": "The communion Exulta filia Syon and a prayer mentioning Anastasia belong to the earlier Mass. The large decorated P begins Puer natus est. The Isaiah lesson at the foot continues on MPO 26244.",
+      "catalogue_date": "15th century (group record MPO 26238)",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026243/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026243_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n144/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1026243_00001/620,1203,529,271/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1026243_00001",
+          "caption": "Bild 1, right column",
+          "words": "Propter hoc sciet p(o)p(u)l(u)s meus nome(n) meu(m) in die illa … Qua(m) pulchri"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0145.jp2/1335,3118,1091,389/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n144/mode/1up",
+          "caption": "Sarum Missal, ed. Dickinson, col. 58",
+          "words": "Propter hoc sciet populus meus nomen meum in die illa … Quam pulchri"
+        }
+      }
+    },
+    {
+      "mpo": 26244,
+      "codex": "CCM Mi 66",
+      "host": "A 103 b 60",
+      "sample": "Mi 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1026244",
+      "source_links": [
+        [
+          "Sarum Missal, cols. 57–58",
+          "https://archive.org/details/dusumins00cath/page/n144/mode/1up"
+        ],
+        [
+          "Sarum Missal, cols. 59–60",
+          "https://archive.org/details/dusumins00cath/page/n145/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Christmas Day, Isaiah followed by Hebrews",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Christmas Day, Isaiah followed by Hebrews",
+            "description": "The opening completes the sentence left unfinished on MPO 26243. Isaiah 52:7–10 leads to Hebrews 1:1–12 and the gradual Viderunt omnes.",
+            "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), cols. 57–58, 59–60."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Missale",
+      "location": "Head of the left column, continuation of Isaiah 52:7",
+      "cue": "sup(er) montes pedes annu(n)ciantis",
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026244_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-26244",
+      "order": 291,
+      "identified_on": "2026-12-26",
+      "examined": "2026-12-26",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Christmas Day, Isaiah followed by Hebrews",
+      "note": "The opening completes the sentence left unfinished on MPO 26243. Isaiah 52:7–10 leads to Hebrews 1:1–12 and the gradual Viderunt omnes.",
+      "catalogue_date": "15th century (group record MPO 26238)",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026244/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026244_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n144/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1026244_00001/115,181,532,228/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1026244_00001",
+          "caption": "Bild 1, left column",
+          "words": "sup(er) montes pedes annu(n)ciantis"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0145.jp2/1335,3251,1091,256/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n144/mode/1up",
+          "caption": "Sarum Missal, ed. Dickinson, col. 58",
+          "words": "super montes pedes annunciantis"
+        }
+      }
+    },
+    {
+      "mpo": 26245,
+      "codex": "CCM Mi 66",
+      "host": "A 103 b 61",
+      "sample": "Mi 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1026245",
+      "source_links": [
+        [
+          "Sarum Missal, cols. 61–62",
+          "https://archive.org/details/dusumins00cath/page/n146/mode/1up"
+        ],
+        [
+          "Sarum Missal, cols. 63–64",
+          "https://archive.org/details/dusumins00cath/page/n147/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Christmas Day to the Mass of St Stephen",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Christmas Day to the Mass of St Stephen",
+            "description": "The last Christmas prayer gives way to St Stephen’s introit Etenim sederunt principes. His collect and the composite lesson from Acts 6 and 7 follow.",
+            "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), cols. 61–62, 63–64."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Missale",
+      "location": "Left column, first two staves under the feast heading",
+      "cue": "Etenim sederunt principes et aduersum me loquebantur",
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026245_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-26245",
+      "order": 292,
+      "identified_on": "2026-12-26",
+      "examined": "2026-12-26",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Christmas Day to the Mass of St Stephen",
+      "note": "The last Christmas prayer gives way to St Stephen’s introit Etenim sederunt principes. His collect and the composite lesson from Acts 6 and 7 follow.",
+      "catalogue_date": "15th century (group record MPO 26238)",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026245/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026245_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n146/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1026245_00001/160,456,523,280/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1026245_00001",
+          "caption": "Bild 1, left column",
+          "words": "Etenim sederunt principes et aduersum me loquebantur"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0147.jp2/209,2564,1097,259/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n146/mode/1up",
+          "caption": "Sarum Missal, ed. Dickinson, col. 61",
+          "words": "Etenim sederunt principes et adversum me loquebantur"
+        }
+      }
+    },
+    {
+      "mpo": 26246,
+      "codex": "CCM Mi 66",
+      "host": "A 103 b 56",
+      "sample": "Mi 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1026246",
+      "source_links": [
+        [
+          "Sarum Missal, cols. 35–36",
+          "https://archive.org/details/dusumins00cath/page/n133/mode/1up"
+        ],
+        [
+          "Sarum Missal, cols. 33–34",
+          "https://archive.org/details/dusumins00cath/page/n132/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Ember Saturday in Advent",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "Ember Saturday in Advent",
+            "description": "Isaiah 35:1–7 stands between two chants. The first ends with the heavens declaring God’s glory. The second begins In sole posuit tabernaculum suum.",
+            "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), cols. 35–36, 33–34."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Missale",
+      "location": "Right column, first staves below the Isaiah reading",
+      "cue": "In sole posuit tabernaculum suum et ipse tanquam sponsus",
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026246_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-26246",
+      "order": 293,
+      "identified_on": "2026-12-26",
+      "examined": "2026-12-26",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Ember Saturday in Advent",
+      "note": "Isaiah 35:1–7 stands between two chants. The first ends with the heavens declaring God’s glory. The second begins In sole posuit tabernaculum suum.",
+      "catalogue_date": "15th century (group record MPO 26238)",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026246/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026246_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n133/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1026246_00001/573,743,516,332/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1026246_00001",
+          "caption": "Bild 1, right column",
+          "words": "In sole posuit tabernaculum suum et ipse tanquam sponsus"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0134.jp2/186,984,1098,247/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n133/mode/1up",
+          "caption": "Sarum Missal, ed. Dickinson, col. 35",
+          "words": "In sole posuit tabernaculum suum et ipse tanquam sponsus"
+        }
+      }
+    },
+    {
+      "mpo": 26247,
+      "codex": "CCM Mi 66",
+      "host": "A 103 b 62",
+      "sample": "Mi 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1026247",
+      "source_links": [
+        [
+          "Sarum Missal, cols. 65–66",
+          "https://archive.org/details/dusumins00cath/page/n148/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, St Stephen to St John the Evangelist",
+        "content": [
+          {
+            "locus": "Bild 1",
+            "text_language": "Latin",
+            "title": "St Stephen to St John the Evangelist",
+            "description": "Stephen’s vision of the open heavens is sung at communion. After the postcommunion, the introit In medio ecclesie opens St John’s Mass, followed by his collect and a lesson from Sirach 15.",
+            "remarks": "Mi 66. MPO 26238 lists the occasions for the group. The Sarum Missal supplies a comparison for the passages shown here. Local use remains open."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), cols. 65–66."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Missale",
+      "location": "Left column, first staves below the prayer over the offerings",
+      "cue": "Video celos apertos et ih(esu)m stantem a dextris uirtutis dei",
+      "reading": "Image packet after a lead",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1026247_00001/full/max/0/default.jpg",
+      "other_photographs": {},
+      "id": "MPO-26247",
+      "order": 294,
+      "identified_on": "2026-12-26",
+      "examined": "2026-12-26",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, St Stephen to St John the Evangelist",
+      "note": "Stephen’s vision of the open heavens is sung at communion. After the postcommunion, the introit In medio ecclesie opens St John’s Mass, followed by his collect and a lesson from Sirach 15.",
+      "catalogue_date": "15th century (group record MPO 26238)",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1026247/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1026247_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n148/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1026247_00001/142,710,540,342/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1026247_00001",
+          "caption": "Bild 1, left column",
+          "words": "Video celos apertos et ih(esu)m stantem a dextris uirtutis dei"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0149.jp2/1316,396,1109,345/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n148/mode/1up",
+          "caption": "Sarum Missal, ed. Dickinson, col. 66",
+          "words": "Video cœlos apertos, et Jesum stantem a dextris virtutis Dei"
+        }
+      }
     }
   ],
   "institution": "Stockholm, Riksarkivet"
