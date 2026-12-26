@@ -76,9 +76,12 @@ def archive_id(n, row):
 def sources(n, manifest, row=None):
     ident = archive_id(n, row)
     base = f"https://lbiiif.riksarkivet.se/arkis!{ident}"
-    if ident != f"R1{n:06d}":
-        labels = manifest.get("label", {}).get("sv", [])
-        require(any(re.search(rf"/{n}(?: |$)", label) for label in labels), f"Check label for MPO {n}")
+    # A separate series may look like the nominal ID of an unrelated record.
+    # Reject conflicting numbers even when the URL follows the usual pattern.
+    numbers = {int(m[1]) for label in manifest.get("label", {}).get("sv", [])
+               if (m := re.search(r"/([0-9]+)(?: |$)", label))}
+    if numbers or ident != f"R1{n:06d}":
+        require(numbers == {n}, f"Check label for MPO {n}")
     require(manifest["id"] == base + "/manifest" and manifest["items"], f"Wrong or empty manifest for MPO {n}")
     views = []
     for bild, canvas in enumerate(manifest["items"], 1):
@@ -102,10 +105,12 @@ def fetch(plan, work, catalogue):
         rows = {int(row["signatur"]): row for row in csv.DictReader(f)
                 if row["signatur"].isdigit() and int(row["signatur"]) in wanted}
     require(rows.keys() == wanted, f"Missing catalogue rows: {sorted(wanted - rows.keys())}")
+    require(len({archive_id(n, row) for n, row in rows.items()}) == len(rows),
+            "Repeated archive number in draw")
     files = []
     immutable(work / "catalogue.json", json.dumps(rows, ensure_ascii=False, indent=2).encode())
     for n in plan["draw"]:
-        url = f"https://lbiiif.riksarkivet.se/arkis!{archive_id(n, rows[n])}/manifest"
+        url = rows[n]["iiif_manifest"]
         path = work / f"{n}.json"
         raw = path.read_bytes() if path.exists() else fetch_mpo.get(url)
         views = sources(n, json.loads(raw), rows[n])

@@ -30,9 +30,9 @@ with `--catalogue` if different. Keep the release number with the batch.
 The tool saves the full selected rows in `catalogue.json` and fetches the IIIF
 manifests and photographs. A retry can reuse them offline. Some v1.1 rows have
 an archive number different from the MPO number. Use the viewer and manifest
-in the row. For these records the tool also checks the MPO number in the
-Swedish manifest label. Inspect the labelled
-contact sheets and native images. Check the host shelfmark, related leaves
+in the row. The tool requires a matching Swedish manifest label for these
+records. It rejects conflicting label numbers and repeated image series in
+the draw. Inspect the labelled contact sheets and native images. Check the host shelfmark, related leaves
 and which text is still unidentified. Use only photographs suitable for a
 blind reading. Exclude views with modern transcriptions or identifying notes.
 
