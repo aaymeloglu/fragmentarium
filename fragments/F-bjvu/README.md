@@ -1,4 +1,4 @@
-# F-bjvu: Peter Lombard, *Commentarius in Psalmos*, on Ps 104:5-19 and 105:6-22
+# F-bjvu: Peter Lombard, *Glossa in Psalmos*, on Ps 104:5-19 and 105:6-22
 
 Stams, Frg. 187 is a parchment bifolium (a sheet folded to make two leaves) from a two-column copy of Peter Lombard's commentary on the Psalms, the "Magna glosatura", completed about 1158. One leaf carries Ps 104:5-19 and the other Ps 105:6-22 (Vulgate numbering), which is PL 191, cols. 947-952 and 961-965. The psalm lemmata (the quoted verses being explained) are underlined in red. Red source marks in the margins, "ag" for Augustine and "c" for Cassiodorus, each with a red line showing how far the borrowed passage runs, match the bracketed source notes of the printed edition. The bifolium belongs to the same manuscript as Stams Frg. 213 ([F-qslo](https://fragmentarium.ms/overview/F-qslo), [report](https://github.com/aaymeloglu/fragmentarium/blob/main/fragments/F-qslo/README.md)) and sits immediately inside it in the quire.
 

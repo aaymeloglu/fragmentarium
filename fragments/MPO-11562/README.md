@@ -1,4 +1,4 @@
-# MPO-11562 · Peter Lombard, Magna glossatura in Psalmos, Psalm 58:7–9 and the opening of Psalm 67
+# MPO-11562 · Peter Lombard, Glossa in Psalmos, Psalm 58:7–9 and the opening of Psalm 67
 
 **Identification.** The sword is the word of God. It kills to give life and strikes to heal. Two readings of the question about who has heard the preachers follow in the same order as in Lombard.
 

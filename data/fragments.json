@@ -4563,21 +4563,15 @@
   "catalogue_date": "1301 – 1400 CE",
   "status": "identified",
   "confidence": "high",
-  "identification": "Nicolaus de Byard, sermon for All Saints Congregate illi sanctos eius (Ps 49:5), opening and two later passages; piece A only; agrees with Paris BnF lat. 15951 ff. 336rb-336va",
-  "note": "Piece A keeps the opening of the All Saints sermon Congregate illi sanctos eius and two later stretches of it, which agree in wording and order with Paris BnF lat. 15951 ff. 336rb-336va: the opening after the initial (Solent re[ligiosi] ... congregati ut orationes ... quasi impossibile erat), fourteen line-ends of verso col. a (quanto plures ... in omnibus populis ... nos laudabunt ... bien procu[rat] ... non est iustum quod p[ost]) and eleven line-beginnings of verso col. b (Esther 4:16, [man]davit ... [rep]eris in S[usis] ... ibi illi). A research reader compared them with page images of lat. 15951; an independent checker reread 21 of the weakest lines on the native images and found 17 in agreement and in order, corrected several readings of the witness, and confirmed the marginal note 'fr. N. de biart.' at the foot of f. 336r, which stands below the sermon's column but does not name it. The fragment differs at several points (the theme in short form, an extra clause 'sed vellera ovium', 'omnibus' for 'cunctis populis', two unmatched lines in the Esther passage), and the text before the sermon is not the end of the sermon preceding it in lat. 15951. The attribution rests on Schneyer (IV p. 244, Byard, Sermones de sanctis no. 194; V no. 2016, Robert of Sorbon), not rechecked, and on that note; a Fragmentarium editor judged Byard correct and the Sorbon listing one of Schneyer's over-ascriptions; piece B is unplaced and the collection the strips come from is not established. A Fragmentarium editor reviewed the identification and attribution (Nov. 2026), not the transcription.",
+  "identification": "Nicolaus de Byard (attributed), sermon for All Saints Congregate illi sanctos eius (Ps 49:5), opening and two later passages; piece A only; agrees with Paris BnF lat. 15951 ff. 336rb-336va",
+  "note": "Piece A keeps the opening of the All Saints sermon Congregate illi sanctos eius and two later stretches of it, which agree in wording and order with Paris BnF lat. 15951 ff. 336rb-336va: the opening after the initial (Solent re[ligiosi] ... congregati ut orationes ... quasi impossibile erat), fourteen line-ends of verso col. a (quanto plures ... in omnibus populis ... nos laudabunt ... bien procu[rat] ... non est iustum quod p[ost]) and eleven line-beginnings of verso col. b (Esther 4:16, [man]davit ... [rep]eris in S[usis] ... ibi illi). A research reader compared them with page images of lat. 15951; an independent checker reread 21 of the weakest lines on the native images and found 17 in agreement and in order, corrected several readings of the witness, and confirmed the marginal note 'fr. N. de biart.' at the foot of f. 336r, which stands below the sermon's column but does not name it. The fragment differs at several points (the theme in short form, an extra clause 'sed vellera ovium', 'omnibus' for 'cunctis populis', two unmatched lines in the Esther passage), and the text before the sermon is not the end of the sermon preceding it in lat. 15951. The marginal note supports the attribution to Byard. Schneyer lists both Byard and Robert of Sorbon (IV, p. 244, no. 194 and V, no. 2016, entries not rechecked). Piece B is unplaced and the collection remains unknown.",
   "verify": "https://gallica.bnf.fr/ark:/12148/btv1b90672729/f361.item",
-  "examined": "2026-11-01",
+  "examined": "2026-12-26",
   "identified_on": "2026-11-01",
   "kind": "theology",
   "fragmentarium": {
-   "title": "Nicolaus de Byard, Sermones de sanctis",
-   "subtitle": "Sermon for All Saints, Congregate illi sanctos eius (piece a)",
-   "persons": [
-    {
-     "role": "Author",
-     "name": "Nicolaus de Byard"
-    }
-   ],
+   "title": "All Saints sermon, Congregate illi sanctos eius (attributed to Nicolaus de Byard)",
+   "subtitle": "Piece A",
    "tags": [
     "Topic: sermons"
    ],
@@ -4585,8 +4579,7 @@
     {
      "locus": "fol. [1]r (a); fol. [1]v (a)",
      "text_language": "Latin",
-     "title": "Nicolaus de Byard, sermon for All Saints, Congregate illi sanctos eius (Ps 49:5)",
-     "persons": "Nicolaus de Byard",
+     "title": "Nicolaus de Byard (attributed), sermon for All Saints, Congregate illi sanctos eius (Ps 49:5)",
      "description": "Opening of the sermon and two later passages.",
      "remarks": "Text as in Paris, BnF, lat. 15951, ff. 336rb-336va. Schneyer also lists the sermon under Robert of Sorbon (V, no. 2016). Piece b not identified."
     }
@@ -4596,7 +4589,7 @@
    ]
   },
   "passages": {
-   "title": "Nicolaus de Byard, All Saints sermon *Congregate illi sanctos eius* (Ps 49:5), opening and two later passages (piece A only)",
+   "title": "Nicolaus de Byard (attributed), All Saints sermon *Congregate illi sanctos eius* (Ps 49:5), opening and two later passages (piece A only)",
    "summary": "Piece A was compared with Paris, BnF, lat. 15951, ff. 336rb-336va. The two copies differ at several points, and the text before the sermon is not the one in that manuscript. The attribution rests on Schneyer, who also lists the sermon under Robert of Sorbon, and on a marginal note. Piece B is unplaced.",
    "language": "la",
    "leaf": {
@@ -9678,14 +9671,14 @@
   "catalogue_date": "not given",
   "status": "identified",
   "confidence": "high",
-  "identification": "Peter Lombard, Commentarius in Psalmos, on Ps 104:5-19 and 105:6-22 (PL 191, cols. 947-952, 961-965)",
+  "identification": "Peter Lombard, Glossa in Psalmos, on Ps 104:5-19 and 105:6-22 (PL 191, cols. 947-952, 961-965)",
   "kind": "theology",
   "note": "Bifolium, two columns, red-underlined lemmata and red marginal source sigla (ag, c) matching PL's [Aug.], [Cassiod.]; a research reader collated one passage from each face with the PL 191 page images (cols. 949-950, 963) and found sustained agreement, with small differences such as a compressed repeated clause. Gilbert of Poitiers's Media glosatura, read in Cambridge, Queens' College MS 18 at Ps 104:12 and 104:14-15, lacks passages the fragment shares with Lombard; this rests on one witness and two verses. The coordinator verified on the images that the text runs across the join into F-qslo (Stams Frg. 213), 'si non moy-|-ses electus eius', so the two bifolia are one manuscript, F-bjvu nested inside F-qslo. A machine-read manuscript text search (CoMMA) ranks Lombard manuscripts highest and is supporting only. A typed label records use as the wrapper of Stams VIII/F-37 (Fasciculus temporum 1481 and Glareanus, Liber de asse 1550).",
   "verify": "https://archive.org/details/patrologiaecur191mign/page/n470/mode/1up",
-  "examined": "2026-10-30",
+  "examined": "2026-12-26",
   "identified_on": "2026-10-30",
   "fragmentarium": {
-   "title": "Petrus Lombardus, Commentarius in Psalmos",
+   "title": "Petrus Lombardus, Glossa in Psalmos",
    "subtitle": "Ps 104:5-19, 105:6-22",
    "persons": [
     {
@@ -9700,14 +9693,15 @@
     {
      "locus": "Stams_STA_Frg_187_01r; Stams_STA_Frg_187_01v",
      "text_language": "Latin",
-     "title": "Petrus Lombardus, Commentarius in Psalmos, Ps 104:5-19, 105:6-22",
+     "title": "Petrus Lombardus, Glossa in Psalmos, Ps 104:5-19, 105:6-22",
      "persons": "Petrus Lombardus",
      "description": "One bifolium. One leaf: Ps 104:5-19. The other: Ps 105:6-22.",
      "remarks": "Same manuscript as F-qslo (Stams Frg. 213); the text runs on from this bifolium into it."
     }
    ],
    "bibliography": [
-    "PL 191, cols. 947-952, 961-965"
+    "PL 191, cols. 947-952, 961-965",
+    "Bibale 373, Petrus Lombardus, Glossa in Psalmos (Repertorium biblicum 6637)."
    ]
   },
   "passages": {
@@ -9740,14 +9734,14 @@
   "catalogue_date": "not given",
   "status": "identified",
   "confidence": "high",
-  "identification": "Peter Lombard, Commentarius in Psalmos, Ps 103:29-104:5 and Ps 105:22-43 (PL 191, cols. 941-948, 965-970)",
+  "identification": "Peter Lombard, Glossa in Psalmos, Ps 103:29-104:5 and Ps 105:22-43 (PL 191, cols. 941-948, 965-970)",
   "kind": "theology",
   "note": "A two-column parchment bifolium of Peter Lombard's Psalter commentary, with lemmata underlined in red and marginal source sigla for Augustine and Cassiodorus. A research reader collated five passages from both faces against PL 191 (OCR and page images); wording and sequence agree, including Lombard's own linking phrases. The variants are minor, e.g. 'inficiebant' for 'interficiebant' at Ps 105:37. It is the outer bifolium around F-bjvu (Stams Frg. 187): the text runs on across both joins, and Gilbert of Poitiers was excluded on one witness there. The abraded lower part of face r column d and the parts of face v under a mirror-image offset of another document were not read.",
   "verify": "https://archive.org/details/patrologiaecur191mign/page/n478/mode/1up",
-  "examined": "2026-10-30",
+  "examined": "2026-12-26",
   "identified_on": "2026-10-30",
   "fragmentarium": {
-   "title": "Petrus Lombardus, Commentarius in Psalmos",
+   "title": "Petrus Lombardus, Glossa in Psalmos",
    "subtitle": "Ps 103:29-104:5, 105:22-43",
    "persons": [
     {
@@ -9762,14 +9756,15 @@
     {
      "locus": "Stams_STA_Frg_213_01r; Stams_STA_Frg_213_01v",
      "text_language": "Latin",
-     "title": "Petrus Lombardus, Commentarius in Psalmos",
+     "title": "Petrus Lombardus, Glossa in Psalmos",
      "persons": "Petrus Lombardus",
      "description": "One bifolium. Leaf 1: Ps 103:29-104:5 (01r right, 01v left). Leaf 2: Ps 105:22-43 (01v right, 01r left).",
      "remarks": "Outer bifolium of F-bjvu (Frg. 187); the text runs on across both joins."
     }
    ],
    "bibliography": [
-    "PL 191 (Paris 1854), cols. 941-948, 965-970"
+    "PL 191 (Paris 1854), cols. 941-948, 965-970",
+    "Bibale 373, Petrus Lombardus, Glossa in Psalmos (Repertorium biblicum 6637)."
    ]
   },
   "passages": {
@@ -13382,14 +13377,14 @@
   "catalogue_date": "not given",
   "status": "identified",
   "confidence": "high",
-  "identification": "Peter Lombard, Commentarium in Psalmos (Magna glosatura), on Ps 129:3-8 and the incipit of Ps 130; PL 191, cols. 1168-1170",
+  "identification": "Peter Lombard, Glossa in Psalmos (Magna glosatura), on Ps 129:3-8 and the incipit of Ps 130; PL 191, cols. 1168-1170",
   "note": "Two pieces of one leaf (a strip and a larger piece on each face, the strips photographed upside down) carry the commentary on Ps 129:3-4 and 6-8 with red-underlined lemmata and red source signs, ending with the red initial of Ps 130. A research reader compared the verse 4 and verse 6 passages with the PL 191 page images (archive.org, cols. 1169-1170) and found agreement in extracts, order and Lombard's own linking phrases. An independent checker compared the lower lines of the canvas 1 piece (Ps 129:7-8 into Ps 130) with the PL page image and confirmed it, adding the word order 'totius peccata [mundi]' and a red 'c' at 'sanguis pretiosus'. Differences include 'Qua spe clamas', 'Unde subdit', 'offerebantur' (all three also in the Glossa ordinaria), 'usquequo moriamur' without 'non', and an ending of verse 8 shorter than PL, where two rubbed lines leave it open whether a closing Cassiodorus sentence was shortened or missing. Compared with the printed edition only. Gilbert of Poitiers' unprinted commentary was not compared, and there is no human review.",
   "verify": "https://archive.org/details/patrologiaecursu0191mign/page/n590/mode/1up",
-  "examined": "2026-11-01",
+  "examined": "2026-12-26",
   "identified_on": "2026-11-01",
   "kind": "theology",
   "fragmentarium": {
-   "title": "Petrus Lombardus, Commentarium in Psalmos",
+   "title": "Petrus Lombardus, Glossa in Psalmos",
    "subtitle": "Ps 129:3-8, Ps 130 (incipit)",
    "persons": [
     {
@@ -13404,14 +13399,15 @@
     {
      "locus": "Stams_STA_Frg_146_01r02r; Stams_STA_Frg_146_01v02v",
      "text_language": "Latin",
-     "title": "Petrus Lombardus, Commentarium in Psalmos (Magna glosatura), on Ps 129:3-8",
+     "title": "Petrus Lombardus, Glossa in Psalmos (Magna glosatura), on Ps 129:3-8",
      "persons": "Petrus Lombardus",
      "description": "Commentary on Ps 129:3-4 and 6-8, ending with the initial and opening of Ps 130, Domine non est exaltatum.",
      "remarks": "Two pieces of one leaf; the strip is photographed upside down."
     }
    ],
    "bibliography": [
-    "J.-P. Migne, Patrologia Latina 191 (Paris 1854), cols. 1168-1170"
+    "J.-P. Migne, Patrologia Latina 191 (Paris 1854), cols. 1168-1170",
+    "Bibale 373, Petrus Lombardus, Glossa in Psalmos (Repertorium biblicum 6637)."
    ]
   },
   "passages": {
@@ -13824,14 +13820,14 @@
   "catalogue_date": "not given",
   "status": "identified",
   "confidence": "high",
-  "identification": "Anonymous, Apocalypse commentary 'Vidit Iacob' (printed as Thomas Aquinas, Expositio I in Apocalypsim), ch. 16 (Apoc. 16:12-13, 16:17)",
+  "identification": "Apocalypse commentary 'Vidit Iacob' (printed as Thomas Aquinas, Expositio I in Apocalypsim), ch. 16 (Apoc. 16:12-13, 16:17)",
   "note": "Bifolium with the commentary on the seven phials as the seven vices: one leaf on avarice (Apoc. 16:12-13), the other leaf's recto on accidia and Apoc. 16:17; there the commentary stops mid-column and the last page, headed 'De confessione', carries an unidentified text. A research reader collated four passages on both leaves with page images of the Parma edition, vol. 23, pp. 467, 468 and 470; an independent checker compared a further passage (canvas 1, right page, col. a, lower half, Isa. 59 to 'quedam mala que ipsa facit') with p. 467 and found the same sequence and wording. The manuscript adds a clause on the spider ('quia sicut aranea eviscerat se ut telum faciat sic avarus') and the word 'mala', with other small wording differences. Authorship of the commentary is left open (printed under Thomas's name, discussed by Lerner among the 'Hugh of St Cher' commentaries); a further copy, BnF lat. 15265, was found by machine search and not checked; date and origin of the fragment are not examined.",
   "verify": "https://archive.org/details/sanctithomaeaqui23thom/page/n478/mode/1up",
-  "examined": "2026-11-01",
+  "examined": "2026-12-26",
   "identified_on": "2026-11-01",
   "kind": "theology",
   "fragmentarium": {
-   "title": "Commentary on the Apocalypse, Vidit Iacob",
+   "title": "Postilla ‘Vidit Iacob’ in Apocalypsi",
    "subtitle": "cap. 16",
    "tags": [
     "Topic: Bible"
@@ -13842,7 +13838,7 @@
      "text_language": "Latin",
      "title": "Commentary on the Apocalypse, Vidit Iacob (printed as Thomas Aquinas, Expositio I in Apocalypsim), cap. 16",
      "description": "Leaf 1: the sixth phial, on avarice (Apoc. 16:12-13). Leaf 2 recto: accidia and Apoc. 16:17; the commentary stops in mid-column.",
-     "remarks": "Leaf 1 is the right page of 01v and the left page of 01r; leaf 2 recto is the right page of 01r. Authorship open; discussed by Lerner among the 'Hugh of St Cher' commentaries. Another copy: Paris, BnF, lat. 15265."
+     "remarks": "Leaf 1 is the right page of 01v and the left page of 01r; leaf 2 recto is the right page of 01r. Authorship open; discussed by Lerner among the 'Hugh of St Cher' commentaries. Possible additional copy in Paris, BnF, lat. 15265 (machine search only). Gloss-e (83b) gives Hugh of Saint-Cher or Guerric of Saint-Quentin."
     },
     {
      "locus": "Stams_STA_Frg_092_01v",
@@ -13853,11 +13849,12 @@
     }
    ],
    "bibliography": [
-    "Sancti Thomae Aquinatis Opera omnia, vol. 23 (Parma), pp. 467-470"
+    "Sancti Thomae Aquinatis Opera omnia, vol. 23 (Parma), pp. 467-470",
+    "Gloss-e, Postilla ‘Vidit Iacob’ in Apocalypsi, 83b (Repertorium biblicum 3771)."
    ]
   },
   "passages": {
-   "title": "Anonymous Apocalypse commentary *Vidit Iacob* (printed under the name of Thomas Aquinas), on Apoc. 16:12-13 and 16:17",
+   "title": "Apocalypse commentary *Vidit Iacob* (printed under the name of Thomas Aquinas), on Apoc. 16:12-13 and 16:17",
    "summary": "A bifolium with part of the commentary on the seven phials as the seven vices: avarice on one leaf, accidia on the other. Passages on both leaves agree with the Parma edition, vol. 23, pp. 467-470. The author is not established. The commentary stops mid-column, and the last page, headed \"De confessione\", has an unidentified text.",
    "language": "la",
    "leaf": {
@@ -16891,21 +16888,15 @@
   "catalogue_date": "not given",
   "status": "identified",
   "confidence": "high",
-  "identification": "Thomas Aquinas, Summa theologiae IIIa, table of questions and articles, qq. 33-37 and 40-45",
-  "note": "Red question headings with numbers run unbroken through IIIa qq. 33-37 (canvas 1, 01v) and qq. 40-45 (canvas 0, 01r), in the wording of the standard table of the Summa as printed in the 1879 Paris and Bar-le-Duc index, not that of the Leonine question prologues; the abraded brown lines give the articles, legibly for qq. 33, 34, 35, 36 and 40, and name article contents (q. 35 a. 7 'Bethleem') rather than copying the prologues. A research reader compared headings and article lines with the Leonine text (Corpus Thomisticum transcription); an independent reader compared the q. 35 article lines and the q. 37 heading with page images of the 1879 index; the coordinator read the canvas 0 headings on the image. The q. 37 heading reads 'cisione pueri(?) legalibus ihu obseruatis', near the index's 'De legalibus circa puerum Jesum observantiis'. Whether the table stood alone or was bound with a copy of the third part, and the date of the copy, are not established.",
+  "identification": "Table of questions and articles for Thomas Aquinas, Summa theologiae IIIa, qq. 33-37 and 40-45",
+  "note": "Red question headings with numbers run unbroken through IIIa qq. 33-37 (canvas 1, 01v) and qq. 40-45 (canvas 0, 01r), generally following the 1879 Paris and Bar-le-Duc index. Question 37 shares wording with the prologue too. The abraded brown lines give the articles, legibly for qq. 33, 34, 35, 36 and 40, and name article contents (q. 35 a. 7 'Bethleem') rather than copying the prologues. A research reader compared headings and article lines with the Leonine text (Corpus Thomisticum transcription); an independent reader compared the q. 35 article lines and the q. 37 heading with page images of the 1879 index; the coordinator read the canvas 0 headings on the image. The q. 37 heading reads 'cisione pueri(?) legalibus ihu obseruatis', near the index's 'De legalibus circa puerum Jesum observantiis'. Whether the table stood alone or was bound with a copy of the third part, and the date of the copy, are not established.",
   "verify": "https://archive.org/details/sanctithomaeaqui06thom/page/n13/mode/1up",
-  "examined": "2026-11-01",
+  "examined": "2026-12-26",
   "identified_on": "2026-11-01",
   "kind": "theology",
   "fragmentarium": {
-   "title": "Thomas Aquinas, Summa theologiae, table of questions",
+   "title": "Table of questions for the Summa theologiae of Thomas Aquinas",
    "subtitle": "IIIa, qq. 33-37, 40-45",
-   "persons": [
-    {
-     "role": "Author",
-     "name": "Thomas Aquinas"
-    }
-   ],
    "tags": [
     "Topic: theology"
    ],
@@ -16913,9 +16904,9 @@
     {
      "locus": "Stams_STA_Frg_143_01r; Stams_STA_Frg_143_01v",
      "text_language": "Latin",
-     "title": "Thomas Aquinas, Summa theologiae, IIIa, table of questions and articles",
-     "persons": "Thomas Aquinas",
-     "description": "01v: qq. 33-37. Inc.: [De modo et or]dine conceptionis Christi q. xxxiii. 01r: qq. 40-45. Inc.: De modo conversationis Christi q. xl … Expl.: De transfiguratione Christi q. xlv."
+     "title": "Table of questions and articles for Thomas Aquinas, Summa theologiae IIIa",
+     "description": "01v: qq. 33-37. Inc.: [De modo et or]dine conceptionis Christi q. xxxiii. 01r: qq. 40-45. Inc.: De modo conversationis Christi q. xl … Expl.: De transfiguratione Christi q. xlv.",
+     "remarks": "The compiler of the table is unknown."
     }
    ],
    "bibliography": [
@@ -16923,7 +16914,7 @@
    ]
   },
   "passages": {
-   "summary": "Red question headings run without a gap through qq. 33-37 on 01v and qq. 40-45 on 01r, in the wording of the index printed in 1879. The article lines are abraded and legible only for qq. 33-36 and 40. The date, and whether the table stood alone or belonged to a copy of the third part, are not established.",
+   "summary": "Red question headings run without a gap through qq. 33-37 on 01v and qq. 40-45 on 01r, generally following the index printed in 1879. Question 37 shares wording with the prologue too. The article lines are abraded and legible only for qq. 33-36 and 40. The date, and whether the table stood alone or belonged to a copy of the third part, are not established.",
    "language": "la",
    "leaf": {
     "image": "https://fragmentarium.ms/loris/F-bm2h/Stams_STA_Frg_143_01r.jpg/3750,2230,710,400/full/0/default.jpg",

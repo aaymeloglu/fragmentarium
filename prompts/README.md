@@ -56,7 +56,9 @@ For Fragmentarium F-numbers, run a batch in this order.
 7. `report-brief.md` for those that hold, whose result includes the
    `fragmentarium` block; the coordinator writes the block for each partial
    (CONVENTIONS.md, "Report and record format"); `tools/record.py` for every record;
-   rebuild the site; write the batch note in `audits/`.
+   combine the work entries in `data/scholarship.json` for the published IDs,
+   sharing a reference where the same evidence and limits apply; rebuild the
+   site; write the batch note in `audits/`.
 8. Follow the [independent review instructions](../AGENTS.md#independent-review-of-findings).
    If a model from another provider already reviewed the proposed findings
    during the batch, use that review in the handoff.

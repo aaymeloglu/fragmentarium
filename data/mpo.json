@@ -3010,19 +3010,20 @@
         ]
       ],
       "fragmentarium": {
-        "title": "Peter Lombard, Magna glossatura in Psalmos",
+        "title": "Petrus Lombardus, Glossa in Psalmos",
         "content": [
           {
             "locus": "Bild 2, Bild 3",
             "text_language": "Latin",
-            "title": "Magna glossatura in Psalmos",
+            "title": "Glossa in Psalmos",
             "description": "Psalm 58:7–9 and the opening of Psalm 67. The sword is the word of God. It kills to give life and strikes to heal. Two readings of the question about who has heard the preachers follow in the same order as in Lombard.",
             "remarks": "The attribution rests on two extended passages on separate leaves. The comparison does not establish how much of the commentary the volume contained.",
             "persons": "Peter Lombard"
           }
         ],
         "bibliography": [
-          "Martin Morard, ed., Petrus Lombardus, Magna glossatura, Gloss-e, Psalm 58 at Ecce loquentur and the following alternative exposition, Psalm 67 prologue. Compare Glossa ordinaria at Psalm 58:8."
+          "Martin Morard, ed., Petrus Lombardus, Magna glossatura, Gloss-e, Psalm 58 at Ecce loquentur and the following alternative exposition, Psalm 67 prologue. Compare Glossa ordinaria at Psalm 58:8.",
+          "Bibale 373, Petrus Lombardus, Glossa in Psalmos (Repertorium biblicum 6637)."
         ],
         "persons": [
           {
@@ -3043,11 +3044,11 @@
       "id": "MPO-11562",
       "order": 39,
       "identified_on": "2026-12-17",
-      "examined": "2026-12-17",
+      "examined": "2026-12-26",
       "status": "identified",
       "confidence": "high",
       "kind": "theology",
-      "identification": "Peter Lombard, Magna glossatura in Psalmos, Psalm 58:7–9 and the opening of Psalm 67",
+      "identification": "Peter Lombard, Glossa in Psalmos, Psalm 58:7–9 and the opening of Psalm 67",
       "note": "The sword is the word of God. It kills to give life and strikes to heal. Two readings of the question about who has heard the preachers follow in the same order as in Lombard.",
       "catalogue_date": "14th or 15th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011562/manifest",
@@ -7791,25 +7792,18 @@
         ]
       ],
       "fragmentarium": {
-        "title": "Peter the Chanter, Glose super Unum ex quatuor",
+        "title": "Glose super Unum ex quatuor",
         "content": [
           {
             "locus": "Bild 2",
             "text_language": "Latin",
             "title": "Glose super Unum ex quatuor",
             "description": "The women at the cross, the pierced side and the empty tomb, Matthew 27:55–56, John 19:34 and 20:7–10. The gloss moves from Mary Magdalene’s position at the cross to the blood and water from Christ’s side. A question about artificially separating water from wine after mixing leads to an objection about transubstantiation.",
-            "remarks": "The two sections of the main gloss on Bild 2 occur at separate points in Paris, Latin 15585, attributed to Peter the Chanter by Chambers.",
-            "persons": "Peter the Chanter"
+            "remarks": "The two sections of the main gloss on Bild 2 occur at separate points in Paris, Latin 15585, attributed to Peter the Chanter by Chambers."
           }
         ],
         "bibliography": [
           "Paris, Bibliothèque nationale de France, Latin 15585, Glose super Unum ex quatuor, ff. 212vb–213ra and 214rb, digital views 215 and 216. Katherine Chambers, Political Ideas in the New Testament Commentaries of Peter the Chanter (d. 1197), 2008, introduction, list of manuscripts."
-        ],
-        "persons": [
-          {
-            "role": "Author",
-            "name": "Peter the Chanter"
-          }
         ]
       },
       "image": 2,
@@ -7822,11 +7816,11 @@
       "id": "MPO-11589",
       "order": 97,
       "identified_on": "2026-12-17",
-      "examined": "2026-12-17",
+      "examined": "2026-12-26",
       "status": "identified",
       "confidence": "high",
       "kind": "theology",
-      "identification": "Peter the Chanter, Glose super Unum ex quatuor, The women at the cross, the pierced side and the empty tomb, Matthew 27:55–56, John 19:34 and 20:7–10",
+      "identification": "Glose super Unum ex quatuor, The women at the cross, the pierced side and the empty tomb, Matthew 27:55–56, John 19:34 and 20:7–10",
       "note": "The gloss moves from Mary Magdalene’s position at the cross to the blood and water from Christ’s side. A question about artificially separating water from wine after mixing leads to an objection about transubstantiation.",
       "catalogue_date": "13th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1011589/manifest",
@@ -7834,7 +7828,7 @@
       "verify": "https://gallica.bnf.fr/ark:/12148/btv1b100366144/f215.item",
       "verify_label": "Comparison manuscript",
       "passages": {
-        "title": "Peter the Chanter, *Glose super Unum ex quatuor*, on Matthew 27:55-56, John 19:34 and John 20:7-10",
+        "title": "*Glose super Unum ex quatuor*, on Matthew 27:55-56, John 19:34 and John 20:7-10",
         "language": "la",
         "leaf": {
           "image": "https://lbiiif.riksarkivet.se/arkis!R1011589_00002/1195,230,95,300/max/90/default.jpg",
@@ -10807,28 +10801,26 @@
         [
           "Rampegolo, Dizionario Biografico degli Italiani",
           "https://www.treccani.it/enciclopedia/antonio-rampegolo_%28Dizionario-Biografico%29/"
+        ],
+        [
+          "BnF, CIBN R-16",
+          "https://catalogue.bnf.fr/ark:/12148/cb31175509t"
         ]
       ],
       "fragmentarium": {
-        "title": "Antonio Rampegolo, Biblia aurea",
+        "title": "Biblia aurea",
         "content": [
           {
             "locus": "Bild 1, Bild 6",
             "text_language": "Latin",
             "title": "Biblia aurea",
-            "description": "Chapters 40–41 and 57 in the Strasbourg edition, on detraction, discord and homicide. The entry on discord links Cain’s envy to Saul’s jealousy, division over Jesus and the dispute over Cornelius’s baptism. The entry on homicide repeats another distinctive outline and sequence of examples in the Biblia aurea.",
-            "remarks": "The discord and homicide entries on Bilder 1 and 6 closely match chapters 41 and 57 of the Biblia aurea attributed to Antonio Rampegolo. The detraction passage gives a looser parallel to chapter 40.",
-            "persons": "Antonio Rampegolo"
+            "description": "Chapters 41 and 57 on discord and homicide, with a looser parallel to chapter 40 on detraction. The entry on discord links Cain’s envy to Saul’s jealousy, division over Jesus and the dispute over Cornelius’s baptism. The entry on homicide repeats another distinctive outline and sequence of examples in the Biblia aurea.",
+            "remarks": "The discord and homicide entries on Bilder 1 and 6 closely match chapters 41 and 57 of the Biblia aurea. The detraction passage gives a looser parallel to chapter 40. Zürich names Antonio Rampegolo. The BnF attributes the text to Bindo de Senis."
           }
         ],
         "bibliography": [
-          "Antonius de Rampegollis, Biblia aurea, Strasbourg, Johann Grüninger, 6 December 1496, Zürich, Zentralbibliothek, Raa 63, ff. 32r–v and 45r."
-        ],
-        "persons": [
-          {
-            "role": "Author",
-            "name": "Antonio Rampegolo"
-          }
+          "Biblia aurea, Strasbourg, Johann Grüninger, 6 December 1496, Zürich, Zentralbibliothek, Raa 63, ff. 32r–v and 45r.",
+          "BnF, CIBN R-16 (ISTC ir00020000)."
         ]
       },
       "image": 1,
@@ -10843,11 +10835,11 @@
       "id": "MPO-10675",
       "order": 134,
       "identified_on": "2026-12-17",
-      "examined": "2026-12-17",
+      "examined": "2026-12-26",
       "status": "identified",
       "confidence": "high",
       "kind": "theology",
-      "identification": "Antonio Rampegolo, Biblia aurea, Chapters 40–41 and 57 in the Strasbourg edition, on detraction, discord and homicide",
+      "identification": "Biblia aurea, Chapters 41 and 57 on discord and homicide, with a looser parallel to chapter 40 on detraction",
       "note": "The entry on discord links Cain’s envy to Saul’s jealousy, division over Jesus and the dispute over Cornelius’s baptism. The entry on homicide repeats another distinctive outline and sequence of examples in the Biblia aurea.",
       "catalogue_date": "14th century",
       "manifest": "https://lbiiif.riksarkivet.se/arkis!R1010675/manifest",

@@ -1,4 +1,4 @@
-# F-cf1m: Anonymous, Apocalypse commentary *Vidit Iacob* (printed as Thomas Aquinas, *Expositio I in Apocalypsim*), chapter 16
+# F-cf1m: Apocalypse commentary *Vidit Iacob* (printed as Thomas Aquinas, *Expositio I in Apocalypsim*), chapter 16
 
 Stams, Frg. 92 is a bifolium from a manuscript of the Apocalypse commentary that opens *Vidit Iacob in somnis*, printed among the works of Thomas Aquinas as *Expositio I in Apocalypsim*. Three of its four pages carry the commentary on Apocalypse 16, where the seven phials (bowls) of the angels are read as preaching against the seven vices. One leaf has the sixth phial, on avarice (Apoc. 16:12), into Apoc. 16:13. The other leaf's recto has the evils of sloth (accidia) under the seventh phial and Apoc. 16:17. On that recto the commentary stops in the middle of the second column, and the last page, headed *De confessione*, carries a different text, not identified.
 

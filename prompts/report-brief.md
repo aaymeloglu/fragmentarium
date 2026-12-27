@@ -100,6 +100,11 @@ applies:
    "bibliography": ["<edition or manuscript compared, with pages>"]}}
 ```
 
+Write the work entry for `data/scholarship.json` to
+`<reports>/<F-id>.scholarship.json` as described in
+[CONVENTIONS.md](../CONVENTIONS.md#work-titles-and-attributions). Keep provisional
+names qualified in the title and out of unqualified author fields.
+
 `fragmentarium` is required: the fields for the Fragmentarium record, in the
 form `CONVENTIONS.md` ("Report and record format") describes. Give only what
 the catalogue record should change or add; leave out fields that would repeat

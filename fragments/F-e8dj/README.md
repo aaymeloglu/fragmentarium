@@ -1,4 +1,4 @@
-# F-e8dj: Peter Lombard, *Commentarium in Psalmos*, on Psalm 129:3-8 and the opening of Psalm 130
+# F-e8dj: Peter Lombard, *Glossa in Psalmos*, on Psalm 129:3-8 and the opening of Psalm 130
 
 The two small parchment pieces of this record come from one leaf of Peter Lombard's commentary on the Psalms, the "Magna glosatura". The text runs from the commentary on Psalm 129:3 (*Si iniquitates observaveris*) to verse 8, and ends with the red initial and opening words of Psalm 130, *Domine non est exaltatum*. The verse words commented on (the lemmata) are underlined in red. The commentary is a chain of extracts from Augustine, Cassiodorus and Alcuin, and red marginal signs ("ag", "c", "h") mark their sources. The text follows the printed edition in Migne, *Patrologia Latina* 191, cols. 1168-1170, with small differences of wording listed below.
 
@@ -85,7 +85,7 @@ These differences show that the fragment and the printed text differ. They do no
 
 **Edition used.** Petrus Lombardus, *Commentarium in Psalmos*, in J.-P. Migne, *Patrologia Latina* 191 (Paris, 1854), cols. 1168-1170. Read on the page images of the archive.org copy `patrologiaecursu0191mign`, [leaf n589](https://archive.org/details/patrologiaecursu0191mign/page/n589/mode/1up) (cols. 1167-1168) and [leaf n590](https://archive.org/details/patrologiaecursu0191mign/page/n590/mode/1up) (cols. 1169-1170). The Glossa ordinaria comparison used the archive.org text of PL 113 (`bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1852_113`), not page images.
 
-The attribution rests on the PL edition and on the standard ascription of this Psalms gloss, the "Magna glosatura", to Peter Lombard. The scholarship on the ascription was not reviewed.
+The attribution rests on the PL edition and on the standard ascription of this Psalms gloss, the "Magna glosatura", to Peter Lombard. [Bibale 373](https://bibale.irht.cnrs.fr/373) lists the work as *Glossa in Psalmos* (Repertorium biblicum 6637).
 
 ## Leaf order, other items and limits
 

@@ -131,7 +131,10 @@ Write `<research>/<F-id>.md`:
    native-pixel box, uncertainty marked.
 5. Comparison: manuscript against source, side by side; differences; the kind
    of source evidence and its address.
-6. Basis for the source's attribution.
+6. Basis for the source's attribution. Supply a current scholarly title, author
+   where established, repertory number, direct reference and any disagreement
+   with the compared edition. Identify the text layer covered. Say what remains
+   open when no suitable reference can be found.
 7. Candidates tested and rejected, with reasons; sources that were unavailable.
 8. What remains open and what would resolve it.
 9. A ledger note of two to four plain sentences.

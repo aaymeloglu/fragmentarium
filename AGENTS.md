@@ -75,6 +75,12 @@ field names so the finding can be passed back to the catalogue. Write it with
 the result, not later; CONVENTIONS.md ("Report and record format") gives the
 fields, `tools/record.py` refuses a result without one, and CI checks it.
 
+For each published identification in either collection, check the current title
+and attribution against a specialist reference. Add the ID to a matching entry in
+`data/scholarship.json` or write a new one, including any unresolved question
+([CONVENTIONS.md](CONVENTIONS.md#work-titles-and-attributions)). Recheck it when
+the identification changes.
+
 Every identified result also ships with `passages` when its source has a photograph
 that can be cropped: one matching passage, on the fragment and in the source, which
 the site shows side by side at the top of the page. Prepare and look at it with
