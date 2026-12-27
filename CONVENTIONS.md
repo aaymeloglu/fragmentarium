@@ -108,7 +108,11 @@ differ. Qualify disputed names in the proposed fields too.
   These values concern the name or scope of the work. Identification and
   confidence remain in the ledgers.
 - For an Office or Mass, identify the chant or lesson and distinguish it from
-  the liturgical use of the book. For an archival act give a descriptive title,
+  the liturgical use of the book. If a parallel only locates the passage,
+  label the comparison edition and omit the stock caveat about local use.
+  Give a note when a detail on this fragment bears on the attribution, such
+  as a different Gospel in the same place. Check each leaf before sharing
+  the note across a group. For an archival act give a descriptive title,
   linking the regest where available or the holding record otherwise.
 - Revisit the entry whenever the proposed identification changes. Remove an ID
   on withdrawal, including when a prior publication is found. The site build
