@@ -876,7 +876,7 @@
   ],
   "status": "open",
   "title": "Missal · Holy Week",
-  "note": "The Arbuthnott Missal supplies the comparison. The readings alone cannot establish Scottish use.",
+  "note": "The Arbuthnott Missal has Offertorium after the Passion. The surviving red rubric here appears to begin debet sa.",
   "sources": [
    {
     "label": "Missale secundum usum ecclesiae Sancti Andreae in Scotia, Burntisland (1864), pp. 133–134",
@@ -1083,7 +1083,7 @@
   ],
   "status": "qualified",
   "title": "Third Sunday of Lent · Matins",
-  "note": "The inventory supplies the chant sequence. Local use remains open.",
+  "note": "Four Cistercian antiphoners share the order of these seven chants, including the one from Morimondo.",
   "sources": [
    {
     "label": "Cantus Database · source 123677",
@@ -1098,7 +1098,7 @@
   ],
   "status": "qualified",
   "title": "Ascension · Office chants",
-  "note": "The reference covers the Office chants in a comparison antiphoner.",
+  "note": "The fragment follows the order of the Zwiefalten antiphoner but has fewer chants.",
   "sources": [
    {
     "label": "Cantus Database · source 123612",
@@ -1372,7 +1372,7 @@
   ],
   "status": "qualified",
   "title": "De spinea corona · Office of the Crown of Thorns",
-  "note": "The comparison is with the Office chants. Their arrangement varies.",
+  "note": "The chants follow the order of the Rein antiphoner. The psalm cues differ.",
   "sources": [
    {
     "label": "Cantus Database · source 123667",
@@ -1387,7 +1387,7 @@
   ],
   "status": "qualified",
   "title": "Holy Week · Good Friday and Holy Saturday offices",
-  "note": "The rubrics have a parallel in the papal ordinal. The use of this breviary remains open.",
+  "note": "The rubrics agree with the ordinal of the papal court of Innocent III.",
   "sources": [
    {
     "label": "Van Dijk and Walker, The Ordinal of the Papal Court (1975), pp. 244, 259 ff.",
@@ -1628,7 +1628,7 @@
   ],
   "status": "open",
   "title": "Missal · sanctorale",
-  "note": "The saints suggest Augsburg. The precise local use remains uncertain.",
+  "note": "The saints suggest Augsburg. The ownership inscription names the abbey of Benediktbeuern.",
   "sources": [
    {
     "label": "BSB · bsb10590019",
@@ -1730,12 +1730,29 @@
  },
  {
   "ids": [
-   "F-e0vk",
+   "F-e0vk"
+  ],
+  "status": "open",
+  "title": "Missale Romanum · Mass formularies",
+  "note": "Romans follows Ephesians 2 directly. The 1474 Milan edition inserts Ephesians 4.",
+  "sources": [
+   {
+    "label": "Usuarium 488 · Roman missal of 1485",
+    "url": "https://usuarium.elte.hu/book/488/view"
+   },
+   {
+    "label": "Lippe, Missale Romanum Mediolani 1474, Henry Bradshaw Society 17"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "ids": [
    "F-fns2"
   ],
   "status": "open",
   "title": "Missale Romanum · Mass formularies",
-  "note": "The passage comparison uses the 1474 edition. Usuarium describes another Roman missal. The local use of the fragment remains open.",
+  "note": "The prayers for St Lucy agree with the 1474 Milan edition. The gradual, Alleluia and offertory for St Thomas differ.",
   "sources": [
    {
     "label": "Usuarium 488 · Roman missal of 1485",
@@ -2000,7 +2017,7 @@
   ],
   "status": "qualified",
   "title": "Trinity Sunday · Credimus sanctam trinitatem",
-  "note": "The Yale description also places Credimus sanctam trinitatem at Trinity Matins. The parallel leaves the local use open.",
+  "note": "The words ubique praesens come after the second responsory here. The Sarum breviary includes them in the second lesson.",
   "sources": [
    {
     "label": "Usuarium 3342 · Breviarium Sarum",
@@ -2066,14 +2083,14 @@
   ],
   "status": "qualified",
   "title": "Ascension · First Vespers and Matins",
-  "note": "The inventory supplies a parallel for the chant series.",
   "sources": [
    {
-    "label": "Cantus Database · source 123616",
+    "label": "Cantus Database · Klosterneuburg, CCl 1018 (source 123616)",
     "url": "https://cantusdatabase.org/source/123616"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-26",
+  "note": "For Omnis pulchritudo the fragment gives the verse A summo caelo. Klosterneuburg has Nisi ego abiero."
  },
  {
   "ids": [
@@ -2111,7 +2128,7 @@
   ],
   "status": "open",
   "title": "Missal · Ingenuin and Albuin",
-  "note": "The feast suggests Brixen. The reference gives a comparison for the diocesan tradition.",
+  "note": "The feast of Ingenuin and Albuin suggests Brixen.",
   "sources": [
    {
     "label": "Usuarium 94 · Missale Brixinense",
@@ -2204,9 +2221,8 @@
   "ids": [
    "F-xvty"
   ],
-  "status": "qualified",
+  "status": "reference",
   "title": "Victimae paschali laudes",
-  "note": "The sequence is part of the Easter season Mass formulary. It does not determine local use.",
   "sources": [
    {
     "label": "Cantus Index ah54007",
@@ -2237,7 +2253,7 @@
   ],
   "status": "qualified",
   "title": "Calendar of Auxerre",
-  "note": "The reference identifies the liturgical tradition. The July entries supply the evidence for this calendar.",
+  "note": "All seven feasts for 17–23 July fall on the same dates in three Auxerre missals.",
   "sources": [
    {
     "label": "Usuarium 1034 · Auxerre missal and calendar",
@@ -3189,7 +3205,7 @@
   ],
   "status": "open",
   "title": "St Anne · Matins lessons",
-  "note": "The Sarum breviary is a comparison for the lessons. The precise office and use remain uncertain.",
+  "note": "The lessons break at the same points as in the Sarum edition of Procter and Wordsworth. Excerpts from the 1519 and 1525 Sarum prints show different divisions.",
   "sources": [
    {
     "label": "Usuarium 3342 · Breviarium Sarum",
@@ -3281,7 +3297,7 @@
   ],
   "status": "qualified",
   "title": "Votive Mass of the Angels · chant parallels",
-  "note": "The same formulary can occur in other liturgical settings.",
+  "note": "The secret and postcommunion also occur together on the vigil of St Michael.",
   "sources": [
    {
     "label": "Cantus Index g02712",
@@ -3332,9 +3348,8 @@
   "ids": [
    "F-1a1h"
   ],
-  "status": "qualified",
+  "status": "reference",
   "title": "Mass chants for the saints",
-  "note": "The chants identify individual formularies. They leave the book’s local use open.",
   "sources": [
    {
     "label": "Cantus Index g02712",
@@ -3469,7 +3484,7 @@
   ],
   "status": "qualified",
   "title": "St Anne · Office and Mass",
-  "note": "The repertoire overlaps with Sarum. Local use remains open.",
+  "note": "Usuarium lists the sequence Testamento veteri for St Anne in Sarum, York and Utrecht.",
   "sources": [
    {
     "label": "Cantus Index 501004.3",
@@ -5574,7 +5589,7 @@
   ],
   "status": "qualified",
   "title": "Advent · chants and Gospel on a missal strip",
-  "note": "The reference applies to the strip sewn to Esther. The shared Advent texts leave diocesan use open.",
+  "note": "The missal text is on the strip sewn to Esther.",
   "sources": [
    {
     "label": "Déri, Missale Strigoniense 1484 (2009), pp. 37–39",
@@ -6210,26 +6225,93 @@
  },
  {
   "ids": [
-   "MPO-26239",
-   "MPO-26240",
-   "MPO-26241",
-   "MPO-26242",
-   "MPO-26243",
-   "MPO-26244",
-   "MPO-26245",
-   "MPO-26246",
-   "MPO-26247"
+   "MPO-26239"
   ],
   "status": "qualified",
   "title": "Missal · temporale",
-  "note": "The Sarum missal supplies a comparison for these readings. Their agreement alone cannot establish Sarum use.",
+  "note": "Only the Gospel agrees with Sarum. The readings on either side differ.",
   "sources": [
    {
     "label": "Usuarium 7484 · Missale ad usum Sarum",
     "url": "https://usuarium.elte.hu/book/7484/view"
    },
    {
-    "label": "Dickinson, Missale ad usum insignis et praeclarae ecclesiae Sarum (1861–1883)"
+    "label": "Dickinson, ed., Sarum Missal (1861–1883)"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "ids": [
+   "MPO-26240"
+  ],
+  "status": "qualified",
+  "title": "Missal · temporale",
+  "note": "Matthew follows the Alleluia directly. Sarum inserts a sequence before the Gospel.",
+  "sources": [
+   {
+    "label": "Usuarium 7484 · Missale ad usum Sarum",
+    "url": "https://usuarium.elte.hu/book/7484/view"
+   },
+   {
+    "label": "Dickinson, ed., Sarum Missal (1861–1883)"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "ids": [
+   "MPO-26241"
+  ],
+  "status": "qualified",
+  "title": "Missal · temporale",
+  "note": "Immediately before the Christmas Vigil, Mi 66 has Mark 1 and Sarum has Mark 8.",
+  "sources": [
+   {
+    "label": "Usuarium 7484 · Missale ad usum Sarum",
+    "url": "https://usuarium.elte.hu/book/7484/view"
+   },
+   {
+    "label": "Dickinson, ed., Sarum Missal (1861–1883)"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "ids": [
+   "MPO-26247"
+  ],
+  "status": "qualified",
+  "title": "Missal · temporale",
+  "note": "The psalm at the introit for St John begins Bonum est here and Jocunditatem et exsultationem in Sarum.",
+  "sources": [
+   {
+    "label": "Usuarium 7484 · Missale ad usum Sarum",
+    "url": "https://usuarium.elte.hu/book/7484/view"
+   },
+   {
+    "label": "Dickinson, ed., Sarum Missal (1861–1883)"
+   }
+  ],
+  "checked": "2026-12-26"
+ },
+ {
+  "ids": [
+   "MPO-26242",
+   "MPO-26243",
+   "MPO-26244",
+   "MPO-26245",
+   "MPO-26246"
+  ],
+  "status": "reference",
+  "title": "Missal · temporale",
+  "sources": [
+   {
+    "label": "Usuarium 7484 · Missale ad usum Sarum",
+    "url": "https://usuarium.elte.hu/book/7484/view"
+   },
+   {
+    "label": "Comparison edition · Dickinson, Sarum Missal (1861–1883)"
    }
   ],
   "checked": "2026-12-26"

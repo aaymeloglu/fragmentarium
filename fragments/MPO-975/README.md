@@ -20,7 +20,7 @@ MPO identifies Esther 9:24–12:6 and describes the strip sewn to the outer edge
 
 On the other face, at upper left in Bild 2, turn the strip clockwise. The left staff has the end of *desuper* followed by *et nubes*, with a low note on *et* and a rise and fall on *nu-*. The right has *et elevamini porte*, with the descent on *-va-* into the low *-mini*. These are the introit *Rorate* and gradual *Tollite portas* in the next Mass, for Ember Wednesday (pp. 38–39). The Roman gradual refers the singer from p. 9 to p. 21 for *Rorate*. The strip spells *porte* for *portae*. The comparison concerns melodic contours, with differences in note grouping, especially on *por-*.
 
-The combination of notated Mass chants and continuous Gospel text points to a notated missal. The comparison establishes no particular diocesan use.
+The combination of notated Mass chants and continuous Gospel text points to a notated missal.
 
 Only the sewn strip is identified here, with the liturgical use undetermined.
 

@@ -25,6 +25,6 @@ F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Bu
 - [Isaiah 28:16, Vulgate](https://www.biblegateway.com/passage/?search=Isaias+28%3A16&version=VULGATE)
 - [Dickinson, title page](https://archive.org/details/dusumins00cath/page/n6/mode/1up)
 
-The [image-only reading, ash 1](../../audits/mpo-mi66/ash.md) preserves the reader’s uncertainties. A separate AI reader checked anonymous crops. The coordinating AI compared selected lines with the manuscript photograph and the printed pages. The readings here reflect that comparison. These excerpts have no human palaeographic review. The comparison does not establish the local use of the book.
+The [image-only reading, ash 1](../../audits/mpo-mi66/ash.md) preserves the reader’s uncertainties. A separate AI reader checked anonymous crops. The coordinating AI compared selected lines with the manuscript photograph and the printed pages. The readings here reflect that comparison. These excerpts have no human palaeographic review.
 
 [Mi 66 catalogue coverage and checks](../../audits/mpo-mi66/README.md)

@@ -23,6 +23,6 @@ F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Bu
 - [Sarum Missal, cols. 27–28](https://archive.org/details/dusumins00cath/page/n129/mode/1up)
 - [Dickinson, title page](https://archive.org/details/dusumins00cath/page/n6/mode/1up)
 
-The [image-only reading, elm 1](../../audits/mpo-mi66/elm.md) preserves the reader’s uncertainties. A separate AI reader checked anonymous crops. The coordinating AI compared selected lines with the manuscript photograph and the printed pages. The readings here reflect that comparison. These excerpts have no human palaeographic review. The comparison does not establish the local use of the book.
+The [image-only reading, elm 1](../../audits/mpo-mi66/elm.md) preserves the reader’s uncertainties. A separate AI reader checked anonymous crops. The coordinating AI compared selected lines with the manuscript photograph and the printed pages. The readings here reflect that comparison. These excerpts have no human palaeographic review.
 
 [Mi 66 catalogue coverage and checks](../../audits/mpo-mi66/README.md)
