@@ -164,7 +164,10 @@
     11647,
     11673,
     11674,
-    11728
+    11728,
+    20156,
+    20163,
+    20219
   ],
   "matches": [
     {
@@ -25158,6 +25161,1489 @@
           "link": "https://archive.org/details/earlylatinhymns00walpuoft/page/n79/mode/1up",
           "caption": "Walpole, p. 46, Deus creator omnium, lines 1–8",
           "words": "Deus creator omnium … soporis gratia, artus … alleuet luctusque soluat"
+        }
+      }
+    },
+    {
+      "mpo": 20489,
+      "codex": "CCM Jur AA 5",
+      "host": "5121.06 Västergötlands handlingar 1567:16:1 Kinds hd Räkenskap",
+      "sample": "Jur AA 5",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032159",
+      "source_links": [
+        [
+          "Turin, col. 1436, X 3.34.9",
+          "https://archive.org/details/cuadecretumgrav202xxxx/page/n165/mode/1up"
+        ],
+        [
+          "The Digital Decretals, X 3.34.9 (decretal and gloss, for numbering)",
+          "https://www.digital-decretals.com/x/3.34.9"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Casus longi, X 3.34.9, Ex multa and the redemption of crusading vows",
+        "content": [
+          {
+            "locus": "Bild 3, red E, top right",
+            "text_language": "Latin",
+            "title": "X 3.34.9, Ex multa and the redemption of crusading vows",
+            "description": "The archbishop of Canterbury asks whether an earlier dispensation sets a general rule. The account at the red E matches the case for Ex multa, X 3.34.9.",
+            "remarks": "CCM Jur AA 5. Casus attributed to Bernard of Parma. X refers to the Liber extra. The comparison is with the printed Casus."
+          }
+        ],
+        "bibliography": [
+          "Decretales Gregorii IX (Turin, 1588), col. 1436, X 3.34.9, Casus."
+        ]
+      },
+      "image": 3,
+      "catalogue": "Casus longi",
+      "location": "Bild 3, red E, top right",
+      "cue": "Ex multa. Ca(sus). In cap(itu)lo precedenti d(icitu)r q(uod) circa crucesignatos dispensatur ut illi votum redima(n)t qui p(er)petuo detine(n)tur i(m)pedime(n)to",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032159_00003/full/max/0/default.jpg",
+      "id": "MPO-20489",
+      "order": 301,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Casus longi, X 3.34.9, Ex multa and the redemption of crusading vows",
+      "note": "The archbishop of Canterbury asks whether an earlier dispensation sets a general rule. The account at the red E matches the case for Ex multa, X 3.34.9.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032159/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032159_00003/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/cuadecretumgrav202xxxx/page/n165/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032159_00003/3000,781,1590,733/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032159_00003",
+          "caption": "Bild 3, red E, top right",
+          "words": "Ex multa. Ca(sus). In cap(itu)lo precedenti d(icitu)r q(uod) circa crucesignatos dispensatur ut illi votum redima(n)t qui p(er)petuo detine(n)tur i(m)pedime(n)to"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/cuadecretumgrav202xxxx%2Fcuadecretumgrav202xxxx_jp2.zip%2Fcuadecretumgrav202xxxx_jp2%2Fcuadecretumgrav202xxxx_0165.jp2/2100,669,1580,653/1200,/0/default.jpg",
+          "link": "https://archive.org/details/cuadecretumgrav202xxxx/page/n165/mode/1up",
+          "caption": "Turin, col. 1436, X 3.34.9",
+          "words": "Casus. In cap. præcedenti, dicitur quod circa crucesignatos dispensatur ut illi votum redimant qui perpetuo impedimento detinentur"
+        }
+      }
+    },
+    {
+      "mpo": 20498,
+      "codex": "CCM Jur AA 5",
+      "host": "5121.01 Upplands handlingar 1567:7:1 Anders Målares byggn",
+      "sample": "Jur AA 5",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032074",
+      "source_links": [
+        [
+          "Turin, col. 197, X 1.6.40",
+          "https://archive.org/details/cuadecretumgrav201xxxx/page/n126/mode/1up"
+        ],
+        [
+          "The Digital Decretals, X 1.6.40 (decretal and gloss, for numbering)",
+          "https://www.digital-decretals.com/x/1.6.40"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Casus longi, X 1.6.40, Scriptum est and the vacancy at Constantinople",
+        "content": [
+          {
+            "locus": "Bild 2, red S, left column",
+            "text_language": "Latin",
+            "title": "X 1.6.40, Scriptum est and the vacancy at Constantinople",
+            "description": "Two candidates compete for the vacant church of Constantinople. The priest of St Paul’s in Venice identifies the case attached to Scriptum est, X 1.6.40.",
+            "remarks": "CCM Jur AA 5. Casus attributed to Bernard of Parma. X refers to the Liber extra. The comparison is with the printed Casus."
+          }
+        ],
+        "bibliography": [
+          "Decretales Gregorii IX (Turin, 1588), col. 197, X 1.6.40, Casus."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Casus longi",
+      "location": "Bild 2, red S, left column",
+      "cue": "Scriptum est. Casus. Vacante Constantinopolitana ecclesia duo vocati(?) fueru(n)t ad ea(m) … plebanu(m) s(an)c(t)i pauli de venetiis",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032074_00002/full/max/0/default.jpg",
+      "id": "MPO-20498",
+      "order": 302,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Casus longi, X 1.6.40, Scriptum est and the vacancy at Constantinople",
+      "note": "Two candidates compete for the vacant church of Constantinople. The priest of St Paul’s in Venice identifies the case attached to Scriptum est, X 1.6.40.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032074/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032074_00002/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/cuadecretumgrav201xxxx/page/n126/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032074_00002/690,2240,1660,755/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032074_00002",
+          "caption": "Bild 2, red S, left column",
+          "words": "Scriptum est. Casus. Vacante Constantinopolitana ecclesia duo vocati(?) fueru(n)t ad ea(m) … plebanu(m) s(an)c(t)i pauli de venetiis"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/cuadecretumgrav201xxxx%2Fcuadecretumgrav201xxxx_jp2.zip%2Fcuadecretumgrav201xxxx_jp2%2Fcuadecretumgrav201xxxx_0126.jp2/355,5355,1530,603/1200,/0/default.jpg",
+          "link": "https://archive.org/details/cuadecretumgrav201xxxx/page/n126/mode/1up",
+          "caption": "Turin, col. 197, X 1.6.40",
+          "words": "Casus. Vacante Constantinopolitana ecclesia duo vocati sunt ad eam … plebanum sancti Pauli de Venetijs"
+        }
+      }
+    },
+    {
+      "mpo": 20501,
+      "codex": "CCM Jur AA 5",
+      "host": "5121.01 Upplands handlingar 1567:7:3 Anders målares färgräkenskap",
+      "sample": "Jur AA 5",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032075",
+      "source_links": [
+        [
+          "Turin, col. 263, X 1.9.9",
+          "https://archive.org/details/cuadecretumgrav201xxxx/page/n159/mode/1up"
+        ],
+        [
+          "The Digital Decretals, X 1.9.9 (decretal and gloss, for numbering)",
+          "https://www.digital-decretals.com/x/1.9.9"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Casus longi, X 1.9.9, Ad supplicationem and the resignation of the archbishop of Ragusa",
+        "content": [
+          {
+            "locus": "Bild 4, red A, top right",
+            "text_language": "Latin",
+            "title": "X 1.9.9, Ad supplicationem and the resignation of the archbishop of Ragusa",
+            "description": "The archbishop asks to resign because he cannot safely remain in Ragusa. His request and the subsequent English benefice place the case at X 1.9.9.",
+            "remarks": "CCM Jur AA 5. Casus attributed to Bernard of Parma. X refers to the Liber extra. The comparison is with the printed Casus."
+          }
+        ],
+        "bibliography": [
+          "Decretales Gregorii IX (Turin, 1588), col. 263, X 1.9.9, Casus."
+        ]
+      },
+      "image": 4,
+      "catalogue": "Casus longi",
+      "location": "Bild 4, red A, top right",
+      "cue": "Ad supplicationem. Casus. Ar(chiepiscopu)s ragusinus peciit licencia(m) cedendi a d(omi)no p(a)p(a) q(uia) secure ibi no(n) poterat co(m)morari",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032075_00004/full/max/0/default.jpg",
+      "id": "MPO-20501",
+      "order": 303,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Casus longi, X 1.9.9, Ad supplicationem and the resignation of the archbishop of Ragusa",
+      "note": "The archbishop asks to resign because he cannot safely remain in Ragusa. His request and the subsequent English benefice place the case at X 1.9.9.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032075/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032075_00004/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/cuadecretumgrav201xxxx/page/n159/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032075_00004/2460,744,1630,854/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032075_00004",
+          "caption": "Bild 4, red A, top right",
+          "words": "Ad supplicationem. Casus. Ar(chiepiscopu)s ragusinus peciit licencia(m) cedendi a d(omi)no p(a)p(a) q(uia) secure ibi no(n) poterat co(m)morari"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/cuadecretumgrav201xxxx%2Fcuadecretumgrav201xxxx_jp2.zip%2Fcuadecretumgrav201xxxx_jp2%2Fcuadecretumgrav201xxxx_0159.jp2/512,694,1570,778/1200,/0/default.jpg",
+          "link": "https://archive.org/details/cuadecretumgrav201xxxx/page/n159/mode/1up",
+          "caption": "Turin, col. 263, X 1.9.9",
+          "words": "Casus. Archiepiscopus Ragusinus petijt licentiam cedendi a domino Papa, quia secure ibi non poterat commorari"
+        }
+      }
+    },
+    {
+      "mpo": 20502,
+      "codex": "CCM Jur AA 5",
+      "host": "5121.01 Upplands handlingar 1567:7:4 Dagsverken",
+      "sample": "Jur AA 5",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032076",
+      "source_links": [
+        [
+          "Turin, col. 252, X 1.8.5",
+          "https://archive.org/details/cuadecretumgrav201xxxx/page/n153/mode/1up"
+        ],
+        [
+          "The Digital Decretals, X 1.8.5 (decretal and gloss, for numbering)",
+          "https://www.digital-decretals.com/x/1.8.5"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Casus longi, X 1.8.5, Ex tuarum and the pallium of Compostela",
+        "content": [
+          {
+            "locus": "Bild 4, blue E, top left",
+            "text_language": "Latin",
+            "title": "X 1.8.5, Ex tuarum and the pallium of Compostela",
+            "description": "The archbishop of Compostela receives a pallium with instructions about where he may wear it. The formula of delivery identifies the case at X 1.8.5.",
+            "remarks": "CCM Jur AA 5. Casus attributed to Bernard of Parma. X refers to the Liber extra. The comparison is with the printed Casus."
+          }
+        ],
+        "bibliography": [
+          "Decretales Gregorii IX (Turin, 1588), col. 252, X 1.8.5, Casus."
+        ]
+      },
+      "image": 4,
+      "catalogue": "Casus longi",
+      "location": "Bild 4, blue E, top left",
+      "cue": "Ex tuarum. Casus. Ar(chiepiscop)o compostellano in dat(io)ne pallij dictu(m) fuit accipe palliu(m) et utaris eo … ecc(les)iam tua(m)",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032076_00004/full/max/0/default.jpg",
+      "id": "MPO-20502",
+      "order": 304,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Casus longi, X 1.8.5, Ex tuarum and the pallium of Compostela",
+      "note": "The archbishop of Compostela receives a pallium with instructions about where he may wear it. The formula of delivery identifies the case at X 1.8.5.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032076/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032076_00004/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/cuadecretumgrav201xxxx/page/n153/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032076_00004/660,710,1630,855/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032076_00004",
+          "caption": "Bild 4, blue E, top left",
+          "words": "Ex tuarum. Casus. Ar(chiepiscop)o compostellano in dat(io)ne pallij dictu(m) fuit accipe palliu(m) et utaris eo … ecc(les)iam tua(m)"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/cuadecretumgrav201xxxx%2Fcuadecretumgrav201xxxx_jp2.zip%2Fcuadecretumgrav201xxxx_jp2%2Fcuadecretumgrav201xxxx_0153.jp2/2050,4297,1610,653/1200,/0/default.jpg",
+          "link": "https://archive.org/details/cuadecretumgrav201xxxx/page/n153/mode/1up",
+          "caption": "Turin, col. 252, X 1.8.5",
+          "words": "Casus. Archiepiscopo Compostellano in datione sui pallij dictum fuit, Accipe pallium et utaris eo infra ecclesiam tuam"
+        }
+      }
+    },
+    {
+      "mpo": 20503,
+      "codex": "CCM Jur AA 5",
+      "host": "5121.01 Upplands handlingar 1567:7:2 Inköp för 1567",
+      "sample": "Jur AA 5",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032077",
+      "source_links": [
+        [
+          "Turin, col. 385, X 1.29.17",
+          "https://archive.org/details/cuadecretumgrav201xxxx/page/n220/mode/1up"
+        ],
+        [
+          "The Digital Decretals, X 1.29.17 (decretal and gloss, for numbering)",
+          "https://www.digital-decretals.com/x/1.29.17"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Casus longi, X 1.29.17, Causam quae and the objection to a judge",
+        "content": [
+          {
+            "locus": "Bild 2, blue C, left column",
+            "text_language": "Latin",
+            "title": "X 1.29.17, Causam quae and the objection to a judge",
+            "description": "The dispute turns on the birth of Agatha, mother of R. The reason F objects to the bishop of London places this case at X 1.29.17.",
+            "remarks": "CCM Jur AA 5. Casus attributed to Bernard of Parma. X refers to the Liber extra. The comparison is with the printed Casus."
+          }
+        ],
+        "bibliography": [
+          "Decretales Gregorii IX (Turin, 1588), col. 385, X 1.29.17, Casus."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Casus longi",
+      "location": "Bild 2, blue C, left column",
+      "cue": "Causam q(ue). Casus. Inter F. et R. de ardenna q(ue)stio uertebat(ur) sup(er) natiuitate agathe matris d(i)c(t)i R.",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032077_00002/full/max/0/default.jpg",
+      "id": "MPO-20503",
+      "order": 305,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Casus longi, X 1.29.17, Causam quae and the objection to a judge",
+      "note": "The dispute turns on the birth of Agatha, mother of R. The reason F objects to the bishop of London places this case at X 1.29.17.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032077/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032077_00002/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/cuadecretumgrav201xxxx/page/n220/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032077_00002/550,1840,1630,980/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032077_00002",
+          "caption": "Bild 2, blue C, left column",
+          "words": "Causam q(ue). Casus. Inter F. et R. de ardenna q(ue)stio uertebat(ur) sup(er) natiuitate agathe matris d(i)c(t)i R."
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/cuadecretumgrav201xxxx%2Fcuadecretumgrav201xxxx_jp2.zip%2Fcuadecretumgrav201xxxx_jp2%2Fcuadecretumgrav201xxxx_0220.jp2/346,2390,648,903/max/0/default.jpg",
+          "link": "https://archive.org/details/cuadecretumgrav201xxxx/page/n220/mode/1up",
+          "caption": "Turin, col. 385, X 1.29.17",
+          "words": "Casus. Inter F. et R. de Ardenna, quæstio vertebatur super nativitate Agathæ matris dicti R."
+        }
+      }
+    },
+    {
+      "mpo": 20510,
+      "codex": "CCM Jur AA 5",
+      "host": "A 103 s 92",
+      "sample": "Jur AA 5",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1020510",
+      "source_links": [
+        [
+          "Turin, col. 796, X 2.20.9",
+          "https://archive.org/details/cuadecretumgrav201xxxx/page/n425/mode/1up"
+        ],
+        [
+          "The Digital Decretals, X 2.20.9 (decretal and gloss, for numbering)",
+          "https://www.digital-decretals.com/x/2.20.9"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Casus longi, X 2.20.9, Sicut nobis and the bribed witnesses",
+        "content": [
+          {
+            "locus": "Bild 1, blue S, bottom left",
+            "text_language": "Latin",
+            "title": "X 2.20.9, Sicut nobis and the bribed witnesses",
+            "description": "Witnesses admit privately that they took money to give false evidence in a marriage case. The question of reversing the judgment places the passage at X 2.20.9.",
+            "remarks": "CCM Jur AA 5. Casus attributed to Bernard of Parma. X refers to the Liber extra. The comparison is with the printed Casus."
+          }
+        ],
+        "bibliography": [
+          "Decretales Gregorii IX (Turin, 1588), col. 796, X 2.20.9, Casus."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Casus longi",
+      "location": "Bild 1, blue S, bottom left",
+      "cue": "Sicut nob(is). Ca(sus). Quida(m) p(ro) pecunia tulerunt falsum testim(oniu)m in ca(usa) matrimo(nii?) … s(e)n(tent)ia lata fuit",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1020510_00001/full/max/0/default.jpg",
+      "id": "MPO-20510",
+      "order": 306,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Casus longi, X 2.20.9, Sicut nobis and the bribed witnesses",
+      "note": "Witnesses admit privately that they took money to give false evidence in a marriage case. The question of reversing the judgment places the passage at X 2.20.9.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1020510/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1020510_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/cuadecretumgrav201xxxx/page/n425/mode/1up",
+      "institution": "Stockholm, Kungliga biblioteket",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1020510_00001/155,1430,460,265/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1020510_00001",
+          "caption": "Bild 1, blue S, bottom left",
+          "words": "Sicut nob(is). Ca(sus). Quida(m) p(ro) pecunia tulerunt falsum testim(oniu)m in ca(usa) matrimo(nii?) … s(e)n(tent)ia lata fuit"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/cuadecretumgrav201xxxx%2Fcuadecretumgrav201xxxx_jp2.zip%2Fcuadecretumgrav201xxxx_jp2%2Fcuadecretumgrav201xxxx_0425.jp2/2135,2915,1575,650/1200,/0/default.jpg",
+          "link": "https://archive.org/details/cuadecretumgrav201xxxx/page/n425/mode/1up",
+          "caption": "Turin, col. 796, X 2.20.9",
+          "words": "Casus. Quidam pro pecunia falsum tulerunt testimonium in causa matrimoniali … sententia divortij lata fuit"
+        }
+      }
+    },
+    {
+      "mpo": 20524,
+      "codex": "CCM Jur AA 7",
+      "host": "A 103 s 111 Hans Anderssons räk. för lilla arkliet 1565 (115)",
+      "sample": "Jur AA 7",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1020524",
+      "source_links": [
+        [
+          "Turin, col. 541, X 1.40.2",
+          "https://archive.org/details/cuadecretumgrav201xxxx/page/n298/mode/1up"
+        ],
+        [
+          "The Digital Decretals, X 1.40.2 (decretal and gloss, for numbering)",
+          "https://www.digital-decretals.com/x/1.40.2"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Casus longi, X 1.40.2, Abbas sancti and a clerk forced to resign",
+        "content": [
+          {
+            "locus": "Bild 1, blue A, foot of inner left column",
+            "text_language": "Latin",
+            "title": "X 1.40.2, Abbas sancti and a clerk forced to resign",
+            "description": "An abbot sends knights and burgesses to force a clerk to give up his church. The story about R. and the abbot of St Edmund’s locates the central text at X 1.40.2.",
+            "remarks": "CCM Jur AA 7. Casus attributed to Bernard of Parma. X refers to the Liber extra. The comparison is with the printed Casus."
+          }
+        ],
+        "bibliography": [
+          "Decretales Gregorii IX (Turin, 1588), col. 541, X 1.40.2, Casus."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Casus longi",
+      "location": "Bild 1, blue A, foot of inner left column",
+      "cue": "Quida(m) cleric(us) R. no(m)i(n)e h(ab)ebat eccl(es)iam ab abb(at)e s(an)c(t)i Eadmundi. Abbas milites et burgenses suos misit ad clericu(m) illu(m)",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1020524_00001/full/max/0/default.jpg",
+      "id": "MPO-20524",
+      "order": 307,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "Casus longi, X 1.40.2, Abbas sancti and a clerk forced to resign",
+      "note": "An abbot sends knights and burgesses to force a clerk to give up his church. The story about R. and the abbot of St Edmund’s locates the central text at X 1.40.2.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1020524/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1020524_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/cuadecretumgrav201xxxx/page/n298/mode/1up",
+      "institution": "Stockholm, Kungliga biblioteket",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1020524_00001/457,1495,494,354/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1020524_00001",
+          "caption": "Bild 1, blue A, foot of inner left column",
+          "words": "Quida(m) cleric(us) R. no(m)i(n)e h(ab)ebat eccl(es)iam ab abb(at)e s(an)c(t)i Eadmundi. Abbas milites et burgenses suos misit ad clericu(m) illu(m)"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/cuadecretumgrav201xxxx%2Fcuadecretumgrav201xxxx_jp2.zip%2Fcuadecretumgrav201xxxx_jp2%2Fcuadecretumgrav201xxxx_0298.jp2/321,391,1560,750/1200,/0/default.jpg",
+          "link": "https://archive.org/details/cuadecretumgrav201xxxx/page/n298/mode/1up",
+          "caption": "Turin, col. 541, X 1.40.2",
+          "words": "Quidam clericus R. nomine habebat ecclesiam ab abbate sancti Cadmundi, abbas milites et burgenses suos misit ad clericum illum"
+        }
+      }
+    },
+    {
+      "mpo": 21452,
+      "codex": "CCM Theol AA 16",
+      "host": "A 103 l 3 Reg på Mats Botvidssons fänika i Linköping 1564 (192)",
+      "sample": "Theol AA 16",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1021452",
+      "source_links": [
+        [
+          "PL 198, col. 1128, Genesis 91",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n569/mode/1up"
+        ],
+        [
+          "PL 198, cols. 1129–1130",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n570/mode/1up"
+        ],
+        [
+          "PL 198, title page",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n4/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Historia scholastica, Genesis 91, Joseph and the dreams of the cupbearer and baker",
+        "content": [
+          {
+            "locus": "Bild 1, left column, red A",
+            "text_language": "Latin",
+            "title": "Genesis 91, Joseph and the dreams of the cupbearer and baker",
+            "description": "The red A opens the story of two prisoners in Joseph’s care. Across the page a blue P begins the account of Pharaoh’s dreams. The two chapter openings locate the passage in the Genesis section of the Historia scholastica.",
+            "remarks": "CCM Theol AA 16. Chapter references follow PL 198."
+          }
+        ],
+        "bibliography": [
+          "Petrus Comestor, Historia scholastica, in J.-P. Migne, Patrologia Latina 198 (Paris, 1855), col. 1128, Genesis 91."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Historia scholastica",
+      "location": "Bild 1, left column, red A",
+      "cue": "Accidit aut(em) ut pincerna regis et pistor in eunde(m) carcere(m) mittere(n)t(ur) et Ioseph mi(ni)strabat illis",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1021452_00001/full/max/0/default.jpg",
+      "id": "MPO-21452",
+      "order": 308,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Historia scholastica, Genesis 91, Joseph and the dreams of the cupbearer and baker",
+      "note": "The red A opens the story of two prisoners in Joseph’s care. Across the page a blue P begins the account of Pharaoh’s dreams. The two chapter openings locate the passage in the Genesis section of the Historia scholastica.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1021452/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1021452_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/patrologiaecursu0198mign/page/n569/mode/1up",
+      "institution": "Stockholm, Kungliga biblioteket",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1021452_00001/276,1284,540,235/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1021452_00001",
+          "caption": "Bild 1, left column, red A",
+          "words": "Accidit aut(em) ut pincerna regis et pistor in eunde(m) carcere(m) mittere(n)t(ur) et Ioseph mi(ni)strabat illis"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/patrologiaecursu0198mign%2Fpatrologiaecursu0198mign_jp2.zip%2Fpatrologiaecursu0198mign_jp2%2Fpatrologiaecursu0198mign_0570.jp2/1180,2414,1030,420/max/0/default.jpg",
+          "link": "https://archive.org/details/patrologiaecursu0198mign/page/n569/mode/1up",
+          "caption": "PL 198, col. 1128, Genesis 91",
+          "words": "Accidit autem ut pincerna regis, et pistor in eumdem carcerem mitterentur, et Joseph ministrabat eis"
+        }
+      }
+    },
+    {
+      "mpo": 21455,
+      "codex": "CCM Theol AA 16",
+      "host": "5121.06 Västergötlands handlingar 1564:5:1 Kullings o Laske hd Räkenskap",
+      "sample": "Theol AA 16",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032247",
+      "source_links": [
+        [
+          "PL 198, col. 1357, III Kings",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n684/mode/1up"
+        ],
+        [
+          "PL 198, title page",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n4/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Historia scholastica, III Kings, The four doors of Solomon’s Temple",
+        "content": [
+          {
+            "locus": "Bild 2, right column, red stroke on I",
+            "text_language": "Latin",
+            "title": "III Kings, The four doors of Solomon’s Temple",
+            "description": "Four doors fit into one opening. The account of how they fold into the thickness of the wall locates this passage in Comestor’s discussion of the Temple in III Kings.",
+            "remarks": "CCM Theol AA 16. Chapter references follow PL 198."
+          }
+        ],
+        "bibliography": [
+          "Petrus Comestor, Historia scholastica, in J.-P. Migne, Patrologia Latina 198 (Paris, 1855), col. 1357, III Kings."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Historia scholastica",
+      "location": "Bild 2, right column, red stroke on I",
+      "cue": "In ap(er)tura u(er)o erant .iiii. fores due extrinsecus et due intrinsecus quar(um) unaqueq(ue) h(ab)ebat latitudinem .v. cubitor(um)",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032247_00002/full/max/0/default.jpg",
+      "id": "MPO-21455",
+      "order": 309,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Historia scholastica, III Kings, The four doors of Solomon’s Temple",
+      "note": "Four doors fit into one opening. The account of how they fold into the thickness of the wall locates this passage in Comestor’s discussion of the Temple in III Kings.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032247/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032247_00002/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/patrologiaecursu0198mign/page/n684/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032247_00002/2030,2365,2040,965/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032247_00002",
+          "caption": "Bild 2, right column, red stroke on I",
+          "words": "In ap(er)tura u(er)o erant .iiii. fores due extrinsecus et due intrinsecus quar(um) unaqueq(ue) h(ab)ebat latitudinem .v. cubitor(um)"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/patrologiaecursu0198mign%2Fpatrologiaecursu0198mign_jp2.zip%2Fpatrologiaecursu0198mign_jp2%2Fpatrologiaecursu0198mign_0685.jp2/37,628,1025,480/max/0/default.jpg",
+          "link": "https://archive.org/details/patrologiaecursu0198mign/page/n684/mode/1up",
+          "caption": "PL 198, col. 1357, III Kings",
+          "words": "In apertura vero erant quatuor fores, duæ extrinsecus, et duæ intrinsecus, quarum unaquæque habebat latitudinem quinque cubitorum"
+        }
+      }
+    },
+    {
+      "mpo": 21468,
+      "codex": "CCM Theol AA 16",
+      "host": "Krigsarkivet, Arkliräkenskaper 1562:18 / Tonius van Godslers räkenskap 1562",
+      "sample": "Theol AA 16",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1021468",
+      "source_links": [
+        [
+          "PL 198, col. 1410, IV Kings 29",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n710/mode/1up"
+        ],
+        [
+          "PL 198, cols. 1411–1412",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n711/mode/1up"
+        ],
+        [
+          "PL 198, title page",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n4/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Historia scholastica, IV Kings 29, The flight and death of Sennacherib",
+        "content": [
+          {
+            "locus": "Bild 1, left column, red F",
+            "text_language": "Latin",
+            "title": "IV Kings 29, The flight and death of Sennacherib",
+            "description": "The red heading calls this the death of Sennacherib. The printed chapter calls it his flight. The account of his return from Egypt, the siege and the ten companions who escape with him establishes the match.",
+            "remarks": "CCM Theol AA 16. Chapter references follow PL 198."
+          }
+        ],
+        "bibliography": [
+          "Petrus Comestor, Historia scholastica, in J.-P. Migne, Patrologia Latina 198 (Paris, 1855), cols. 1410–1411, IV Kings 29."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Historia scholastica",
+      "location": "Bild 1, left column, red F",
+      "cue": "Factu(m) e(st) aut(em) post annu(m) rediit Sennach(erib) de Egypto et cu(m) uastasset Iudeam tande(m) obsedit Ier(usa)l(e)m",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1021468_00001/full/max/0/default.jpg",
+      "id": "MPO-21468",
+      "order": 310,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Historia scholastica, IV Kings 29, The flight and death of Sennacherib",
+      "note": "The red heading calls this the death of Sennacherib. The printed chapter calls it his flight. The account of his return from Egypt, the siege and the ten companions who escape with him establishes the match.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1021468/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1021468_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/patrologiaecursu0198mign/page/n710/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1021468_00001/320,650,455,247/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1021468_00001",
+          "caption": "Bild 1, left column, red F",
+          "words": "Factu(m) e(st) aut(em) post annu(m) rediit Sennach(erib) de Egypto et cu(m) uastasset Iudeam tande(m) obsedit Ier(usa)l(e)m"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/patrologiaecursu0198mign%2Fpatrologiaecursu0198mign_jp2.zip%2Fpatrologiaecursu0198mign_jp2%2Fpatrologiaecursu0198mign_0711.jp2/1110,2940,1030,581/max/0/default.jpg",
+          "link": "https://archive.org/details/patrologiaecursu0198mign/page/n710/mode/1up",
+          "caption": "PL 198, col. 1410, IV Kings 29",
+          "words": "Factum est autem post annum rediit Sennacherib ab Ægypto, et cum Judæam vastasset, tandem obsedit Jerusalem"
+        }
+      }
+    },
+    {
+      "mpo": 21476,
+      "codex": "CCM Theol AA 16",
+      "host": "Krigsarkivet, Arkliräkenskaper 1583:12 / Bengt Sörenssons räkenskap 1583-1584",
+      "sample": "Theol AA 16",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1021476",
+      "source_links": [
+        [
+          "PL 198, col. 1632, Gospel history 177",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n821/mode/1up"
+        ],
+        [
+          "PL 198, title page",
+          "https://archive.org/details/patrologiaecursu0198mign/page/n4/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Historia scholastica, Gospel history 177, Why the soldiers carried vinegar at the Crucifixion",
+        "content": [
+          {
+            "locus": "Bild 1, left column, below the red P",
+            "text_language": "Latin",
+            "title": "Gospel history 177, Why the soldiers carried vinegar at the Crucifixion",
+            "description": "After the sponge and the vinegar comes an explanation of why the soldiers might have brought vinegar with them. This commentary locates the leaf in chapter 177 of Comestor’s Gospel history.",
+            "remarks": "CCM Theol AA 16. Chapter references follow PL 198."
+          }
+        ],
+        "bibliography": [
+          "Petrus Comestor, Historia scholastica, in J.-P. Migne, Patrologia Latina 198 (Paris, 1855), col. 1632, Gospel history 177."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Historia scholastica",
+      "location": "Bild 1, left column, below the red P",
+      "cue": "crucifixos ci(ti)us mori si acetum cu(m) felle … et id(e)o milites acetum secum portasse",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1021476_00001/full/max/0/default.jpg",
+      "id": "MPO-21476",
+      "order": 311,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Historia scholastica, Gospel history 177, Why the soldiers carried vinegar at the Crucifixion",
+      "note": "After the sponge and the vinegar comes an explanation of why the soldiers might have brought vinegar with them. This commentary locates the leaf in chapter 177 of Comestor’s Gospel history.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1021476/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1021476_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/patrologiaecursu0198mign/page/n821/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1021476_00001/117,891,445,213/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1021476_00001",
+          "caption": "Bild 1, left column, below the red P",
+          "words": "crucifixos ci(ti)us mori si acetum cu(m) felle … et id(e)o milites acetum secum portasse"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/patrologiaecursu0198mign%2Fpatrologiaecursu0198mign_jp2.zip%2Fpatrologiaecursu0198mign_jp2%2Fpatrologiaecursu0198mign_0822.jp2/1160,2958,1040,365/max/0/default.jpg",
+          "link": "https://archive.org/details/patrologiaecursu0198mign/page/n821/mode/1up",
+          "caption": "PL 198, col. 1632, Gospel history 177",
+          "words": "crucifixos citius mori, si acetum cum felle … et ideo milites acetum secum tulisse"
+        }
+      }
+    },
+    {
+      "mpo": 26255,
+      "codex": "CCM Mi 70",
+      "host": "5121.06 Västergötlands handlingar 1580:4:2 Mantal för Älvsborg",
+      "sample": "Mi 70",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032290",
+      "source_links": [
+        [
+          "Dickinson, col. 216, 1 Kings 3:21–22",
+          "https://archive.org/details/dusumins00cath/page/n223/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Solomon hears the two mothers (1 Kings 3:21–22)",
+        "content": [
+          {
+            "locus": "Bild 4, right column, at the fold",
+            "text_language": "Latin",
+            "title": "1 Kings 3:21–22, Solomon hears the two mothers",
+            "description": "In the morning light a mother realises the dead child is not hers. The exchange that follows identifies the lesson from 1 Kings 3, numbered III Kings in the Vulgate.",
+            "remarks": "CCM Mi 70. Biblical text compared with Dickinson’s Sarum Missal."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), col. 216, 1 Kings 3:21–22."
+        ]
+      },
+      "image": 4,
+      "catalogue": "Missale",
+      "location": "Bild 4, right column, at the fold",
+      "cue": "Quem diligencius intue(n)s clara luce deprehendi no(n) esse filiu(m) meum quem genueram",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032290_00004/full/max/0/default.jpg",
+      "id": "MPO-26255",
+      "order": 312,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Solomon hears the two mothers (1 Kings 3:21–22)",
+      "note": "In the morning light a mother realises the dead child is not hers. The exchange that follows identifies the lesson from 1 Kings 3, numbered III Kings in the Vulgate.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032290/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032290_00004/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n223/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032290_00004/1475,1095,2610,1100/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032290_00004",
+          "caption": "Bild 4, right column, at the fold",
+          "words": "Quem diligencius intue(n)s clara luce deprehendi no(n) esse filiu(m) meum quem genueram"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0224.jp2/1280,525,1120,487/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n223/mode/1up",
+          "caption": "Dickinson, col. 216, 1 Kings 3:21–22",
+          "words": "quem diligentius intuens clara luce, deprehendi non esse meum, quem genueram"
+        }
+      }
+    },
+    {
+      "mpo": 26256,
+      "codex": "CCM Mi 70",
+      "host": "5121.06 Västergötlands handlingar 1580:4:5 Uppbörd för Älvsborg o Gullberg",
+      "sample": "Mi 70",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032291",
+      "source_links": [
+        [
+          "Dickinson, col. 274, John 12:2–3",
+          "https://archive.org/details/dusumins00cath/page/n252/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Mary anoints Jesus at Bethany (John 12:2–3)",
+        "content": [
+          {
+            "locus": "Bild 3, left column, above the damaged line",
+            "text_language": "Latin",
+            "title": "John 12:2–3, Mary anoints Jesus at Bethany",
+            "description": "The cue Ante sex beside the red heading for John leads into the supper at Bethany. The nard weighed by the pound and the fragrance filling the house locate John 12:1–3.",
+            "remarks": "CCM Mi 70. Biblical text compared with Dickinson’s Sarum Missal."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), col. 274, John 12:2–3."
+        ]
+      },
+      "image": 3,
+      "catalogue": "Missale",
+      "location": "Bild 3, left column, above the damaged line",
+      "cue": "Maria ergo … epit libram ungenti nar … istici preciosi et unxit pe … et domus im … ta est ex odore ungenti",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032291_00003/full/max/0/default.jpg",
+      "id": "MPO-26256",
+      "order": 313,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Mary anoints Jesus at Bethany (John 12:2–3)",
+      "note": "The cue Ante sex beside the red heading for John leads into the supper at Bethany. The nard weighed by the pound and the fragrance filling the house locate John 12:1–3.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032291/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032291_00003/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n252/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032291_00003/320,2300,2330,1660/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032291_00003",
+          "caption": "Bild 3, left column, above the damaged line",
+          "words": "Maria ergo … epit libram ungenti nar … istici preciosi et unxit pe … et domus im … ta est ex odore ungenti"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0253.jp2/1303,2490,1100,505/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n252/mode/1up",
+          "caption": "Dickinson, col. 274, John 12:2–3",
+          "words": "Maria ergo accepit libram unguenti nardi pistici pretiosi, et unxit pedes Jesu … et domus impleta est ex odore unguenti"
+        }
+      }
+    },
+    {
+      "mpo": 26257,
+      "codex": "CCM Mi 70",
+      "host": "5121.06 Västergötlands handlingar 1580:4:4 Bryggning för Älvsborg o Gullberg",
+      "sample": "Mi 70",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032292",
+      "source_links": [
+        [
+          "Dickinson, col. 222, John 9:5–7",
+          "https://archive.org/details/dusumins00cath/page/n226/mode/1up"
+        ],
+        [
+          "Dickinson, cols. 223–224",
+          "https://archive.org/details/dusumins00cath/page/n227/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ],
+        [
+          "Cantus Index g01217",
+          "https://cantusindex.org/id/g01217"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Beata gens and the healing of the man born blind (John 9:5–7)",
+        "content": [
+          {
+            "locus": "Bild 4, right column, above the middle",
+            "text_language": "Latin",
+            "title": "John 9:5–7, Beata gens and the healing of the man born blind",
+            "description": "The sung gradual Beata gens in the narrow column and John 9 in the wide one occur together in the Mass for Wednesday after Laetare. The words about making mud lead to the pool of Siloam.",
+            "remarks": "CCM Mi 70. Biblical text compared with Dickinson’s Sarum Missal."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), col. 222, John 9:5–7.",
+          "Cantus Index g01217"
+        ]
+      },
+      "image": 4,
+      "catalogue": "Missale",
+      "location": "Bild 4, right column, above the middle",
+      "cue": "Quam diu in mundo sum lux sum mundi Hec cu(m) dixisset expuit in terra(m) et fecit lutum ex sputo",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032292_00004/full/max/0/default.jpg",
+      "id": "MPO-26257",
+      "order": 314,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Beata gens and the healing of the man born blind (John 9:5–7)",
+      "note": "The sung gradual Beata gens in the narrow column and John 9 in the wide one occur together in the Mass for Wednesday after Laetare. The words about making mud lead to the pool of Siloam.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032292/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032292_00004/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n226/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032292_00004/1420,2110,2480,1220/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032292_00004",
+          "caption": "Bild 4, right column, above the middle",
+          "words": "Quam diu in mundo sum lux sum mundi Hec cu(m) dixisset expuit in terra(m) et fecit lutum ex sputo"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0227.jp2/1302,3100,1120,438/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n226/mode/1up",
+          "caption": "Dickinson, col. 222, John 9:5–7",
+          "words": "Quamdiu in mundo sum, lux sum mundi. Hæc cum dixisset, exspuit in terram, et fecit lutum ex sputo"
+        }
+      }
+    },
+    {
+      "mpo": 26258,
+      "codex": "CCM Mi 70",
+      "host": "5121.06 Västergötlands handlingar 1580:4:3 Förtäring för Älvsborg",
+      "sample": "Mi 70",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032293",
+      "source_links": [
+        [
+          "Dickinson, col. 291, Luke 22:55–56",
+          "https://archive.org/details/dusumins00cath/page/n261/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Missal, Peter at the courtyard fire (Luke 22:55–56)",
+        "content": [
+          {
+            "locus": "Bild 3, left column, lower third",
+            "text_language": "Latin",
+            "title": "Luke 22:55–56, Peter at the courtyard fire",
+            "description": "The arrest leads into the account of Peter sitting by the fire and denying that he knows Jesus. The sequence and the maid’s words place the passage in the Passion according to Luke.",
+            "remarks": "CCM Mi 70. Biblical text compared with Dickinson’s Sarum Missal."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), col. 291, Luke 22:55–56."
+        ]
+      },
+      "image": 3,
+      "catalogue": "Missale",
+      "location": "Bild 3, left column, lower third",
+      "cue": "Accenso aut(em) igne in medio atrio et circum sedentibus illis erat petrus in medio eorum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032293_00003/full/max/0/default.jpg",
+      "id": "MPO-26258",
+      "order": 315,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Missal, Peter at the courtyard fire (Luke 22:55–56)",
+      "note": "The arrest leads into the account of Peter sitting by the fire and denying that he knows Jesus. The sequence and the maid’s words place the passage in the Passion according to Luke.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032293/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032293_00003/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n261/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032293_00003/385,4150,2370,1320/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032293_00003",
+          "caption": "Bild 3, left column, lower third",
+          "words": "Accenso aut(em) igne in medio atrio et circum sedentibus illis erat petrus in medio eorum"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0262.jp2/185,1630,1135,558/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n261/mode/1up",
+          "caption": "Dickinson, col. 291, Luke 22:55–56",
+          "words": "Accenso autem igne in medio atrii, et circumsedentibus illis, erat Petrus in medio eorum"
+        }
+      }
+    },
+    {
+      "mpo": 25359,
+      "codex": "CCM Gr 122",
+      "host": "5121.06 Västergötlands handlingar 1566:10 B:4 Höjentorps gård Förtäringsregister",
+      "sample": "Gr 122",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032237",
+      "source_links": [
+        [
+          "Dickinson, col. 121, Quinquagesima",
+          "https://archive.org/details/dusumins00cath/page/n176/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ],
+        [
+          "Cantus Index g00648",
+          "https://cantusindex.org/id/g00648"
+        ],
+        [
+          "Cantus Index g00649",
+          "https://cantusindex.org/id/g00649"
+        ],
+        [
+          "Cantus Index g01168",
+          "https://cantusindex.org/id/g01168"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Gradual, Quinquagesima, Esto mihi",
+        "content": [
+          {
+            "locus": "Bild 2, red E, upper part",
+            "text_language": "Latin",
+            "title": "Quinquagesima, Esto mihi",
+            "description": "The introit asks for a place of refuge. The gradual Tu es Deus and the tract Jubilate below it confirm the Mass for the Sunday before Lent.",
+            "remarks": "CCM Gr 122. Chants identified from their words and sequence."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), col. 121, Quinquagesima.",
+          "Cantus Index g00648",
+          "Cantus Index g00649"
+        ]
+      },
+      "image": 2,
+      "catalogue": "Graduale",
+      "location": "Bild 2, red E, upper part",
+      "cue": "Esto michi in deum protectorem et in locum refugii ut saluum me facias quoniam firmamentum meum et refugium meum es tu",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032237_00002/full/max/0/default.jpg",
+      "id": "MPO-25359",
+      "order": 316,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Gradual, Quinquagesima, Esto mihi",
+      "note": "The introit asks for a place of refuge. The gradual Tu es Deus and the tract Jubilate below it confirm the Mass for the Sunday before Lent.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032237/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032237_00002/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n176/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032237_00002/125,950,4390,1490/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032237_00002",
+          "caption": "Bild 2, red E, upper part",
+          "words": "Esto michi in deum protectorem et in locum refugii ut saluum me facias quoniam firmamentum meum et refugium meum es tu"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0177.jp2/190,557,1110,543/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n176/mode/1up",
+          "caption": "Dickinson, col. 121, Quinquagesima",
+          "words": "Esto mihi in Deum protectorem et in locum refugii ut salvum me facias, quoniam firmamentum meum et refugium meum es tu"
+        }
+      }
+    },
+    {
+      "mpo": 25360,
+      "codex": "CCM Gr 122",
+      "host": "5121.06 Västergötlands handlingar 1566:10 B:7 Höjentorps gård Utfodringsregister",
+      "sample": "Gr 122",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032238",
+      "source_links": [
+        [
+          "Dickinson, col. 237, Monday after Judica",
+          "https://archive.org/details/dusumins00cath/page/n234/mode/1up"
+        ],
+        [
+          "Dickinson, cols. 239–240",
+          "https://archive.org/details/dusumins00cath/page/n235/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ],
+        [
+          "Cantus Index g00809",
+          "https://cantusindex.org/id/g00809"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Gradual, Monday after Passion Sunday, Miserere mihi",
+        "content": [
+          {
+            "locus": "Bild 3, green M, upper part",
+            "text_language": "Latin",
+            "title": "Monday after Passion Sunday, Miserere mihi",
+            "description": "The introit Miserere mihi opens a series of Mass chants that leads into Tuesday’s Expecta Dominum. The last words of the introit differ from Dickinson’s text.",
+            "remarks": "CCM Gr 122. Chants identified from their words and sequence."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), col. 237, Monday after Judica.",
+          "Cantus Index g00809"
+        ]
+      },
+      "image": 3,
+      "catalogue": "Graduale",
+      "location": "Bild 3, green M, upper part",
+      "cue": "Miserere michi domine quoniam conculcauit me homo tota die bellans aduersum me",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032238_00003/full/max/0/default.jpg",
+      "id": "MPO-25360",
+      "order": 317,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Gradual, Monday after Passion Sunday, Miserere mihi",
+      "note": "The introit Miserere mihi opens a series of Mass chants that leads into Tuesday’s Expecta Dominum. The last words of the introit differ from Dickinson’s text.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032238/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032238_00003/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n234/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032238_00003/800,930,4580,1200/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032238_00003",
+          "caption": "Bild 3, green M, upper part",
+          "words": "Miserere michi domine quoniam conculcauit me homo tota die bellans aduersum me"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0235.jp2/202,2770,1130,764/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n234/mode/1up",
+          "caption": "Dickinson, col. 237, Monday after Judica",
+          "words": "Miserere mihi, Domine, quoniam conculcavit me homo, tota die bellans tribulavit me"
+        }
+      }
+    },
+    {
+      "mpo": 25362,
+      "codex": "CCM Gr 122",
+      "host": "5121.06 Västergötlands handlingar 1566:10 B:5 Höjentorps gård Avelsregister",
+      "sample": "Gr 122",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032240",
+      "source_links": [
+        [
+          "Dickinson, col. 107, Septuagesima",
+          "https://archive.org/details/dusumins00cath/page/n169/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ],
+        [
+          "Cantus Index g00631",
+          "https://cantusindex.org/id/g00631"
+        ],
+        [
+          "Cantus Index g00631.1",
+          "https://cantusindex.org/id/g00631.1"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Gradual, Septuagesima, Circumdederunt me",
+        "content": [
+          {
+            "locus": "Bild 2, decorated C, lower part",
+            "text_language": "Latin",
+            "title": "Septuagesima, Circumdederunt me",
+            "description": "The red numeral LXX above the decorated C names the Sunday. The introit runs over three staves and ends with a voice heard from the holy temple.",
+            "remarks": "CCM Gr 122. Chants identified from their words and sequence."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), col. 107, Septuagesima.",
+          "Cantus Index g00631",
+          "Cantus Index g00631.1"
+        ]
+      },
+      "image": 2,
+      "catalogue": "Graduale",
+      "location": "Bild 2, decorated C, lower part",
+      "cue": "Circumdederunt me gemitus mortis dolores inferni circumdederunt me et in tribulatione mea inuocaui dominum",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032240_00002/full/max/0/default.jpg",
+      "id": "MPO-25362",
+      "order": 318,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Gradual, Septuagesima, Circumdederunt me",
+      "note": "The red numeral LXX above the decorated C names the Sunday. The introit runs over three staves and ends with a voice heard from the holy temple.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032240/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032240_00002/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n169/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032240_00002/218,4070,4580,1670/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032240_00002",
+          "caption": "Bild 2, decorated C, lower part",
+          "words": "Circumdederunt me gemitus mortis dolores inferni circumdederunt me et in tribulatione mea inuocaui dominum"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0170.jp2/184,2800,1140,720/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n169/mode/1up",
+          "caption": "Dickinson, col. 107, Septuagesima",
+          "words": "Circumdederunt me gemitus mortis, dolores inferni circumdederunt me, et in tribulatione mea invocavi Dominum"
+        }
+      }
+    },
+    {
+      "mpo": 25363,
+      "codex": "CCM Gr 122",
+      "host": "5121.06 Västergötlands handlingar 1566:10 B:6 Höjentorps gård Bryggningsregister",
+      "sample": "Gr 122",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032241",
+      "source_links": [
+        [
+          "Dickinson, col. 73, sixth day from Christmas",
+          "https://archive.org/details/dusumins00cath/page/n152/mode/1up"
+        ],
+        [
+          "Dickinson, col. 77",
+          "https://archive.org/details/dusumins00cath/page/n154/mode/1up"
+        ],
+        [
+          "Dickinson, title page",
+          "https://archive.org/details/dusumins00cath/page/n6/mode/1up"
+        ],
+        [
+          "Cantus Index g00578",
+          "https://cantusindex.org/id/g00578"
+        ],
+        [
+          "Cantus Index g01390",
+          "https://cantusindex.org/id/g01390"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Gradual, Dum medium silentium and the Circumcision",
+        "content": [
+          {
+            "locus": "Bild 2, decorated D at the top",
+            "text_language": "Latin",
+            "title": "Dum medium silentium and the Circumcision",
+            "description": "After the Christmas introit Dum medium silentium, the gradual and Alleluia lead to a new Mass. The rubric for the Circumcision introduces Vultum tuum.",
+            "remarks": "CCM Gr 122. Chants identified from their words and sequence. The leaf assigns Vultum tuum to the Circumcision. Dickinson prints Puer natus for that Mass and places Dum medium silentium on the sixth day from Christmas."
+          }
+        ],
+        "bibliography": [
+          "F. H. Dickinson, ed., Missale ad usum insignis et præclaræ ecclesiæ Sarum (Burntisland, 1861–1883), col. 73, sixth day from Christmas.",
+          "Cantus Index g00578",
+          "Cantus Index g01390"
+        ]
+      },
+      "image": 2,
+      "catalogue": "Graduale",
+      "location": "Bild 2, decorated D at the top",
+      "cue": "Dum medium silencium tenerent omnia et nox in suo cursu medium iter haberet omnipotens sermo tuus domine",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032241_00002/full/max/0/default.jpg",
+      "id": "MPO-25363",
+      "order": 319,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Gradual, Dum medium silentium and the Circumcision",
+      "note": "After the Christmas introit Dum medium silentium, the gradual and Alleluia lead to a new Mass. The rubric for the Circumcision introduces Vultum tuum.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032241/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032241_00002/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/dusumins00cath/page/n152/mode/1up",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032241_00002/410,420,4250,1640/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032241_00002",
+          "caption": "Bild 2, decorated D at the top",
+          "words": "Dum medium silencium tenerent omnia et nox in suo cursu medium iter haberet omnipotens sermo tuus domine"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/dusumins00cath%2Fdusumins00cath_jp2.zip%2Fdusumins00cath_jp2%2Fdusumins00cath_0153.jp2/188,1300,1110,628/max/0/default.jpg",
+          "link": "https://archive.org/details/dusumins00cath/page/n152/mode/1up",
+          "caption": "Dickinson, col. 73, sixth day from Christmas",
+          "words": "Dum medium silentium tenerent omnia, et nox in suo cursu medium iter haberet, omnipotens sermo tuus, Domine"
+        }
+      }
+    },
+    {
+      "mpo": 20190,
+      "codex": "CCM Ant 66",
+      "host": "A 103 k 61",
+      "sample": "Ant 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1020190",
+      "source_links": [
+        [
+          "Dreves, Analecta hymnica 5, p. 159, Lauds 1",
+          "https://archive.org/details/analectahymnicam05drev/page/n162/mode/1up"
+        ],
+        [
+          "Dreves, p. 157, Office of St Clare",
+          "https://archive.org/details/analectahymnicam05drev/page/n160/mode/1up"
+        ],
+        [
+          "Dreves, title page",
+          "https://archive.org/details/analectahymnicam05drev/page/n5/mode/1up"
+        ],
+        [
+          "Cantus Index 203896",
+          "https://cantusindex.org/id/203896"
+        ],
+        [
+          "Cantus Database, Chicago, Newberry Library 24, f. 218v",
+          "https://cantusdatabase.org/chant/223716/"
+        ],
+        [
+          "Cantus Index h03253",
+          "https://cantusindex.org/id/h03253"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Antiphoner, St Clare, Post vitae Clarae terminum",
+        "content": [
+          {
+            "locus": "Bild 1, painted initial and two lines",
+            "text_language": "Latin",
+            "title": "St Clare, Post vitae Clarae terminum",
+            "description": "The second line starts in the last syllable of terminum. What follows, Clara cum t…, fits the opening couplet of the first Lauds antiphon for St Clare.",
+            "remarks": "CCM Ant 66. The surviving words identify a chant. The incipit is incomplete."
+          }
+        ],
+        "bibliography": [
+          "Guido Maria Dreves, ed., Analecta hymnica medii aevi 5, Historiae rhythmicae (Leipzig, 1889), p. 159, first antiphon at Lauds.",
+          "Cantus Index 203896",
+          "Cantus Database, Chicago, Newberry Library 24, f. 218v"
+        ]
+      },
+      "image": 1,
+      "catalogue": "Antiphonarium",
+      "location": "Bild 1, painted initial and two lines",
+      "cue": "[P][o]st … nu(m) clara cu(m) t…",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1020190_00001/full/max/0/default.jpg",
+      "id": "MPO-20190",
+      "order": 320,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Antiphoner, St Clare, Post vitae Clarae terminum",
+      "note": "The second line starts in the last syllable of terminum. What follows, Clara cum t…, fits the opening couplet of the first Lauds antiphon for St Clare.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1020190/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1020190_00001/full/240,/0/default.jpg",
+      "verify": "https://archive.org/details/analectahymnicam05drev/page/n162/mode/1up",
+      "institution": "Stockholm, Kungliga biblioteket",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1020190_00001/369,156,1318,1312/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1020190_00001",
+          "caption": "Bild 1, painted initial and two lines",
+          "words": "[P][o]st … nu(m) clara cu(m) t…"
+        },
+        "source": {
+          "image": "https://iiif.archive.org/image/iiif/3/analectahymnicam05drev%2Fanalectahymnicam05drev_jp2.zip%2Fanalectahymnicam05drev_jp2%2Fanalectahymnicam05drev_0163.jp2/0,3080,978,690/max/0/default.jpg",
+          "link": "https://archive.org/details/analectahymnicam05drev/page/n162/mode/1up",
+          "caption": "Dreves, Analecta hymnica 5, p. 159, Lauds 1",
+          "words": "Post vitae clarae terminum / Clara cum turba virginum"
+        }
+      }
+    },
+    {
+      "mpo": 20211,
+      "codex": "CCM Ant 66",
+      "host": "A 103 k 84",
+      "sample": "Ant 66",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1020211",
+      "source_links": [
+        [
+          "Fribourg, Cordeliers, MS 2, f. 184r",
+          "https://e-codices.ch/en/fcc/0002/184r"
+        ],
+        [
+          "Cantus Index 201394",
+          "https://cantusindex.org/id/201394"
+        ],
+        [
+          "Cantus Database, Fribourg, Cordeliers 2, f. 184r",
+          "https://cantusdatabase.org/chant/256241/"
+        ],
+        [
+          "Cantus Index g03152",
+          "https://cantusindex.org/id/g03152"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Antiphoner, St Anthony of Padua, Domus ab Antonio",
+        "content": [
+          {
+            "locus": "Bild 1, painted initial and two lines",
+            "text_language": "Latin",
+            "title": "St Anthony of Padua, Domus ab Antonio",
+            "description": "The words supra petram do… survive beneath a painted initial. An antiphon for St Anthony of Padua supplies both the opening Do… and the unusual phrase about building on the Lord as rock.",
+            "remarks": "CCM Ant 66. The surviving words identify a chant. The incipit is incomplete."
+          }
+        ],
+        "bibliography": [
+          "Fribourg, Couvent des Cordeliers, Ms. 2, f. 184r, Lauds for St Anthony of Padua.",
+          "Cantus Index 201394",
+          "Cantus Database, Fribourg, Cordeliers 2, f. 184r"
+        ]
+      },
+      "image": 1,
+      "catalogue": "Antiphonarium",
+      "location": "Bild 1, painted initial and two lines",
+      "cue": "[D]o … supra petra(m) do…",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1020211_00001/full/max/0/default.jpg",
+      "id": "MPO-20211",
+      "order": 321,
+      "identified_on": "2026-12-27",
+      "examined": "2026-12-27",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "liturgy",
+      "identification": "Antiphoner, St Anthony of Padua, Domus ab Antonio",
+      "note": "The words supra petram do… survive beneath a painted initial. An antiphon for St Anthony of Padua supplies both the opening Do… and the unusual phrase about building on the Lord as rock.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1020211/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1020211_00001/full/240,/0/default.jpg",
+      "verify": "https://e-codices.ch/en/fcc/0002/184r",
+      "institution": "Stockholm, Kungliga biblioteket",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1020211_00001/237,140,1234,1324/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1020211_00001",
+          "caption": "Bild 1, painted initial and two lines",
+          "words": "[D]o … supra petra(m) do…"
+        },
+        "source": {
+          "image": "https://www.e-codices.ch/iip/fcc/fcc-0002/fcc-0002_184r.jp2/460,2300,3470,797/1200,/0/default.jpg",
+          "link": "https://e-codices.ch/en/fcc/0002/184r",
+          "caption": "Fribourg, Cordeliers, MS 2, f. 184r",
+          "words": "Domus ab Antonio supra petram dominum"
         }
       }
     }

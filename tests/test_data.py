@@ -136,11 +136,18 @@ def test_fragmentarium_block_on_identified_and_partial_rows():
             assert item.get("title"), (r["id"], "content items need a title")
 
 
-# In MPO v1.1 the recently digitised Ps 45 wrappers have separate image
-# numbers. Keep the catalogue crosswalk independent of the report URLs.
+# Some MPO v1.1 records have separate archive image numbers.
+# Keep the catalogue crosswalk independent of the report URLs.
 def mpo_archive_id(n):
-    separate = {28037: "R1032104", 28038: "R1032105", 28039: "R1032106",
-                28040: "R1032107", 28042: "R1032108", 28043: "R1032109"}
+    separate = {
+        20489: "R1032159", 20498: "R1032074", 20501: "R1032075",
+        20502: "R1032076", 20503: "R1032077", 21455: "R1032247",
+        25359: "R1032237", 25360: "R1032238", 25362: "R1032240",
+        25363: "R1032241", 26255: "R1032290", 26256: "R1032291",
+        26257: "R1032292", 26258: "R1032293",
+        28037: "R1032104", 28038: "R1032105", 28039: "R1032106",
+        28040: "R1032107", 28042: "R1032108", 28043: "R1032109",
+    }
     return separate.get(n, f"R1{n:06d}")
 
 
@@ -204,6 +211,25 @@ def mpo_packet_records(batch):
             assert f'{mpo_archive_id(n)}_{image["bild"]:05d}/' in image["source"]
             records[key] = image["source"]
     return records
+
+
+@pytest.mark.parametrize("batch, identified, unresolved", [
+    ("mpo-casus", {20489, 20498, 20501, 20502, 20503, 20510, 20524}, set()),
+    ("mpo-theol16", {21452, 21455, 21468, 21476}, set()),
+    ("mpo-mi70", {26255, 26256, 26257, 26258}, set()),
+    ("mpo-gr122", {25359, 25360, 25362, 25363}, set()),
+    ("mpo-ant66", {20190, 20211}, {20156, 20163, 20219}),
+])
+def test_mpo_selected_passages(batch, identified, unresolved):
+    packets = mpo_packet_records(batch)
+    assert {n for n, _ in packets} == identified | unresolved
+    assert unresolved <= set(MPO["unresolved"])
+    rows = {r["mpo"]: r for r in MPO["matches"]}
+    for n in identified:
+        row = rows[n]
+        assert packets[n, row["image"]] == row["photograph"]
+        assert row["passages"]["leaf"]["link"] == f'{row["viewer"]}_{row["image"]:05d}'
+        assert row["passages"]["source"]["link"] == row["verify"]
 
 
 def test_ps45_readings_cover_the_published_photographs():
