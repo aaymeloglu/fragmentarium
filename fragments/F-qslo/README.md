@@ -1,4 +1,4 @@
-# F-qslo: Peter Lombard, *Commentarius in Psalmos*, Ps 103:29-104:5 and Ps 105:22-43
+# F-qslo: Peter Lombard, *Glossa in Psalmos*, Ps 103:29-104:5 and Ps 105:22-43
 
 This parchment bifolium (a sheet folded to make two leaves) comes from a two-column copy of Peter Lombard's commentary on the Psalms, sometimes called the "Magna glosatura". The commentary was completed about 1158. The fragment covers Ps 103:29-104:5 and Ps 105:22-43 (Vulgate numbering), which is PL 191, cols. 941-948 and 965-970. It is the outer bifolium of a pair: Stams Frg. 187, [F-bjvu](https://fragmentarium.ms/overview/F-bjvu), from the same manuscript, sits immediately inside it.
 

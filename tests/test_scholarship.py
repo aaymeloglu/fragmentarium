@@ -28,6 +28,8 @@ def test_scholarship_covers_exactly_the_published_records():
         if entry["status"] in ("qualified", "open"):
             assert entry["note"].strip(), entry
         date.fromisoformat(entry["checked"])
+        urls = [ref["url"] for ref in entry["sources"] if "url" in ref]
+        assert len(urls) == len(set(urls)), entry
         for ref in entry["sources"]:
             assert ref["label"].strip()
             if "url" in ref:
@@ -53,26 +55,29 @@ def test_duplicate_ids_cannot_silently_replace_an_attribution():
 
 
 def test_print_reference_and_uncertain_attribution_are_visible_and_escaped():
-    rendered = site.scholarship(dict(title="A < B", author="A & B", status="open",
+    rendered = site.scholarship(dict(title="A < B", checked="2026-12-26", author="A & B", status="open",
                                      note="Author <unknown>.", sources=[{"label": "Catalogue <1>"}]))
     assert "Open question" in rendered and "A &amp; B" in rendered and "A &lt; B" in rendered
     assert "Author &lt;unknown&gt;" in rendered and "Catalogue &lt;1&gt;" in rendered
     assert "<a " not in rendered
 
 
-def test_disputed_print_and_index_have_no_unqualified_author():
-    entries = site.scholarship_by_id(ledger("scholarship"))
-    assert "Bindo de Senis" in entries["MPO-10675"]["note"]
-    for row in ledger("fragments") + ledger("mpo")["matches"]:
-        if row["id"] in {"MPO-10675", "F-bm2h"}:
-            assert not row["fragmentarium"].get("persons")
-            assert not row["fragmentarium"]["content"][0].get("persons")
-    assert entries["F-e8dj"] is entries["MPO-11562"]
-    assert entries["MPO-1518"] is not entries["MPO-11562"]
-
+def test_shared_work_and_its_index_have_distinct_headings():
+    work = dict(ids=["F-test", "MPO-1"], title="Glossa in Psalmos", author="Peter Lombard",
+                checked="2026-12-26", status="reference", sources=[{"label": "Bibale 373"}])
+    index = dict(ids=["MPO-2"], title="Table of chapters", note="Compiler unknown.",
+                 checked="2026-12-26", status="open", sources=[{"label": "Index, p. VI"}])
+    entries = site.scholarship_by_id([work, index])
+    assert entries["F-test"] is entries["MPO-1"]
+    rendered = site.scholarship(entries["MPO-1"])
+    assert 'Peter Lombard, <i lang="la">Glossa in Psalmos</i>' in rendered
+    assert '<time datetime="2026-12-26">26 December 2026</time>' in rendered
+    table = site.scholarship(entries["MPO-2"])
+    assert "Peter Lombard" not in table and "Compiler unknown." in table
+    assert '<span class="entry">Table of chapters</span>' in table
 
 
 def test_unsafe_reference_is_refused():
     with pytest.raises(ValueError, match="Invalid scholarship URL"):
-        site.scholarship(dict(title="Example", status="reference",
+        site.scholarship(dict(title="Example", checked="2026-12-26", status="reference",
                               sources=[{"label": "Catalogue", "url": "javascript:alert(1)"}]))

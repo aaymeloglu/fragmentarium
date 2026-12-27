@@ -1159,6 +1159,7 @@ SCHOLARSHIP_STYLE = """
 .scholarship p { margin:4px 0; }
 .scholarship p:last-child { font-size:16px; }
 .scholarship .entry { display:block; }
+.scholarship small { display:block; color:var(--muted); font-size:14px; margin-top:5px; }
 """
 
 SCHOLARSHIP_HEADINGS = {
@@ -1182,7 +1183,11 @@ def scholarship_by_id(entries):
 
 def scholarship(entry):
     heading = SCHOLARSHIP_HEADINGS[entry["status"]]
-    title = prose_lang(html.escape(entry["title"], quote=False))
+    title = html.escape(entry["title"], quote=False)
+    lang = language(entry["title"])
+    if lang and entry["status"] != "document":
+        title = f'<i lang="{lang}">{title}</i>'
+    checked = datetime.date.fromisoformat(entry["checked"])
     author = html.escape(entry.get("author", ""), quote=False)
     name = f"{author}, " if author else ""
     note = " " + prose_lang(html.escape(entry["note"], quote=False)) if entry.get("note") else ""
@@ -1199,7 +1204,9 @@ def scholarship(entry):
         refs.append(ref)
     return (f'<section class="scholarship" aria-labelledby="work-sources">'
             f'<h2 id="work-sources">{heading}</h2>'
-            f'<p><span class="entry">{name}<i>{title}</i></span>{note}</p><p>{" · ".join(refs)}</p></section>')
+            f'<p><span class="entry">{name}{title}</span>{note}</p>'
+            f'<p>{" · ".join(refs)}<small>Bibliographic review '
+            f'<time datetime="{checked}">{checked.day} {checked:%B %Y}</time></small></p></section>')
 
 
 def record_fields(r, summary="Fields for the Fragmentarium record"):

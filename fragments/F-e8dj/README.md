@@ -1,4 +1,4 @@
-# F-e8dj: Peter Lombard, *Commentarium in Psalmos*, on Psalm 129:3-8 and the opening of Psalm 130
+# F-e8dj: Peter Lombard, *Glossa in Psalmos*, on Psalm 129:3-8 and the opening of Psalm 130
 
 The two small parchment pieces of this record come from one leaf of Peter Lombard's commentary on the Psalms, the "Magna glosatura". The text runs from the commentary on Psalm 129:3 (*Si iniquitates observaveris*) to verse 8, and ends with the red initial and opening words of Psalm 130, *Domine non est exaltatum*. The verse words commented on (the lemmata) are underlined in red. The commentary is a chain of extracts from Augustine, Cassiodorus and Alcuin, and red marginal signs ("ag", "c", "h") mark their sources. The text follows the printed edition in Migne, *Patrologia Latina* 191, cols. 1168-1170, with small differences of wording listed below.
 

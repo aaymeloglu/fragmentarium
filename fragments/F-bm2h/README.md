@@ -1,13 +1,13 @@
-# F-bm2h: Thomas Aquinas, *Summa theologiae*, IIIa qq. 33-37 and 40-45, table of questions and articles
+# F-bm2h: Table of questions and articles for Thomas Aquinas, *Summa theologiae*, IIIa qq. 33-37 and 40-45
 
-Stams, Frg. 143 is a strip from a table of questions and articles to the third part of Thomas Aquinas's *Summa theologiae*. Such a table lists each question under a heading with its number, and gives the articles (the sub-questions) under it. One face covers questions 33 to 37 and the other covers questions 40 to 45. The question headings are in red: "De temptatione x(pi) .q. xli" and "De transfiguratione x(pi) .q. xlv" are examples. The articles are listed under each heading in brown ink, which is now heavily abraded. The headings use the wording of the standard table of the *Summa*, as printed in the index of the 1879 Paris and Bar-le-Duc edition. It is not the wording of the question prologues in the text itself. The surviving column holds no text of the *Summa* itself. These leaves do not show whether the table was a separate booklet or a table bound with a copy of the third part.
+Stams, Frg. 143 is a strip from a table of questions and articles to the third part of Thomas Aquinas's *Summa theologiae*. Such a table lists each question under a heading with its number, and gives the articles (the sub-questions) under it. One face covers questions 33 to 37 and the other covers questions 40 to 45. The question headings are in red: "De temptatione x(pi) .q. xli" and "De transfiguratione x(pi) .q. xlv" are examples. The articles are listed under each heading in brown ink, which is now heavily abraded. The headings generally follow the index of the 1879 Paris and Bar-le-Duc edition. The heading of question 37 also shares wording with the question prologue. The surviving column holds no text of the *Summa* itself. These leaves do not show whether the table was a separate booklet or a table bound with a copy of the third part.
 
 The [Fragmentarium record](https://fragmentarium.ms/overview/F-bm2h) describes Stams, Frg. 143 as one parchment fragment, 157 x 90 mm (measured 148/157 x 30/90 mm), with two images labelled 01r and 01v. It gives the title "x", no date and no description. So it says nothing about the content, and there is nothing in it to correct.
 
 - **Identification:** identified, high confidence, as a table of questions and articles to Aquinas, *Summa theologiae* IIIa, qq. 33-37 and 40-45.
   - **Basis.** Eleven question headings survive with their numbers in an unbroken run: xxxiii to xxxvii, then xl to xlv. Each matches the subject of the question with that number in the *Summa*.
   - **Article lines.** Where the brown lines can be read, they give the articles of the right question in order. Under q. 35 the article words follow the order of aa. 2, 3, 4, 5 and 7. They name "[Beth]leem", which is the content of a. 7; the prologue says only "de loco" (on the place). So the table names the contents of the articles, as the printed index does. It does not copy the prologue. The article lines are shortened, and too little is legible to show exactly how.
-  - **Wording.** Against the 1879 index, two headings differ.
+  - **Wording.** Two headings deserve comment.
     - q. 37 reads "[De circum]cisione pu(er)i(?) le|galib(us) ihu obs(er)uat(is)", where the index has "De legalibus circa puerum Jesum observantiis". The manuscript shares *puer* and *Iesus* with the index, against the prologue's "Christum". It also names the circumcision and has "obseruatis", not "observantiis".
     - q. 35 is "De natiuitate saluatoris", as in the index. It was written in the margin and linked to the column by a red guide line.
   - **Other works.** No other work was found to fit the numbered sequence, and none was pursued further.
@@ -58,7 +58,7 @@ Boxes are native pixels, given as x0,y0,x1,y1. Abbreviations are expanded in par
 - The reading "mo(do)" in the q. 40 heading is uncertain.
 
 **Sources.**
-- Leonine text of the question prologues: [Corpus Thomisticum, IIIa qq. 27-39](https://www.corpusthomisticum.org/sth4027.html) and [qq. 40-59](https://www.corpusthomisticum.org/sth4040.html) (transcription).
+- Leonine text of the question prologues: [Corpus Thomisticum, IIIa qq. 27-39](https://www.corpusthomisticum.org/sth4027.html) and [qq. 40-45](https://www.corpusthomisticum.org/sth4040.html) (transcription).
 - Table of questions and articles: *Sancti Thomae Aquinatis Summa theologica*, vol. 6 (Paris and Bar-le-Duc, 1879), Index pp. V-VI, [archive.org page images](https://archive.org/details/sanctithomaeaqui06thom/page/n13/mode/1up).
 - The *Summa theologiae* is Aquinas's undisputed work, and the question numbers are those of all modern editions. The compiler of the table is unknown.
 

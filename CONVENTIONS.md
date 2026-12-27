@@ -95,12 +95,16 @@ differ. Qualify disputed names in the proposed fields too.
   collections only when its title, evidence and qualifications apply to each.
   Split it for distinct recensions, tables, excerpts or local caveats.
 - Give the `title`, an optional `author`, and `checked` (ISO date of the
-  bibliographic check). In `sources` give each source a `label` and, when
+  bibliographic assessment). The date records when the available evidence was
+  assessed. It does not imply a fresh reading of every source. Mark excerpts
+  and indirect citations in the labels. In `sources` give each source a `label` and, when
   available, a direct `url`. Cite print-only sources by page or entry number.
 - Use `status` **reference** for a supporting scholarly or catalogue reference,
-  **qualified** for a specific limitation or disagreement, **open** when the
-  work or attribution lacks a secure modern reference, and **document** for
-  archival descriptions. Write a concise `note` for qualified and open entries.
+  or **document** for archival descriptions. Use **qualified** when a source
+  supports the heading but limits its scope or another authority disagrees,
+  even if authorship remains unsettled. Use **open** when the specific work,
+  version or use lacks a dependable modern reference, even if a related text
+  is documented. Write a concise `note` for qualified and open entries.
   These values concern the name or scope of the work. Identification and
   confidence remain in the ledgers.
 - For an Office or Mass, identify the chant or lesson and distinguish it from

@@ -7,8 +7,8 @@ this list. No reading, passage crop, identification date or verdict changed.
 | Basis for the heading | Fragmentarium | Swedish MPO |
 | --- | ---: | ---: |
 | Supporting reference | 93 | 171 |
-| Reference with a qualification about scope or attribution | 102 | 122 |
-| Open question | 9 | 7 |
+| Reference with a qualification about scope or attribution | 101 | 122 |
+| Open question | 10 | 7 |
 | Archival description | 17 | 0 |
 
 Evidence ranges from critical editions and repertory records to manuscript
@@ -17,6 +17,10 @@ A citation can cover one lesson or one chant. A reference to a comparison
 manuscript may give only its cataloguer’s attribution. These checks do not
 establish consensus or supply a fresh collation.
 
+An independent review by Claude Fable 5.2 scanned the 341 headings, read about
+25 entries in full and checked six selected records against images and sources.
+It covered about 15 references. The changes below incorporate its corrections.
+
 ## Changes to the proposed fields
 
 - F-bjvu, F-qslo, F-e8dj and MPO-11562 share the heading *Glossa in Psalmos*
@@ -24,9 +28,11 @@ establish consensus or supply a fresh collation.
 - F-cf1m uses the [Gloss-e heading](https://gloss-e.irht.cnrs.fr/php/editions.php?id=hug&numLivre=83b)
   for *Vidit Iacob*. The printed attribution to Aquinas is rejected.
 - F-bm2h preserves a table indexing Aquinas. Its compiler remains unknown.
-- F-ln58 and MPO-11589 retain Byard and Peter the Chanter respectively as
-  attributions. Neither is supplied as an unqualified author.
-- MPO-10675 matches the Strasbourg *Biblia aurea* of 1496. [Zürich](https://www.e-rara.ch/zuz/content/titleinfo/14075251)
+- F-ln58 attributes the All Saints sermon to Byard. The collection is unknown.
+- MPO-11589 uses the BnF title without an author. The note records the
+  attribution to Peter the Chanter and the alternative title in Bibale.
+- MPO-10675 matches chapters 41 and 57 of the Strasbourg *Biblia aurea* of
+  1496. Chapter 40 provides a looser parallel. [Zürich](https://www.e-rara.ch/zuz/content/titleinfo/14075251)
   names Rampegolo. The [BnF record](https://catalogue.bnf.fr/ark:/12148/cb31175509t)
   assigns the text to Bindo de Senis. Its [note on another edition](https://catalogue.bnf.fr/ark:/12148/cb311755101)
   credits Rampegolo with the prologue and cites V. Scholderer, “A further note
@@ -45,6 +51,7 @@ additional limits recorded on the individual pages.
 | [F-e0vk](../fragments/F-e0vk/README.md), [F-fns2](../fragments/F-fns2/README.md) | The passage comparison uses the 1474 edition. Usuarium describes another Roman missal. The local use of the fragment remains open. |
 | [F-nf5f](../fragments/F-nf5f/README.md) | The incipit Utilitati confratrum meorum distinguishes this anonymous Cistercian text. A modern work number remains open. |
 | [F-aegc](../fragments/F-aegc/README.md) | The feast suggests Brixen. The reference gives a comparison for the diocesan tradition. |
+| [F-bm2h](../fragments/F-bm2h/README.md) | The table indexes Thomas Aquinas’s work. Its compiler remains unidentified, and its headings differ from the question prologues. |
 | [F-fnwv](../fragments/F-fnwv/README.md) | The Sarum breviary is a comparison for the lessons. The precise office and use remain uncertain. |
 | [MPO-3377](../fragments/MPO-3377/README.md), [MPO-11588](../fragments/MPO-11588/README.md) | The proposed link to the Elucidatio printed under Nicholas of Gorran rests on excerpts. The author of the manuscript commentary remains unknown. |
 | [MPO-11632](../fragments/MPO-11632/README.md) | The octave lessons follow Fulbert’s sermon. Authorship of the adaptation remains open. |
