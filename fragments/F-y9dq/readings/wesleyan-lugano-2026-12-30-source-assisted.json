@@ -1,0 +1,21 @@
+{
+  "captured_at": "2026-12-30T19:48:09.111576+00:00",
+  "first_reading": "wesleyan-lugano-2026-12-30-image-only",
+  "first_sha256": "a37e8cf7736cade5be23bb4f9fa60a8c6273599accea3ccafd00825d39659605",
+  "fragment": "F-y9dq",
+  "id": "wesleyan-lugano-2026-12-30-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex research reader with the comparison source",
+  "reason": "The Arras photographs distinguish the biblical quotations from the sermon divisions and clarify the military comparison without replacing the leaf’s discipulos.",
+  "schema_version": 1,
+  "sources": [
+    "Arras, Médiathèque municipale, Ms 549 (CGM 840), ff. 137v-138r",
+    "Arras, Ms 549, ff. 138v-139r",
+    "IRHT, Arras, fonds principal 549 (CGM 840), manuscript record",
+    "Catalogue collectif de France, Arras, CGM 840 / Ms 549",
+    "Sermones dominicales 74 and 76, Thomas Aquinas, Opera omnia XV (Parma, 1864), pp. 160-161, for comparison",
+    "Corpus Thomisticum, Aldobrandinus de Cavalcantibus, Sermones, pars 1, nos. 74 and 76"
+  ],
+  "text": "Source-assisted reading. A research reader reread these passages against Arras 549, ff. 137v-138v. Boxes give left, top, right, bottom. Parentheses expand abbreviations. Brackets mark omitted words or a doubtful reading.\n\nA. Canvas 0 recto left, 195,240,1503,1240\n[...] Assumpt(us) est\nergo d(omi)n(u)s ih(esu)s in celu(m) mat(er)iale i(d est) in\ncelu(m) empyreu(m) s(ecun)d(u)m corp(or)is locati\none(m) In celu(m) intell(ec)tuale s(ecun)d(u)m fide(m)\n(et) cognit(i)one(m) [...]\n\nB. Canvas 0 recto right, 1315,1550,2680,3000\n[red, across four line ends] D(omi)n(i)ca inf(ra) ascen(sionem?) d(omi)ni\nEstote prudentes (et) ui\ngilate in o(rationibus) In eu(angelio) h(uius)\nd(omi)n(i)ce agit(ur) de p(ro)missione\nmissionis sp(iritu)s s(an)c(t)i que fiet in fu\ntura d(omi)n(i)ca p(ro)pt(er)ea agit(ur) in ista\nd(omi)n(i)ca de p(re)parat(i)o(n)e recipiendi (et)\nusu debito sp(irit)u[s?] recepti s(ecun)d(u)m q(ue)\nduo diuidit(ur) hec ep(isto)la in duas p(ar)\ntes Prima usq(ue) ibi Unusquisq(ue)\nS(ecun)da a loco illo usq(ue) in fine(m) [...]\n\nC. Canvas 1 verso left, 309,690,1588,1625\n[...] Prep(ar)atiuu(m) oris est or(ati)o\nque notatur ibi Et uigilate i(n)\nor(ati)onib(us) que simil(ite)r debet esse\nt(ri)plex feruens sapiens (et) p(er)seue\nrans [...]\n\nD. Canvas 1 verso right, 1490,850,2780,2360\n[red] Eode(m) die de eu(angelio)\nCum uen(er)it pa(ra)clyt(us) Jo xv In\nfutura d(omi)n(i)ca agetur de mis\nsione sp(iritu)s s(an)c(t)i in discip(u)los Propt(er)\nhoc in eu(angelio) p(re)sentis d(omi)n(i)ce agit(ur) de\np(ro)missione ipsius missionis Sp(iritu)s\ns(an)c(t)us mittend(us) erat in discipulos\nad roborandu(m) eos tamqua(m) tyro\nnes celestes qui debellaturi era(n)t\nuniu(er)sum mundu(m) [...]\n[...]\nlit(er) ap(osto)lis Promittit arma usq(ue)\nibi hec locut(us) sum uob(is) que sunt\nsp(iritu)s s(an)c(t)i dona Predicit bella q(ue) [...]\n",
+  "text_sha256": "c5cd489b3a46cf9d5ae338dfdecb1687bb08482238bda7f7915f919669be6d49"
+}

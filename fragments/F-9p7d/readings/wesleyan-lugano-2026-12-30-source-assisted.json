@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-12-30T19:48:09.120715+00:00",
+  "first_reading": "wesleyan-lugano-2026-12-30-image-only",
+  "first_sha256": "1fc659835bb12d9d5bda2b095cd4f75f03132b847eeca1f362c57c26a8cfe581",
+  "fragment": "F-9p7d",
+  "id": "wesleyan-lugano-2026-12-30-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex research reader with the comparison source",
+  "reason": "The comparison resolves the side order, confirms the word ending before uidit and makes the variant exemplum clear.",
+  "schema_version": 1,
+  "sources": [
+    "Engelberg, Stiftsbibliothek, Cod. 47, ff. 122v–123r.",
+    "https://www.e-codices.unifr.ch/en/bke/0047/123r",
+    "Gloss-e, Catena on John, CIO1d23.10, citing Hurst p. 112."
+  ],
+  "text": "Source-assisted. A research reader reread these four passages on the two Wesleyan images with Engelberg Cod. 47, f. 123r. Boxes give native x,y,width,height. Parentheses expand abbreviations. A leading or trailing ellipsis omits letters.\n\nCanvas 1, verso, left 2–11, 788,1050,2492,2830\n… Am\nbulatio ih(es)u dispensatio(n)e(m)\nincarnationis eius qua\nad nos uenire ac nobis\nuiuendi exemplu(m) dig(na)\ntus e(st) insinuat sicut ma(n)\nsio eius eternitatem diui\nnitatis in qua semp(er) est\np(at)ri equal(is) aptissime de\nsignat …\n\nCanvas 1, verso, right 9–13, 3634,2870,2506,1520\n… Testimoniu(m) p(er)hi\nbente iohanne q[uia?] ih(esu)s e(ss)et\nagnus dei secuti s(un)t illu(m)\nduo discip(u)li magis de\nsiderantes …\n\nCanvas 0, recto, left 2–5, 736,716,2454,1839\n… Non po\ntuit ignorare d(omi)n(u)s q(ui)d se\nq(ue)ntes discipuli Io(hannis) q(ue)re\nrent …\n\nCanvas 0, recto, right 1–4, 3580,738,2450,1184\n…santes uidit libens eis\nsecretariu(m) sui reserauit\narchani eosq(ue) introdu\ncens …\n",
+  "text_sha256": "6c1b6e923cd76587ba13d8b83c2ca6723a9e3ea4bfcefbcfe510392e000783db"
+}

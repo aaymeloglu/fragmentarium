@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-12-30T19:48:09.133243+00:00",
+  "first_reading": "wesleyan-lugano-2026-12-30-image-only",
+  "first_sha256": "013adcd9ae62e30ee2ec300b46a1411b158db5360f41ebebfbec72ef42cd5752",
+  "fragment": "F-wsdf",
+  "id": "wesleyan-lugano-2026-12-30-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex research reader with the comparison source",
+  "reason": "The Venice edition helps resolve abbreviations in the rainbow analogy and the chapter division and locates the two sides in textual order.",
+  "schema_version": 1,
+  "sources": [
+    "Nicolaus de Lyra, Postilla litteralis in vetus et novum testamentum, vol. 1, Venice, Octavianus Scotus, c. 1488, BSB bsb00061199, scans 34–35.",
+    "IRHT, Gloss-e, Nicolaus de Lyra, Postilla, Genesis 9:13 and 10:1-8.",
+    "IRHT, Bibale 34081, Nicolaus de Lyra, Postilla litteralis super totam Bibliam."
+  ],
+  "text": "Source-assisted reading. A research reader reread the three selections below on the photographs with the Venice print available. Parentheses expand abbreviations, brackets and question marks flag uncertainties. Lines refer to the top of each column. Boxes give x, y, width, height in native pixels.\n\nCanvas 1, labelled verso, column a, 510,630,1340,920, lines 1-11\n[ad]huc institutum sed pacto facto deus in\nstituit apparicionem yridis siue ip(s)am yri\ndem de nouo in signum hui(us) pacti u(e)l\nfederis l(icet) yris sit res naturalis (et) an(te)\ndiluuium fuerit sicut aliq(uando) contingit in\nhumanis q(uod) lapis magnus qu[i?]am diu\nstetit in aliquo loco in mobilis de nouo\nstatuitur in signum alicui(us) distincc(i)o\nnis ut pote hereditatum u(e)l regno\nrum Erant igitur filij noe istud poni(tur)\np(er) q(uan)dam recapitulac(i)o(ne)m (et) ut exp(ri)mat(ur)\n\nCanvas 0, labelled recto, column a, 720,590,1430,1020, lines 1-11\n[...] in tabernaculis sem cetera p(aten)t\nHec sunt generaciones filioru(m) noe\nPostquam descripta est ip(s)i(us) noe\ngeneracio hic describitur sue ge\nneracionis multiplicacio (et) primo descri\nbitur multiplicacio sue generacionis [secund]o\neleccio vnius p(ar)tis [...] c(apitulo) [...]\ndescribitur multiplicacio generacionis\niaphet s(ecund)o ip(s)ius cham ibi Filij autem\ncham tercio ip(s)ius sem ibi Sem quoq(ue)\nnati sunt [...]\n\nCanvas 0, labelled recto, column b, 2170,1440,1810,1020, lines 15-21\n[...] Filij\nautem chus saba a quo sabatheni(?) seq(ui)t(ur)\nPorro chus genuit nemroth iste fuit\nqui induxit posteritatem noe ad facien\ndum ciuitatem (et) turrim contra dominu(m)\nde qua d(icitu)r seq(uen)ti ca(pitul)o ideo dicitur ip(s)e Ce\npit esse potens in terra q(uia) p(er) potenciam\n\nA small insertion and a longer marginal note are visible at lines 16-17. I have left them out of the main text and have not resolved the lists of names there.\n",
+  "text_sha256": "8a47533181ad4b8d0bf3551e8288216f210f59164ca560be07970e2f123566cf"
+}

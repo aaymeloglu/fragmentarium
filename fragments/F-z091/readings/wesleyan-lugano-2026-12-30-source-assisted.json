@@ -1,0 +1,18 @@
+{
+  "captured_at": "2026-12-30T19:48:09.128961+00:00",
+  "first_reading": "wesleyan-lugano-2026-12-30-image-only",
+  "first_sha256": "f1ef88e1b91f5c234cee91068a2e74db4a3df2945868e0ff1a2999aa3d6afd25",
+  "fragment": "F-z091",
+  "id": "wesleyan-lugano-2026-12-30-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex research reader with the comparison source",
+  "reason": "Comparison with the Paris copy of Ambrose, Jerome’s letter and Bede on Luke clarifies abbreviated citations and separates the quoted material from the questions around it.",
+  "schema_version": 1,
+  "sources": [
+    "Ambrosius, Expositio evangelii secundum Lucam X.117, Paris, Bibliothèque nationale de France, NAL 1438, p. 291b (scan 297).",
+    "Hieronymus, Epistula 22.19 ad Eustochium, Patrologia Latina 22, col. 406, PDF p. 43.",
+    "Beda, In Lucam VI on Luke 23:33, Patrologia Latina 92, col. 615D, citing Sedulius, Carmen paschale."
+  ],
+  "text": "Source-assisted selection. A research reader reread these passages from the photographs with the cited sources available. Parentheses expand abbreviations. Brackets and question marks mark gaps or uncertainty. Native boxes give x, y, width, height.\n\nCanvas 1 verso, left column, 95,253,1155,1047. Selected underlined phrases in the outline near the head of the column, intervening words omitted.\n[...] et cu(m) eo\nalios [...] sc(ri)psit aut(em)\ntitulu(m) [...]\n[...] et baiulans\nsibi [...] exiuit in eu(m) q(ui) d(icitu)r [...]\n[...] ubi eu(m) c(ru)cifixeru(n)t [...]\n[...] et baiulans sibi cruce(m) exiuit in\n[...] cui(us) principatus sup(er) hum(er)u(m) ei(us) [...]\n\nCanvas 0 recto, left column, 460,287,1130,1073, lines 3-8 and 13-17.\n[...] mod(um) u(ero) hu(n)c tangit seduli(us) et reci\ntat beda s(upe)r luca(m) [...] ne quis ignoret spe(cie)m crucis e(ss)e colenda(m)\nq(ue) d(omi)n(u)m portauit o[uans?] r(ati)one potenti iiii in plagas q(ua)drati co\nlligit orb(is) sple(n)didus auctoris de u(er)tice eo(us) occiduo sacre labu(n)\ntur sid(er)e plante arcton dextra ten(et) mediu(m) leua erigit axe(m)\ng(o) p(rius) c(ru)cifixus e(st) (christu)s sup(er)extentus et dein(de) crux erecta fuit\n[...]\n[...] sc(ri)psit aut(em) ecce t(er)ciu(m) ad c(ru)cifixione(m) p(er)tin(ens)\n[...] s(cilicet) celeb(ri)tas tituli in cui(us) desc(ri)p(ti)one sic p(ro)cedit eu(a)ng(elis)ta p(rim)o e\nnarrat tituli celeb(ri)tate(m) s(ecund)o s(u)bdit iudaice inuidencie impie\ntatem ibi diceba(n)t g(o) pilato iii pilati s(e)nte(n)cie stabilitate(m)\n[...] pilatus q(uod) sc(ri)psi [...]\n\nCanvas 0 recto, right column, 1600,1470,1240,1020, from the line beginning non dicit.\nno(n) dic(it) calciam(en)ta ei(us) cui(us) r(ati)o(ne)m dic(it) [hier(onimus)?] ad eustochiu(m)\nmilites uestim(en)tis ih(es)u sorte diuisis caligas no(n) h(abe)ba[n?]t\nquas tollerent n(ec) e(ni)m pot(er)at h(abe)re d(omi)n(u)s q(uod) p(ro)hibuerat in\nseruis sed ad h(oc) ob(icitur) si iiii era(n)t milites g(o) (christus) h(ab)e\nbat iiii tunicas excepta inco(n)sutili q(uod) e(st) (contra) p(ro)hibicio\nne(m) sua(m) qui dix(it) m(atthaeus) x n(e)q(ue) duas tunicas et soluit(ur) istud\np(er) amb(rosium) s(upe)r luca(m) dice(n)te(m) in fine sup(er) illud diuide(n)tes u(er)o\nuestim(en)ta dic(it) g(o) amb(rosius) sic(?) quere inquit in matheo inuenies\npenes ip(su)m sola(m) clamidem coccinea(m) penes ioh(ann)e(m) ues\ntem purpurea(m) penes marchu(m) purpura(m) t(antu)m penes\nluca(m) ueste(m) albam [...] in uestim(en)tis (christo) (com)putant(ur)\nuestes ille illusorie (christo) imposite [...]\n",
+  "text_sha256": "4bf4a88536fa37d82b1f6a07a5ac0d9e641d2c9712ee8d4623f242b3833abb16"
+}

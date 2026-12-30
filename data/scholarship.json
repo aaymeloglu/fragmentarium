@@ -65,7 +65,8 @@
    "MPO-8300",
    "MPO-8301",
    "MPO-11660",
-   "MPO-11659"
+   "MPO-11659",
+   "F-wsdf"
   ],
   "status": "reference",
   "title": "Postilla litteralis super totam Bibliam",
@@ -76,7 +77,7 @@
     "url": "https://bibale.irht.cnrs.fr/34081"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-30"
  },
  {
   "ids": [
@@ -5601,7 +5602,8 @@
  {
   "ids": [
    "MPO-9325",
-   "MPO-10092"
+   "MPO-10092",
+   "F-805x"
   ],
   "status": "reference",
   "title": "Summa de casibus conscientiae",
@@ -5613,7 +5615,7 @@
     "url": "https://bibale.irht.cnrs.fr/11339"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-30"
  },
  {
   "ids": [
@@ -6706,6 +6708,152 @@
    {
     "label": "Birger Bergh, Revelaciones, Book V, pp. 117–119",
     "url": "https://files.litteraturbanken.se/live/faksimil/lb8208448.pdf#page=119"
+   }
+  ]
+ },
+ {
+  "ids": [
+   "F-kze7"
+  ],
+  "status": "qualified",
+  "title": "Sermones de tempore",
+  "note": "IRHT describes the sequence in Arras as Sermones de tempore. The French union catalogue uses Sermones pro tempore. The Corpus Thomisticum assigns the middle sermon to Aldobrandinus, but the surrounding sermons differ and the author of the series remains open.",
+  "sources": [
+   {
+    "label": "Arras, Médiathèque municipale, Ms 549 (CGM 840), ff. 134v-135r",
+    "url": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/v2qc5hzdgsm4/full/1800,/0/default.jpg"
+   },
+   {
+    "label": "Arras, Ms 549, ff. 135v-136r",
+    "url": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/v9flsgvzp3xd/full/1800,/0/default.jpg"
+   },
+   {
+    "label": "IRHT, Arras, fonds principal 549 (CGM 840), manuscript record",
+    "url": "https://arca.irht.cnrs.fr/ark:/63955/md68kd17gb4h"
+   },
+   {
+    "label": "Catalogue collectif de France, Arras, CGM 840 / Ms 549",
+    "url": "https://ccfr.bnf.fr/portailccfr/ark%3A/16871/005FRCGMBPF-620416201-01a"
+   },
+   {
+    "label": "Sermones festivi XLIII, Thomas Aquinas, Opera omnia XV (Parma, 1864), p. 216",
+    "url": "https://archive.org/details/sanctithomaeaqui15thom/page/216/mode/1up"
+   },
+   {
+    "label": "Corpus Thomisticum, Aldobrandinus de Cavalcantibus, Sermones, pars 2, no. 43",
+    "url": "https://www.corpusthomisticum.org/xaw2.html#88690"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "ids": [
+   "F-y9dq"
+  ],
+  "status": "qualified",
+  "title": "Sermones de tempore",
+  "note": "The heading follows IRHT for the sequence in Arras. The French union catalogue uses Sermones pro tempore. The Sunday sermons assigned to Aldobrandinus by the Corpus Thomisticum, nos. 74 and 76, differ from the texts on this leaf.",
+  "sources": [
+   {
+    "label": "Arras, Médiathèque municipale, Ms 549 (CGM 840), ff. 137v-138r",
+    "url": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vsk8syplkuu0/full/1800,/0/default.jpg"
+   },
+   {
+    "label": "Arras, Ms 549, ff. 138v-139r",
+    "url": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vfmgam5ejj2o/full/1800,/0/default.jpg"
+   },
+   {
+    "label": "IRHT, Arras, fonds principal 549 (CGM 840), manuscript record",
+    "url": "https://arca.irht.cnrs.fr/ark:/63955/md68kd17gb4h"
+   },
+   {
+    "label": "Catalogue collectif de France, Arras, CGM 840 / Ms 549",
+    "url": "https://ccfr.bnf.fr/portailccfr/ark%3A/16871/005FRCGMBPF-620416201-01a"
+   },
+   {
+    "label": "Sermones dominicales 74 and 76, Thomas Aquinas, Opera omnia XV (Parma, 1864), pp. 160-161, for comparison",
+    "url": "https://archive.org/details/sanctithomaeaqui15thom/page/160/mode/2up"
+   },
+   {
+    "label": "Corpus Thomisticum, Aldobrandinus de Cavalcantibus, Sermones, pars 1, nos. 74 and 76",
+    "url": "https://www.corpusthomisticum.org/xaw1.html#88579"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "ids": [
+   "F-36ve"
+  ],
+  "status": "reference",
+  "title": "Virtutes Iohannis",
+  "note": "The title follows Burke’s entry for the Latin Acts and the Paris manuscript he lists as M. No author or precise recension is assigned.",
+  "sources": [
+   {
+    "label": "Paris, BnF, Latin 3779, f. 46v",
+    "url": "https://gallica.bnf.fr/ark:/12148/btv1b84559285/f100.item"
+   },
+   {
+    "label": "Tony Burke, Acts of John (Latin), e-Clavis, ECCA 716, CANT 219, witness M",
+    "url": "https://www.nasscal.com/e-clavis-christian-apocrypha/acts-of-john-latin/"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "ids": [
+   "F-9p7d"
+  ],
+  "title": "Homeliarum evangelii libri I.16",
+  "author": "Bede",
+  "status": "reference",
+  "checked": "2026-12-30",
+  "sources": [
+   {
+    "label": "Gloss-e, Catena on John, CIO1d23.10, citing CCSL 122, p. 112",
+    "url": "https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=58_1&id=catena&numLivre=58"
+   },
+   {
+    "label": "Engelberg Cod. 47, entry for f. 122v, CCSL 122, pp. 111–118",
+    "url": "https://www.e-codices.unifr.ch/de/description/bke/0047/Gremaud"
+   }
+  ]
+ },
+ {
+  "ids": [
+   "F-yi9y"
+  ],
+  "title": "Responses to Dominic of Catalonia (Conclusiones et decisiones in foro conscientie)",
+  "author": "Antoninus of Florence",
+  "status": "reference",
+  "checked": "2026-12-30",
+  "sources": [
+   {
+    "label": "Raymond Creytens, “Les ‘consilia’ de S. Antonin de Florence O.P.”, Archivum Fratrum Praedicatorum 37 (1967), pp. 264–266.",
+    "url": "https://heyjoe.fbk.eu/index.php/afp/article/download/8288/8289#page=3"
+   },
+   {
+    "label": "Pal. lat. 718, f. 42v, rubric and prologue",
+    "url": "https://digi.vatlib.it/view/MSS_Pal.lat.718/0092"
+   }
+  ]
+ },
+ {
+  "ids": [
+   "F-x5rt"
+  ],
+  "title": "Collectarium in Psalmos",
+  "author": "Peter of Herentals",
+  "status": "reference",
+  "checked": "2026-12-30",
+  "sources": [
+   {
+    "label": "Martin Morard, Le Commentaire des Psaumes de saint Thomas d’Aquin, prolegomena, pp. 103–104, on Peter’s Collectarium.",
+    "url": "https://gloss-e.irht.cnrs.fr/uploaded_fichiers_texte/super_psalmos_thomae_de_aquino_praefatio_editionis_morard_2025_01_09-677f6d0628c8b.pdf#page=103"
+   },
+   {
+    "label": "Paris, BnF, Latin 432, f. 263v, colophon",
+    "url": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f532.item"
    }
   ]
  }
