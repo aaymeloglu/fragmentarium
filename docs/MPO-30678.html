@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Krigsarkivet, Militieräkenskaper 1563:11 Klas Flemings räk. 1563 · MPO-30678</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+
+.scholarship { margin-top:22px; border-top:1px solid var(--rule); max-width:84ch; overflow-wrap:anywhere; }
+.scholarship h2 { font-size:20px; margin:14px 0 4px; }
+.scholarship p { margin:4px 0; }
+.scholarship p:last-child { font-size:16px; }
+.scholarship .entry { display:block; }
+.scholarship small { display:block; color:var(--muted); font-size:14px; margin-top:5px; }
+
+.pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:20px; margin:20px 0; max-width:1000px; align-items:start; }
+.pair figure { margin:0; min-width:0; }
+.pair img { width:100%; max-height:340px; object-fit:contain; object-position:left top; display:block; }
+.pair figcaption { font-size:15px; line-height:1.45; margin-top:7px; }
+.pair q { font-style:italic; quotes:none; }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Main catalogue</a> · <a href="passages.html">Passage identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-30678">folder on GitHub</a></nav><main id="main"><h1>Krigsarkivet, Militieräkenskaper 1563:11 Klas Flemings räk. 1563 <span style='font-size:.6em;color:var(--muted)'>(MPO-30678)</span></h1><p class="lede">Stockholm, Riksarkivet · catalogued as Summa confessorum, undated in this record</p><p><b>John of Freiburg, <span lang="la">Summa confessorum</span>, Book IV, title 4, questions 10–17</b></p><p>Two enslaved spouses belong to different masters in distant places. The text asks how they can live together, then turns to the status of children and conditions attached to a promise of marriage.</p><div class="pair"><figure><a href="https://sok.riksarkivet.se/bildvisning/R1030678_00001" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1030678_00001/119,465,411,96/max/0/default.jpg" alt="" loading="lazy"></a><figcaption><a href="https://sok.riksarkivet.se/bildvisning/R1030678_00001" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="Bild 1, left column, question 12 (opens in a new tab)">Bild 1, left column, question 12</a><br><q lang="la">Quid si c(on)iuges s(er)ui h(abe)nt diuersos d(omi)nos diu(er)sar(um) regionu(m) ita q(uod) uir (et) uxor c(on)uenire no(n) possi(n)t ad c(on)iugale officiu(m)</q></figcaption></figure><figure><a href="https://www.digitale-sammlungen.de/en/view/bsb00043210?page=622" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043210_00622/1027,4749,1326,418/1200,/0/default.jpg" alt="" loading="lazy"></a><figcaption><a href="https://www.digitale-sammlungen.de/en/view/bsb00043210?page=622" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="Augsburg 1476, f. 309v, foot of left column, question 12 (opens in a new tab)">Augsburg 1476, f. 309v, foot of left column, question 12</a><br><q lang="la">Quid si coniuges serui habent d(omi)nos diuersos diuersarum regionu(m) ita vt vir (et) vxor conuenire non possi(n)t ad coniugale officium</q></figcaption></figure></div><p class="where">Passage identified <time datetime="2026-12-30">2026-12-30</time>.</p><details><summary>Readings and comparison details</summary><p><a href="https://www.digitale-sammlungen.de/en/view/bsb00043210?page=622">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1030678">Manuscript images</a></p><p><img loading="lazy" src="https://lbiiif.riksarkivet.se/arkis!R1030678_00001/full/600,/0/default.jpg" alt="Fragment Krigsarkivet, Militieräkenskaper 1563:11 Klas Flemings räk. 1563, Stockholm, Riksarkivet" style="max-width:100%;border:1px solid var(--rule)"></p><article><h2>MPO-30678 · John of Freiburg, <span lang="la">Summa confessorum</span>, Book IV, title 4, questions 10–17</h2>
+<p>Two enslaved spouses belong to different masters in distant places. The text asks how they can live together, then turns to the status of children and conditions attached to a promise of marriage.</p>
+<p>The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists <a href="https://sok.riksarkivet.se/bildvisning/R1030678">this fragment</a> under Krigsarkivet, Militieräkenskaper 1563:11 Klas Flemings räk. 1563, CCM Jur AA 45, as <i lang="la">Summa confessorum</i> by Johannes de Friburgo. Its individual contents field is empty.</p>
+<h3>Reading and comparison</h3>
+<p>The passage on <a href="https://lbiiif.riksarkivet.se/arkis!R1030678_00001/full/max/0/default.jpg">Bild 1</a> is identified with high confidence. Parentheses mark proposed expansions and ellipses mark omissions. Spacing and punctuation are normalized.</p>
+<div class="scroll" role="group" aria-label="Table: Bild 1, left column, question 12, Augsburg 1476, f. 309v, spouses with different masters" tabindex="0"><table><tr><th><a href="https://lbiiif.riksarkivet.se/arkis!R1030678_00001/119,465,411,96/max/0/default.jpg">Bild 1, left column, question 12</a></th><th><a href="https://www.digitale-sammlungen.de/en/view/bsb00043210?page=622">Augsburg 1476, f. 309v, spouses with different masters</a></th></tr><tr><td><span lang="la">Quid si c(on)iuges s(er)ui h(abe)nt diuersos d(omi)nos diu(er)sar(um) regionu(m) ita q(uod) uir (et) uxor c(on)uenire no(n) possi(n)t ad c(on)iugale officiu(m)</span></td><td><span lang="la">Quid si coniuges serui habent d(omi)nos diuersos diuersarum regionu(m) ita vt vir (et) vxor conuenire non possi(n)t ad coniugale officium</span></td></tr></table></div>
+<p>The torn lines above the first Q preserve parts of <i lang="la">domino ignorante uel sciente</i> and <i lang="la">de seruis non ordinatis</i> in the order found at the end of question 10 on f. 309v. The first Q introduces the sale to a distant region in question 11. The next case asks about spouses with different masters living in different regions. A proposed sale to the other master follows. The print puts <i>dominos</i> before <i>diuersos</i>, where the fragment reverses them. The print helps resolve the abbreviations for <i lang="la">serui h(abe)nt</i>. The next initials introduce servitude beginning after marriage, a father selling himself, and which parent determines a child’s status.</p>
+<p>In the darkened right column, the reference to galleys or ships and the case of a person over twenty who agrees to be sold match question 16 across ff. 309v–310r. The faded heading below corresponds to the print’s section on conditions in marriage and other contracts. The number 17 comes from the print. The question distinguishes permissible from improper conditions, then necessary from voluntary ones. Both texts give the example of a Christian man making a marriage conditional on the woman being Christian, then examples involving the father’s consent and a hundred pounds. The first lines of question 16 and parts of the red heading are hard to read.</p>
+<h3>Sources and scope</h3>
+<p>Johannes de Friburgo, <span lang="la">Summa confessorum</span> ([Augsburg, Günther Zainer], 1476), GW M13587. Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 478 a, ff. 309v–310r, IV.4.10–17.</p>
+<ul><li><a href="https://www.digitale-sammlungen.de/en/view/bsb00043210?page=622">Augsburg 1476, f. 309v, spouses with different masters</a></li><li><a href="https://www.digitale-sammlungen.de/en/view/bsb00043210?page=623">Augsburg 1476, f. 310r, conditions in marriage agreements</a></li><li><a href="https://www.digitale-sammlungen.de/en/view/bsb00043210?page=10">Book IV, table of titles</a></li><li><a href="https://www.gesamtkatalogderwiegendrucke.de/docs/M13587.htm">GW M13587, identification of the edition</a></li></ul>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-three-works/cedar.md#4">image-only reading, cedar 4</a> records an independent AI reading before comparison. AI readers checked the quoted lines against both images. The readings above are source-assisted. No human palaeographer has verified them.</p>
+<p><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-three-works/README.md">Catalogue checks and coverage</a></p></article></details><section class="scholarship" aria-labelledby="work-sources"><h2 id="work-sources">Work and sources</h2><p><span class="entry">Johannes de Friburgo, <i lang="la">Summa confessorum</i></span></p><p><a href="https://bibale.irht.cnrs.fr/38961" target="_blank" rel="noopener noreferrer" aria-label="IRHT, Bibale 38961 (opens in a new tab)">IRHT, Bibale 38961</a> · IRHT, FAMA 268701, Kaeppeli 2344<small>Bibliographic review <time datetime="2026-12-30">30 December 2026</time></small></p></section><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, left column, end of question 10 above the worn Q and the initials beside xii to xv, then right column, below the faded red heading halfway down.</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>John of Freiburg, <span lang="la">Summa confessorum</span>, Book IV, title 4, questions 10–17</td></tr><tr><th>Content description</th><td>Two enslaved spouses belong to different masters in distant places. The text asks how they can live together, then turns to the status of children and conditions attached to a promise of marriage.</td></tr><tr><th>Remarks</th><td>CCM Jur AA 45.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Johannes de Friburgo, Summa confessorum ([Augsburg, Günther Zainer], 1476), GW M13587. Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 478 a, ff. 309v–310r, IV.4.10–17.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

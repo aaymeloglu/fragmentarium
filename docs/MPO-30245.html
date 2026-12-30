@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A 103 r 4 ---Småland 1554:19 · MPO-30245</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+
+.scholarship { margin-top:22px; border-top:1px solid var(--rule); max-width:84ch; overflow-wrap:anywhere; }
+.scholarship h2 { font-size:20px; margin:14px 0 4px; }
+.scholarship p { margin:4px 0; }
+.scholarship p:last-child { font-size:16px; }
+.scholarship .entry { display:block; }
+.scholarship small { display:block; color:var(--muted); font-size:14px; margin-top:5px; }
+
+.pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:20px; margin:20px 0; max-width:1000px; align-items:start; }
+.pair figure { margin:0; min-width:0; }
+.pair img { width:100%; max-height:340px; object-fit:contain; object-position:left top; display:block; }
+.pair figcaption { font-size:15px; line-height:1.45; margin-top:7px; }
+.pair q { font-style:italic; quotes:none; }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Main catalogue</a> · <a href="passages.html">Passage identifications</a> · <a href="https://zenodo.org/records/24537476">MPO catalogue</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/MPO-30245">folder on GitHub</a></nav><main id="main"><h1>A 103 r 4 ---Småland 1554:19 <span style='font-size:.6em;color:var(--muted)'>(MPO-30245)</span></h1><p class="lede">Stockholm, Kungliga biblioteket · catalogued as Revelationes, undated in this record</p><p><b>Bridget of Sweden, Revelationes V, Revelation 3 and Interrogation 9</b></p><p>The ninth interrogation asks why God favoured Mary, gave angels spirits without bodies, and made humans live by toil. The judge’s first answer compares Mary to wood that catches fire before the other pieces.</p><div class="pair"><figure><a href="https://sok.riksarkivet.se/bildvisning/R1030245_00001" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1030245_00001/355,1710,608,225/max/0/default.jpg" alt="" loading="lazy"></a><figcaption><a href="https://sok.riksarkivet.se/bildvisning/R1030245_00001" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="Bild 1, lower left, second question after the large H (opens in a new tab)">Bild 1, lower left, second question after the large H</a><br><q lang="la">angelis dedisti sp(iritu)m sine carne et star(e) in celesti gaudio … nasci cum ploratu uiu(er)e cu(m) labore et mo(r)i cu(m) dolore</q></figcaption></figure><figure><a href="https://digi.vatlib.it/view/MSS_Vat.lat.3826/0065" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="https://digi.vatlib.it/iiifimage/MSS_Vat.lat.3826/Vat.lat.3826_0065_fa_0030r.jp2/250,458,884,132/max/0/default.jpg" alt="" loading="lazy"></a><figcaption><a href="https://digi.vatlib.it/view/MSS_Vat.lat.3826/0065" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="Vat. lat. 3826, f. 30r, lines 5–7, Interrogation 9 §2 (opens in a new tab)">Vat. lat. 3826, f. 30r, lines 5–7, Interrogation 9 §2</a><br><q lang="la">angelis dedisti sp(iritu)m sine carne et stare in celesti gaudio … nasci cum ploratu viuere cu(m) labore et mori cu(m) dolore</q></figcaption></figure></div><p class="where">Passage identified <time datetime="2026-12-30">2026-12-30</time>.</p><details><summary>Readings and comparison details</summary><p><a href="https://digi.vatlib.it/view/MSS_Vat.lat.3826/0065">Matching edition passage</a> · <a href="https://sok.riksarkivet.se/bildvisning/R1030245">Manuscript images</a></p><p><img loading="lazy" src="https://lbiiif.riksarkivet.se/arkis!R1030245_00001/full/600,/0/default.jpg" alt="Fragment A 103 r 4 ---Småland 1554:19, Stockholm, Kungliga biblioteket" style="max-width:100%;border:1px solid var(--rule)"></p><article><h2>MPO-30245 · Bridget of Sweden, Revelationes V, Revelation 3 and Interrogation 9</h2>
+<p>The ninth interrogation asks why God favoured Mary, gave angels spirits without bodies, and made humans live by toil. The judge’s first answer compares Mary to wood that catches fire before the other pieces.</p>
+<p>The <a href="https://zenodo.org/records/24537476">MPO catalogue, version 1.1</a> lists <a href="https://sok.riksarkivet.se/bildvisning/R1030245">this fragment</a> under A 103 r 4 ---Småland 1554:19, CCM Theol AA 1, as <i lang="la">Revelationes</i> by Birgitta. Its individual contents field is empty.</p>
+<h3>Reading and comparison</h3>
+<p>The passage on <a href="https://lbiiif.riksarkivet.se/arkis!R1030245_00001/full/max/0/default.jpg">Bild 1</a> is identified with high confidence. Parentheses mark proposed expansions and ellipses mark omissions. Spacing and punctuation are normalized.</p>
+<div class="scroll" role="group" aria-label="Table: Bild 1, lower left, second question after the large H, Vat. lat. 3826, f. 30r, five questions and the replies" tabindex="0"><table><tr><th><a href="https://lbiiif.riksarkivet.se/arkis!R1030245_00001/355,1710,608,225/max/0/default.jpg">Bild 1, lower left, second question after the large H</a></th><th><a href="https://digi.vatlib.it/view/MSS_Vat.lat.3826/0065">Vat. lat. 3826, f. 30r, five questions and the replies</a></th></tr><tr><td><span lang="la">angelis dedisti sp(iritu)m sine carne et star(e) in celesti gaudio … nasci cum ploratu uiu(er)e cu(m) labore et mo(r)i cu(m) dolore</span></td><td><span lang="la">angelis dedisti sp(iritu)m sine carne et stare in celesti gaudio … nasci cum ploratu viuere cu(m) labore et mori cu(m) dolore</span></td></tr></table></div>
+<p>The left column opens mid-sentence with <i>ne deficiant fame</i> and a promise of clothing in Revelation 3 §11. The proverb about a dangerous animal kept confined (§15) and the image of thirst increasing with drinking (§16) precede the red H of <i lang="la">Hijs dictis</i>, just as on f. 29v. The gutter labels this <i lang="la">Interrogacio nona</i>. The five questions on f. 30r run in the same order, from Mary’s exaltation to angels and human bodies, reason, animal life and the difference between night and day. The final <i>in die</i> is tucked under the left column.</p>
+<p>In the first question Stockholm has <i lang="la">donis tuis et graciis</i>. The Vatican copy and Bergh put <i lang="la">tuis</i> after <i lang="la">graciis</i>. In the second, both manuscripts have <i lang="la">angelis dedisti</i>. Bergh prints <i lang="la">dedisti angelis</i> and records the other order on p. 118. The hole near the top of the right column affects the comparison of future and past events. Both parallels suggest <i lang="la">sicut</i> at the hole. The surviving strokes alone do not settle the word. The answer goes on to explain Mary’s uniqueness by the piece of wood that catches fire first (§9). The second answer begins with the creation of spirits (§13) and continues past the end of f. 30r. At the foot of the wrapper <i lang="la">loco eorum qui ceciderunt</i> matches the replacement of the fallen angels on f. 30v (§17, Bergh p. 119).</p>
+<h3>Sources and scope</h3>
+<p>Bridget of Sweden, Revelationes V (<span lang="la">Liber questionum</span>), from partway through Revelation 3 §11 to partway through Interrogation 9 §17. Biblioteca Apostolica Vaticana, Vat. lat. 3826, ff. 29v–30v. Birger Bergh, ed., Sancta Birgitta, Revelaciones, Book V, <span lang="la">Liber questionum</span> (1971), pp. 117–119.</p>
+<ul><li><a href="https://digi.vatlib.it/view/MSS_Vat.lat.3826/0065">Vat. lat. 3826, f. 30r, five questions and the replies</a></li><li><a href="https://digi.vatlib.it/view/MSS_Vat.lat.3826/0064">Vat. lat. 3826, f. 29v, end of Revelation 3 and heading of Interrogation 9</a></li><li><a href="https://digi.vatlib.it/view/MSS_Vat.lat.3826/0066">Vat. lat. 3826, f. 30v, continuation of the second reply</a></li><li><a href="https://files.litteraturbanken.se/live/faksimil/lb8208448.pdf#page=118">Bergh, Book V, Revelation 3, p. 117</a></li><li><a href="https://files.litteraturbanken.se/live/faksimil/lb8208448.pdf#page=119">Bergh, Book V, Interrogation 9, pp. 118–119</a></li><li><a href="https://birgitta.hf.uio.no/works/23/">Legacy of Birgitta, Revelationes and the contents of Vat. lat. 3826</a></li></ul>
+<p>The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-three-works/willow.md#2">image-only reading, willow 2</a> records an independent AI reading before comparison. AI readers checked the quoted lines against both images. The readings above are source-assisted. No human palaeographer has verified them.</p>
+<p><a href="https://github.com/aaymeloglu/fragmentarium/blob/main/audits/mpo-three-works/README.md">Catalogue checks and coverage</a></p></article></details><section class="scholarship" aria-labelledby="work-sources"><h2 id="work-sources">Work and sources</h2><p><span class="entry">Bridget of Sweden, Revelationes, Book V (Liber questionum)</span></p><p><a href="https://birgitta.hf.uio.no/works/23/" target="_blank" rel="noopener noreferrer" aria-label="Legacy of Birgitta, Revelationes, manuscripts and editions (opens in a new tab)">Legacy of Birgitta, Revelationes, manuscripts and editions</a> · <a href="https://files.litteraturbanken.se/live/faksimil/lb8208448.pdf#page=119" target="_blank" rel="noopener noreferrer" aria-label="Birger Bergh, Revelaciones, Book V, pp. 117–119 (opens in a new tab)">Birger Bergh, Revelaciones, Book V, pp. 117–119</a><small>Bibliographic review <time datetime="2026-12-30">30 December 2026</time></small></p></section><details><summary>Proposed catalogue fields</summary><article><div class="scroll" role="group" aria-label="Proposed catalogue fields" tabindex="0"><table><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>Bild 1, both columns. Revelation 3 ends above the large red H in the left column. Interrogation 9 begins there and the replies start at the large R on the right.</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td>Bridget of Sweden, Revelationes V, Revelation 3 and Interrogation 9</td></tr><tr><th>Content description</th><td>The ninth interrogation asks why God favoured Mary, gave angels spirits without bodies, and made humans live by toil. The judge’s first answer compares Mary to wood that catches fire before the other pieces.</td></tr><tr><th>Remarks</th><td>CCM Theol AA 1.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Bridget of Sweden, Revelationes V (Liber questionum), from partway through Revelation 3 §11 to partway through Interrogation 9 §17. Biblioteca Apostolica Vaticana, Vat. lat. 3826, ff. 29v–30v. Birger Bergh, ed., Sancta Birgitta, Revelaciones, Book V, Liber questionum (1971), pp. 117–119.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Photographs hosted by Riksarkivet. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

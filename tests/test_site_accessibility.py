@@ -42,7 +42,7 @@ def test_fragment_pictures_are_named_and_index_thumbnails_are_decorative():
 
 
 def test_filters_announce_their_result():
-    for name in ("index.html", "burndown.html"):
+    for name in ("index.html", "passages.html", "burndown.html"):
         text = (ROOT / "docs" / name).read_text()
         assert '<p class="shown" id="shown" role="status">' in text
         assert '<p class="empty" id="no-results" hidden>' in text

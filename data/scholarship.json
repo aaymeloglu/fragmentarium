@@ -5834,7 +5834,13 @@
  },
  {
   "ids": [
-   "MPO-11458"
+   "MPO-11458",
+   "MPO-30672",
+   "MPO-30673",
+   "MPO-30674",
+   "MPO-30678",
+   "MPO-30702",
+   "MPO-30968"
   ],
   "status": "reference",
   "title": "Summa confessorum",
@@ -5848,7 +5854,7 @@
     "label": "IRHT, FAMA 268701, Kaeppeli 2344"
    }
   ],
-  "checked": "2026-12-26"
+  "checked": "2026-12-30"
  },
  {
   "ids": [
@@ -6641,5 +6647,66 @@
    }
   ],
   "checked": "2026-12-27"
+ },
+ {
+  "ids": [
+   "MPO-30329",
+   "MPO-30397",
+   "MPO-30398",
+   "MPO-30399",
+   "MPO-30460"
+  ],
+  "status": "reference",
+  "title": "Speculum historiale",
+  "author": "Vincent of Beauvais",
+  "checked": "2026-12-30",
+  "sources": [
+   {
+    "label": "Hans Voorbij and Eva Albrecht, The editions of the Speculum Historiale, Venice 1591",
+    "url": "https://www.vincentiusbelvacensis.eu/speculumhistoriale/the-editions-of-the-speculum-historiale"
+   },
+   {
+    "label": "Voorbij and Albrecht, Speculum Maius fragments, Stockholm groups 9, 10 and 14",
+    "url": "https://www.vincentiusbelvacensis.eu/manuscripttradition/a-preliminary-list-of-manuscript-fragments-and-abbreviations-of-the%C2%A0speculum-maius"
+   }
+  ]
+ },
+ {
+  "ids": [
+   "MPO-30244"
+  ],
+  "title": "Revelationes, Book VI",
+  "author": "Bridget of Sweden",
+  "status": "reference",
+  "checked": "2026-12-30",
+  "sources": [
+   {
+    "label": "Legacy of Birgitta, Revelationes, manuscripts and editions",
+    "url": "https://birgitta.hf.uio.no/works/23/"
+   },
+   {
+    "label": "Birger Bergh, Revelaciones, Book VI, pp. 180–181",
+    "url": "https://files.litteraturbanken.se/live/faksimil/lb502478.pdf#page=181"
+   }
+  ]
+ },
+ {
+  "ids": [
+   "MPO-30245"
+  ],
+  "title": "Revelationes, Book V (Liber questionum)",
+  "author": "Bridget of Sweden",
+  "status": "reference",
+  "checked": "2026-12-30",
+  "sources": [
+   {
+    "label": "Legacy of Birgitta, Revelationes, manuscripts and editions",
+    "url": "https://birgitta.hf.uio.no/works/23/"
+   },
+   {
+    "label": "Birger Bergh, Revelaciones, Book V, pp. 117–119",
+    "url": "https://files.litteraturbanken.se/live/faksimil/lb8208448.pdf#page=119"
+   }
+  ]
  }
 ]

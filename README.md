@@ -46,6 +46,11 @@ The same table includes [Swedish parchment covers](https://aaymeloglu.github.io/
 Choose **Stockholm, Riksarkivet** under holdings to see them. These reports use MPO numbers
 and draw on the [MPO ledger](data/mpo.json). The site builds offline.
 The pilot uses [MPO v1.1](https://zenodo.org/records/24537476).
+
+[Passage identifications](https://aaymeloglu.github.io/fragmentarium/passages.html)
+have their own table and count. These reports locate surviving passages within
+works the catalogue already names. Each links to the manuscript and the
+comparison text.
 Run `uv run python tools/fetch_mpo.py` to get the latest public CSV. The command
 prints its local path and reuses the cached copy when it matches Zenodo’s checksum.
 

@@ -1,0 +1,29 @@
+{
+  "packet": "pine",
+  "basis": "Image-only passages, before targeted searches. AI reader. Full photograph converted to PNG, rotated where indicated.",
+  "images": [
+    {
+      "image": 1,
+      "mpo": 30702,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1032154_00002/full/max/0/default.jpg",
+      "source_sha256": "c445f71d8e9a9b3e99260a6608f17e6c5ec57681000b8bfe25802d7ffa094a25",
+      "counterclockwise_degrees": 0,
+      "width": 5063,
+      "height": 7703,
+      "png_sha256": "3a3c6d88f551dcf9b8981ce13653ff1816b05b1ba7319bfabb5ef59744a54fed"
+    },
+    {
+      "image": 2,
+      "mpo": 30968,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1032147_00002/full/max/0/default.jpg",
+      "source_sha256": "538a04ab97e7c7cf986865ca12b0dbf06bda2d2c98dc465db355953d1787c6a9",
+      "counterclockwise_degrees": 0,
+      "width": 4905,
+      "height": 7844,
+      "png_sha256": "bfb8eb3876c3ce214464f5a616e0c57c38ea85dc086825b5204bb8df8aed2715"
+    }
+  ],
+  "response_sha256": "d1d6638c22bfaba09a9ac414ea70cd06eca5affebde0cad024126ab665f63abe"
+}

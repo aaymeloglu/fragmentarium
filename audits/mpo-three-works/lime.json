@@ -1,0 +1,18 @@
+{
+  "packet": "lime",
+  "basis": "Image-only passages, before targeted searches. AI reader. Full photograph converted to PNG, rotated where indicated.",
+  "images": [
+    {
+      "image": 1,
+      "mpo": 30397,
+      "bild": 2,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1032099_00002/full/max/0/default.jpg",
+      "source_sha256": "cb4ced680a598e9e84900ba7b60de777c598fe5ca6e834debeb50129ee203bd8",
+      "counterclockwise_degrees": 0,
+      "width": 5728,
+      "height": 8173,
+      "png_sha256": "df5397571e70bcee56e2a340eb1aa9b2a1595765e149b7bc695b8a4a862169e7"
+    }
+  ],
+  "response_sha256": "799356ef84cd892983e9470b73cc0d064de7cc4cded6ace85d64ceb9e803d5bc"
+}

@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Passage identifications · Fragmentarium</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+
+.wrap { padding-top:16px; }
+p.lede { max-width:104ch; margin-bottom:16px; }
+.section-head { display:flex; align-items:center; gap:14px; margin:16px 0 10px; }
+.section-head h2 { margin:0; font-size:22px; line-height:1.25; }
+.section-head::after { content:""; flex:1; border-top:1px solid var(--rule); }
+.section-head a, .action { order:1; font:inherit; font-size:15px; color:var(--accent); text-underline-offset:3px; }
+.action { background:none; border:0; padding:4px 0; cursor:pointer; text-decoration:underline; }
+.discoveries { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-bottom:17px; }
+.discovery { display:grid; grid-template-columns:104px 1fr; align-items:center; gap:14px; color:inherit; text-decoration:none; line-height:1.35; }
+.discovery img { width:100%; height:122px; object-fit:cover; background:var(--rule); border-radius:3px; }
+.discovery small { display:block; font-size:13px; color:var(--muted); }
+.discovery strong { display:block; font-size:19px; color:var(--accent); margin:3px 0 5px; }
+.discovery:hover strong, .discovery:focus-visible strong { text-decoration:underline; text-underline-offset:3px; }
+.discovery .description { display:block; font-size:15px; }
+#catalogue { scroll-margin-top:12px; }
+#kind { display:flex; flex-wrap:wrap; gap:6px; margin:0 0 12px; }
+#kind button { flex:auto; font:inherit; font-size:14px; padding:7px 8px; background:var(--surface); color:var(--ink); border:1px solid var(--rule); border-radius:4px; cursor:pointer; }
+#kind span { margin-left:3px; color:var(--muted); font-variant-numeric:tabular-nums; }
+#kind button:hover { border-color:var(--accent); }
+#kind [aria-pressed=true] { color:var(--bg); border-color:var(--accent); background:var(--accent); }
+#kind [aria-pressed=true] span { color:inherit; }
+.controls { gap:10px 14px; }
+.controls input, .controls select { flex:1 1 270px; font-size:16px; height:38px; }
+.controls .shown { font-size:15px; }
+.action:disabled { color:var(--muted); text-decoration:none; cursor:default; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+/* The view switch uses the existing catalogue heading line. */
+#views:not([hidden]) { display:flex; gap:20px; }
+#views button {
+  font:inherit; color:var(--muted); background:none; border:0; padding:5px 0;
+  border-bottom:2px solid transparent; cursor:pointer; white-space:nowrap;
+}
+#views button[aria-pressed=true] { border-color:var(--accent); color:var(--accent); }
+#views button:hover { color:var(--accent); }
+#catalogue tbody tr.group { display:table-row; }
+#catalogue .group td { padding:0; }
+#catalogue .group button {
+  display:flex; width:100%; align-items:center; gap:10px; background:none; padding:6px 14px 6px 10px;
+  font:inherit; text-align:left; color:var(--ink); cursor:pointer; border:0;
+}
+#catalogue .group button:focus-visible { outline-offset:-3px; }
+#catalogue .group button::after {
+  content:""; width:7px; height:7px; border:solid var(--accent); border-width:0 1.5px 1.5px 0;
+  transform:rotate(-45deg); margin:0 4px; flex:none;
+}
+#catalogue .group button[aria-expanded=true]::after { transform:rotate(45deg); }
+#catalogue .group button[aria-expanded=true] { background:var(--bg); }
+#catalogue .group-picture { flex:none; margin-right:10px; }
+#catalogue .group-picture > img { width:40px; height:40px; object-fit:cover; border-radius:2px; }
+#catalogue .group b { font-size:16px; }
+#catalogue .group small:not(.updated) { display:block; color:var(--muted); font-size:14px; }
+#catalogue .group .count { margin-left:auto; color:var(--muted); white-space:nowrap; font-variant-numeric:tabular-nums; }
+#catalogue .member .thumb { box-shadow:inset 3px 0 var(--rule); }
+#catalogue .by-work .member .prefix { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
+#catalogue .by-work .member .report { font-weight:bold; }
+#catalogue table.grouped thead { visibility:collapse; }
+#catalogue .group .updated { margin:0; font-size:13px; }
+@media print {
+  #catalogue tbody tr.group { display:none; }
+  #catalogue .member[hidden] { display:table-row; }
+}
+@media (max-width:760px) {
+  #catalogue tbody tr.group:not([hidden]) { display:block; padding:0; }
+  #catalogue .group td { display:block; }
+  #catalogue .group button { padding:10px; }
+  #catalogue .group-picture { margin-right:4px; }
+  #catalogue .group .count { font-size:14px; }
+  #catalogue table.grouped thead { display:none; }
+  #catalogue .group .unit { position:absolute; clip-path:inset(50%); width:1px; overflow:hidden; }
+  #catalogue .group .updated { display:block; white-space:normal; }
+  #catalogue .group .count { max-width:24%; }
+  #catalogue .member .thumb { box-shadow:none; }
+  #catalogue .member { box-shadow:inset 3px 0 var(--rule); }
+  #views:not([hidden]) { gap:14px; }
+}
+@media (max-width:600px) {
+  #catalogue .section-head h2 { position:absolute; clip-path:inset(50%); }
+  #views button { font-size:16px; padding-block:8px; }
+  #catalogue .section-head { gap:6px; }
+}
+@media (max-width:360px) {
+  #views:not([hidden]) { gap:10px; }
+  #views button { font-size:15px; }
+}
+
+#catalogue table { table-layout:fixed; font-size:15px; line-height:1.3; overflow-wrap:anywhere; }
+#catalogue th, #catalogue td { padding:3px 10px; vertical-align:middle; }
+#catalogue th, #catalogue thead td { padding-block:7px; background:var(--bg); }
+#catalogue .thumb { width:60px; padding-right:0; }
+#catalogue .thumb a { display:block; width:40px; }
+#catalogue .thumb a > img { width:40px; height:40px; object-fit:cover; border-radius:2px; }
+#catalogue .enlargement { position:fixed; z-index:5; padding-left:8px; }
+#catalogue .enlargement img {
+  object-fit:contain; border:1px solid var(--rule);
+  background:var(--surface); box-shadow:0 6px 22px #0004; border-radius:4px;
+}
+@media print { #catalogue .enlargement { display:none; } }
+#catalogue th[data-sort-key=fragment] { width:33%; }
+#catalogue th[data-sort-key=date] { width:172px; text-align:right; }
+#catalogue tbody tr:hover, #catalogue tbody tr:focus-within { background:var(--bg); }
+#catalogue .report { font-size:16px; line-height:1.2; text-decoration:none; }
+#catalogue .report:hover, #catalogue .shelf:hover { text-decoration:underline; text-underline-offset:2px; }
+#catalogue .shelf { color:var(--ink); text-decoration:none; }
+#catalogue .where { display:block; margin-top:1px; }
+#catalogue .source { white-space:nowrap; }
+#catalogue .date { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; }
+#catalogue .date span { display:none; }
+#catalogue details { margin:0; font-size:14px; }
+#catalogue summary { color:var(--accent); line-height:1.45; }
+#catalogue summary span { color:var(--muted); }
+#catalogue summary:hover { text-decoration:underline; text-underline-offset:2px; }
+#catalogue .cat { margin:4px 0; line-height:1.45; font-style:normal; color:var(--ink); }
+#catalogue .cat b { font-weight:normal; color:var(--muted); }
+@media screen {
+  #catalogue .identification:not(:has(details[open])) .report {
+    display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+  }
+}
+@media (max-width:760px) {
+  #catalogue table, #catalogue thead, #catalogue tbody { display:block; }
+  #catalogue thead tr { display:flex; align-items:center; justify-content:space-between; background:var(--bg); border-bottom:1px solid var(--rule); }
+  #catalogue th[data-sort-key] { border:0; width:auto; font-size:11px; padding:0; }
+  #catalogue .sort { padding:12px 10px; }
+  #catalogue thead .thumb { display:none; }
+  #catalogue th[scope=col] { position:absolute; clip-path:inset(50%); }
+  #catalogue tbody tr:not([hidden]) { display:grid; grid-template-columns:44px minmax(0,1fr); gap:5px 10px; padding:12px 10px; }
+  #catalogue tbody tr + tr { border-top:1px solid var(--rule); }
+  #catalogue td { grid-column:2; padding:0; border:0; }
+  #catalogue tbody td.thumb { display:block; width:auto; grid-column:1; grid-row:1 / 4; }
+  #catalogue .date { font-size:13px; text-align:left; }
+  #catalogue .identification:not(:has(details[open])) .report { -webkit-line-clamp:3; }
+  #catalogue .date span { display:inline; }
+  #catalogue summary { padding-block:3px; }
+}
+/* The tint marks a change at the source. Keep the label visible without colour. */
+#catalogue { --updated-bg:#edf4e9; --updated-ink:#355f40; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) #catalogue { --updated-bg:#212e23; --updated-ink:#b7d5ac; }
+}
+:root[data-theme="dark"] #catalogue { --updated-bg:#212e23; --updated-ink:#b7d5ac; }
+.controls #catalogue-status { flex:0 1 222px; }
+#catalogue tbody tr[data-status=updated] { background:var(--updated-bg); }
+#catalogue tbody tr[data-status=updated]:is(:hover,:focus-within) { box-shadow:inset 3px 0 var(--updated-ink); }
+#catalogue .updated { display:block; color:var(--updated-ink); font-size:13px; }
+#catalogue .change { margin-top:5px; }
+#catalogue .change a { color:var(--updated-ink); }
+@media (max-width:760px) {
+  #catalogue .updated { display:inline; margin-left:8px; }
+}
+@media (max-width:620px) {
+  .controls #catalogue-status { flex:1 1 100%; }
+}
+@media (max-width:1030px) {
+  .discovery { grid-template-columns:75px 1fr; gap:10px; }
+  .discovery img { height:108px; }
+  .discovery strong { font-size:17px; }
+  .discovery .description { font-size:14px; }
+}
+@media (max-width:800px) {
+  .discovery { grid-template-columns:1fr; align-content:start; }
+  .discovery img { height:85px; }
+  .discovery .description { display:none; }
+}
+@media (max-width:620px) {
+  .wrap { padding-top:6px; }
+  h1 { font-size:27px; line-height:1.2; margin-bottom:8px; }
+  p.lede { font-size:15px; line-height:1.4; }
+  .section-head { gap:7px; }
+  .section-head h2 { font-size:19px; }
+  .section-head a, .action { font-size:14px; }
+  .discoveries { grid-template-columns:1fr; gap:9px; margin-bottom:16px; }
+  .discovery { grid-template-columns:75px 1fr; }
+  .discovery img { height:54px; }
+  .discovery strong { margin:2px 0 0; }
+  #kind button { padding:6px 7px; font-size:14px; }
+  .controls { gap:8px 12px; }
+  .controls input, .controls select { flex-basis:100%; }
+}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Main catalogue</a></nav><main id="main"><h1>Passage identifications</h1><p class="lede">The catalogue already names the work for each of these 13 fragments. The reports locate the surviving text within the work and show the evidence for each match.</p><section id="catalogue" aria-labelledby="browse"><div class="section-head"><h2 id="browse">Browse</h2><div id="views" role="group" aria-label="Browse by" hidden><button type="button" data-view="date">Date identified</button><button type="button" data-view="work">Work</button><button type="button" data-view="holding">Holding</button></div><button type="button" id="copy" class="action"><span class="copy-status" role="status" id="copy-status">Copy link</span></button></div><div id="kind" role="group" aria-label="Subject"><button type="button" data-kind="" aria-pressed="true">All subjects <span>13</span></button><button type="button" data-kind="law" aria-pressed="false">Law <span>6</span></button><button type="button" data-kind="arts" aria-pressed="false">Philosophy, grammar &amp; literature <span>5</span></button><button type="button" data-kind="theology" aria-pressed="false">Bible, theology &amp; saints&#x27; lives <span>2</span></button></div><div class="controls"><input id="q" type="search" autocomplete="off" placeholder="Search ID, shelfmark, author, work" aria-label="Search"><select id="holding" autocomplete="off" aria-label="Holding"><option value="">All holdings</option><option value="Stockholm, Riksarkivet">Stockholm, Riksarkivet (11)</option><option value="Stockholm, Kungliga biblioteket">Stockholm, Kungliga biblioteket (2)</option></select><select id="catalogue-status" autocomplete="off" aria-label="Catalogue status"><option value="">All catalogue statuses</option><option value="updated">Catalogue updated (0)</option><option value="unrecorded">No update recorded (13)</option></select><p class="shown" id="shown" role="status"></p><button type="button" class="action" id="clear">Reset</button></div><div class="scroll" role="region" aria-label="Identifications" tabindex="0"><table class="idx sortable"><thead><tr><td class="thumb"></td><th scope="col">Passage</th><th data-sort-key="fragment" aria-sort="none"><button class="sort" type="button">Fragment <span aria-hidden="true">↕</span></button></th><th data-sort-key="date" aria-sort="descending"><button class="sort" type="button">Date identified <span aria-hidden="true">↕</span></button></th></tr></thead><tbody><tr data-holding="Stockholm, Riksarkivet" data-kind="arts" data-work="Vincent of Beauvais, Speculum historiale" data-status="unrecorded" data-id="MPO-30398"><td class="thumb"><a href="MPO-30398.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1032100_00002/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30398.html">Vincent of Beauvais, Speculum historiale V.3–4, Theophrastus on marriage</a><details><summary aria-label="Details · Philosophy, grammar and literature for MPO-30398">Details <span>· Philosophy, grammar and literature</span></summary><div class="cat"><b>Catalogued as</b> <span>Speculum historiale, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30398.html">5121.04 Östergötlands handlingar 1591:14:4 Mantal</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30398 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1032100">MPO-30398</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="arts" data-work="Vincent of Beauvais, Speculum historiale" data-status="unrecorded" data-id="MPO-30399"><td class="thumb"><a href="MPO-30399.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1032101_00002/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30399.html">Vincent of Beauvais, Speculum historiale VI.55–57, Herod and Mariagne, then Varro</a><details><summary aria-label="Details · Philosophy, grammar and literature for MPO-30399">Details <span>· Philosophy, grammar and literature</span></summary><div class="cat"><b>Catalogued as</b> <span>Speculum historiale, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30399.html">5121.04 Östergötlands handlingar 1591:14:3 Inventarium</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30399 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1032101">MPO-30399</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="arts" data-work="Vincent of Beauvais, Speculum historiale" data-status="unrecorded" data-id="MPO-30329"><td class="thumb"><a href="MPO-30329.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1030329_00001/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30329.html">Vincent of Beauvais, Speculum historiale XXII.109–110 and XXIII.1, John the Almsgiver and the accession of Heraclius</a><details><summary aria-label="Details · Philosophy, grammar and literature for MPO-30329">Details <span>· Philosophy, grammar and literature</span></summary><div class="cat"><b>Catalogued as</b> <span>Speculum historiale, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30329.html">A 103 q 5</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30329 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1030329">MPO-30329</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="arts" data-work="Vincent of Beauvais, Speculum historiale" data-status="unrecorded" data-id="MPO-30460"><td class="thumb"><a href="MPO-30460.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1032224_00002/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30460.html">Vincent of Beauvais, Speculum historiale XXIII.11–14, Cosdroe, Boniface and Anastasius</a><details><summary aria-label="Details · Philosophy, grammar and literature for MPO-30460">Details <span>· Philosophy, grammar and literature</span></summary><div class="cat"><b>Catalogued as</b> <span>Speculum historiale, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30460.html">5121.06 Västergötlands handlingar 1571:9:1 Barne o Laske hd Räkenskap</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30460 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1032224">MPO-30460</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="arts" data-work="Vincent of Beauvais, Speculum historiale" data-status="unrecorded" data-id="MPO-30397"><td class="thumb"><a href="MPO-30397.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1032099_00002/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30397.html">Vincent of Beauvais, Speculum historiale VI.79–81, Christ’s humanity and grace</a><details><summary aria-label="Details · Philosophy, grammar and literature for MPO-30397">Details <span>· Philosophy, grammar and literature</span></summary><div class="cat"><b>Catalogued as</b> <span>Speculum historiale, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30397.html">5121.04 Östergötlands handlingar 1591:14:2 Årlig ränta</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30397 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1032099">MPO-30397</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Kungliga biblioteket" data-kind="law" data-work="John of Freiburg, Summa confessorum" data-status="unrecorded" data-id="MPO-30672"><td class="thumb"><a href="MPO-30672.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1030672_00001/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30672.html"><span class="prefix"><b>John of Freiburg, <span lang="la">Summa confessorum</span></b>, </span>Book IV, title 4, questions 22–27, and the opening of title 5</a><details><summary aria-label="Details · Law for MPO-30672">Details <span>· Law</span></summary><div class="cat"><b>Catalogued as</b> <span>Summa confessorum, 14. Jh.</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30672.html">A 103 s 116</a><span class="where">Stockholm, Kungliga biblioteket · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30672 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1030672">MPO-30672</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="law" data-work="John of Freiburg, Summa confessorum" data-status="unrecorded" data-id="MPO-30673"><td class="thumb"><a href="MPO-30673.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1030673_00001/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30673.html"><span class="prefix"><b>John of Freiburg, <span lang="la">Summa confessorum</span></b>, </span>Book IV, title 7, questions 7–14 on spiritual kinship</a><details><summary aria-label="Details · Law for MPO-30673">Details <span>· Law</span></summary><div class="cat"><b>Catalogued as</b> <span>Summa confessorum, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30673.html">Krigsarkivet, Arkliräkenskaper 1563:19:2 Leverans av stora arkliet 1563</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30673 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1030673">MPO-30673</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="law" data-work="John of Freiburg, Summa confessorum" data-status="unrecorded" data-id="MPO-30674"><td class="thumb"><a href="MPO-30674.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1030674_00001/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30674.html"><span class="prefix"><b>John of Freiburg, <span lang="la">Summa confessorum</span></b>, </span>Book IV, title 16, questions 17–21 and 23–26</a><details><summary aria-label="Details · Law for MPO-30674">Details <span>· Law</span></summary><div class="cat"><b>Catalogued as</b> <span>Summa confessorum, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30674.html">Krigsarkivet, Arkliräkenskaper 1563:19:1 Uppbörd till stora arkliet 1563</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30674 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1030674">MPO-30674</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="law" data-work="John of Freiburg, Summa confessorum" data-status="unrecorded" data-id="MPO-30678"><td class="thumb"><a href="MPO-30678.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1030678_00001/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30678.html"><span class="prefix"><b>John of Freiburg, <span lang="la">Summa confessorum</span></b>, </span>Book IV, title 4, questions 10–17</a><details><summary aria-label="Details · Law for MPO-30678">Details <span>· Law</span></summary><div class="cat"><b>Catalogued as</b> <span>Summa confessorum, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30678.html">Krigsarkivet, Militieräkenskaper 1563:11 Klas Flemings räk. 1563</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30678 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1030678">MPO-30678</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="law" data-work="John of Freiburg, Summa confessorum" data-status="unrecorded" data-id="MPO-30702"><td class="thumb"><a href="MPO-30702.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1032154_00002/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30702.html"><span class="prefix"><b>John of Freiburg, <span lang="la">Summa confessorum</span></b>, </span>Book III, title 33, questions 24–30</a><details><summary aria-label="Details · Law for MPO-30702">Details <span>· Law</span></summary><div class="cat"><b>Catalogued as</b> <span>Summa confessorum, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30702.html">5121.05 Smålands handlingar 1589:7:2 Saköre (avt)</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30702 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1032154">MPO-30702</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="law" data-work="John of Freiburg, Summa confessorum" data-status="unrecorded" data-id="MPO-30968"><td class="thumb"><a href="MPO-30968.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1032147_00002/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30968.html"><span class="prefix"><b>John of Freiburg, <span lang="la">Summa confessorum</span></b>, </span>Book III, title 33, questions 102–108</a><details><summary aria-label="Details · Law for MPO-30968">Details <span>· Law</span></summary><div class="cat"><b>Catalogued as</b> <span>Summa confessorum, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30968.html">5121.05 Smålands handlingar 1588:14:1 Räkenskap (avt)</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30968 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1032147">MPO-30968</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Riksarkivet" data-kind="theology" data-work="Bridget of Sweden, Revelationes" data-status="unrecorded" data-id="MPO-30244"><td class="thumb"><a href="MPO-30244.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1030244_00001/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30244.html">Bridget of Sweden, Revelationes VI.52, end of rubric to §14</a><details><summary aria-label="Details · Bible, theology and saints&#x27; lives for MPO-30244">Details <span>· Bible, theology and saints&#x27; lives</span></summary><div class="cat"><b>Catalogued as</b> <span>Revelationes, 15. Jh.</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30244.html">A 103 r 5 Sven Bertilssons uppbörd för proviantet i Finland 1591</a><span class="where">Stockholm, Riksarkivet · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30244 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1030244">MPO-30244</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr><tr data-holding="Stockholm, Kungliga biblioteket" data-kind="theology" data-work="Bridget of Sweden, Revelationes" data-status="unrecorded" data-id="MPO-30245"><td class="thumb"><a href="MPO-30245.html" tabindex="-1" aria-hidden="true"><img src="https://lbiiif.riksarkivet.se/arkis!R1030245_00001/full/240,/0/default.jpg" alt="" loading="lazy"></a></td><td class="identification"><a class="report" href="MPO-30245.html">Bridget of Sweden, Revelationes V, Revelation 3 and Interrogation 9</a><details><summary aria-label="Details · Bible, theology and saints&#x27; lives for MPO-30245">Details <span>· Bible, theology and saints&#x27; lives</span></summary><div class="cat"><b>Catalogued as</b> <span>Revelationes, undated in this record</span></div></details></td><td class="fragment"><a class="shelf" href="MPO-30245.html">A 103 r 4 ---Småland 1554:19</a><span class="where">Stockholm, Kungliga biblioteket · <a class="source" target="_blank" rel="noopener noreferrer" aria-label="MPO-30245 (opens in a new tab)" title="Open record in a new tab" href="https://sok.riksarkivet.se/bildvisning/R1030245">MPO-30245</a></span></td><td class="date" data-sort="2026-12-30"><span>Identified </span><time datetime="2026-12-30">2026-12-30</time></td></tr></tbody></table></div><p class="empty" id="no-results" hidden>No fragments match these filters. Change your search or reset the filters.</p></section><script>
+(function(){
+  const q = document.getElementById('q'), holding = document.getElementById('holding');
+  const subjects = document.querySelectorAll('#kind button');
+  const catalogueStatus = document.getElementById('catalogue-status');
+  const shown = document.getElementById('shown'), clear = document.getElementById('clear');
+  const status = document.getElementById('copy-status');
+  const table = document.querySelector('#catalogue table'), body = table.tBodies[0];
+  const rows = Array.from(body.rows);
+  const headers = table.querySelectorAll('th[data-sort-key]');
+  const neutral = headers[0].querySelector('span').textContent;
+  let kind = '', sort = 'date', dir = 'desc';
+
+  // Keep a single, uncropped preview inside the thumbnail link. Its padding
+  // bridges the gap so the pointer can move onto the image without closing it.
+  const preview = document.createElement('span');
+  preview.className = 'enlargement';
+  let previewTimer, trigger;
+
+  function dismiss(){
+    clearTimeout(previewTimer);
+    trigger = null;
+    preview.remove();
+  }
+
+  function showPreview(link, keyboard){
+    const thumb = link.querySelector('img');
+    const rect = (keyboard ? link.closest('tr') : thumb).getBoundingClientRect();
+    const left = thumb.getBoundingClientRect().right;
+    const viewport = document.documentElement;
+    const above = rect.top > viewport.clientHeight - rect.bottom;
+    const space = above ? rect.top : viewport.clientHeight - rect.bottom;
+    const maxHeight = Math.min(560, (keyboard ? space : viewport.clientHeight) - 32);
+    const maxWidth = Math.min(440, viewport.clientWidth - left - 24);
+    if (maxWidth < 100 || maxHeight < 100) return;
+
+    const ratio = thumb.naturalWidth / thumb.naturalHeight || 0.75;
+    const width = Math.min(maxWidth, maxHeight * ratio);
+    const height = width / ratio;
+    // On keyboard focus, leave the focused identification visible.
+    const top = keyboard ? (above ? rect.top - height - 12 : rect.bottom + 12)
+                         : (rect.top + rect.bottom - height) / 2;
+    preview.style.top = Math.max(8, Math.min(top, viewport.clientHeight - height - 8)) + 'px';
+    preview.style.left = left + 'px';
+
+    const image = new Image();
+    image.alt = '';
+    image.style.width = Math.round(width) + 'px';
+    image.style.height = Math.round(height) + 'px';
+    // Show the cached thumbnail while the library serves the report-size image.
+    const large = thumb.src.replace('/240,/', '/600,/');
+    if (thumb.naturalWidth && large !== thumb.src) {
+      image.src = thumb.src;
+      const full = new Image();
+      full.onload = () => { image.src = large; };
+      full.src = large;
+    } else {
+      image.onerror = () => { if (image.parentNode === preview) dismiss(); };
+      image.src = large;
+    }
+    preview.replaceChildren(image);
+    link.append(preview);
+  }
+
+  function schedule(link, target){
+    dismiss();
+    trigger = target;
+    previewTimer = setTimeout(() => showPreview(link, target !== link), 150);
+  }
+
+  for (const row of rows) {
+    const link = row.querySelector('.thumb a'), report = row.querySelector('.report');
+    link.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse') schedule(link, link);
+    });
+    link.addEventListener('pointerleave', () => { if (trigger === link) dismiss(); });
+    report.addEventListener('focus', () => {
+      if (report.matches(':focus-visible')) schedule(link, report);
+    });
+    report.addEventListener('blur', () => { if (trigger === report) dismiss(); });
+  }
+  document.addEventListener('keydown', event => { if (event.key === 'Escape') dismiss(); });
+  window.addEventListener('scroll', dismiss, {passive: true});
+  window.addEventListener('resize', dismiss);
+
+  // Include closed descriptions in searches, excluding controls and their labels.
+  const searchText = new Map(rows.map(row => [row, Array.from(
+    row.querySelectorAll('.report, summary span, .cat > b, .cat span, .fragment, time'), el => el.textContent
+  ).concat(row.dataset.work).join(' ').toLowerCase()]));
+
+  // Each disclosure owns the existing report rows, so details and links keep working.
+  const views = document.getElementById('views');
+  views.hidden = false;
+  document.getElementById('browse').textContent = 'Browse by';
+  const defaultView = 'date';
+  let view = defaultView;
+  const expanded = new Set();
+  const alphabet = new Intl.Collator('en', {numeric:true, sensitivity:'base'});
+
+  function groupRow(label, members){
+    const row = document.createElement('tr');
+    row.className = 'group';
+    const cell = row.insertCell();
+    cell.colSpan = 4;
+    const updated = members.filter(r => r.dataset.status === 'updated').length;
+    if (updated === members.length) row.dataset.status = 'updated';
+    const button = document.createElement('button');
+    button.type = 'button';
+    const picture = document.createElement('span');
+    picture.className = 'group-picture';
+    picture.append(members[0].querySelector('.thumb img').cloneNode());
+    const name = document.createElement('span');
+    const title = document.createElement('b');
+    title.textContent = label;
+    name.append(title);
+    if (view === 'work') {
+      const places = new Set(members.map(r => r.dataset.holding));
+      const place = document.createElement('small');
+      place.textContent = places.size === 1 ? members[0].dataset.holding : places.size + ' holdings';
+      name.append(place);
+    }
+    const count = document.createElement('span');
+    count.className = 'count';
+    count.textContent = members.length;
+    const unit = document.createElement('span');
+    unit.className = 'unit';
+    unit.textContent = members.length === 1 ? ' fragment' : ' fragments';
+    count.append(unit);
+    if (updated) {
+      const changes = document.createElement('small');
+      changes.className = 'updated';
+      changes.textContent = updated === members.length ? 'Catalogue updated' : updated + ' updated';
+      count.append(changes);
+    }
+    button.append(picture, name, count);
+    cell.append(button);
+
+    function toggle(open){
+      button.setAttribute('aria-expanded', open);
+      for (const member of members) member.hidden = !open;
+    }
+    toggle(expanded.has(label));
+    button.addEventListener('click', () => {
+      if (expanded.has(label)) expanded.delete(label);
+      else expanded.add(label);
+      toggle(expanded.has(label));
+      disableReset();
+      status.textContent = 'Copy link';
+      save(false);
+    });
+    picture.addEventListener('pointerenter', event => {
+      if (event.pointerType === 'mouse') schedule(picture, picture);
+    });
+    picture.addEventListener('pointerleave', () => { if (trigger === picture) dismiss(); });
+    return row;
+  }
+
+  function display(matches){
+    const groups = new Map();
+    for (const row of matches) {
+      const key = row.dataset[view] || row.dataset.id;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(row);
+    }
+    // A single match or group can go directly to the individual fragments.
+    const grouped = groups.size > 1 && (view === 'holding' || groups.size < matches.length);
+    table.classList.toggle('grouped', grouped);
+    table.classList.toggle('by-work', view === 'work');
+    const output = [];
+    const entries = Array.from(groups);
+    if (grouped) {
+      // Surface recurring works first. Holdings are a directory ordered by city.
+      const label = row => row.dataset[view] || row.querySelector('.report').textContent;
+      entries.sort(([,x],[,y]) => (view === 'work' && y.length - x.length)
+        || alphabet.compare(label(x[0]), label(y[0])));
+    }
+    for (const [label, members] of entries) {
+      const fold = grouped && (view === 'holding' || members.length > 1);
+      if (fold) output.push(groupRow(label, members));
+      for (const member of members) {
+        member.classList.toggle('member', fold);
+        output.push(member);
+      }
+    }
+    body.replaceChildren(...output);
+    for (const button of views.querySelectorAll('button')) {
+      button.setAttribute('aria-pressed', button.dataset.view === view);
+    }
+  }
+
+  // Count subjects within the other filters, before narrowing to one.
+  function filter(){
+    dismiss();
+    const query = q.value.toLowerCase(), mpo = query.match(/\bmpo(?:[\s-]*(\d+))?\b/);
+    const words = (mpo ? query.replace(mpo[0], '') : query).split(/\s+/).filter(Boolean);
+    const counts = {'': 0}, matches = [];
+    for (const row of ordered) {
+      const data = row.dataset, text = searchText.get(row);
+      const match = (!holding.value || data.holding === holding.value)
+        && (!catalogueStatus.value || data.status === catalogueStatus.value)
+        && (!mpo || (mpo[1] ? data.id === 'MPO-' + Number(mpo[1]) : data.id.startsWith('MPO-')))
+        && words.every(word => text.includes(word));
+      if (match) {
+        counts['']++;
+        counts[data.kind] = (counts[data.kind] || 0) + 1;
+      }
+      if (match && (!kind || data.kind === kind)) {
+        row.hidden = false;
+        matches.push(row);
+      }
+    }
+    for (const button of subjects) {
+      const key = button.dataset.kind;
+      button.setAttribute('aria-pressed', key === kind);
+      button.querySelector('span').textContent = counts[key] || 0;
+    }
+    display(matches);
+    const n = counts[kind] || 0;
+    shown.textContent = 'Showing ' + n + ' of ' + rows.length + ' fragments.';
+    document.getElementById('no-results').hidden = n !== 0;
+    disableReset();
+    status.textContent = 'Copy link';
+  }
+
+  function disableReset(){
+    clear.disabled = !q.value && !kind && !holding.value && !catalogueStatus.value
+      && view === defaultView && !expanded.size && sort === 'date' && dir === 'desc';
+  }
+
+  let ordered;
+  function order(){
+    const asc = dir === 'asc';
+    for (const header of headers) {
+      const active = header.dataset.sortKey === sort;
+      header.setAttribute('aria-sort', active ? (asc ? 'ascending' : 'descending') : 'none');
+      header.querySelector('span').textContent = active ? (asc ? '↑' : '↓') : neutral;
+    }
+    // Always start from publication order so tied dates survive sharing and Back.
+    const key = row => sort === 'date'
+      ? row.querySelector('.date').dataset.sort
+      : row.querySelector('.shelf').textContent.toLowerCase();
+    ordered = rows.slice().sort((a, b) => {
+      const x = key(a), y = key(b);
+      return (x < y ? -1 : x > y ? 1 : 0) * (asc ? 1 : -1);
+    });
+  }
+
+  function viewURL(){
+    const url = new URL(location.href);
+    const customSort = sort !== 'date' || dir !== 'desc';
+    const state = {view: view === defaultView ? '' : view, q: q.value, holding: holding.value, kind, status: catalogueStatus.value,
+                   sort: customSort ? sort : '', dir: customSort ? dir : ''};
+    for (const [key, value] of Object.entries(state)) {
+      if (value) url.searchParams.set(key, value);
+      else url.searchParams.delete(key);
+    }
+    url.searchParams.delete('open');
+    for (const label of expanded) url.searchParams.append('open', label);
+    if (!url.hash && url.search) url.hash = 'catalogue';
+    return url.href;
+  }
+
+  // Filter immediately, but avoid hitting browser history limits on rapid input.
+  let searchTimer;
+  function save(replace){
+    clearTimeout(searchTimer);
+    const href = viewURL();
+    if (href === location.href) return;
+    try {
+      if (replace) history.replaceState(null, '', href);
+      else history.pushState(null, '', href);
+    } catch (error) {
+      // The copy button still has the current view if the browser refuses a write.
+      if (error.name !== 'SecurityError') throw error;
+    }
+  }
+
+  function update(){
+    filter();
+    save(false);
+  }
+
+  function restore(){
+    clearTimeout(searchTimer);
+    const params = new URLSearchParams(location.search);
+    const requestedView = params.get('view');
+    view = ['work', 'holding'].includes(requestedView) ? requestedView : defaultView;
+    expanded.clear();
+    for (const label of params.getAll('open')) expanded.add(label);
+    q.value = params.get('q') || '';
+    holding.value = params.get('holding') || '';
+    if (holding.selectedIndex < 0) holding.value = '';
+    catalogueStatus.value = params.get('status') || '';
+    if (catalogueStatus.selectedIndex < 0) catalogueStatus.value = '';
+    kind = Array.from(subjects).some(b => b.dataset.kind === params.get('kind')) ? params.get('kind') : '';
+    sort = params.get('sort') === 'fragment' ? 'fragment' : 'date';
+    dir = params.get('dir') === 'asc' ? 'asc' : 'desc';
+    order();
+    filter();
+  }
+
+  for (const button of views.querySelectorAll('button')) {
+    button.addEventListener('click', () => {
+      if (view === button.dataset.view) return;
+      view = button.dataset.view;
+      expanded.clear();
+      sort = 'date';
+      dir = 'desc';
+      order();
+      update();
+    });
+  }
+  q.addEventListener('input', () => {
+    filter();
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(() => save(true), 350);
+  });
+  q.addEventListener('change', () => save(true));
+  holding.addEventListener('change', update);
+  catalogueStatus.addEventListener('change', update);
+  for (const button of subjects) {
+    button.addEventListener('click', () => { kind = button.dataset.kind; update(); });
+  }
+  for (const header of headers) {
+    header.querySelector('button').addEventListener('click', () => {
+      dir = sort === header.dataset.sortKey && dir === 'asc' ? 'desc' : 'asc';
+      sort = header.dataset.sortKey;
+      order();
+      update();
+    });
+  }
+  clear.addEventListener('click', () => {
+    q.value = holding.value = catalogueStatus.value = kind = '';
+    expanded.clear();
+    view = defaultView;
+    sort = 'date';
+    dir = 'desc';
+    order();
+    update();
+    q.focus();
+  });
+  document.getElementById('copy').addEventListener('click', async () => {
+    const href = viewURL();
+    try {
+      await navigator.clipboard.writeText(href);
+      if (href === viewURL()) status.textContent = 'Link copied';
+    } catch {
+      window.prompt('Copy this link to the current view', href);
+    }
+  });
+  window.addEventListener('popstate', restore);
+  restore();
+})();
+</script></main>
+<footer><p class="credit">Images are served by the holding libraries through IIIF. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>
