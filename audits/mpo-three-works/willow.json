@@ -1,0 +1,29 @@
+{
+  "packet": "willow",
+  "basis": "Image-only passages, before targeted searches. AI reader. Full photograph converted to PNG, rotated where indicated.",
+  "images": [
+    {
+      "image": 1,
+      "mpo": 30244,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1030244_00001/full/max/0/default.jpg",
+      "source_sha256": "450a04d4d4e6a5a923fa458244b4e89099543705975da1801af0ceab108a23b6",
+      "counterclockwise_degrees": 0,
+      "width": 1520,
+      "height": 1904,
+      "png_sha256": "b11c4f82ad6f0b3b6c67355dae92942740c57ed26edebe50fecffc7083036fc5"
+    },
+    {
+      "image": 2,
+      "mpo": 30245,
+      "bild": 1,
+      "source": "https://lbiiif.riksarkivet.se/arkis!R1030245_00001/full/max/0/default.jpg",
+      "source_sha256": "b82447a9938d90c61edaf388d50d4a1229dee45638b56c3481bd02d8daa5457b",
+      "counterclockwise_degrees": 0,
+      "width": 1904,
+      "height": 2473,
+      "png_sha256": "a00dbddb48522ebb8ab972ae57b5dde14e7b6da9cf3755c09eb5bac222e3ecfe"
+    }
+  ],
+  "response_sha256": "a85cde1dfbc824fcc9dd8f33af61953fcf423362573141821b45865af8967846"
+}
