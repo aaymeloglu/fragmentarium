@@ -26646,6 +26646,946 @@
           "words": "Domus ab Antonio supra petram dominum"
         }
       }
+    },
+    {
+      "mpo": 30398,
+      "codex": "CCM Var 10",
+      "host": "5121.04 Östergötlands handlingar 1591:14:4 Mantal",
+      "sample": "Var 10",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032100",
+      "source_links": [
+        [
+          "Venice 1591, f. 48r, V.3 and the opening of V.4",
+          "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=179"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Vincent of Beauvais, Speculum historiale V.3–4, Theophrastus on marriage",
+        "content": [
+          {
+            "locus": "Bild 2, lower left column and the red Q near the top of the right column.",
+            "text_language": "Latin",
+            "title": "Vincent of Beauvais, Speculum historiale V.3–4, Theophrastus on marriage",
+            "description": "The list of purchases one can inspect before buying leads into a second chapter on managing a household and finding care in sickness.",
+            "remarks": "CCM Var 10."
+          }
+        ],
+        "bibliography": [
+          "Vincent of Beauvais, Speculum historiale, Venice, Domenico Nicolini, 1591, vol. 4, Munich, Bayerische Staatsbibliothek, 2 P.lat. 1634-4, V.3–4, f. 48r, right column (scan 179)."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Speculum historiale",
+      "location": "Bild 2, lower left column and the red Q near the top of the right column.",
+      "cue": "Eq(uus) asinus bos canis et uilissima mancipia p(ro)bantur p(ri)us et sic emunt(ur). Sola uxor n(on) ostendit(ur)",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032100_00002/full/max/0/default.jpg",
+      "id": "MPO-30398",
+      "order": 322,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "arts",
+      "identification": "Vincent of Beauvais, Speculum historiale V.3–4, Theophrastus on marriage",
+      "note": "The list of purchases one can inspect before buying leads into a second chapter on managing a household and finding care in sickness.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032100/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032100_00002/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=179",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032100_00002/685,4395,2100,530/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032100_00002",
+          "caption": "Bild 2, left column, list of purchases",
+          "words": "Eq(uus) asinus bos canis et uilissima mancipia p(ro)bantur p(ri)us et sic emunt(ur). Sola uxor n(on) ostendit(ur)"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10149392_00179/1160,1835,1015,168/full/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=179",
+          "caption": "Venice 1591, f. 48r, right column, V.3",
+          "words": "Equus, Asinus, Bos, Canis, & vilissima mancipia probantur prius & sic emuntur, sola vxor non ostenditur"
+        }
+      }
+    },
+    {
+      "mpo": 30399,
+      "codex": "CCM Var 10",
+      "host": "5121.04 Östergötlands handlingar 1591:14:3 Inventarium",
+      "sample": "Var 10",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032101",
+      "source_links": [
+        [
+          "Venice 1591, f. 65r, end of VI.55 through opening of VI.57",
+          "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=213"
+        ],
+        [
+          "Venice 1591, f. 65v, VI.57 on Varro",
+          "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=214"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Vincent of Beauvais, Speculum historiale VI.55–57, Herod and Mariagne, then Varro",
+        "content": [
+          {
+            "locus": "Bild 2, left column around the blue F and right column around the red A.",
+            "text_language": "Latin",
+            "title": "Vincent of Beauvais, Speculum historiale VI.55–57, Herod and Mariagne, then Varro",
+            "description": "Herod makes Mariagne’s seventeen-year-old brother Jonathan high priest. The next chapter dates the death of Marcus Terentius Varro by the reigns of Augustus and Herod.",
+            "remarks": "CCM Var 10."
+          }
+        ],
+        "bibliography": [
+          "Vincent of Beauvais, Speculum historiale, Venice, Domenico Nicolini, 1591, vol. 4, Munich, Bayerische Staatsbibliothek, 2 P.lat. 1634-4, VI.55–57, ff. 65r–v (scans 213–214)."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Speculum historiale",
+      "location": "Bild 2, left column around the blue F and right column around the red A.",
+      "cue": "In solatium u(er)o mariagnes ionatham fr(atre)m eius c(um) ess(et) xvii a(n)nor(um) pontificem ordinauit",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032101_00002/full/max/0/default.jpg",
+      "id": "MPO-30399",
+      "order": 323,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "arts",
+      "identification": "Vincent of Beauvais, Speculum historiale VI.55–57, Herod and Mariagne, then Varro",
+      "note": "Herod makes Mariagne’s seventeen-year-old brother Jonathan high priest. The next chapter dates the death of Marcus Terentius Varro by the reigns of Augustus and Herod.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032101/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032101_00002/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=213",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032101_00002/420,3670,1985,535/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032101_00002",
+          "caption": "Bild 2, left column below the blue F, Jonathan’s appointment",
+          "words": "In solatium u(er)o mariagnes ionatham fr(atre)m eius c(um) ess(et) xvii a(n)nor(um) pontificem ordinauit"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10149392_00213/1140,2147,980,145/full/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=213",
+          "caption": "Venice 1591, f. 65r, right column, VI.56",
+          "words": "In solatium vero Mariagnes Ionatham fratrem eius cum esset decem & septem annorum Pontificem ordinauit"
+        }
+      }
+    },
+    {
+      "mpo": 30329,
+      "codex": "CCM Var 9",
+      "host": "A 103 q 5",
+      "sample": "Var 9",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1030329",
+      "source_links": [
+        [
+          "Venice 1591, f. 309r, the transition from XXII.110 to XXIII.1",
+          "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=703"
+        ],
+        [
+          "Venice 1591, f. 308v, XXII.109–110",
+          "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=702"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Vincent of Beauvais, Speculum historiale XXII.109–110 and XXIII.1, John the Almsgiver and the accession of Heraclius",
+        "content": [
+          {
+            "locus": "Bild 1, the P near the middle of the left column and the large decorated C low in the right column.",
+            "text_language": "Latin",
+            "title": "Vincent of Beauvais, Speculum historiale XXII.109–110 and XXIII.1, John the Almsgiver and the accession of Heraclius",
+            "description": "The stories about John the Almsgiver end with a monk refusing money. The large decorated C begins the account of the overthrow of Phocas and the accession of Heraclius.",
+            "remarks": "CCM Var 9."
+          }
+        ],
+        "bibliography": [
+          "Vincent of Beauvais, Speculum historiale, Venice, Domenico Nicolini, 1591, vol. 4, Munich, Bayerische Staatsbibliothek, 2 P.lat. 1634-4, XXII.109–110 and XXIII.1, ff. 308v–309r (scans 702–703)."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Speculum historiale",
+      "location": "Bild 1, the P near the middle of the left column and the large decorated C low in the right column.",
+      "cue": "Ip(s)e quoq(ue) heraclii affrice pat(ri)cii iussu p(er)emptus est. Qui post ei(us) necem sibi re(m) publica(m) uendicauit",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1030329_00001/full/max/0/default.jpg",
+      "id": "MPO-30329",
+      "order": 324,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "arts",
+      "identification": "Vincent of Beauvais, Speculum historiale XXII.109–110 and XXIII.1, John the Almsgiver and the accession of Heraclius",
+      "note": "The stories about John the Almsgiver end with a monk refusing money. The large decorated C begins the account of the overthrow of Phocas and the accession of Heraclius.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1030329/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1030329_00001/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=703",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1030329_00001/706,1627,590,308/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1030329_00001",
+          "caption": "Bild 1, black lines alongside and just below the decorated C",
+          "words": "Ip(s)e quoq(ue) heraclii affrice pat(ri)cii iussu p(er)emptus est. Qui post ei(us) necem sibi re(m) publica(m) uendicauit"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10149392_00703/135,1249,967,310/full/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=703",
+          "caption": "Venice 1591, f. 309r, left column, XXIII.1",
+          "words": "ipse quoque Heraclij Aphricæ Patricij iussu peremptus est. Qui post eius necem sibi Rempublicam vendicauit"
+        }
+      }
+    },
+    {
+      "mpo": 30460,
+      "codex": "CCM Var 14",
+      "host": "5121.06 Västergötlands handlingar 1571:9:1 Barne o Laske hd Räkenskap",
+      "sample": "Var 14",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032224",
+      "source_links": [
+        [
+          "Venice 1591, f. 310v, XXIII.11–14",
+          "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=706"
+        ],
+        [
+          "Venice 1591, f. 311r, running title and foliation",
+          "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=707"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Vincent of Beauvais, Speculum historiale XXIII.11–14, Cosdroe, Boniface and Anastasius",
+        "content": [
+          {
+            "locus": "Bild 2, end of chapter 11 above the red H in the left column, blue B and red A in the right column.",
+            "text_language": "Latin",
+            "title": "Vincent of Beauvais, Speculum historiale XXIII.11–14, Cosdroe, Boniface and Anastasius",
+            "description": "Cosdroe builds a silver tower with a golden throne and hidden channels that imitate rain. The next two chapters concern Pope Boniface and the martyrdom of Anastasius.",
+            "remarks": "CCM Var 14."
+          }
+        ],
+        "bibliography": [
+          "Vincent of Beauvais, Speculum historiale, Venice, Domenico Nicolini, 1591, vol. 4, Munich, Bayerische Staatsbibliothek, 2 P.lat. 1634-4, XXIII.11–14, f. 310v (scan 706)."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Speculum historiale",
+      "location": "Bild 2, end of chapter 11 above the red H in the left column, blue B and red A in the right column.",
+      "cue": "fecit quoq(ue) sibi turrim argentea(m) in qua int(er) lucentib(us) gem(m)is thronu(m) exstruxit aureu(m)",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032224_00002/full/max/0/default.jpg",
+      "id": "MPO-30460",
+      "order": 325,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "arts",
+      "identification": "Vincent of Beauvais, Speculum historiale XXIII.11–14, Cosdroe, Boniface and Anastasius",
+      "note": "Cosdroe builds a silver tower with a golden throne and hidden channels that imitate rain. The next two chapters concern Pope Boniface and the martyrdom of Anastasius.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032224/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032224_00002/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=706",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032224_00002/1100,1984,2125,331/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032224_00002",
+          "caption": "Bild 2, left column below the red H, the tower and throne",
+          "words": "fecit quoq(ue) sibi turrim argentea(m) in qua int(er) lucentib(us) gem(m)is thronu(m) exstruxit aureu(m)"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10149392_00706/247,2173,944,137/full/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=706",
+          "caption": "Venice 1591, f. 310v, left column, XXIII.12",
+          "words": "Fecit quoque sibi turrim argenteam, in qua inter lucule(n)tibus gemmis thronum extruxit aureum"
+        }
+      }
+    },
+    {
+      "mpo": 30397,
+      "codex": "CCM Var 10",
+      "host": "5121.04 Östergötlands handlingar 1591:14:2 Årlig ränta",
+      "sample": "Var 10",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032099",
+      "source_links": [
+        [
+          "Venice 1591, f. 68v, VI.80–81",
+          "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=220"
+        ],
+        [
+          "Venice 1591, f. 68r, VI.79",
+          "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=219"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Vincent of Beauvais, Speculum historiale VI.79–81, Christ’s humanity and grace",
+        "content": [
+          {
+            "locus": "Bild 2, left column through the blue N and lower right column at the red I.",
+            "text_language": "Latin",
+            "title": "Vincent of Beauvais, Speculum historiale VI.79–81, Christ’s humanity and grace",
+            "description": "The blue N begins a chapter on Christ as the example of predestination. The surrounding chapters discuss Christ’s humanity and his relation to the Church.",
+            "remarks": "CCM Var 10. Chapter numbers follow Venice 1591."
+          }
+        ],
+        "bibliography": [
+          "Vincent of Beauvais, Speculum historiale, Venice, Domenico Nicolini, 1591, vol. 4, Munich, Bayerische Staatsbibliothek, 2 P.lat. 1634-4, VI.79–81, f. 68r–v (scans 219–220)."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Speculum historiale",
+      "location": "Bild 2, left column through the blue N and lower right column at the red I.",
+      "cue": "Nullu(m) aut(em) est illustrius exemplu(m) diuine p(re)destinatio(n)is et gr(ati)e q(uam) mediator ip(se)",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032099_00002/full/max/0/default.jpg",
+      "id": "MPO-30397",
+      "order": 326,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "arts",
+      "identification": "Vincent of Beauvais, Speculum historiale VI.79–81, Christ’s humanity and grace",
+      "note": "The blue N begins a chapter on Christ as the example of predestination. The surrounding chapters discuss Christ’s humanity and his relation to the Church.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032099/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032099_00002/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=220",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032099_00002/285,3100,2195,1050/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032099_00002",
+          "caption": "Bild 2, left column, blue N below the rubric",
+          "words": "Nullu(m) aut(em) est illustrius exemplu(m) diuine p(re)destinatio(n)is et gr(ati)e q(uam) mediator ip(se)"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb10149392_00220/240,372,972,261/full/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb10149392?page=220",
+          "caption": "Venice 1591, f. 68v, left column, chapter LXXX",
+          "words": "Nullum autem est illustrius exemplum diuinæ prædestinationis, & gratiæ, quàm mediator ipse"
+        }
+      }
+    },
+    {
+      "mpo": 30672,
+      "codex": "CCM Jur AA 45",
+      "host": "A 103 s 116",
+      "sample": "Jur AA 45",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1030672",
+      "source_links": [
+        [
+          "Augsburg 1476, f. 311r, promises and vows",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=625"
+        ],
+        [
+          "Augsburg 1476, f. 311v, the monastic habit",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=626"
+        ],
+        [
+          "Augsburg 1476, f. 310v, question 22",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=624"
+        ],
+        [
+          "Book IV, table of titles",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=10"
+        ],
+        [
+          "GW M13587, identification of the edition",
+          "https://www.gesamtkatalogderwiegendrucke.de/docs/M13587.htm"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Freiburg, Summa confessorum, Book IV, title 4, questions 22–27, and the opening of title 5",
+        "content": [
+          {
+            "locus": "Bild 1, left column from the end of question 22 above the blue Q beside xxiii to the foot, then the right column, especially the large C and the red Q below it.",
+            "text_language": "Latin",
+            "title": "John of Freiburg, Summa confessorum, Book IV, title 4, questions 22–27, and the opening of title 5",
+            "description": "The promise to marry after a year leads to two competing marriage agreements. The next title distinguishes simple and solemn vows and asks about people who have worn a monastic habit for years.",
+            "remarks": "CCM Jur AA 45."
+          }
+        ],
+        "bibliography": [
+          "Johannes de Friburgo, Summa confessorum ([Augsburg, Günther Zainer], 1476), GW M13587. Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 478 a, ff. 310v–311v, IV.4.22–27 and IV.5, opening and first case."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Summa confessorum",
+      "location": "Bild 1, left column from the end of question 22 above the blue Q beside xxiii to the foot, then the right column, especially the large C and the red Q below it.",
+      "cue": "Quid si dicat ego ducam te anno elapso ut p(er)mittas u(e)l si p(er)mittas me tecu(m) cohire",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1030672_00001/full/max/0/default.jpg",
+      "id": "MPO-30672",
+      "order": 327,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "John of Freiburg, Summa confessorum, Book IV, title 4, questions 22–27, and the opening of title 5",
+      "note": "The promise to marry after a year leads to two competing marriage agreements. The next title distinguishes simple and solemn vows and asks about people who have worn a monastic habit for years.",
+      "catalogue_date": "14. Jh.",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1030672/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1030672_00001/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=625",
+      "institution": "Stockholm, Kungliga biblioteket",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1030672_00001/57,1068,568,93/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1030672_00001",
+          "caption": "Bild 1, left column, blue Q beside xxv",
+          "words": "Quid si dicat ego ducam te anno elapso ut p(er)mittas u(e)l si p(er)mittas me tecu(m) cohire"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043210_00625/434,3230,1363,317/1200,/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=625",
+          "caption": "Augsburg 1476, f. 311r, left column, question 25",
+          "words": "Quid si dicat Ego duca(m) te anno elapso vt permittas v(e)l si permittas me tecum coire"
+        }
+      }
+    },
+    {
+      "mpo": 30673,
+      "codex": "CCM Jur AA 45",
+      "host": "Krigsarkivet, Arkliräkenskaper 1563:19:2 Leverans av stora arkliet 1563",
+      "sample": "Jur AA 45",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1030673",
+      "source_links": [
+        [
+          "Augsburg 1476, f. 314r, Martinus, Bertha and Theberga",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=631"
+        ],
+        [
+          "Augsburg 1476, f. 313v, baptism and the verse",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=630"
+        ],
+        [
+          "Book IV, table of titles",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=10"
+        ],
+        [
+          "GW M13587, identification of the edition",
+          "https://www.gesamtkatalogderwiegendrucke.de/docs/M13587.htm"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Freiburg, Summa confessorum, Book IV, title 7, questions 7–14 on spiritual kinship",
+        "content": [
+          {
+            "locus": "Bild 1, left column from the initial at the top, four lines in the lower margin, and right column from the end of question 10 above the blue Q beside xi through xiiii.",
+            "text_language": "Latin",
+            "title": "John of Freiburg, Summa confessorum, Book IV, title 7, questions 7–14 on spiritual kinship",
+            "description": "After Berta sponsors Teberga’s son at baptism, can Martinus marry Teberga? A four-line verse in the lower margin also appears in the printed discussion of godparents.",
+            "remarks": "CCM Jur AA 45."
+          }
+        ],
+        "bibliography": [
+          "Johannes de Friburgo, Summa confessorum ([Augsburg, Günther Zainer], 1476), GW M13587. Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 478 a, ff. 313v–314r, IV.7.7–14."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Summa confessorum",
+      "location": "Bild 1, left column from the initial at the top, four lines in the lower margin, and right column from the end of question 10 above the blue Q beside xi through xiiii.",
+      "cue": "Quid si martinus cognoscat b(er)ta(m) fornicarie si berta postea leuat filiu(m) teberge de sacro fonte nu(m)quid pot(er)it martinus c(on)trahere cu(m) teberga",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1030673_00001/full/max/0/default.jpg",
+      "id": "MPO-30673",
+      "order": 328,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "John of Freiburg, Summa confessorum, Book IV, title 7, questions 7–14 on spiritual kinship",
+      "note": "After Berta sponsors Teberga’s son at baptism, can Martinus marry Teberga? A four-line verse in the lower margin also appears in the printed discussion of godparents.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1030673/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1030673_00001/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=631",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1030673_00001/579,271,444,115/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1030673_00001",
+          "caption": "Bild 1, right column, first large blue Q, question 11",
+          "words": "Quid si martinus cognoscat b(er)ta(m) fornicarie si berta postea leuat filiu(m) teberge de sacro fonte nu(m)quid pot(er)it martinus c(on)trahere cu(m) teberga"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043210_00631/458,785,1344,412/1200,/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=631",
+          "caption": "Augsburg 1476, f. 314r, top left, question 11",
+          "words": "Quid si Martin(us) cognoscit Bertha(m) fornicarie Si Bertha postea leuat filium Theberge de sacro fonte Nu(m)quid poterit Marthinus contrahere cu(m) Theberga"
+        }
+      }
+    },
+    {
+      "mpo": 30674,
+      "codex": "CCM Jur AA 45",
+      "host": "Krigsarkivet, Arkliräkenskaper 1563:19:1 Uppbörd till stora arkliet 1563",
+      "sample": "Jur AA 45",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1030674",
+      "source_links": [
+        [
+          "Augsburg 1476, f. 326r, remedies for a spell and prior knowledge",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=655"
+        ],
+        [
+          "Augsburg 1476, f. 325v, cohabitation and physical impediments",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=654"
+        ],
+        [
+          "Book IV, table of titles",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=10"
+        ],
+        [
+          "GW M13587, identification of the edition",
+          "https://www.gesamtkatalogderwiegendrucke.de/docs/M13587.htm"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Freiburg, Summa confessorum, Book IV, title 16, questions 17–21 and 23–26",
+        "content": [
+          {
+            "locus": "Bild 1, left column from the end of xvii through xxi, then the right column near the damaged top and at the three initials beside xxiiii, xxv and xxvi.",
+            "text_language": "Latin",
+            "title": "John of Freiburg, Summa confessorum, Book IV, title 16, questions 17–21 and 23–26",
+            "description": "The questions move from refusal to live together to physical impediments to marriage. Question 24 asks whether one may break a spell by another spell or by some other forbidden means.",
+            "remarks": "CCM Jur AA 45."
+          }
+        ],
+        "bibliography": [
+          "Johannes de Friburgo, Summa confessorum ([Augsburg, Günther Zainer], 1476), GW M13587. Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 478 a, ff. 325v–326r, IV.16.17–21 and 23–26."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Summa confessorum",
+      "location": "Bild 1, left column from the end of xvii through xxi, then the right column near the damaged top and at the three initials beside xxiiii, xxv and xxvi.",
+      "cue": "Queritur (et) utru(m) maleficiu(m) sit tolle(n)du(m) per aliud aliq(uo)d maleficiu(m) u(e)l p(er) aliquod illicitu(m)",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1030674_00001/full/max/0/default.jpg",
+      "id": "MPO-30674",
+      "order": 329,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "John of Freiburg, Summa confessorum, Book IV, title 16, questions 17–21 and 23–26",
+      "note": "The questions move from refusal to live together to physical impediments to marriage. Question 24 asks whether one may break a spell by another spell or by some other forbidden means.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1030674/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1030674_00001/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=655",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1030674_00001/571,238,419,79/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1030674_00001",
+          "caption": "Bild 1, right column, large Q beside xxiiii",
+          "words": "Queritur (et) utru(m) maleficiu(m) sit tolle(n)du(m) per aliud aliq(uo)d maleficiu(m) u(e)l p(er) aliquod illicitu(m)"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043210_00655/2091,939,1351,277/1200,/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=655",
+          "caption": "Augsburg 1476, f. 326r, top right, question 24",
+          "words": "Queritur etia(m) vtrum maleficium sit tollendum per aliud maleficiu(m) vel per aliud illicitu(m)"
+        }
+      }
+    },
+    {
+      "mpo": 30678,
+      "codex": "CCM Jur AA 45",
+      "host": "Krigsarkivet, Militieräkenskaper 1563:11 Klas Flemings räk. 1563",
+      "sample": "Jur AA 45",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1030678",
+      "source_links": [
+        [
+          "Augsburg 1476, f. 309v, spouses with different masters",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=622"
+        ],
+        [
+          "Augsburg 1476, f. 310r, conditions in marriage agreements",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=623"
+        ],
+        [
+          "Book IV, table of titles",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=10"
+        ],
+        [
+          "GW M13587, identification of the edition",
+          "https://www.gesamtkatalogderwiegendrucke.de/docs/M13587.htm"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Freiburg, Summa confessorum, Book IV, title 4, questions 10–17",
+        "content": [
+          {
+            "locus": "Bild 1, left column, end of question 10 above the worn Q and the initials beside xii to xv, then right column, below the faded red heading halfway down.",
+            "text_language": "Latin",
+            "title": "John of Freiburg, Summa confessorum, Book IV, title 4, questions 10–17",
+            "description": "Two enslaved spouses belong to different masters in distant places. The text asks how they can live together, then turns to the status of children and conditions attached to a promise of marriage.",
+            "remarks": "CCM Jur AA 45."
+          }
+        ],
+        "bibliography": [
+          "Johannes de Friburgo, Summa confessorum ([Augsburg, Günther Zainer], 1476), GW M13587. Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 478 a, ff. 309v–310r, IV.4.10–17."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Summa confessorum",
+      "location": "Bild 1, left column, end of question 10 above the worn Q and the initials beside xii to xv, then right column, below the faded red heading halfway down.",
+      "cue": "Quid si c(on)iuges s(er)ui h(abe)nt diuersos d(omi)nos diu(er)sar(um) regionu(m) ita q(uod) uir (et) uxor c(on)uenire no(n) possi(n)t ad c(on)iugale officiu(m)",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1030678_00001/full/max/0/default.jpg",
+      "id": "MPO-30678",
+      "order": 330,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "John of Freiburg, Summa confessorum, Book IV, title 4, questions 10–17",
+      "note": "Two enslaved spouses belong to different masters in distant places. The text asks how they can live together, then turns to the status of children and conditions attached to a promise of marriage.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1030678/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1030678_00001/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=622",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1030678_00001/119,465,411,96/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1030678_00001",
+          "caption": "Bild 1, left column, question 12",
+          "words": "Quid si c(on)iuges s(er)ui h(abe)nt diuersos d(omi)nos diu(er)sar(um) regionu(m) ita q(uod) uir (et) uxor c(on)uenire no(n) possi(n)t ad c(on)iugale officiu(m)"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043210_00622/1027,4749,1326,418/1200,/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=622",
+          "caption": "Augsburg 1476, f. 309v, foot of left column, question 12",
+          "words": "Quid si coniuges serui habent d(omi)nos diuersos diuersarum regionu(m) ita vt vir (et) vxor conuenire non possi(n)t ad coniugale officium"
+        }
+      }
+    },
+    {
+      "mpo": 30702,
+      "codex": "CCM Jur AA 52",
+      "host": "5121.05 Smålands handlingar 1589:7:2 Saköre (avt)",
+      "sample": "Jur AA 52",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032154",
+      "source_links": [
+        [
+          "Augsburg 1476, f. 216r, disobedience and the religious rule",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=435"
+        ],
+        [
+          "Augsburg 1476, f. 216v, judgments and conflicting decisions",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=436"
+        ],
+        [
+          "Augsburg 1476, f. 217r, effects of judgment",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=437"
+        ],
+        [
+          "Book III, table of titles",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=10"
+        ],
+        [
+          "GW M13587, identification of the edition",
+          "https://www.gesamtkatalogderwiegendrucke.de/docs/M13587.htm"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Freiburg, Summa confessorum, Book III, title 33, questions 24–30",
+        "content": [
+          {
+            "locus": "Bild 2, both columns, from above the red initial of question 25 to the large S at lower right. Bild 3, both columns, especially question 30 at the top right.",
+            "text_language": "Latin",
+            "title": "John of Freiburg, Summa confessorum, Book III, title 33, questions 24–30",
+            "description": "John moves from disobedience to a prelate to breaches of a religious rule. A new heading then introduces judgments, including the case of two judges giving different decisions.",
+            "remarks": "CCM Jur AA 52."
+          }
+        ],
+        "bibliography": [
+          "Johannes de Friburgo, Summa confessorum ([Augsburg, Günther Zainer], 1476), GW M13587. Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 478 a, ff. 216r–217r, III.33.24–30."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Summa confessorum",
+      "location": "Bild 2, both columns, from above the red initial of question 25 to the large S at lower right. Bild 3, both columns, especially question 30 at the top right.",
+      "cue": "ei no(n) obedire … id q(uod) mandat … Utrum Religiosus semp(er) peccet mor(tali)t(er) tra(n)sgrediendo ea que sunt i(n) r(egu)la",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032154_00002/full/max/0/default.jpg",
+      "id": "MPO-30702",
+      "order": 331,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "John of Freiburg, Summa confessorum, Book III, title 33, questions 24–30",
+      "note": "John moves from disobedience to a prelate to breaches of a religious rule. A new heading then introduces judgments, including the case of two judges giving different decisions.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032154/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032154_00002/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=435",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032154_00002/754,2286,2326,600/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032154_00002",
+          "caption": "Bild 2, left column, end of question 24 and red initial of 25",
+          "words": "ei no(n) obedire … id q(uod) mandat … Utrum Religiosus semp(er) peccet mor(tali)t(er) tra(n)sgrediendo ea que sunt i(n) r(egu)la"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043210_00435/358,3270,1358,598/1200,/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=435",
+          "caption": "Augsburg 1476, f. 216r, left column, end of question 24 and start of 25",
+          "words": "ei no(n) obedire … id q(uod) mandat … Vtrum religiosus semper peccet mortaliter transgrediendo ea que sunt in regula"
+        }
+      }
+    },
+    {
+      "mpo": 30968,
+      "codex": "CCM Jur AA 52",
+      "host": "5121.05 Smålands handlingar 1588:14:1 Räkenskap (avt)",
+      "sample": "Jur AA 52",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1032147",
+      "source_links": [
+        [
+          "Augsburg 1476, f. 234r, the rite and the note on its essential parts",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=471"
+        ],
+        [
+          "Augsburg 1476, f. 233v, questions 102 and 103",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=470"
+        ],
+        [
+          "Augsburg 1476, f. 234v, the bishop, twelve priests and the subsequent cases",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=472"
+        ],
+        [
+          "Book III, table of titles",
+          "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=10"
+        ],
+        [
+          "GW M13587, identification of the edition",
+          "https://www.gesamtkatalogderwiegendrucke.de/docs/M13587.htm"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "John of Freiburg, Summa confessorum, Book III, title 33, questions 102–108",
+        "content": [
+          {
+            "locus": "Bild 3, surviving left edge and right column, especially below the tear. Bild 2, left column above and below the stitched tear and the surviving line beginnings on the right.",
+            "text_language": "Latin",
+            "title": "John of Freiburg, Summa confessorum, Book III, title 33, questions 102–108",
+            "description": "John explains how to absolve someone from major excommunication. A note on which parts of the rite are essential leads to the case of a bishop who has solemnly pronounced an anathema.",
+            "remarks": "CCM Jur AA 52."
+          }
+        ],
+        "bibliography": [
+          "Johannes de Friburgo, Summa confessorum ([Augsburg, Günther Zainer], 1476), GW M13587. Munich, Bayerische Staatsbibliothek, 2 Inc.c.a. 478 a, ff. 233v–234v, III.33.102–108."
+        ]
+      },
+      "image": 2,
+      "catalogue": "Summa confessorum",
+      "location": "Bild 3, surviving left edge and right column, especially below the tear. Bild 2, left column above and below the stitched tear and the surviving line beginnings on the right.",
+      "cue": "q(uod) no(n) omnia sup(ra)d(i)c(t)a sunt de s(u)b(stanti)a imo ad b(e)n(e) esse et ad instructione(m) simpliciu(m) sacerdotu(m) hic scripta sunt",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1032147_00002/full/max/0/default.jpg",
+      "id": "MPO-30968",
+      "order": 332,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "law",
+      "identification": "John of Freiburg, Summa confessorum, Book III, title 33, questions 102–108",
+      "note": "John explains how to absolve someone from major excommunication. A note on which parts of the rite are essential leads to the case of a bishop who has solemnly pronounced an anathema.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1032147/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1032147_00002/full/240,/0/default.jpg",
+      "verify": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=471",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1032147_00002/1710,5270,2186,590/1200,/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1032147_00002",
+          "caption": "Bild 2, left column, note citing Hostiensis below the stitched tear",
+          "words": "q(uod) no(n) omnia sup(ra)d(i)c(t)a sunt de s(u)b(stanti)a imo ad b(e)n(e) esse et ad instructione(m) simpliciu(m) sacerdotu(m) hic scripta sunt"
+        },
+        "source": {
+          "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00043210_00471/2000,4729,1428,436/1200,/0/default.jpg",
+          "link": "https://www.digitale-sammlungen.de/en/view/bsb00043210?page=471",
+          "caption": "Augsburg 1476, f. 234r, foot of right column, question 103",
+          "words": "q(uod) non omnia supradicta sunt de substa(n)tia ymo ad bene esse et ad instructio(n)em simplicium sacerdotum hec scripta sunt"
+        }
+      }
+    },
+    {
+      "mpo": 30244,
+      "codex": "CCM Theol AA 1",
+      "host": "A 103 r 5 Sven Bertilssons uppbörd för proviantet i Finland 1591",
+      "sample": "Theol AA 1",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1030244",
+      "source_links": [
+        [
+          "Vat. lat. 3826, f. 89r, the instruction and the reply",
+          "https://digi.vatlib.it/view/MSS_Vat.lat.3826/0183"
+        ],
+        [
+          "Vat. lat. 3826, f. 88v, rubric and opening",
+          "https://digi.vatlib.it/view/MSS_Vat.lat.3826/0182"
+        ],
+        [
+          "Bergh, Book VI, chapter 52, pp. 180–181",
+          "https://files.litteraturbanken.se/live/faksimil/lb502478.pdf#page=181"
+        ],
+        [
+          "Legacy of Birgitta, Revelationes and the contents of Vat. lat. 3826",
+          "https://birgitta.hf.uio.no/works/23/"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Bridget of Sweden, Revelationes VI.52, end of rubric to §14",
+        "content": [
+          {
+            "locus": "Bild 1, end of red heading and large L at upper left, then the right column from the vertical tear to the foot, especially the lines beside the cross.",
+            "text_language": "Latin",
+            "title": "Bridget of Sweden, Revelationes VI.52, end of rubric to §14",
+            "description": "The Holy Spirit promises to teach the bride where to go and what to say. Her appeal to the giver of virtues leads into the example of turning metal into rings and cups.",
+            "remarks": "CCM Theol AA 1."
+          }
+        ],
+        "bibliography": [
+          "Bridget of Sweden, Revelationes VI.52, end of rubric and parts of §§1–14. Biblioteca Apostolica Vaticana, Vat. lat. 3826, ff. 88v–89r. Birger Bergh, ed., Sancta Birgitta, Revelaciones, Book VI (1991), pp. 180–181."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Revelationes",
+      "location": "Bild 1, end of red heading and large L at upper left, then the right column from the vertical tear to the foot, especially the lines beside the cross.",
+      "cue": "Sp(iritu)s me(us) q(ui)ppe sa[nc]t(us) docebit te q(uo) ibis … loquere … quia n(u)ll(u)s c(on)tr(a) me p(re)ualebit",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1030244_00001/full/max/0/default.jpg",
+      "id": "MPO-30244",
+      "order": 333,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Bridget of Sweden, Revelationes VI.52, end of rubric to §14",
+      "note": "The Holy Spirit promises to teach the bride where to go and what to say. Her appeal to the giver of virtues leads into the example of turning metal into rings and cups.",
+      "catalogue_date": "15. Jh.",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1030244/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1030244_00001/full/240,/0/default.jpg",
+      "verify": "https://digi.vatlib.it/view/MSS_Vat.lat.3826/0183",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1030244_00001/907,622,469,284/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1030244_00001",
+          "caption": "Bild 1, right column below the tear, beside the cross",
+          "words": "Sp(iritu)s me(us) q(ui)ppe sa[nc]t(us) docebit te q(uo) ibis … loquere … quia n(u)ll(u)s c(on)tr(a) me p(re)ualebit"
+        },
+        "source": {
+          "image": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.3826/Vat.lat.3826_0183_fa_0089r.jp2/260,375,855,161/max/0/default.jpg",
+          "link": "https://digi.vatlib.it/view/MSS_Vat.lat.3826/0183",
+          "caption": "Vat. lat. 3826, f. 89r, lines 4–6, VI.52 §11",
+          "words": "Sp(iritu)s q(ui)ppe meus s(an)c(tu)s docebit te quo ibis … loquere … quia nullus c(ontr)a me p(re)ualebit"
+        }
+      }
+    },
+    {
+      "mpo": 30245,
+      "codex": "CCM Theol AA 1",
+      "host": "A 103 r 4 ---Småland 1554:19",
+      "sample": "Theol AA 1",
+      "viewer": "https://sok.riksarkivet.se/bildvisning/R1030245",
+      "source_links": [
+        [
+          "Vat. lat. 3826, f. 30r, five questions and the replies",
+          "https://digi.vatlib.it/view/MSS_Vat.lat.3826/0065"
+        ],
+        [
+          "Vat. lat. 3826, f. 29v, end of Revelation 3 and heading of Interrogation 9",
+          "https://digi.vatlib.it/view/MSS_Vat.lat.3826/0064"
+        ],
+        [
+          "Vat. lat. 3826, f. 30v, continuation of the second reply",
+          "https://digi.vatlib.it/view/MSS_Vat.lat.3826/0066"
+        ],
+        [
+          "Bergh, Book V, Revelation 3, p. 117",
+          "https://files.litteraturbanken.se/live/faksimil/lb8208448.pdf#page=118"
+        ],
+        [
+          "Bergh, Book V, Interrogation 9, pp. 118–119",
+          "https://files.litteraturbanken.se/live/faksimil/lb8208448.pdf#page=119"
+        ],
+        [
+          "Legacy of Birgitta, Revelationes and the contents of Vat. lat. 3826",
+          "https://birgitta.hf.uio.no/works/23/"
+        ]
+      ],
+      "fragmentarium": {
+        "title": "Bridget of Sweden, Revelationes V, Revelation 3 and Interrogation 9",
+        "content": [
+          {
+            "locus": "Bild 1, both columns. Revelation 3 ends above the large red H in the left column. Interrogation 9 begins there and the replies start at the large R on the right.",
+            "text_language": "Latin",
+            "title": "Bridget of Sweden, Revelationes V, Revelation 3 and Interrogation 9",
+            "description": "The ninth interrogation asks why God favoured Mary, gave angels spirits without bodies, and made humans live by toil. The judge’s first answer compares Mary to wood that catches fire before the other pieces.",
+            "remarks": "CCM Theol AA 1."
+          }
+        ],
+        "bibliography": [
+          "Bridget of Sweden, Revelationes V (Liber questionum), from partway through Revelation 3 §11 to partway through Interrogation 9 §17. Biblioteca Apostolica Vaticana, Vat. lat. 3826, ff. 29v–30v. Birger Bergh, ed., Sancta Birgitta, Revelaciones, Book V, Liber questionum (1971), pp. 117–119."
+        ]
+      },
+      "image": 1,
+      "catalogue": "Revelationes",
+      "location": "Bild 1, both columns. Revelation 3 ends above the large red H in the left column. Interrogation 9 begins there and the replies start at the large R on the right.",
+      "cue": "angelis dedisti sp(iritu)m sine carne et star(e) in celesti gaudio … nasci cum ploratu uiu(er)e cu(m) labore et mo(r)i cu(m) dolore",
+      "reading": "Image packet before search",
+      "photograph": "https://lbiiif.riksarkivet.se/arkis!R1030245_00001/full/max/0/default.jpg",
+      "id": "MPO-30245",
+      "order": 334,
+      "identified_on": "2026-12-30",
+      "examined": "2026-12-30",
+      "status": "identified",
+      "confidence": "high",
+      "kind": "theology",
+      "identification": "Bridget of Sweden, Revelationes V, Revelation 3 and Interrogation 9",
+      "note": "The ninth interrogation asks why God favoured Mary, gave angels spirits without bodies, and made humans live by toil. The judge’s first answer compares Mary to wood that catches fire before the other pieces.",
+      "catalogue_date": "undated in this record",
+      "manifest": "https://lbiiif.riksarkivet.se/arkis!R1030245/manifest",
+      "thumbnail": "https://lbiiif.riksarkivet.se/arkis!R1030245_00001/full/240,/0/default.jpg",
+      "verify": "https://digi.vatlib.it/view/MSS_Vat.lat.3826/0065",
+      "institution": "Stockholm, Kungliga biblioteket",
+      "passages": {
+        "language": "la",
+        "leaf": {
+          "image": "https://lbiiif.riksarkivet.se/arkis!R1030245_00001/355,1710,608,225/max/0/default.jpg",
+          "link": "https://sok.riksarkivet.se/bildvisning/R1030245_00001",
+          "caption": "Bild 1, lower left, second question after the large H",
+          "words": "angelis dedisti sp(iritu)m sine carne et star(e) in celesti gaudio … nasci cum ploratu uiu(er)e cu(m) labore et mo(r)i cu(m) dolore"
+        },
+        "source": {
+          "image": "https://digi.vatlib.it/iiifimage/MSS_Vat.lat.3826/Vat.lat.3826_0065_fa_0030r.jp2/250,458,884,132/max/0/default.jpg",
+          "link": "https://digi.vatlib.it/view/MSS_Vat.lat.3826/0065",
+          "caption": "Vat. lat. 3826, f. 30r, lines 5–7, Interrogation 9 §2",
+          "words": "angelis dedisti sp(iritu)m sine carne et stare in celesti gaudio … nasci cum ploratu viuere cu(m) labore et mori cu(m) dolore"
+        }
+      }
     }
   ],
   "institution": "Stockholm, Riksarkivet"
