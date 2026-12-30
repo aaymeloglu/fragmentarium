@@ -1,6 +1,6 @@
 # Three works in Swedish account bindings
 
-All 13 selected records have a passage placement. The [MPO v1.1 catalogue](https://zenodo.org/records/24537476) names the works and authors in all thirteen records. Each has a photograph and an empty individual contents field. The selection targeted three known works with accessible comparison texts. The result describes this selection only. A row below counts one MPO number, even when several leaves or several questions survive.
+All 13 selected records appear in the [passage catalogue](../../docs/passages.html). This batch adds no new work identifications. The [MPO v1.1 catalogue](https://zenodo.org/records/24537476) names the works and authors in all thirteen records. Each has a photograph and an empty individual contents field. The selection targeted three known works with accessible comparison texts. The result describes this selection only. A row below counts one MPO number, even when several leaves or several questions survive.
 
 | MPO | CCM | First reading and photograph | Passage |
 | --- | --- | --- | --- |

@@ -12,6 +12,7 @@ from urllib.parse import urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import passages
+import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("site_builder", ROOT / "docs/_build_site.py")
@@ -88,14 +89,18 @@ def test_index_rows_are_short_and_filterable():
         assert html.escape(row['note']) in (ROOT / f'docs/{row["id"]}.html').read_text()
 
 
-def test_compact_rows_keep_the_full_identification_and_original_catalogue_entry():
-    page = (ROOT / 'docs/index.html').read_text()
+@pytest.mark.parametrize("filename, heading", [("index.html", "Identification"), ("passages.html", "Passage")])
+def test_compact_rows_keep_the_full_identification_and_original_catalogue_entry(filename, heading):
+    page = (ROOT / 'docs' / filename).read_text()
     headers, body = page.split('<tbody>')
-    assert headers.index('>Identification</th>') < headers.index('data-sort-key="fragment"')
+    assert headers.index(f'>{heading}</th>') < headers.index('data-sort-key="fragment"')
     rendered = {key: row for key, row in re.findall(r'<tr [^>]*data-id="([^"]+)">(.*?)</tr>', body, re.S)}
     records = json.loads((ROOT / 'data/fragments.json').read_text())
     records.extend(site.mpo_rows(json.loads((ROOT / 'data/mpo.json').read_text())))
-    for record in filter(site.publishable, records):
+    expected = [r for r in records if site.publishable(r)
+                and bool(r.get("passage_of")) == (filename == "passages.html")]
+    assert set(rendered) == {r["id"] for r in expected}
+    for record in expected:
         key = record["id"]
         row = rendered[key]
         report = f'<a class="report" href="{key}.html">'
@@ -137,13 +142,15 @@ def test_passage_pairs_lead_the_page_and_open_in_a_new_tab():
         assert html.escape(r['verify']) in details, r['id']
 
 
-def test_source_updates_are_evidence_based_and_separate_from_identification_dates():
+@pytest.mark.parametrize("filename", ["index.html", "passages.html"])
+def test_source_updates_are_evidence_based_and_separate_from_identification_dates(filename):
     updates = json.loads((ROOT / 'data/catalogue-updates.json').read_text())
     data = json.loads((ROOT / 'data/fragments.json').read_text())
     data.extend(site.mpo_rows(json.loads((ROOT / 'data/mpo.json').read_text())))
-    published = {r["id"] for r in data if site.publishable(r)}
+    published = {r["id"] for r in data if site.publishable(r)
+                 and bool(r.get("passage_of")) == (filename == "passages.html")}
     assert updates.keys() <= {r["id"] for r in data}
-    headers, body = (ROOT / 'docs/index.html').read_text().split('<tbody>')
+    headers, body = (ROOT / 'docs' / filename).read_text().split('<tbody>')
     listed = set(re.findall(r'data-status="updated" data-id="([^"]+)"', body))
     assert listed == published.intersection(updates)
     assert set(re.findall(r'data-status="unrecorded" data-id="([^"]+)"', body)) == published - listed
@@ -189,7 +196,10 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     # Editorial selections cannot keep a withdrawn report on the homepage.
     mpo = json.loads((tmp_path / 'data/mpo.json').read_text())
     picks = {row['id']: {'title': 'Featured', 'summary': 'Example'} for row in [published[0], mpo['matches'][0]]}
-    (tmp_path / 'data/discoveries.json').write_text(json.dumps(picks))
+    passage = next(row for row in mpo['matches'] if row.get('passage_of'))
+    featured = dict(picks)
+    featured[passage['id']] = {'title': 'Passage', 'summary': 'Already named'}
+    (tmp_path / 'data/discoveries.json').write_text(json.dumps(featured))
     changes = {key: dict(title='Revised record', checked_on='2026-12-17', url='https://example.org/release')
                for key in picks}
     (tmp_path / 'data/catalogue-updates.json').write_text(json.dumps(changes))
@@ -214,6 +224,9 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     mpo = json.loads(mpo_path.read_text())
     removed = mpo['matches'][0]
     removed['known_from'] = 'Earlier identification'
+    for row in mpo['matches']:
+        if row.get('passage_of'):
+            row['known_from'] = 'Earlier placement'
     mpo_path.write_text(json.dumps(mpo))
     old_mpo = docs / f'{removed["id"]}.html'
     assert old_mpo.is_file()
@@ -225,6 +238,8 @@ def test_rebuild_removes_withdrawn_pages_and_allows_ledger_only_attempt(tmp_path
     archive.write_text('historical artifact')
     site.build()
     assert 'Catalogue updated (0)' in (docs / 'index.html').read_text()
+    assert not (docs / 'passages.html').exists()
+    assert 'href="passages.html"' not in (docs / 'index.html').read_text()
     assert not old_page.exists()
     assert not old_mpo.exists()
     assert f'href="{removed["id"]}.html"' not in (docs / "index.html").read_text()

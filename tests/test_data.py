@@ -166,12 +166,17 @@ def test_mpo_reports_and_index():
     assert len({r["fragmentarium"]["title"] for r in pilot}) == 7
     assert sum(r["sample"] == "Initial" for r in matches) == 9
     assert 'href="mpo.html"' not in index
-    holdings = Counter(r.get("institution", MPO["institution"]) for r in matches)
-    for name, count in holdings.items():
-        assert f'{escape(name)} ({count})</option>' in index
+    passages = (ROOT / "docs/passages.html").read_text()
+    for is_passage, page in [(False, index), (True, passages)]:
+        holdings = Counter(r.get("institution", MPO["institution"]) for r in matches
+                           if bool(r.get("passage_of")) == is_passage)
+        for name, count in holdings.items():
+            assert f'{escape(name)} ({count})</option>' in page
     assert {p.stem for p in (ROOT / "docs").glob("MPO-*.html")} == {r["id"] for r in matches}
-    table = index.split("<tbody>")[1]
     for r in matches:
+        page, other = (passages, index) if r.get("passage_of") else (index, passages)
+        assert f'href="{r["id"]}.html"' not in other
+        table = page.split("<tbody>")[1]
         assert r["id"] == f'MPO-{r["mpo"]}'
         assert not block_faults(r["fragmentarium"]), r["mpo"]
         assert r["fragmentarium"]["content"] and all(item["title"] for item in r["fragmentarium"]["content"])
@@ -231,6 +236,9 @@ def test_mpo_selected_passages(batch, identified, unresolved):
     rows = {r["mpo"]: r for r in MPO["matches"]}
     for n in identified:
         row = rows[n]
+        if batch == "mpo-three-works":
+            assert row["catalogue"] in row["passage_of"]
+            assert "title" not in row["fragmentarium"]
         assert packets[n, row["image"]] == row["photograph"]
         assert row["passages"]["leaf"]["link"] == f'{row["viewer"]}_{row["image"]:05d}'
         assert row["passages"]["source"]["link"] == row["verify"]

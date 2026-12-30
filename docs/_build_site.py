@@ -5,7 +5,7 @@ Python 3, standard library only. From the repo root:
 
     python3 docs/_build_site.py
 
-Writes docs/index.html (the table) and docs/<id>.html (one page per published identification, rendered from
+Writes docs/index.html, docs/passages.html and docs/<id>.html (one page per published report, rendered from
 the fragment folder's README). Thumbnails load directly from the holding library's IIIF server.
 """
 import calendar
@@ -1233,7 +1233,7 @@ def record_fields(r, summary="Fields for the Fragmentarium record"):
 
 
 def mpo_rows(catalogue):
-    """Keep MPO metadata in its own ledger. Both sources use the same index and report template."""
+    """Keep MPO metadata in its own ledger. Both sources use the same report template."""
     for r in catalogue["matches"]:
         yield dict(r, institution=r.get("institution", catalogue["institution"]), record=r["viewer"],
                    shelfmark=r["host"], catalogue_title=r["catalogue"],
@@ -1286,6 +1286,8 @@ WORK_TITLES = {
 
 
 def work_title(row):
+    if row.get("passage_of"):
+        return row["passage_of"]
     title = row["fragmentarium"].get("title", "")
     if row["kind"] == "liturgy":
         return ""
@@ -1295,7 +1297,7 @@ def work_title(row):
 def index_identification(row):
     """Emphasize an exact work title without inferring authors or dropping qualifications."""
     text = row["identification"]
-    title = row["fragmentarium"].get("title")
+    title = row.get("passage_of") or row["fragmentarium"].get("title")
     if title and title == work_title(row) and text.startswith(title + ", "):
         return (f'<span class="prefix"><b>{prose_lang(html.escape(title, quote=False))}</b>, </span>'
                 + prose_lang(html.escape(text[len(title) + 2:], quote=False)))
@@ -1333,28 +1335,13 @@ def passage_pair(pair):
     return f'<div class="pair">{side(pair["leaf"])}{side(pair["source"])}</div>'
 
 
-def build():
-    data = json.loads((ROOT / "data" / "fragments.json").read_text())
-    mpo = json.loads((ROOT / "data" / "mpo.json").read_text())
-    published = [r for r in data if publishable(r)]
-    published.extend(r for r in mpo_rows(mpo) if publishable(r))
-    ordered = sorted(published, key=lambda r: (r["identified_on"], -r["order"]), reverse=True)
-    published_ids = {r["id"] for r in published}
-    scholarship_entries = scholarship_by_id(json.loads((ROOT / "data" / "scholarship.json").read_text()))
-    updates = json.loads((ROOT / "data/catalogue-updates.json").read_text())
-    missing = published_ids - scholarship_entries.keys()
-    if missing:
-        raise ValueError("Missing entries in data/scholarship.json for " + ", ".join(sorted(missing)))
-    updated_count = len(published_ids.intersection(updates))
-    # Remove obsolete current reports, including results later withdrawn. Historical runs stay intact.
-    for path in (*DOCS.glob("F-*.html"), *DOCS.glob("MPO-*.html")):
-        if path.stem not in published_ids:
-            path.unlink()
-    (DOCS / "review.html").unlink(missing_ok=True)
+def catalogue_table(published, updates, *, passages=False):
+    """Build each table and its controls from the same set of reports."""
+    updated_count = sum(r["id"] in updates for r in published)
     holdings = Counter(r["institution"] for r in published).most_common()
     kinds = Counter(r["kind"] for r in published)
     rows = []
-    for r in ordered:
+    for r in published:
         page_languages(r)
         update = updates.get(r["id"])
         status = "updated" if update else "unrecorded"
@@ -1376,13 +1363,8 @@ def build():
             '</tr>'
         )
     page_languages()
-    body = (
-        "<h1>Fragmentarium: identifying the unidentified</h1>"
-        f'<p class="lede">{len(published)} identifications of medieval manuscript fragments from '
-        f'<a href="https://fragmentarium.ms/">Fragmentarium</a> and the Swedish National Archives’ <a href="{mpo["catalogue"]}">MPO catalogue</a>. '
-        f'Each report presents the evidence for an AI identification. '
-        f'<a href="{REPO}/blob/main/METHOD.md">Method</a>.</p>'
-        f'{discoveries(published)}'
+    page_heading = "Passage" if passages else "Identification"
+    return (
         '<section id="catalogue" aria-labelledby="browse"><div class="section-head">'
         '<h2 id="browse">Browse</h2>'
         '<div id="views" role="group" aria-label="Browse by" hidden>'
@@ -1401,12 +1383,44 @@ def build():
         '<button type="button" class="action" id="clear">Reset</button></div>'
         '<div class="scroll" role="region" aria-label="Identifications" tabindex="0">'
         '<table class="idx sortable"><thead><tr><td class="thumb"></td>'
-        '<th scope="col">Identification</th>'
+        f'<th scope="col">{page_heading}</th>'
         f'<th data-sort-key="fragment" aria-sort="none"><button class="sort" type="button">Fragment {SORT_MARK}</button></th>'
         f'<th data-sort-key="date" aria-sort="descending"><button class="sort" type="button">Date identified {SORT_MARK}</button></th></tr></thead><tbody>'
         + "".join(rows)
         + '</tbody></table></div><p class="empty" id="no-results" hidden>No fragments match these filters. Change your search or reset the filters.</p></section>'
         + INDEX_JS
+    )
+
+
+def build():
+    data = json.loads((ROOT / "data" / "fragments.json").read_text())
+    mpo = json.loads((ROOT / "data" / "mpo.json").read_text())
+    published = [r for r in data if publishable(r)]
+    published.extend(r for r in mpo_rows(mpo) if publishable(r))
+    ordered = sorted(published, key=lambda r: (r["identified_on"], -r["order"]), reverse=True)
+    published_ids = {r["id"] for r in published}
+    scholarship_entries = scholarship_by_id(json.loads((ROOT / "data" / "scholarship.json").read_text()))
+    updates = json.loads((ROOT / "data/catalogue-updates.json").read_text())
+    missing = published_ids - scholarship_entries.keys()
+    if missing:
+        raise ValueError("Missing entries in data/scholarship.json for " + ", ".join(sorted(missing)))
+    # Remove obsolete current reports, including results later withdrawn. Historical runs stay intact.
+    for path in (*DOCS.glob("F-*.html"), *DOCS.glob("MPO-*.html")):
+        if path.stem not in published_ids:
+            path.unlink()
+    (DOCS / "review.html").unlink(missing_ok=True)
+    main = [r for r in ordered if not r.get("passage_of")]
+    passages = [r for r in ordered if r.get("passage_of")]
+    passage_link = (f' · <a href="passages.html">Passage identifications ({len(passages)})</a>'
+                    if passages else "")
+    body = (
+        "<h1>Fragmentarium: identifying the unidentified</h1>"
+        f'<p class="lede">{len(main)} identifications of medieval manuscript fragments from '
+        f'<a href="https://fragmentarium.ms/">Fragmentarium</a> and the Swedish National Archives’ <a href="{mpo["catalogue"]}">MPO catalogue</a>. '
+        f'Each report presents the evidence for an AI identification. '
+        f'<a href="{REPO}/blob/main/METHOD.md">Method</a>{passage_link}.</p>'
+        f'{discoveries(main)}'
+        + catalogue_table(main, updates)
     )
     total_mpo = len(mpo["matches"]) + len(mpo["unresolved"])
     foot = (f'<p class="credit">{len(data) + total_mpo} fragments examined across both catalogues. '
@@ -1416,6 +1430,16 @@ def build():
             f'<a href="{REPO}/blob/main/data/mpo.json">MPO ledger</a>.</p>')
     (DOCS / "index.html").write_text(page("Fragmentarium: identifying the unidentified", body, foot=foot, extra_style=INDEX_STYLE,
                                           image_credit="Images are served by the holding libraries through IIIF."))
+    if passages:
+        intro = ('<h1>Passage identifications</h1>'
+                 f'<p class="lede">The catalogue already names the work for each of these {len(passages)} fragments. '
+                 'The reports locate the surviving text within the work and show the evidence for each match.</p>')
+        (DOCS / "passages.html").write_text(page(
+            "Passage identifications · Fragmentarium", intro + catalogue_table(passages, updates, passages=True),
+            crumbs='<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Main catalogue</a></nav>',
+            extra_style=INDEX_STYLE, image_credit="Images are served by the holding libraries through IIIF."))
+    else:
+        (DOCS / "passages.html").unlink(missing_ok=True)
     for r in ordered:
         md = (ROOT / "fragments" / r["id"] / "README.md").read_text()
         page_languages(r)
@@ -1426,7 +1450,9 @@ def build():
         catalogue_label = "MPO catalogue" if is_mpo else "Fragmentarium record"
         catalogue_url = html.escape(r.get("catalogue_url", r["record"]))
         verify_label = r.get("verify_label", "Outside record" if r.get("document") else "Matching edition passage")
-        crumbs = (f'<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · '
+        back = ('<a href="index.html">Main catalogue</a> · <a href="passages.html">Passage identifications</a>'
+                if r.get("passage_of") else '<a href="index.html">All identifications</a>')
+        crumbs = (f'<nav class="crumbs" aria-label="Breadcrumb">{back} · '
                   f'<a href="{catalogue_url}">{catalogue_label}</a> · '
                   f'<a href="{REPO}/tree/main/fragments/{r["id"]}">folder on GitHub</a></nav>')
         title = (
@@ -1442,7 +1468,8 @@ def build():
              if r["verify"] != r["record"] else "<p>")
             + f'<a href="{html.escape(r["record"])}">Manuscript images</a></p>'
         )
-        dated = f'<p class="where">Identified <time datetime="{r["identified_on"]}">{r["identified_on"]}</time>.</p>'
+        date_label = "Passage identified" if r.get("passage_of") else "Identified"
+        dated = f'<p class="where">{date_label} <time datetime="{r["identified_on"]}">{r["identified_on"]}</time>.</p>'
         picture = f'<p><img src="{html.escape(r["thumbnail"].replace("/240,/", "/600,/"))}" alt="{alt}" style="max-width:100%;border:1px solid var(--rule)"></p>'
         pair = r.get("passages")
         if pair:
@@ -1468,4 +1495,5 @@ def build():
 
 if __name__ == "__main__":
     d = build()
-    print(f"built index + {len(d)} pages in {DOCS}")
+    passages = sum(bool(r.get("passage_of")) for r in d)
+    print(f"built {len(d) - passages} main reports and {passages} passage reports in {DOCS}")

@@ -9,9 +9,11 @@ const picks = require('../../data/discoveries.json');
 const updates = require('../../data/catalogue-updates.json');
 
 const base = 'https://catalogue.test/';
-const published = [...fragments, ...mpo.matches]
+const reports = [...fragments, ...mpo.matches]
   .filter(r => r.status === 'identified' && r.confidence === 'high' && !r.known_from)
   .sort((a, b) => b.identified_on.localeCompare(a.identified_on) || a.order - b.order);
+const published = reports.filter(r => !r.passage_of);
+const passages = reports.filter(r => r.passage_of);
 const ids = published.map(r => r.id);
 const holding = r => r.institution || mpo.institution;
 const stockholm = published.filter(r => holding(r) === mpo.institution);
@@ -225,4 +227,30 @@ test('selected discoveries, mobile layout, report pages and external source tabs
   }
   await page.locator('td.thumb a').first().click();
   assert.equal(page.url(), base + ids[0] + '.html');
+});
+
+test('passage identifications have a separate searchable catalogue and report links', async t => {
+  const page = await catalogue(t);
+  const sample = passages[0];
+  assert.equal(await page.locator('p.lede').evaluate(p => parseInt(p.textContent)), ids.length);
+  await page.fill('#q', sample.id);
+  assert.deepEqual(await rowIds(page), []);
+  await page.locator('a[href="passages.html"]').click();
+  assert.deepEqual(await rowIds(page), passages.map(r => r.id));
+  assert.equal(await page.locator('#kind button span').first().textContent(), String(passages.length));
+  assert.equal(await page.locator('.discovery').count(), 0);
+  await view(page, 'work');
+  await page.locator('.group button').filter({hasText: sample.passage_of}).click();
+  assert.deepEqual(await rowIds(page), passages.filter(r => r.passage_of === sample.passage_of).map(r => r.id));
+  await page.setViewportSize({width: 390, height: 844});
+  await page.click('#clear');
+  await page.fill('#q', sample.id);
+  assert.deepEqual(await rowIds(page), [sample.id]);
+  assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
+  await page.locator('a.report:visible').click();
+  assert.equal(page.url(), base + sample.id + '.html');
+  assert.ok(await page.getByText('Passage identified', {exact: false}).first().isVisible());
+  await page.locator('nav a[href="passages.html"]').click();
+  await page.locator('nav a[href="index.html"]').click();
+  assert.deepEqual(await rowIds(page), ids);
 });

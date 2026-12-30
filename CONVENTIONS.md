@@ -127,6 +127,14 @@ note recording evidence and the stopping reason. Existing research reports and
 preserved readings remain available in Git. Do not turn a partial result into
 an identification to obtain a public page.
 
+When the catalogue already identifies the work and the finding locates a
+passage within it, set `passage_of` on the ledger row to the established author
+and work, for example `"John of Freiburg, Summa confessorum"`. Give the precise
+location in the content item. Leave out a proposed replacement title if the
+existing title is correct. The site lists these reports in a separate
+[passage catalogue](docs/passages.html) with its own count. The `passages`
+field holds comparison images and can occur in either table.
+
 The site and its count show this project's findings only. When the scholarship
 has already identified the text of this very fragment (an edition of the leaf, a
 repertory entry naming its shelfmark) and the catalogue record lacks it, record
