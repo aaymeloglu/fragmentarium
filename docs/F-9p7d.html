@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WMF028 · F-9p7d</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
+<style>
+:root { --ink:#1f1b16; --muted:#6b6259; --accent:#8a3b12; --rule:#d9d0c3; --bg:#faf6ef; --surface:#fff; --serif:Georgia,'Times New Roman',serif; --mono:ui-monospace,Menlo,Consolas,monospace; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; } }
+:root[data-theme="dark"] { --ink:#e8e1d6; --muted:#a39b90; --accent:#e0956a; --rule:#3b352f; --bg:#171411; --surface:#1f1b17; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--serif); font-size:17px; line-height:1.55; }
+.wrap { max-width:1200px; margin:0 auto; padding:24px 16px 64px; }
+h1 { font-size:34px; font-style:italic; color:var(--accent); margin:8px 0 4px; }
+h2 { font-size:24px; color:var(--accent); margin:32px 0 10px; }
+h3 { font-size:19px; margin:24px 0 8px; }
+p.lede { color:var(--muted); max-width:80ch; margin:0 0 20px; }
+a { color:var(--accent); }
+table.idx { width:100%; border-collapse:collapse; background:var(--surface); border:1px solid var(--rule); }
+table.idx th, table.idx td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--rule); }
+table.idx th { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+table.idx img { width:80px; height:auto; display:block; border:1px solid var(--rule); background:#ddd; }
+table.idx td.thumb { width:104px; }
+table.idx .where { color:var(--muted); font-size:14px; }
+table.idx .cat { color:var(--muted); font-size:14px; font-style:italic; }
+.badge { display:inline-block; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--accent); color:var(--accent); padding:3px 8px; border-radius:3px; white-space:normal; }
+.badge.medium { opacity:.8; } .badge.low { opacity:.6; } .badge.none { border-color:var(--muted); color:var(--muted); }
+.skip { position:absolute; left:-999px; top:8px; z-index:10; background:var(--surface); color:var(--ink); padding:8px 12px; border:1px solid var(--rule); border-radius:4px; }
+.skip:focus { left:8px; outline:2px solid var(--accent); outline-offset:2px; }
+main { overflow-wrap:break-word; }
+h1 { overflow-wrap:normal; }
+nav + main h1 { overflow-wrap:break-word; }
+.scroll { overflow-x:auto; max-width:100%; }
+.scroll:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
+.crumbs { font-size:14px; color:var(--muted); margin-bottom:8px; }
+.credit { font-size:13px; color:var(--muted); margin-top:28px; max-width:90ch; }
+article .scroll { margin:12px 0 18px; }
+article table { border-collapse:collapse; margin:0; font-size:15px; background:var(--surface); border:1px solid var(--rule); }
+article th, article td { text-align:left; vertical-align:top; padding:6px 10px; border-bottom:1px solid var(--rule); }
+article th { font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+article tr.item th { font-size:14px; color:var(--ink); background:var(--bg); padding-top:10px; }
+article code, article pre { font-family:var(--mono); font-size:14px; }
+article pre { background:var(--surface); border:1px solid var(--rule); padding:12px; overflow-x:auto; white-space:pre-wrap; }
+article ul { padding-left:22px; } article li { margin-bottom:6px; }
+details { margin-top:24px; } summary { cursor:pointer; color:var(--accent); }
+button.sort { font:inherit; color:inherit; text-transform:inherit; letter-spacing:inherit; background:none; border:0; padding:0; cursor:pointer; text-align:left; }
+article blockquote { border-left:3px solid var(--rule); margin:12px 0; padding:2px 14px; color:var(--muted); }
+table.sortable th { white-space:nowrap; }
+th[aria-sort=ascending] button.sort, th[aria-sort=descending] button.sort { color:var(--accent); }
+table.burndown td:first-child { white-space:nowrap; }
+th .filter { position:relative; display:inline-block; margin-left:6px; }
+th .filter > button { font:inherit; font-size:11px; color:var(--muted); background:none; border:0; padding:0; min-width:24px; min-height:24px; margin:-4px 0; cursor:pointer; }
+.scroll.menus { min-height:260px; }
+th.filtered, th.filtered .filter > button { color:var(--accent); }
+.menu { position:absolute; right:0; top:26px; z-index:5; min-width:190px; background:var(--surface); border:1px solid var(--rule); border-radius:6px; padding:8px; box-shadow:0 4px 16px rgba(0,0,0,.12); text-transform:none; letter-spacing:0; font-size:15px; color:var(--ink); }
+.menu[hidden] { display:none; }
+.menu label { display:flex; gap:8px; align-items:center; padding:5px 6px; border-radius:4px; cursor:pointer; white-space:nowrap; }
+.menu label:hover { background:var(--bg); }
+.menu .count { margin-left:auto; color:var(--muted); font-size:13px; }
+.menu button.all { font:inherit; font-size:13px; color:var(--accent); background:none; border:0; padding:4px 6px 2px; cursor:pointer; }
+.shown { color:var(--muted); font-size:14px; margin:0 0 8px; }
+.controls { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:center; margin:0 0 10px; font-size:15px; }
+.controls input, .controls select { font:inherit; color:var(--ink); background:var(--surface); border:1px solid var(--rule); border-radius:4px; padding:5px 8px; }
+.controls input { flex:1 1 260px; min-width:0; }
+.controls select { max-width:100%; min-width:0; }
+.empty { color:var(--muted); margin:16px 0; }
+.controls .shown { margin:0; }
+@media (max-width:700px) { body { font-size:16px; } table.idx td.thumb { display:none; } table.idx td { padding:8px; } }
+
+.scholarship { margin-top:22px; border-top:1px solid var(--rule); max-width:84ch; overflow-wrap:anywhere; }
+.scholarship h2 { font-size:20px; margin:14px 0 4px; }
+.scholarship p { margin:4px 0; }
+.scholarship p:last-child { font-size:16px; }
+.scholarship .entry { display:block; }
+.scholarship small { display:block; color:var(--muted); font-size:14px; margin-top:5px; }
+
+.pair { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:20px; margin:20px 0; max-width:1000px; align-items:start; }
+.pair figure { margin:0; min-width:0; }
+.pair img { width:100%; max-height:340px; object-fit:contain; object-position:left top; display:block; }
+.pair figcaption { font-size:15px; line-height:1.45; margin-top:7px; }
+.pair q { font-style:italic; quotes:none; }
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="wrap"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">All identifications</a> · <a href="https://fragmentarium.ms/overview/F-9p7d">Fragmentarium record</a> · <a href="https://github.com/aaymeloglu/fragmentarium/tree/main/fragments/F-9p7d">folder on GitHub</a></nav><main id="main"><h1>WMF028 <span style='font-size:.6em;color:var(--muted)'>(F-9p7d)</span></h1><p class="lede">Middletown, CT, Wesleyan University Library · catalogued as Theological writing, 1401 – 1500 CE</p><p><b>Bede, <span lang="la">Homeliarum evangelii libri</span> I.16, on John 1:36–39</b></p><p>Four passages match the Gospel homily on Engelberg Cod. 47, f. 123r. The discussion of Jesus walking and dwelling on the catalogue verso precedes the disciples’ questions on the recto. WMF028 has a singular example of how to live where Engelberg uses the plural.</p><div class="pair"><figure><a href="https://fragmentarium.ms/view/page/F-9p7d/12407/89216" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="https://fragmentarium.ms/loris/F-9p7d/recto.jp2/3580,738,2450,1184/1200,/0/default.jpg" alt="" loading="lazy"></a><figcaption><a href="https://fragmentarium.ms/view/page/F-9p7d/12407/89216" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="WMF028, recto, right column, lines 1–4 (opens in a new tab)">WMF028, recto, right column, lines 1–4</a><br><q lang="la">uidit libens eis secretariu(m) sui reserauit archani eosq(ue) introducens</q></figcaption></figure><figure><a href="https://www.e-codices.unifr.ch/en/bke/0047/123r" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="https://www.e-codices.ch/iip/bke/bke-0047/bke-0047_123r.jp2/305,4398,3199,343/1200,/0/default.jpg" alt="" loading="lazy"></a><figcaption><a href="https://www.e-codices.unifr.ch/en/bke/0047/123r" target="_blank" rel="noopener noreferrer" title="Opens in a new tab" aria-label="Engelberg, Cod. 47, f. 123r, lower part (opens in a new tab)">Engelberg, Cod. 47, f. 123r, lower part</a><br><q lang="la">uidit libent(er) eis secretariu(m) sui reserauit archani eosq(ue) introducens</q></figcaption></figure></div><p class="where">Identified <time datetime="2026-12-30">2026-12-30</time>.</p><details><summary>Readings and comparison details</summary><p><a href="https://www.e-codices.unifr.ch/en/bke/0047/123r">Matching edition passage</a> · <a href="https://fragmentarium.ms/overview/F-9p7d">Manuscript images</a></p><p><img loading="lazy" src="https://fragmentarium.ms:443/loris/F-9p7d/recto.jp2/full/600,/0/default.jpg" alt="Fragment WMF028, Middletown, CT, Wesleyan University Library" style="max-width:100%;border:1px solid var(--rule)"></p><article><h2>F-9p7d · Bede, <i lang="la">Homeliarum evangelii libri</i>, I.16, on John 1:36–39</h2>
+<p>The two sides preserve four passages of Bede’s Gospel homily about the disciples who follow Jesus. In the homily’s order, the <a href="https://fragmentarium.ms/loris/F-9p7d/verso.jp2/full/1600,/0/default.jpg">verso</a> comes before the <a href="https://fragmentarium.ms/loris/F-9p7d/recto.jp2/full/1600,/0/default.jpg">recto</a>.</p>
+<p><a href="https://fragmentarium.ms/overview/F-9p7d">Fragmentarium</a> records Middletown, CT, Wesleyan University Library, WMF028 as a partial leaf, 216 × 286 mm, in fifteenth-century Gothic script. Both it and <a href="https://digitalcollections.wesleyan.edu/Documents/Detail/theological-writing/633558">Wesleyan</a> call it <i>Theological writing</i>. Two columns retain about fifteen full lines each on both sides. The cut runs through the next line.</p>
+<ul><li>The <b>identification</b> has high confidence. The comparison follows Bede’s explanation of Jesus walking and dwelling, the disciples’ response to John, Jesus’ question, and his welcome to the disciples. All four appear in order on one page of the comparison manuscript.</li><li><b>Transcription</b> covers selected lines of each column. A research reader checked these on the images. The <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/fragments/F-9p7d/readings/wesleyan-lugano-2026-12-30-image-only.json">image-only reading</a> covers more of the leaf than the <a href="https://github.com/aaymeloglu/fragmentarium/blob/main/fragments/F-9p7d/readings/wesleyan-lugano-2026-12-30-source-assisted.json">source-assisted selection</a>. Accuracy has not been measured.</li><li><b>Verification</b> by the research reader used photographs of both sides and of Engelberg, Stiftsbibliothek, Cod. 47, <a href="https://www.e-codices.unifr.ch/en/bke/0047/122v">ff. 122v</a> and <a href="https://www.e-codices.unifr.ch/en/bke/0047/123r">123r</a>. Damage makes parts of the recto hard to read. The coordinator compared the words from <i>uidit</i> to <i>introducens</i> in the right column of the recto with the photograph of Engelberg f. 123r. WMF028 reads <i>libens</i> where Engelberg abbreviates <i>libenter</i>.</li></ul>
+<h3>Textual evidence</h3>
+<p>The boxes give x, y, width and height in native pixels. Parentheses mark proposed expansions. Except for the final row, the comparison column expands the Latin of <a href="https://www.e-codices.unifr.ch/en/bke/0047/123r">Engelberg f. 123r</a> and normalizes spelling.</p>
+<div class="scroll" role="group" aria-label="Table: WMF028, Engelberg" tabindex="0"><table><tr><th>WMF028</th><th>Engelberg</th></tr><tr><td><a href="https://fragmentarium.ms/loris/F-9p7d/verso.jp2/788,1050,2492,2830/1100,/0/default.jpg">Verso left, 2–11</a> <i lang="la">Ambulatio ih(es)u dispensatio(n)e(m) incarnationis eius qua ad nos uenire ac nobis uiuendi exemplu(m) dig(na)tus e(st) insinuat sicut ma(n)sio eius eternitatem diuinitatis</i></td><td><i lang="la">Ambulatio Iesu dispensationem incarnationis qua ad nos venire ac nobis exempla vivendi praebere dignatus est insinuat sicut mansio eius aeternitatem divinitatis</i></td></tr><tr><td><a href="https://fragmentarium.ms/loris/F-9p7d/verso.jp2/3634,2870,2506,1520/1100,/0/default.jpg">Verso right, 9–13</a> <i lang="la">Testimoniu(m) p(er)hibente iohanne q[uia?] ih(esu)s e(ss)et agnus dei secuti s(un)t illu(m) duo discip(u)li magis desiderantes</i></td><td><i lang="la">Testimonium perhibente Iohanne quia Iesus esset agnus Dei secuti sunt illum duo discipuli magis desiderantes</i></td></tr><tr><td><a href="https://fragmentarium.ms/loris/F-9p7d/recto.jp2/736,716,2454,1839/1100,/0/default.jpg">Recto left, 2–5</a> <i lang="la">Non potuit ignorare d(omi)n(u)s q(ui)d seq(ue)ntes discipuli Io(hannis) q(ue)rerent</i></td><td><i lang="la">Non potuit ignorare Dominus quid sequentes se discipuli Iohannis quaererent</i></td></tr><tr><td><a href="https://fragmentarium.ms/loris/F-9p7d/recto.jp2/3580,738,2450,1184/1100,/0/default.jpg">Recto right, 1–4</a> <i lang="la">uidit libens eis secretariu(m) sui reserauit archani eosq(ue) introducens</i></td><td><i lang="la">uidit libent(er) eis secretariu(m) sui reserauit archani eosq(ue) introducens</i></td></tr></table></div>
+<p>The abbreviation before the name of Jesus in the second passage may stand for <i lang="la">quia</i>, as in Engelberg. The first passage adds <i lang="la">eius</i> after <i lang="la">incarnationis</i>, reverses the order in <i lang="la">exempla vivendi</i>, uses a singular <i lang="la">exemplum</i> and lacks <i>praebere</i>. On the other side <i>se</i> after <i lang="la">sequentes</i> is absent in the question about John’s disciples. Engelberg has <i>libent(er)</i> where Wesleyan reads <i>libens</i>. The following column starts with the tail of a word, <i lang="la">…santes</i>, corresponding to Engelberg’s <i lang="la">pulsantes</i>.</p>
+<p>The <a href="https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=58_1&amp;id=catena&amp;numLivre=58">Gloss-e apparatus to the Catena aurea on John</a> identifies the walking passage under CIO1d23.10 as Bede I.16, line 30 onward, p. 112 of D. Hurst’s edition. The <i>Catena</i> breaks off at <i>insinuat</i> and turns to another authority. Here the comparison with Jesus’ dwelling continues immediately, as in Bede. The <a href="https://www.e-codices.unifr.ch/de/description/bke/0047/Gremaud">Engelberg description</a> links the homily opening on f. 122v to Hurst, <i lang="la">Corpus Christianorum, Series Latina</i> 122 (1955), pp. 111–118. Engelberg heads it for the vigil of St Andrew. No surviving heading on WMF028 establishes a feast or the type of book from which this leaf came.</p></article></details><section class="scholarship" aria-labelledby="work-sources"><h2 id="work-sources">Work and sources</h2><p><span class="entry">Bede, <i lang="la">Homeliarum evangelii libri I.16</i></span></p><p><a href="https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=58_1&amp;id=catena&amp;numLivre=58" target="_blank" rel="noopener noreferrer" aria-label="Gloss-e, Catena on John, CIO1d23.10, citing CCSL 122, p. 112 (opens in a new tab)">Gloss-e, Catena on John, CIO1d23.10, citing CCSL 122, p. 112</a> · <a href="https://www.e-codices.unifr.ch/de/description/bke/0047/Gremaud" target="_blank" rel="noopener noreferrer" aria-label="Engelberg Cod. 47, entry for f. 122v, CCSL 122, pp. 111–118 (opens in a new tab)">Engelberg Cod. 47, entry for f. 122v, CCSL 122, pp. 111–118</a><small>Bibliographic review <time datetime="2026-12-30">30 December 2026</time></small></p></section><details><summary>Fields for the Fragmentarium record</summary><article><div class="scroll" role="group" aria-label="Fields for the Fragmentarium record" tabindex="0"><table><tr><th>Title</th><td>Bede, <span lang="la">Homeliarum evangelii libri</span></td></tr><tr><th>Subtitle</th><td>I.16, John 1:36–39</td></tr><tr><th>Persons</th><td>Author: Bede</td></tr><tr class="item"><th colspan="2">Content item</th></tr><tr><th>Locus</th><td>verso, recto</td></tr><tr><th>Text language</th><td>Latin</td></tr><tr><th>Title</th><td><span lang="la">Homeliarum evangelii libri</span> I.16</td></tr><tr><th>Persons</th><td>Bede</td></tr><tr><th>Content description</th><td>Four passages from the homily on the disciples following Jesus. The catalogue verso precedes the recto in the text.</td></tr><tr><th>Remarks</th><td>Compared with Engelberg Cod. 47, f. 123r. The parent volume and liturgical setting are uncertain.</td></tr><tr class="item"><th colspan="2">Bibliography</th></tr><tr><td colspan="2">Bede, Homeliarum evangelii libri I.16, ed. D. Hurst, CCSL 122 (1955), pp. 111–118.</td></tr><tr><td colspan="2">Engelberg, Stiftsbibliothek, Cod. 47, ff. 122v–123r.</td></tr></table></div></article></details></main>
+<footer><p class="credit">Images are served by the holding libraries through IIIF and are not stored in this repository; rights remain with the institutions named on each Fragmentarium record. Source and data: <a href="https://github.com/aaymeloglu/fragmentarium">https://github.com/aaymeloglu/fragmentarium</a>.</p></footer>
+</div></body></html>

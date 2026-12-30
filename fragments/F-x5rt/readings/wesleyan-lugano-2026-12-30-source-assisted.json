@@ -1,0 +1,20 @@
+{
+  "captured_at": "2026-12-30T19:48:09.142231+00:00",
+  "first_reading": "wesleyan-lugano-2026-12-30-image-only",
+  "first_sha256": "39ddd324ec41d562fc80abb24e84946a407f2a6f3e081ba375cbe529b9796fc0",
+  "fragment": "F-x5rt",
+  "id": "wesleyan-lugano-2026-12-30-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex research reader with the comparison source",
+  "reason": "Comparison clarifies the joins and several labels and distinguishes passages of Peter’s commentary from the additional glosses.",
+  "schema_version": 1,
+  "sources": [
+    "Paris, BnF, Latin 432, ff. 112v, 113v and 263v.",
+    "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f232.item",
+    "Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 1029, ff. 94v and 95r.",
+    "Ludolph of Saxony, In Psalmos David (1542), ff. 138r and 139r.",
+    "Martin Morard, Le Commentaire des Psaumes de saint Thomas d’Aquin, prolegomena, pp. 103–104, on Peter’s Collectarium."
+  ],
+  "text": "Source-assisted. A research reader reread these selections on both images against Paris Latin 432 and Ludolph, In Psalmos David, ff. 138r and 139r. Boxes give native x,y,width,height. Parentheses expand abbreviations. Brackets indicate damage or uncertainty. Ellipses outside brackets omit material.\n\nCanvas 1, verso right, 3780,2890,2360,810\n… Aug(ustinus) Hoc duobus modis intel\n[ligi …] q(uod) om(n)ino nulla p(e)cc(at)a relinquit\ndeus […] siue p(ar)ua magna\n\nCanvas 0, recto left, 980,510,2220,400\nue sit puniatur nec(ess)e est aut ab ip(s)o ho(m)i(n)e penitente\nAut a d(e)o vindicante …\n\nCanvas 0, recto left, 1020,1120,2170,810\n… Nyco(laus) Vel\nnon miser(e)aris o(mn)ib(us) qui ex certa malicia et ob\nstinate op(er)antur iniquitatem De qua dicit ioh(ann)es\nin canonica sua Est p(e)cc(atu)m ad mortem non pro\neo dico vt quis oret hugo Dei(n)de co(n)uersionem\ngenciu(m) quam sup(ra) pecierat xp(istu)s hic affirmat di\ncens Conuertentur gentes ad fidem et hoc ad …\n\nCanvas 0, recto left, 974,2290,2200,1340\n… Glo(sa) Vel Conuertentur ip(s)e gen\ntes ab ydolatria ad cultu(m) dei ad vesp(er)am …\n…\nsic conuersi famem pacient(ur) orandi ieiunandi b(e)n(e)\nagendi vt canes qui inordinatu(m) et ardentem h(abe)nt\nappetitu(m) nam subitus calor longu(m) vincit tepore(m)\net qui tarde exit aliqu(an)do celeritate moram co(m)p(en)sat\nCassio(dorus) Et est iste versiculus prophecia de conuersio\nne iudeoru(m) …\n\nCanvas 0, recto right, 3890,1690,2130,212\nVn(de) Greg(orius) Magna m(isericord)ia e(st) in p(rese)nti m(isericord)iam no(n) co(n)sequi\nCassio(dorus) Co(n)su(m)macione(m) vero illam dicit …\n\nCanvas 0, recto right, 3940,2230,2160,870\n… et finiu(m) terre .i. genciu(m)\nGlo(sa) que in finib(us) terre erant resp(e)c(t)u iudeoru(m) qui\nerant in medio quas iudei vt canes co(n)tempseru(n)t\n…\nillorum infirmitatem cognoscent et in angulari\nlapide copulati simul deu(m) adorabu(n)t hugo De quo\nru(m) tam iudeoru(m) q(uam) genciu(m) conuersio(n)e adhuc sub\n\nCanvas 0, recto right, 3850,2650,2340,1080\nditur Cassio(dorus) Conuertentur ad vesp(er)am hoc est i(n)\np(ri)ncipio sexte etatis q(ua)n(do) d(omi)n(u)s saluator mu(n)di salutaris\nadue(n)it et famem pacient(ur) vt canes et circuibu(n)t\nciuitatem De quoru(m) numero erat paulus quem\ncircuisse hanc eccl(es)ie ciuitate(m) salutares epistole ip\nsius testantur …\n\nCanvas 0, recto right, 3720,3360,2440,540, last line\n… Ex glosa Augusti(ni) Conuertent[…]\n\nCanvas 1, verso right margin, 5870,2080,820,300, boxed note\n[Glo(sa) Ludolphi?]\n\nCanvas 1, verso left, 961,1541,2274,649\n[…] assu(m)ere et murmurabunt […]\n[…] fructificare non cognou[erint …]\n[…] Hos ergo verbi d(omi)ni dis[…]\n[…] dicit si no(n) fuerint [… cre]\ndulitate satiati Aug(ustinus) De qua murmurac[ione …]\n",
+  "text_sha256": "e3a07c8139d8457c5a057b2e159e9be5fbdc9740e6739d63a9449cd89dabe18a"
+}

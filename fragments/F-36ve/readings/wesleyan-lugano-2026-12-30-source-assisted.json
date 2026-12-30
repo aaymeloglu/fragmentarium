@@ -1,0 +1,17 @@
+{
+  "captured_at": "2026-12-30T19:48:09.116691+00:00",
+  "first_reading": "wesleyan-lugano-2026-12-30-image-only",
+  "first_sha256": "4d67f0091b3c16b60b8c1513b8837f9cb83d3d62c284369f8d746a975a8c7bc0",
+  "fragment": "F-36ve",
+  "id": "wesleyan-lugano-2026-12-30-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex research reader with the comparison source",
+  "reason": "Checking the Paris witness clarified the short line about tools and the variant before sciente, and placed the prayer after the instructions.",
+  "schema_version": 1,
+  "sources": [
+    "Paris, BnF, Latin 3779, f. 46v",
+    "Tony Burke, Acts of John (Latin), e-Clavis, ECCA 716, CANT 219, witness M"
+  ],
+  "text": "Source-assisted reading. A research reader reread the following lines from the three indicated crops against Paris Latin 3779, f. 46v. Boxes give left, top, right, bottom. Parentheses expand abbreviations.\n\nA. Canvas 0 recto right, 2780,3570,5350,6270\n[...] Et cu(m) co(m)plesset\noratione(m) petiit sibi dari pane(m)\nrespexit ad celu(m) (et) benedixit\neu(m) (et) fractu(m) erogauit om(n)ibus\ndicens Pars mea sit uobiscu(m)\n(et) u(est)ra mecu(m) Continuoq(ue) ad\nbirru(m) ait hoc nom(en) uiro erat\nut assu(m)ptis duobus fratribus\n    cophinis (et) ferram(en)tis\nsequeret(ur) ap(osto)l(u)m s(an)c(tu)m [...]\n\nB. Canvas 1 verso left, 605,1455,3120,3390\n[...] ne uidere\ntur ipse du(m) iuuenes foderent\nferiari Vbi aute(m) sicut uoluit\nfacta e(st) fouea nullo quoq(ue)\nsciente exuit ueste(m) (et) strauit\nea(m) in illa fouea (et) stans cu(m)\nlinea [...]\n\nC. Canvas 1 verso left, 550,4490,3180,6840\n[...] qui siti\nentes uerbi tui fonte potasti\nmitigasti asperos (et) anima(m) de\nsertam replesti sp(iritu)s tui gratia\nsuscipe iohannis tui anima(m) que(m)\ncito elegisti sed sero assumpsisti\n",
+  "text_sha256": "a7f87c539c9ea7f791daa6392d0276cd0b5132662228c7530e58deac6b74c844"
+}

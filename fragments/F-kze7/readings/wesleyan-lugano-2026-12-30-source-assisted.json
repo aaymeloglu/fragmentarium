@@ -1,0 +1,22 @@
+{
+  "captured_at": "2026-12-30T19:48:09.107022+00:00",
+  "first_reading": "wesleyan-lugano-2026-12-30-image-only",
+  "first_sha256": "0da150926dc2c14b37ddea3fcc125f25fab573a00ed01e31360a096fd723b564",
+  "fragment": "F-kze7",
+  "id": "wesleyan-lugano-2026-12-30-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex research reader with the comparison source",
+  "reason": "The Arras and Parma photographs clarified the interlinear re, the forms in the passage on judgment and the transition to Qui ponis nubem.",
+  "schema_version": 1,
+  "sources": [
+    "Arras, Médiathèque municipale, Ms 549 (CGM 840), f. 134r, foot of the right column",
+    "Arras, Médiathèque municipale, Ms 549 (CGM 840), ff. 134v-135r",
+    "Arras, Ms 549, ff. 135v-136r",
+    "IRHT, Arras, fonds principal 549 (CGM 840), manuscript record",
+    "Catalogue collectif de France, Arras, CGM 840 / Ms 549",
+    "Sermones festivi XLIII, Thomas Aquinas, Opera omnia XV (Parma, 1864), p. 216",
+    "Corpus Thomisticum, Aldobrandinus de Cavalcantibus, Sermones, pars 2, no. 43"
+  ],
+  "text": "Source-assisted reading. A research reader reread these passages against Arras 549, ff. 134v-135v and checked the middle sermon in the Parma print. Boxes give left, top, right, bottom. Parentheses expand abbreviations.\n\nA. Canvas 0 recto left, 120,250,1540,1740\n[...] It(em) nota [illam?] quadratu\nram i(n) hoc q(uo)d dicit assumpt(us) est\nAssumpt(us) est eni(m) quadriformit(er) s(cilicet)\nIn nube Act(uum) i (et) nubes suscepit\neum In cognit(i)o(n)e ang(e)lor(um) [...]\n\nB. Canvas 0 recto left, 120,1860,1460,3260\n[...] [red] Eodem die\nViri galylei (et) c(etera) Tria faciu(n)t\nang(e)li s(cilicet) in u(er)bis istis Tol\nlunt am(m)irat(i)o(n)em asseru(n)t ascen\nsionem p(re)dicant [above line: re]u(er)sione(m) Primu(m)\nibi Quid statis aspicientes i(n) celu(m)\nCirca q(uo)d notant(ur) q(ua)tuor Aspicie\nba(n)t eni(m) ap(osto)li stupentes dolentes\ntimentes (et) confidentes Stupe\nbant eni(m) de ascensione [...]\n\nC. Canvas 0 recto right, 1380,790,2540,1850\n[...] Confidebant de p(ro)missio\nne Jo uado p(er) corp(or)alem sub\ntractio(n)em (et) uenio p(er) sp(iritu)s s(an)c(t)i mis\nsionem [...]\n\nD. Canvas 1 verso left, 390,260,1600,2010\n[...] astantib(us) ang(e)l(is)\nqui p(re)cedent portantes insig\nnia passionis (et) (con)gregabunt\no(mne)s ad iudiciu(m) [...]\n\nE. Canvas 1 verso left, 360,1450,1680,2950\n[...] (et) mittet ang(e)los suos ec\nce quartum [red] In ascensione d(omi)ni\nQui ponis nubem ascen\nsum tuu(m) In u(er)bis istis a\ngit(ur) de duplici obsequio circa as\ncensione(m) d(omi)ni nubis s(cilicet) (et) ange\nlor(um) Primu(m) ibi Qui ponis\nnubem [...]\n",
+  "text_sha256": "2899960bd8ff151739e224027e6e0a5be2a361272a2f12837ad9a896821c39fa"
+}

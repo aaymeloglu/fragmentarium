@@ -24054,5 +24054,570 @@
     "words": "Sicut enim dominus dicitur agnus propter innocentiam et leo"
    }
   }
+ },
+ {
+  "id": "F-kze7",
+  "record": "https://fragmentarium.ms/overview/F-kze7",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-kze7/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-kze7/recto.jp2/full/240,/0/default.jpg",
+  "dimensions": "173 x 127 mm",
+  "order": 543,
+  "institution": "Middletown, CT, Wesleyan University Library",
+  "shelfmark": "WMF019A",
+  "catalogue_title": "Homilies",
+  "catalogue_date": "1300 – 1399 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Sermones de tempore as in Arras 549, ff. 134r-135v, three Ascension sermons",
+  "note": "A research reader compared three successive Ascension sermons on both faces with Arras 549, ff. 134r-135v. The middle sermon also corresponds to Sermones festivi 43, assigned to Aldobrandinus by the Corpus Thomisticum. Wesleyan moves to Qui ponis nubem sooner than Arras. The author of the series remains open.",
+  "verify": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/v2qc5hzdgsm4/full/1800,/0/default.jpg",
+  "examined": "2026-12-30",
+  "identified_on": "2026-12-30",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Sermones de tempore",
+   "subtitle": "Ascension, including Viri Galilaei and Qui ponis nubem",
+   "content": [
+    {
+     "locus": "recto",
+     "text_language": "Latin",
+     "title": "Ascension sermon on Acts 1:1–2",
+     "description": "Begins within the biblical theme, then gives the four points of the sermon. A later division explains four ways in which Christ was taken up, beginning with the cloud.",
+     "remarks": "Compare Arras 549, ff. 134r–v. The opening of the biblical quotation is missing."
+    },
+    {
+     "locus": "recto, verso",
+     "text_language": "Latin",
+     "title": "Viri Galilaei",
+     "description": "Inc. Viri galylei et cetera. Tria faciunt angeli. Expl. Et mittet angelos suos ecce quartum.",
+     "remarks": "Compare Arras 549, ff. 134v-135v and Sermones festivi XLIII under Aldobrandinus de Cavalcantibus in the Corpus Thomisticum. Both comparisons continue after ecce quartum."
+    },
+    {
+     "locus": "verso",
+     "text_language": "Latin",
+     "title": "Qui ponis nubem",
+     "description": "Inc. Qui ponis nubem ascensum tuum. In uerbis istis agitur de duplici obsequio. The cloud and the angels serve Christ at the Ascension.",
+     "remarks": "Compare Arras 549, f. 135v. The author of the series remains open."
+    }
+   ],
+   "bibliography": [
+    "Arras, Médiathèque municipale, Ms 549 (CGM 840), f. 134r, foot of the right column",
+    "Arras, Médiathèque municipale, Ms 549 (CGM 840), ff. 134v-135r",
+    "Arras, Ms 549, ff. 135v-136r",
+    "IRHT, Arras, fonds principal 549 (CGM 840), manuscript record",
+    "Catalogue collectif de France, Arras, CGM 840 / Ms 549",
+    "Sermones festivi XLIII, Thomas Aquinas, Opera omnia XV (Parma, 1864), p. 216",
+    "Corpus Thomisticum, Aldobrandinus de Cavalcantibus, Sermones, pars 2, no. 43"
+   ]
+  },
+  "passages": {
+   "language": "la",
+   "leaf": {
+    "image": "https://fragmentarium.ms/loris/F-kze7/recto.jp2/228,2018,1124,343/full/0/default.jpg",
+    "link": "https://fragmentarium.ms/view/page/F-kze7/12393/89192",
+    "caption": "Recto, left column",
+    "words": "Tria faciunt angeli scilicet in uerbis istis Tollunt ammirationem asserunt ascensionem predicant reuersionem"
+   },
+   "source": {
+    "image": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/v2qc5hzdgsm4/3031,2862,1248,503/1200,/0/default.jpg",
+    "link": "https://arca.irht.cnrs.fr/ark:/63955/md68kd17gb4h",
+    "caption": "Arras, Ms 549, f. 134v, right column",
+    "words": "tria faciunt angeli in uerbis istis tollunt admirationem asserunt ascensionem predic[a?]nt reuersionem"
+   }
+  }
+ },
+ {
+  "id": "F-y9dq",
+  "record": "https://fragmentarium.ms/overview/F-y9dq",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-y9dq/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-y9dq/recto.jp2/full/240,/0/default.jpg",
+  "dimensions": "172 x 126 mm",
+  "order": 544,
+  "institution": "Middletown, CT, Wesleyan University Library",
+  "shelfmark": "WMF019B",
+  "catalogue_title": "Homilies",
+  "catalogue_date": "1300 – 1399 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Sermones de tempore as in Arras 549, ff. 137v-138v, Ascension and the Sunday within the octave of the Ascension",
+  "note": "A research reader compared three successive sermons on both faces with Arras 549, ff. 137v-138v. Both copies divide the epistle at Unusquisque and compare the disciples to new soldiers. Arras calls them apostles in that passage. The author of the sequence remains open.",
+  "verify": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vsk8syplkuu0/full/1800,/0/default.jpg",
+  "examined": "2026-12-30",
+  "identified_on": "2026-12-30",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Sermones de tempore",
+   "subtitle": "Ascension and the Sunday within the octave of the Ascension",
+   "content": [
+    {
+     "locus": "recto",
+     "text_language": "Latin",
+     "title": "Ascension sermon on Mark 16:19, conclusion",
+     "description": "Distinguishes material, intellectual and superintellectual heaven and discusses the right hand of the Father.",
+     "remarks": "Compare Arras 549, f. 137v. The sermon begins before the surviving leaf."
+    },
+    {
+     "locus": "recto, verso",
+     "text_language": "Latin",
+     "title": "Estote prudentes, on 1 Peter 4:7",
+     "description": "Inc. Estote prudentes et uigilate in o. Expl. Sic luceat lux uestra coram hominibus. The epistle divides at Unusquisque.",
+     "remarks": "Arras 549, ff. 137v-138v reads in hac epistola in place of in ista dominica."
+    },
+    {
+     "locus": "verso",
+     "text_language": "Latin",
+     "title": "Cum uenerit paraclytus, on John 15:26",
+     "description": "Inc. Cum uenerit paraclytus. The gifts of the Holy Spirit are weapons for the disciples. The sermon continues beyond the leaf.",
+     "remarks": "Arras 549, f. 138v reads in apostolos for in discipulos. The author remains open."
+    }
+   ],
+   "bibliography": [
+    "Arras, Médiathèque municipale, Ms 549 (CGM 840), ff. 137v-138r",
+    "Arras, Ms 549, ff. 138v-139r",
+    "IRHT, Arras, fonds principal 549 (CGM 840), manuscript record",
+    "Catalogue collectif de France, Arras, CGM 840 / Ms 549",
+    "Sermones dominicales 74 and 76, Thomas Aquinas, Opera omnia XV (Parma, 1864), pp. 160-161, for comparison",
+    "Corpus Thomisticum, Aldobrandinus de Cavalcantibus, Sermones, pars 1, nos. 74 and 76"
+   ]
+  },
+  "passages": {
+   "language": "la",
+   "leaf": {
+    "image": "https://fragmentarium.ms/loris/F-y9dq/verso.jp2/1670,1522,1104,293/full/0/default.jpg",
+    "link": "https://fragmentarium.ms/view/page/F-y9dq/12394/89195",
+    "caption": "Verso, right column",
+    "words": "ad roborandum eos tamquam tyrones celestes qui debellaturi erant uniuersum mundum"
+   },
+   "source": {
+    "image": "https://iiif.irht.cnrs.fr/iiif/ark:/63955/vfmgam5ejj2o/1728,2360,1455,556/1200,/0/default.jpg",
+    "link": "https://arca.irht.cnrs.fr/ark:/63955/md68kd17gb4h",
+    "caption": "Arras, Ms 549, f. 138v, left column",
+    "words": "ad roborandum eos tamquam tirones celestes qui debellaturi erant uniuersum mundum"
+   }
+  }
+ },
+ {
+  "id": "F-36ve",
+  "record": "https://fragmentarium.ms/overview/F-36ve",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-36ve/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-36ve/recto.jp2/full/240,/0/default.jpg",
+  "dimensions": "",
+  "order": 545,
+  "institution": "Middletown, CT, Wesleyan University Library",
+  "shelfmark": "WMF013",
+  "catalogue_title": "Theological work",
+  "catalogue_date": "1200 – 1299 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Virtutes Iohannis (Latin Acts of John), last Eucharist and preparation for burial",
+  "note": "John shares bread, sends for baskets and tools, and prays beside the grave. A research reader compared passages on both faces with Paris, BnF Latin 3779, f. 46v. Paris counts two baskets and differs before sciente. The extent of the text in the parent book remains open.",
+  "verify": "https://gallica.bnf.fr/ark:/12148/btv1b84559285/f100.item",
+  "examined": "2026-12-30",
+  "identified_on": "2026-12-30",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Virtutes Iohannis",
+   "subtitle": "Final episode, last Eucharist and preparation for burial",
+   "content": [
+    {
+     "locus": "recto, verso",
+     "text_language": "Latin",
+     "title": "Virtutes Iohannis, final episode",
+     "description": "The recto includes the end of John’s farewell and a prayer. John shares bread and gives instructions for his grave. His prayer includes “suscipe iohannis tui animam quem cito elegisti sed sero assumpsisti”.",
+     "remarks": "Paris, BnF Latin 3779, f. 46v confirms the order and reads cum duobus cophinis where the recto has cophinis. The extent of the work and its larger context remain open."
+    }
+   ],
+   "bibliography": [
+    "Paris, BnF, Latin 3779, f. 46v",
+    "Tony Burke, Acts of John (Latin), e-Clavis, ECCA 716, CANT 219, witness M"
+   ]
+  },
+  "passages": {
+   "language": "la",
+   "leaf": {
+    "image": "https://fragmentarium.ms/loris/F-36ve/verso.jp2/642,6235,2478,599/1200,/0/default.jpg",
+    "link": "https://fragmentarium.ms/view/page/F-36ve/12405/89179",
+    "caption": "Verso, foot of left column",
+    "words": "suscipe iohannis tui animam quem cito elegisti sed sero assumpsisti"
+   },
+   "source": {
+    "image": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b84559285/f100/752,3200,2725,183/1200,/0/default.jpg",
+    "link": "https://gallica.bnf.fr/ark:/12148/btv1b84559285/f100.item",
+    "caption": "BnF, Latin 3779, f. 46v, line 20",
+    "words": "Suscipe iohannis tui animam quem cito elegisti sed sero assumpsisti"
+   }
+  }
+ },
+ {
+  "id": "F-9p7d",
+  "record": "https://fragmentarium.ms/overview/F-9p7d",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-9p7d/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-9p7d/recto.jp2/full/240,/0/default.jpg",
+  "dimensions": "216 x 286 mm",
+  "order": 546,
+  "institution": "Middletown, CT, Wesleyan University Library",
+  "shelfmark": "WMF028",
+  "catalogue_title": "Theological writing",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Bede, Homeliarum evangelii libri I.16, on John 1:36–39",
+  "note": "Four passages match the Gospel homily on Engelberg Cod. 47, f. 123r. The discussion of Jesus walking and dwelling on the catalogue verso precedes the disciples’ questions on the recto. WMF028 has a singular example of how to live where Engelberg uses the plural.",
+  "verify": "https://www.e-codices.unifr.ch/en/bke/0047/123r",
+  "examined": "2026-12-30",
+  "identified_on": "2026-12-30",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Bede, Homeliarum evangelii libri",
+   "subtitle": "I.16, John 1:36–39",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Bede"
+    }
+   ],
+   "content": [
+    {
+     "locus": "verso, recto",
+     "text_language": "Latin",
+     "title": "Homeliarum evangelii libri I.16",
+     "persons": "Bede",
+     "description": "Four passages from the homily on the disciples following Jesus. The catalogue verso precedes the recto in the text.",
+     "remarks": "Compared with Engelberg Cod. 47, f. 123r. The parent volume and liturgical setting are uncertain."
+    }
+   ],
+   "bibliography": [
+    "Bede, Homeliarum evangelii libri I.16, ed. D. Hurst, CCSL 122 (1955), pp. 111–118.",
+    "Engelberg, Stiftsbibliothek, Cod. 47, ff. 122v–123r."
+   ]
+  },
+  "passages": {
+   "language": "la",
+   "leaf": {
+    "image": "https://fragmentarium.ms/loris/F-9p7d/recto.jp2/3580,738,2450,1184/1200,/0/default.jpg",
+    "link": "https://fragmentarium.ms/view/page/F-9p7d/12407/89216",
+    "caption": "WMF028, recto, right column, lines 1–4",
+    "words": "uidit libens eis secretariu(m) sui reserauit archani eosq(ue) introducens"
+   },
+   "source": {
+    "image": "https://www.e-codices.ch/iip/bke/bke-0047/bke-0047_123r.jp2/305,4398,3199,343/1200,/0/default.jpg",
+    "link": "https://www.e-codices.unifr.ch/en/bke/0047/123r",
+    "caption": "Engelberg, Cod. 47, f. 123r, lower part",
+    "words": "uidit libent(er) eis secretariu(m) sui reserauit archani eosq(ue) introducens"
+   }
+  }
+ },
+ {
+  "id": "F-yi9y",
+  "record": "https://fragmentarium.ms/overview/F-yi9y",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-yi9y/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-yi9y/bifolium_recto.jp2/full/240,/0/default.jpg",
+  "dimensions": "159 x 226 mm",
+  "order": 547,
+  "institution": "Middletown, CT, Wesleyan University Library",
+  "shelfmark": "WMF027",
+  "catalogue_title": "Theological treatise",
+  "catalogue_date": "1480 – 1520 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Antoninus of Florence, Responses to Dominic of Catalonia, end of a reply (probably 56) through part of 47",
+  "note": "A research reader matched four passages on the two sides with Vatican Pal. lat. 718. They include the exchange of a hundred florins and the removal of the religious habit to play ball. The questions run in descending order. The Vatican copy adds red headings and differs in wording.",
+  "verify": "https://digi.vatlib.it/view/MSS_Pal.lat.718/0106",
+  "examined": "2026-12-30",
+  "identified_on": "2026-12-30",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Antoninus of Florence, Responses to Dominic of Catalonia (Conclusiones et decisiones in foro conscientie)",
+   "subtitle": "End of a reply (probably 56) through part of 47",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Antoninus of Florence"
+    }
+   ],
+   "content": [
+    {
+     "locus": "bifolium_recto, bifolium_verso",
+     "text_language": "Latin",
+     "title": "Responses to Dominic of Catalonia (Conclusiones et decisiones in foro conscientie)",
+     "persons": "Antoninus of Florence",
+     "description": "Replies on cases of conscience, including trades, exchange, the religious habit and visitation. The text runs from the end of a reply, probably 56, into question 47 in descending order.",
+     "remarks": "Read the right half of the recto, the verso from left to right, then the left half of the recto. Pal. lat. 718 has additional red headings. The extent of the original collection is uncertain."
+    }
+   ],
+   "bibliography": [
+    "Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 718, ff. 42v, 48r–51r.",
+    "Raymond Creytens, “Les ‘consilia’ de S. Antonin de Florence O.P.”, Archivum Fratrum Praedicatorum 37 (1967), pp. 264–266."
+   ]
+  },
+  "passages": {
+   "language": "la",
+   "leaf": {
+    "image": "https://fragmentarium.ms/loris/F-yi9y/bifolium_verso.jp2/1160,969,698,295/full/0/default.jpg",
+    "link": "https://fragmentarium.ms/view/page/F-yi9y/12404/89215",
+    "caption": "WMF027, bifolium verso, second column, case 52",
+    "words": "Indige(n)s pecu(n)ia flo(renti)e ex(iste)ns accipit a m(er)catore .c. florenos restitue(n)dos"
+   },
+   "source": {
+    "image": "https://digi.vatlib.it/iiifimage/MSS_Pal.lat.718/Pal.lat.718_0106_fa_0049v.jp2/460,388,1070,194/max/0/default.jpg",
+    "link": "https://digi.vatlib.it/view/MSS_Pal.lat.718/0106",
+    "caption": "Vatican, Pal. lat. 718, f. 49v, case 52",
+    "words": "Indigens pecunia florentie existens accipit a me(r)catore .c. florenos restituendos"
+   }
+  }
+ },
+ {
+  "id": "F-z091",
+  "record": "https://fragmentarium.ms/overview/F-z091",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-z091/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-z091/recto.jp2/full/240,/0/default.jpg",
+  "dimensions": "309 x 217 mm",
+  "order": 548,
+  "institution": "Middletown, CT, Wesleyan University Library",
+  "shelfmark": "WMF012",
+  "catalogue_title": "Commentary on St. John, chapter 19",
+  "catalogue_date": "1260 – 1300 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Anonymous commentary on John 19:17–23, citing Sedulius through Bede, Jerome and Ambrose",
+  "note": "A research reader located three quotations in the commentary already catalogued under John 19. The verses about the cross occur in Bede, the missing footwear in Jerome and the four garments in Ambrose. The commentator uses these passages to frame and answer separate questions. The work and author remain unidentified.",
+  "verify": "https://gallica.bnf.fr/ark:/12148/btv1b10546362v/f297.item",
+  "examined": "2026-12-30",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Anonymous commentary on John 19",
+   "subtitle": "John 19:17–23, crucifixion, inscription and garments",
+   "content": [
+    {
+     "locus": "verso, recto",
+     "text_language": "Latin",
+     "title": "Commentary on John 19:17–23",
+     "description": "The exposition discusses the journey to Calvary, the crucifixion, the inscription and the division of the garments. It cites Sedulius through Bede on Luke 23:33, Jerome to Eustochium on the lack of footwear, and Ambrose on the garments named by the four evangelists.",
+     "remarks": "The identified passages reach at least John 19:23. The side labelled verso appears to precede recto in the exposition. The authorities occur within a sequence of questions whose author has yet to be established."
+    }
+   ],
+   "bibliography": [
+    "Ambrosius, Expositio evangelii secundum Lucam X.117, Paris, Bibliothèque nationale de France, NAL 1438, p. 291b (scan 297).",
+    "Hieronymus, Epistula 22.19 ad Eustochium, Patrologia Latina 22, col. 406, PDF p. 43.",
+    "Beda, In Lucam VI on Luke 23:33, Patrologia Latina 92, col. 615D, citing Sedulius, Carmen paschale."
+   ]
+  }
+ },
+ {
+  "id": "F-wsdf",
+  "record": "https://fragmentarium.ms/overview/F-wsdf",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-wsdf/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-wsdf/verso.jp2/full/240,/0/default.jpg",
+  "dimensions": "178 x 280 mm",
+  "order": 549,
+  "institution": "Middletown, CT, Wesleyan University Library",
+  "shelfmark": "WMF020",
+  "catalogue_title": "Commentary on Genesis",
+  "catalogue_date": "1301 – 1400 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Nicholas of Lyra, Postilla litteralis super totam Bibliam, Genesis 9:13-10:8 in parts",
+  "note": "A research reader compared both sides with the Venice print of about 1488. Lyra’s boundary stone analogy for the rainbow, his outline of Noah’s descendants and his account of Nimrod all recur. The face labelled verso comes first. The copy puts city before tower and reads Dominum where the print has Deum. The bottom of each column is missing.",
+  "verify": "https://www.digitale-sammlungen.de/en/view/bsb00061199?page=34",
+  "examined": "2026-12-30",
+  "identified_on": "2026-12-30",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Nicolaus de Lyra, Postilla litteralis super totam Bibliam",
+   "subtitle": "Genesis 9:13-10:8, in parts",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Nicolaus de Lyra"
+    }
+   ],
+   "content": [
+    {
+     "locus": "verso, recto",
+     "text_language": "Latin",
+     "title": "Postilla litteralis super totam Bibliam, Genesis 9-10",
+     "persons": "Nicolaus de Lyra",
+     "description": "Parts of the commentary on the rainbow and the covenant, Noah and his sons, the division of Genesis 10 and Nimrod. At Genesis 9:13 the new meaning of the rainbow is compared to the use of an existing stone as a boundary marker.",
+     "remarks": "The face labelled verso precedes recto. The upper part of the two columns survives on each face. At Genesis 10:8 the manuscript has civitatem et turrim contra Dominum where the Venice print, scan 35, right column, has turrim et civitatem contra Deum."
+    }
+   ],
+   "bibliography": [
+    "Nicolaus de Lyra, Postilla litteralis in vetus et novum testamentum, vol. 1, Venice, Octavianus Scotus, c. 1488, BSB bsb00061199, scans 34–35."
+   ]
+  },
+  "passages": {
+   "language": "la",
+   "leaf": {
+    "image": "https://fragmentarium.ms/loris/F-wsdf/verso.jp2/541,864,1305,515/1200,/0/default.jpg",
+    "link": "https://fragmentarium.ms/view/page/F-wsdf/12387/89197",
+    "caption": "WMF020, labelled verso, left column, lines 4-9",
+    "words": "in humanis quod lapis magnus … de novo statuitur in signum alicuius distinccionis"
+   },
+   "source": {
+    "image": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb00061199_00034/2010,2909,1116,277/full/0/default.jpg",
+    "link": "https://www.digitale-sammlungen.de/en/view/bsb00061199?page=34",
+    "caption": "Venice, c. 1488, scan 34, right column",
+    "words": "in humanis quod lapis magnus … de novo statuitur in signum alicuius distinctionis"
+   }
+  }
+ },
+ {
+  "id": "F-ix47",
+  "record": "https://fragmentarium.ms/overview/F-ix47",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-ix47/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-ix47/recto.jp2/full/240,/0/default.jpg",
+  "dimensions": "296 x 214 mm",
+  "order": 550,
+  "institution": "Middletown, CT, Wesleyan University Library",
+  "shelfmark": "WMF015",
+  "catalogue_title": "Questions on the sentences of Peter Lombard",
+  "catalogue_date": "1345 – 1385 CE",
+  "status": "partial",
+  "confidence": "medium",
+  "identification": "Questions on Peter Lombard, Sentences IV, probably distinction 11, with parallels in the Reportata Parisiensia",
+  "note": "A research reader compared both sides with Lombard IV d. 11 and with the printed Reportata IV d. 11 qq. 3-4. The first objection about annihilation and the comparison with creation are close to the latter. The manuscript changes the order of arguments and introduces a second preferred solution. The commentator remains unidentified.",
+  "verify": "https://archive.org/details/operaomnia24duns/page/n133/mode/1up",
+  "examined": "2026-12-30",
+  "identified_on": null,
+  "fragmentarium": {
+   "title": "Questions on Peter Lombard, Sententiae",
+   "subtitle": "Book IV, probably distinction 11, on transubstantiation",
+   "content": [
+    {
+     "locus": "recto, verso",
+     "text_language": "Latin",
+     "title": "Questions on the conversion of the bread in the Eucharist",
+     "description": "Four questions in the left column on the recto concern conversion into Christ’s body, annihilation, the material of the sacrament and the possibility that bread remains. Compare Peter Lombard IV d. 11 cc. 1-2. Numbered sections divide the response. The right column cites Firmiter credimus (X 1.1.1).",
+     "remarks": "The printed Reportata Parisiensia IV d. 11 qq. 3-4 provide parallels for the authorities, the first objection on annihilation and the discussion of absolute negation. The arrangement and wording differ. The author of these questions remains unidentified."
+    }
+   ],
+   "bibliography": [
+    "Petrus Lombardus, Sententiarum libri quatuor, IV, distinctio 11, cc. 1-2, especially volume 2 pp. 245-246 in the digital text.",
+    "Liber extra, X 1.1.1, Firmiter credimus, IntraText.",
+    "Reportata Parisiensia printed under John Duns Scotus, IV d. 11 qq. 3-4, Opera omnia, vol. 24, Paris, Vivès, pp. 120, 126-127, 130-131."
+   ]
+  }
+ },
+ {
+  "id": "F-x5rt",
+  "record": "https://fragmentarium.ms/overview/F-x5rt",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-x5rt/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-x5rt/recto.jp2/full/240,/0/default.jpg",
+  "dimensions": "197 x 297 mm",
+  "order": 551,
+  "institution": "Middletown, CT, Wesleyan University Library",
+  "shelfmark": "WMF025",
+  "catalogue_title": "Theological work, Italy, 15th century",
+  "catalogue_date": "1401 – 1500 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Peter of Herentals, Collectarium in Psalmos, Psalm 58, with additional glosses",
+  "note": "A research reader matched two stretches of Peter’s commentary across both sides with Paris, BnF, Latin 432, ff. 112v and 113v. Both copies label the passage on mercy Gregory and the next extract Cassiodorus. WMF025 also has two glosses with parallels in Ludolph of Saxony. A note in the margin appears to name Ludolph. Who combined the texts remains open.",
+  "verify": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f232.item",
+  "examined": "2026-12-30",
+  "identified_on": "2026-12-30",
+  "kind": "theology",
+  "fragmentarium": {
+   "title": "Peter of Herentals, Collectarium in Psalmos",
+   "subtitle": "Psalm 58, with additional glosses",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Peter of Herentals"
+    }
+   ],
+   "content": [
+    {
+     "locus": "verso, recto",
+     "text_language": "Latin",
+     "title": "Collectarium in Psalmos, Psalm 58",
+     "persons": "Peter of Herentals",
+     "description": "Two stretches of commentary. Read verso right into recto left, then recto right into verso left. Additional glosses on both halves have parallels in Ludolph of Saxony.",
+     "remarks": "Compared with Paris Latin 432 and Vatican Vat. lat. 1029. The attribution to Peter concerns the compilation attested in those copies. A boxed note on the verso appears to read Glo(sa) Ludolphi. Its scope is uncertain."
+    }
+   ],
+   "bibliography": [
+    "Paris, BnF, Latin 432, ff. 112v, 113v and 263v.",
+    "Vatican City, Biblioteca Apostolica Vaticana, Vat. lat. 1029, ff. 94v and 95r.",
+    "Ludolph of Saxony, In Psalmos David (1542), ff. 138r and 139r.",
+    "Martin Morard, Le Commentaire des Psaumes de saint Thomas d’Aquin, prolegomena, pp. 103–104, on Peter’s Collectarium."
+   ]
+  },
+  "passages": {
+   "language": "la",
+   "leaf": {
+    "image": "https://fragmentarium.ms/loris/F-x5rt/recto.jp2/3890,1690,2130,212/1200,/0/default.jpg",
+    "link": "https://fragmentarium.ms/view/page/F-x5rt/12406/89204",
+    "caption": "WMF025, recto, right half, lines 15–16",
+    "words": "Vn(de) Greg(orius) Magna m(isericord)ia e(st) in p(rese)nti m(isericord)iam no(n) co(n)sequi Cassio(dorus) Co(n)su(m)macione(m)"
+   },
+   "source": {
+    "image": "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b105111002/f232/826,3096,1274,293/1200,/0/default.jpg",
+    "link": "https://gallica.bnf.fr/ark:/12148/btv1b105111002/f232.item",
+    "caption": "Paris, BnF, Latin 432, f. 113v, left column",
+    "words": "Vn(de) Gregori(us) Magna m(isericord)ia est in p(rese)nti misericordia(m) non (con)sequi Cassio(dorus) Co(n)su(m)macione(m)"
+   }
+  }
+ },
+ {
+  "id": "F-805x",
+  "record": "https://fragmentarium.ms/overview/F-805x",
+  "manifest": "https://fragmentarium.ms/metadata/iiif/F-805x/manifest.json",
+  "thumbnail": "https://fragmentarium.ms:443/loris/F-jurg/lbsf_77Fa8_e001.jp2/full/240,/0/default.jpg",
+  "dimensions": "162 x 133 mm",
+  "order": 552,
+  "institution": "Lugano, Biblioteca Salita dei Frati",
+  "shelfmark": "BSF 77 Fa 8/F3-7",
+  "catalogue_title": "Unidentified penitential or quodlibetales treatise (?)",
+  "catalogue_date": "1301 – 1400 CE",
+  "status": "identified",
+  "confidence": "high",
+  "identification": "Bartholomaeus de Sancto Concordio, Summa de casibus conscientiae (Summa Pisana), Pena I and Penitentia I–II",
+  "note": "The coordinator compared both front pieces with the Albi print. The examples on punishment and the cross-reference on restitution before Penitentia II place the authorities already recognized by the catalogue in a single handbook. The manuscript adds sacerdos to the definition and reverses boni feceris. The back strip probably preserves Penitentia I. Fragments 5 and 6 remain unassigned.",
+  "verify": "https://archive.org/details/OEXV491RES/page/n478/mode/1up",
+  "examined": "2026-12-30",
+  "identified_on": "2026-12-30",
+  "kind": "law",
+  "fragmentarium": {
+   "title": "Bartholomaeus de Sancto Concordio, Summa de casibus conscientiae (Summa Pisana)",
+   "subtitle": "Pena I, Penitentia I–II",
+   "persons": [
+    {
+     "role": "Author",
+     "name": "Bartholomaeus de Sancto Concordio"
+    }
+   ],
+   "tags": [
+    "Topic: Canon Law"
+   ],
+   "content": [
+    {
+     "locus": "Piatto anteriore, frammenti 3–4. Piatto posteriore, frammento 7 (?)",
+     "text_language": "Latin",
+     "title": "Summa de casibus conscientiae",
+     "persons": "Bartholomaeus de Sancto Concordio",
+     "description": "Fr. 3, Pena I, circumstances affecting punishment. Fr. 4, end of Penitentia I and opening of Penitentia II, from penance at the end of life to satisfaction imposed by a confessor. Fr. 7 probably preserves definitions in Penitentia I.",
+     "remarks": "Fr. 4 is inverted. The manuscript has illud quod sacerdos in confessione imponit penitenti where the Albi print omits sacerdos. No textual placement for fr. 5 or 6."
+    }
+   ],
+   "bibliography": [
+    "Bartholomaeus de Sancto Concordio, Summa de casibus conscientiae, Albi, by 1475, Paris, Bibliothèque Sainte-Geneviève, OEXV 491 RES, scans 468–470, 475 and 477–478."
+   ]
+  },
+  "passages": {
+   "language": "la",
+   "leaf": {
+    "image": "https://fragmentarium.ms/loris/F-jurg/lbsf_77Fa8_e001.jp2/2652,2946,1541,406/1200,/180/default.jpg",
+    "link": "https://fragmentarium.ms/view/page/F-805x/12431/88111",
+    "caption": "Front board, fragment 4, blue P, turned upright",
+    "words": "Penitencia 2 … illud quod sacerdos in confessione imponit penitenti"
+   },
+   "source": {
+    "image": "https://iiif.archive.org/image/iiif/3/OEXV491RES%2FOEXV491_jp2.zip%2FOEXV491_jp2%2FOEXV491_0478.jp2/40,658,872,200/max/0/default.jpg",
+    "link": "https://archive.org/details/OEXV491RES/page/n478/mode/1up",
+    "caption": "Albi, scan 478, red P",
+    "words": "Penitentia ii … illud quod in confessione imponit penitenti"
+   }
+  }
  }
 ]

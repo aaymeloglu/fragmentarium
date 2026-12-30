@@ -1,0 +1,24 @@
+# F-9p7d · Bede, *Homeliarum evangelii libri*, I.16, on John 1:36–39
+
+The two sides preserve four passages of Bede’s Gospel homily about the disciples who follow Jesus. In the homily’s order, the [verso](https://fragmentarium.ms/loris/F-9p7d/verso.jp2/full/1600,/0/default.jpg) comes before the [recto](https://fragmentarium.ms/loris/F-9p7d/recto.jp2/full/1600,/0/default.jpg).
+
+[Fragmentarium](https://fragmentarium.ms/overview/F-9p7d) records Middletown, CT, Wesleyan University Library, WMF028 as a partial leaf, 216 × 286 mm, in fifteenth-century Gothic script. Both it and [Wesleyan](https://digitalcollections.wesleyan.edu/Documents/Detail/theological-writing/633558) call it *Theological writing*. Two columns retain about fifteen full lines each on both sides. The cut runs through the next line.
+
+- The **identification** has high confidence. The comparison follows Bede’s explanation of Jesus walking and dwelling, the disciples’ response to John, Jesus’ question, and his welcome to the disciples. All four appear in order on one page of the comparison manuscript.
+- **Transcription** covers selected lines of each column. A research reader checked these on the images. The [image-only reading](https://github.com/aaymeloglu/fragmentarium/blob/main/fragments/F-9p7d/readings/wesleyan-lugano-2026-12-30-image-only.json) covers more of the leaf than the [source-assisted selection](https://github.com/aaymeloglu/fragmentarium/blob/main/fragments/F-9p7d/readings/wesleyan-lugano-2026-12-30-source-assisted.json). Accuracy has not been measured.
+- **Verification** by the research reader used photographs of both sides and of Engelberg, Stiftsbibliothek, Cod. 47, [ff. 122v](https://www.e-codices.unifr.ch/en/bke/0047/122v) and [123r](https://www.e-codices.unifr.ch/en/bke/0047/123r). Damage makes parts of the recto hard to read. The coordinator compared the words from *uidit* to *introducens* in the right column of the recto with the photograph of Engelberg f. 123r. WMF028 reads *libens* where Engelberg abbreviates *libenter*.
+
+## Textual evidence
+
+The boxes give x, y, width and height in native pixels. Parentheses mark proposed expansions. Except for the final row, the comparison column expands the Latin of [Engelberg f. 123r](https://www.e-codices.unifr.ch/en/bke/0047/123r) and normalizes spelling.
+
+| WMF028 | Engelberg |
+|---|---|
+| [Verso left, 2–11](https://fragmentarium.ms/loris/F-9p7d/verso.jp2/788,1050,2492,2830/1100,/0/default.jpg) *Ambulatio ih(es)u dispensatio(n)e(m) incarnationis eius qua ad nos uenire ac nobis uiuendi exemplu(m) dig(na)tus e(st) insinuat sicut ma(n)sio eius eternitatem diuinitatis* | *Ambulatio Iesu dispensationem incarnationis qua ad nos venire ac nobis exempla vivendi praebere dignatus est insinuat sicut mansio eius aeternitatem divinitatis* |
+| [Verso right, 9–13](https://fragmentarium.ms/loris/F-9p7d/verso.jp2/3634,2870,2506,1520/1100,/0/default.jpg) *Testimoniu(m) p(er)hibente iohanne q[uia?] ih(esu)s e(ss)et agnus dei secuti s(un)t illu(m) duo discip(u)li magis desiderantes* | *Testimonium perhibente Iohanne quia Iesus esset agnus Dei secuti sunt illum duo discipuli magis desiderantes* |
+| [Recto left, 2–5](https://fragmentarium.ms/loris/F-9p7d/recto.jp2/736,716,2454,1839/1100,/0/default.jpg) *Non potuit ignorare d(omi)n(u)s q(ui)d seq(ue)ntes discipuli Io(hannis) q(ue)rerent* | *Non potuit ignorare Dominus quid sequentes se discipuli Iohannis quaererent* |
+| [Recto right, 1–4](https://fragmentarium.ms/loris/F-9p7d/recto.jp2/3580,738,2450,1184/1100,/0/default.jpg) *uidit libens eis secretariu(m) sui reserauit archani eosq(ue) introducens* | *uidit libent(er) eis secretariu(m) sui reserauit archani eosq(ue) introducens* |
+
+The abbreviation before the name of Jesus in the second passage may stand for *quia*, as in Engelberg. The first passage adds *eius* after *incarnationis*, reverses the order in *exempla vivendi*, uses a singular *exemplum* and lacks *praebere*. On the other side *se* after *sequentes* is absent in the question about John’s disciples. Engelberg has *libent(er)* where Wesleyan reads *libens*. The following column starts with the tail of a word, *…santes*, corresponding to Engelberg’s *pulsantes*.
+
+The [Gloss-e apparatus to the Catena aurea on John](https://gloss-e.irht.cnrs.fr/php/editions_chapitre.php?chapitre=58_1&id=catena&numLivre=58) identifies the walking passage under CIO1d23.10 as Bede I.16, line 30 onward, p. 112 of D. Hurst’s edition. The *Catena* breaks off at *insinuat* and turns to another authority. Here the comparison with Jesus’ dwelling continues immediately, as in Bede. The [Engelberg description](https://www.e-codices.unifr.ch/de/description/bke/0047/Gremaud) links the homily opening on f. 122v to Hurst, *Corpus Christianorum, Series Latina* 122 (1955), pp. 111–118. Engelberg heads it for the vigil of St Andrew. No surviving heading on WMF028 establishes a feast or the type of book from which this leaf came.

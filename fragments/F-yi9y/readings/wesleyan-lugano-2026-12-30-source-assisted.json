@@ -1,0 +1,19 @@
+{
+  "captured_at": "2026-12-30T19:48:09.124689+00:00",
+  "first_reading": "wesleyan-lugano-2026-12-30-image-only",
+  "first_sha256": "1f8a5f1bed0d853e3aab3b9336e6fb6c509ee55d34736a6f7c2ed51b49f9a678",
+  "fragment": "F-yi9y",
+  "id": "wesleyan-lugano-2026-12-30-source-assisted",
+  "kind": "source-assisted",
+  "reader": "Codex research reader with the comparison source",
+  "reason": "The comparison clarifies the case numbers, the currency exchange and the order of the four pages.",
+  "schema_version": 1,
+  "sources": [
+    "Vatican City, Biblioteca Apostolica Vaticana, Pal. lat. 718, ff. 42v, 48r–51r.",
+    "https://digi.vatlib.it/view/MSS_Pal.lat.718/0106",
+    "Raymond Creytens, “Les ‘consilia’ de S. Antonin de Florence O.P.”, Archivum Fratrum Praedicatorum 37 (1967), pp. 264–266.",
+    "https://heyjoe.fbk.eu/index.php/afp/article/download/8288/8289#page=3"
+  ],
+  "text": "Source-assisted. A research reader reread these lines on both images alongside Vatican Pal. lat. 718, ff. 48v–50v. Parentheses mark expansions. Boxes are native x,y,width,height. Columns count across each image.\n\nCanvas 0, bifolium recto, column 4, 2858,1080,772,725\n… ne pro\nlo(n)ga(n)do nimis cito i(m)plea(m) foliu(m)\nAdest 54. de polimitarijs\net st[ā?]parijs. Ca(n)tat cano(n)\n\nCanvas 1, bifolium verso, column 2, 1105,770,765,1050\n… Indige(n)s\npecu(n)ia flo(renti)e ex(iste)ns accipit\na m(er)catore .c. florenos re\nstitue(n)dos sibi i(n)de ad men\nse(m) s(cilicet) cu(m) illo ualore q(u)o uale\nbu(n)t i(n)de ad x dies a t(em)p(or)e\nd(i)c(t)e pecu(n)ie accepte uene\ntijs illi .c. floreni …\n\nCanvas 1, bifolium verso, column 3, 2114,1266,736,671\nTemeraria dimissio h(ab)it(us)\nq(ue) sit a doctorib(us) i(n)q(ui)rite\nExistimo a(utem) q(uod) dimitte(n)\ntes h(ab)itu(m) religiosu(m) ad ia\ncie(n)du(m) palu(m) uel ad lude(n)\ndu(m) ad pila(m) …\n\nCanvas 0, bifolium recto, column 1, 404,565,741,1050\nDe uisita(n)tib(us) (con)ue(n)t(us) sin(e)\nformatio(n)e p(re)cepti an sic\nuisitati peccent criminal(it)er\nno(n) ei refere(n)do enormia\net p(er)iculosa i(n) seq(ue)nti q(ue)ritis\nSi tal(is) disti(n)ctio sufficie(n)ter\ndeclarat desideriu(m) n(ost)r(u)m\nprude(n)tia u(est)ra diiudicet\n",
+  "text_sha256": "0a8a8470e2236c2d342128dab5d95390c69ea05b8d6859973170321751f6520f"
+}
